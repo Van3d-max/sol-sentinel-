@@ -8074,3 +8074,9 @@
 28/11 18:31:20 INFO       (-0.1 r0.9 claude) What a 12-cent Bitcoin ETF option reveals about crash protection
 28/11 18:31:20 INFO       (-0.5 r1.0 claude) 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different
 28/11 18:31:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+28/11 18:45:50 INFO    === btc_veloce (BTC-EUR) ===
+28/11 18:45:51 INFO    Prezzo 54414.68 | medie 54382.37/54292.91 trend SU | notizie -0.25 su 86 (8 nuove, 8 da Claude) | 0.3s
+28/11 18:45:51 INFO       (-0.7 r1.0 claude) Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows - BigGo Finance
+28/11 18:45:51 INFO       (-0.7 r1.0 claude) Bitcoin price is on pace for its worst month since 2022, down 23% - Opening Bell Daily
+28/11 18:45:51 INFO       (-0.6 r1.0 claude) Bitcoin support test centers on $58,000 as Weiss Ratings model flags bear market risk - Traders Union
+28/11 18:45:51 INFO    -> ATTENDI: notizia shock: Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of O

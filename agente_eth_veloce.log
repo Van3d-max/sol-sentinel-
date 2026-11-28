@@ -8055,3 +8055,9 @@
 28/11 18:31:19 INFO       (-0.4 r0.7 claude) Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss - BeInCrypto
 28/11 18:31:19 INFO       (-0.3 r0.4 claude) Crypto News Today: Bitcoin Price Risks a $55K Breakdown, Ethereum Faces RSI Extremes, and XRP Defends $0.93 Su
 28/11 18:31:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
+28/11 18:45:47 INFO    === eth_veloce (ETH-EUR) ===
+28/11 18:45:48 INFO    Prezzo 1508.06 | medie 1507.58/1506.45 trend SU | notizie -0.21 su 42 (0 nuove, 0 da Claude) | 0.2s
+28/11 18:45:48 INFO       (-0.6 r1.0 claude) Extended outflows from US spot ETFs may deepen price vulnerability for Ethereum holders - Traders Union
+28/11 18:45:48 INFO       (-0.4 r0.9 claude) Ethereum drops 45% in 2026 amid institutional s... - Pluang
+28/11 18:45:48 INFO       (-0.4 r0.7 claude) Trump-Backed WLFI Falls 50% as World Liberty Dumps Ethereum at a $19M Loss - BeInCrypto
+28/11 18:45:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
