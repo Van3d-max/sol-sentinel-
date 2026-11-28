@@ -8173,3 +8173,9 @@
 28/11 23:31:23 INFO    Prezzo 1505.53 | medie 1503.94/1504.85 trend GIU | notizie -0.06 su 1 (0 nuove, 0 da Claude) | 0.1s
 28/11 23:31:23 INFO       (-0.4 r0.2 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
 28/11 23:31:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/11 23:45:46 INFO    === eth_veloce (ETH-EUR) ===
+28/11 23:45:46 INFO    Prezzo 1505.55 | medie 1504.08/1504.88 trend GIU | notizie -0.31 su 46 (1 nuove, 1 da Claude) | 0.3s
+28/11 23:45:46 INFO       (-0.6 r1.0 claude) Ethereum Exchange Balances Jump $1.1 Billion in 11 Days; Put Open Interest Hits 1.74x Calls - BigGo Finance
+28/11 23:45:46 INFO       (-0.6 r1.0 claude) Ethereum Price Rebound Hits a Wall as Spot ETF Outflows Surge - Benzinga
+28/11 23:45:46 INFO       (-0.5 r1.0 claude) Ether Sits 63% Below Its Peak at a Five-Year Floor as Futures Bets Pile Up - BigGo Finance
+28/11 23:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
