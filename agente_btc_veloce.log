@@ -8188,3 +8188,9 @@
 28/11 23:15:44 INFO       (-0.3 r1.0 claude) Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?
 28/11 23:15:44 INFO       (-0.2 r0.6 claude) Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement
 28/11 23:15:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/11 23:31:32 INFO    === btc_veloce (BTC-EUR) ===
+28/11 23:31:32 INFO    Prezzo 54273.48 | medie 54260.59/54265.98 trend GIU | notizie -0.21 su 9 (0 nuove, 0 da Claude) | 0.1s
+28/11 23:31:32 INFO       (-0.6 r0.8 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
+28/11 23:31:32 INFO       (-0.3 r1.0 claude) Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?
+28/11 23:31:32 INFO       (-0.2 r0.6 claude) Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement
+28/11 23:31:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
