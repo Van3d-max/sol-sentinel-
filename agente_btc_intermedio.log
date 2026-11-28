@@ -2364,3 +2364,10 @@
 28/11 19:31:06 INFO       (-0.7 r1.0 claude) Bitcoin price is on pace for its worst month since 2022, down 23% - Opening Bell Daily
 28/11 19:31:06 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: BTC Risks a Drop to $50K as Whales Capitulated in November - FXEmpire
 28/11 19:31:06 INFO    -> ATTENDI: trend orario non rialzista
+28/11 20:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+28/11 20:31:08 INFO    Trend superiore (ONE_DAY): GIU
+28/11 20:31:08 INFO    Prezzo 54211.32 | medie 54477.04/55019.94 trend GIU | notizie -0.24 su 92 (2 nuove, 2 da Claude) | 0.3s
+28/11 20:31:08 INFO       (-0.7 r1.0 claude) Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - FXEmpire
+28/11 20:31:08 INFO       (-0.7 r1.0 claude) Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows - BigGo Finance
+28/11 20:31:08 INFO       (-0.6 r0.8 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
+28/11 20:31:08 INFO    -> ATTENDI: trend orario non rialzista
