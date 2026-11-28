@@ -2357,3 +2357,10 @@
 28/11 18:31:20 INFO       (-0.1 r0.9 claude) What a 12-cent Bitcoin ETF option reveals about crash protection
 28/11 18:31:20 INFO       (-0.5 r1.0 claude) 4 Scary Bitcoin Charts That Suggest This Bear Market Is Different
 28/11 18:31:20 INFO    -> ATTENDI: trend orario non rialzista
+28/11 19:31:06 INFO    === btc_intermedio (BTC-EUR) ===
+28/11 19:31:06 INFO    Trend superiore (ONE_DAY): GIU
+28/11 19:31:06 INFO    Prezzo 54233.35 | medie 54500.02/55036.87 trend GIU | notizie -0.21 su 74 (2 nuove, 2 da Claude) | 0.2s
+28/11 19:31:06 INFO       (-0.7 r1.0 claude) Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows - BigGo Finance
+28/11 19:31:06 INFO       (-0.7 r1.0 claude) Bitcoin price is on pace for its worst month since 2022, down 23% - Opening Bell Daily
+28/11 19:31:06 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: BTC Risks a Drop to $50K as Whales Capitulated in November - FXEmpire
+28/11 19:31:06 INFO    -> ATTENDI: trend orario non rialzista
