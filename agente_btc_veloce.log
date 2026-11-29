@@ -8458,3 +8458,9 @@
 29/11 10:31:04 INFO       (-0.3 r1.0 claude) Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?
 29/11 10:31:04 INFO       (-0.2 r0.6 claude) Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement
 29/11 10:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/11 10:45:45 INFO    === btc_veloce (BTC-EUR) ===
+29/11 10:45:45 INFO    Prezzo 53423.91 | medie 53622.15/54034.07 trend GIU | notizie -0.27 su 50 (1 nuove, 1 da Claude) | 0.1s
+29/11 10:45:45 INFO       (-0.7 r1.0 claude) Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - FXEmpire
+29/11 10:45:45 INFO       (-0.6 r1.0 claude) Bitcoin falls nearly $800 in one minute as $69 million in longs get liquidated - Crypto Briefing
+29/11 10:45:45 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $59,000 as Weakness Deepens - bloomingbit
+29/11 10:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
