@@ -2530,3 +2530,10 @@
 29/11 20:31:05 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years - Coinpaper
 29/11 20:31:05 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: Could ETH Drop to $1,000? - KuCoin
 29/11 20:31:05 INFO    -> ATTENDI: trend orario non rialzista
+29/11 21:31:04 INFO    === eth_intermedio (ETH-EUR) ===
+29/11 21:31:04 INFO    Trend superiore (ONE_DAY): GIU
+29/11 21:31:04 INFO    Prezzo 1506.73 | medie 1506.72/1509.95 trend GIU | notizie -0.12 su 21 (0 nuove, 0 da Claude) | 0.2s
+29/11 21:31:04 INFO       (-0.4 r0.9 claude) Ethereum faces ETF outflow risk as traders consider further impacts on supply dynamics - Traders Union
+29/11 21:31:04 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years - Coinpaper
+29/11 21:31:04 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: Could ETH Drop to $1,000? - KuCoin
+29/11 21:31:04 INFO    -> ATTENDI: trend orario non rialzista
