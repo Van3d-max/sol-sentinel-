@@ -8504,3 +8504,9 @@
 29/11 13:31:03 INFO       (-0.3 r0.9 claude) Ethereum Whale Exits 11,106 ETH Stake Amid Loss Questions - Bitcoin Foundation
 29/11 13:31:03 INFO       (+0.3 r0.9 claude) SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX
 29/11 13:31:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+29/11 13:45:45 INFO    === eth_veloce (ETH-EUR) ===
+29/11 13:45:45 INFO    Prezzo 1512.24 | medie 1499.32/1489.94 trend SU | notizie -0.21 su 36 (2 nuove, 2 da Claude) | 0.2s
+29/11 13:45:45 INFO       (-0.8 r1.0 claude) Ethereum price drops 46% in 2026, risks falling to $1,000 amid Fed hikes and ETF outflows - Pluang
+29/11 13:45:45 INFO       (-0.6 r0.8 claude) Ethereum risks dropping below $1,000 if it brea... - Pluang
+29/11 13:45:45 INFO       (+0.4 r0.7 claude) Ethereum and Bitcoin prices may rise post-Anthr... - Pluang
+29/11 13:45:45 INFO    -> ATTENDI: notizia shock: Ethereum price drops 46% in 2026, risks falling to $1,000 amid Fed hikes and ETF
