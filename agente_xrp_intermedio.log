@@ -2418,3 +2418,10 @@
 29/11 10:31:05 INFO    Trend superiore (ONE_DAY): GIU
 29/11 10:31:05 INFO    Prezzo 0.8384 | medie 0.8556/0.863868 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 29/11 10:31:05 INFO    -> ATTENDI: trend orario non rialzista
+29/11 11:31:12 INFO    === xrp_intermedio (XRP-EUR) ===
+29/11 11:31:12 INFO    Trend superiore (ONE_DAY): GIU
+29/11 11:31:12 INFO    Prezzo 0.8441 | medie 0.85454/0.86284 trend GIU | notizie -0.16 su 17 (1 nuove, 1 da Claude) | 0.4s
+29/11 11:31:12 INFO       (-0.5 r1.0 claude) XRP Futures Wither on Binance: Open Interest Down 42% to Two-Year Low - BigGo Finance
+29/11 11:31:12 INFO       (+0.3 r0.9 claude) Could XRP Be Used to Settle Tokenized US Stocks? - Coinpaper
+29/11 11:31:12 INFO       (-0.3 r0.9 claude) Does JPMorgan's Blockchain Payment Network Make XRP Less Necessary? - Coinpaper
+29/11 11:31:12 INFO    -> ATTENDI: trend orario non rialzista
