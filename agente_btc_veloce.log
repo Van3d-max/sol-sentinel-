@@ -8302,3 +8302,9 @@
 29/11 04:01:30 INFO       (-0.3 r1.0 claude) Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?
 29/11 04:01:30 INFO       (-0.2 r0.6 claude) Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement
 29/11 04:01:30 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+29/11 04:15:54 INFO    === btc_veloce (BTC-EUR) ===
+29/11 04:15:54 INFO    Prezzo 54195.22 | medie 54218.11/54199.54 trend SU | notizie -0.27 su 88 (17 nuove, 17 da Claude) | 0.3s
+29/11 04:15:54 INFO       (-0.7 r0.9 claude) Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Pluang
+29/11 04:15:54 INFO       (-0.7 r1.0 claude) Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9 - TradingView
+29/11 04:15:54 INFO       (-0.7 r0.9 claude) Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9 - Crypto Briefing
+29/11 04:15:54 INFO    -> ATTENDI: notizia shock: Bitcoin tests June lows amid extreme fear and $2B ETF outflows in November - Plu
