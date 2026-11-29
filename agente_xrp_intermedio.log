@@ -2378,3 +2378,7 @@
 29/11 03:31:01 INFO    Trend superiore (ONE_DAY): GIU
 29/11 03:31:01 INFO    Prezzo 0.8564 | medie 0.858715/0.867708 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 29/11 03:31:01 INFO    -> ATTENDI: trend orario non rialzista
+29/11 04:31:03 INFO    === xrp_intermedio (XRP-EUR) ===
+29/11 04:31:04 INFO    Trend superiore (ONE_DAY): GIU
+29/11 04:31:04 INFO    Prezzo 0.8531 | medie 0.858295/0.867492 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+29/11 04:31:04 INFO    -> ATTENDI: trend orario non rialzista
