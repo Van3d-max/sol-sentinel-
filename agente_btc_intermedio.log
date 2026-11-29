@@ -2455,3 +2455,10 @@
 29/11 08:31:04 INFO       (-0.4 r0.9 claude) Has Bitcoin price bottomed as ETF outflows hit a record $5.78B? - Crypto News
 29/11 08:31:04 INFO       (+0.5 r0.9 claude) Michaël van de Poppe Says Bitcoin's Crash Was a ‘Once-A-Year’ Buying Opportunity, Predicts $72K Rally Before '
 29/11 08:31:04 INFO    -> ATTENDI: trend orario non rialzista
+29/11 09:31:13 INFO    === btc_intermedio (BTC-EUR) ===
+29/11 09:31:13 INFO    Trend superiore (ONE_DAY): GIU
+29/11 09:31:13 INFO    Prezzo 53710.03 | medie 54250.50/54678.52 trend GIU | notizie -0.26 su 54 (1 nuove, 1 da Claude) | 0.3s
+29/11 09:31:13 INFO       (-0.7 r1.0 claude) Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - FXEmpire
+29/11 09:31:13 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $59,000 as Weakness Deepens - bloomingbit
+29/11 09:31:13 INFO       (-0.4 r0.9 claude) Has Bitcoin price bottomed as ETF outflows hit a record $5.78B? - Crypto News
+29/11 09:31:13 INFO    -> ATTENDI: trend orario non rialzista
