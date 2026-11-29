@@ -2440,3 +2440,10 @@
 29/11 07:31:06 INFO    Prezzo 1512.32 | medie 1505.60/1523.76 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 29/11 07:31:06 INFO       (-0.4 r0.2 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
 29/11 07:31:06 INFO    -> ATTENDI: trend orario non rialzista
+29/11 08:31:00 INFO    === eth_intermedio (ETH-EUR) ===
+29/11 08:31:00 INFO    Trend superiore (ONE_DAY): GIU
+29/11 08:31:00 INFO    Prezzo 1490.77 | medie 1505.62/1522.22 trend GIU | notizie -0.26 su 33 (2 nuove, 2 da Claude) | 0.3s
+29/11 08:31:00 INFO       (-0.6 r1.0 claude) Ethereum price dips below $1,650 on Binance spo... - Pluang
+29/11 08:31:00 INFO       (-0.3 r0.9 claude) Ethereum's Stablecoin Share Falls to Record 46% as Buterin Urges Caution on Glamsterdam Gas Overhaul - BigGo F
+29/11 08:31:00 INFO       (-0.6 r0.6 claude) Peter Schiff: "Plenty of Reasons to Sell Bitcoin and Ethereum"... 8-9 Straight Days of ETF Outflows - BigGo Fi
+29/11 08:31:00 INFO    -> ATTENDI: trend orario non rialzista
