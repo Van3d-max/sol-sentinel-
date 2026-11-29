@@ -2430,3 +2430,10 @@
 29/11 19:31:09 INFO    Trend superiore (ONE_DAY): GIU
 29/11 19:31:09 INFO    Prezzo 3.36e-06 | medie 3.266e-06/3.3126e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 29/11 19:31:09 INFO    -> ATTENDI: trend orario non rialzista
+29/11 20:31:10 INFO    === shib_intermedio (SHIB-EUR) ===
+29/11 20:31:11 INFO    Trend superiore (ONE_DAY): GIU
+29/11 20:31:11 INFO    Prezzo 3.32e-06 | medie 3.2685e-06/3.3122e-06 trend GIU | notizie -0.38 su 6 (0 nuove, 0 da Claude) | 0.4s
+29/11 20:31:11 INFO       (-0.6 r1.0 claude) Shiba Inu struggles near yearly low with unlikely return to all-time high by 2028 due to huge supply. - Pluang
+29/11 20:31:11 INFO       (-1.0 r1.0 claude) Shiba Inu hits 2021 lows entering December amid... - Pluang
+29/11 20:31:11 INFO       (+0.1 r0.9 claude) Shiba Inu dev clarifies Ryoshi's exit was plann... - Pluang
+29/11 20:31:11 INFO    -> ATTENDI: trend orario non rialzista
