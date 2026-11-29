@@ -7766,3 +7766,9 @@
 29/11 01:31:03 INFO    === shib_veloce (SHIB-EUR) ===
 29/11 01:31:03 INFO    Prezzo 3.25e-06 | medie 3.25667e-06/3.27476e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 29/11 01:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/11 01:45:47 INFO    === shib_veloce (SHIB-EUR) ===
+29/11 01:45:47 INFO    Prezzo 3.25e-06 | medie 3.25667e-06/3.27476e-06 trend GIU | notizie +0.12 su 7 (0 nuove, 0 da Claude) | 0.2s
+29/11 01:45:47 INFO       (+0.4 r1.0 claude) Shiba Inu sees 283 billion SHIB withdrawn from exchanges, signaling bullish demand despite price drop. - Pluan
+29/11 01:45:47 INFO       (-0.1 r1.0 claude) Shiba Inu sees 283.7B token outflows as price d... - Pluang
+29/11 01:45:47 INFO       (+0.3 r0.9 claude) Shiba Inu launches Eternity Hub on Shibarium, b... - Pluang
+29/11 01:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
