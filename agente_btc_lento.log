@@ -2050,3 +2050,9 @@
 28/11 23:31:33 INFO       (-0.3 r1.0 claude) Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?
 28/11 23:31:33 INFO       (-0.5 r0.9 claude) Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value
 28/11 23:31:33 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/11 00:31:07 INFO    === btc_lento (BTC-EUR) ===
+29/11 00:31:07 INFO    Prezzo 54122.63 | medie 55067.11/61960.19 trend GIU | notizie -0.23 su 120 (4 nuove, 4 da Claude) | 0.1s
+29/11 00:31:07 INFO       (-0.7 r1.0 claude) Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - FXEmpire
+29/11 00:31:07 INFO       (-0.7 r0.9 claude) Bitcoin Slips Under $60,000 as ETF Outflows Hit $5.8 Billion and Whales Split on Direction - BigGo Finance
+29/11 00:31:07 INFO       (-0.7 r1.0 claude) Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows - BigGo Finance
+29/11 00:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista

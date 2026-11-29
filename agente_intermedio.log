@@ -2360,3 +2360,10 @@
 28/11 23:31:13 INFO    Trend superiore (ONE_DAY): GIU
 28/11 23:31:13 INFO    Prezzo 64.5200 | medie 64.7735/65.4426 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 28/11 23:31:13 INFO    -> ATTENDI: trend orario non rialzista
+29/11 00:31:03 INFO    === intermedio (SOL-EUR) ===
+29/11 00:31:03 INFO    Trend superiore (ONE_DAY): GIU
+29/11 00:31:03 INFO    Prezzo 64.1800 | medie 64.7205/65.4268 trend GIU | notizie -0.15 su 16 (0 nuove, 0 da Claude) | 0.3s
+29/11 00:31:03 INFO       (-0.2 r0.9 claude) Anza Tells Solana Nodes to Install Agave v4.4.2 Now but Not Why It's Urgent - Startup Fortune
+29/11 00:31:03 INFO       (-0.2 r0.9 claude) Can Solana sustain support with derivatives momentum amid persistent weak demand conditions? - Traders Union
+29/11 00:31:03 INFO       (-0.4 r0.6 claude) Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds - Cryptonews.net
+29/11 00:31:03 INFO    -> ATTENDI: trend orario non rialzista

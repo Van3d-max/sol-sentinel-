@@ -2018,3 +2018,9 @@
 28/11 23:31:41 INFO    Prezzo 0.8581 | medie 0.85662/0.961017 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
 28/11 23:31:41 INFO       (+0.2 r0.8 claude) Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
 28/11 23:31:41 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/11 00:31:08 INFO    === xrp_lento (XRP-EUR) ===
+29/11 00:31:08 INFO    Prezzo 0.8569 | medie 0.85441/0.952863 trend GIU | notizie +0.01 su 54 (0 nuove, 0 da Claude) | 0.1s
+29/11 00:31:08 INFO       (+0.4 r0.9 claude) XRP Ledger Hits 80% Lending Threshold as Deaton Says XRP Has More to Unlock - Coinpedia
+29/11 00:31:08 INFO       (+0.3 r0.9 claude) Could XRP Be Used to Settle Tokenized US Stocks? - Coinpaper
+29/11 00:31:08 INFO       (-0.3 r0.9 claude) Does JPMorgan's Blockchain Payment Network Make XRP Less Necessary? - Coinpaper
+29/11 00:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista
