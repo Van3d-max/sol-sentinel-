@@ -8179,3 +8179,9 @@
 28/11 23:45:46 INFO       (-0.6 r1.0 claude) Ethereum Price Rebound Hits a Wall as Spot ETF Outflows Surge - Benzinga
 28/11 23:45:46 INFO       (-0.5 r1.0 claude) Ether Sits 63% Below Its Peak at a Five-Year Floor as Futures Bets Pile Up - BigGo Finance
 28/11 23:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/11 00:01:19 INFO    === eth_veloce (ETH-EUR) ===
+29/11 00:01:19 INFO    Prezzo 1505.23 | medie 1504.90/1504.79 trend SU | notizie -0.35 su 37 (0 nuove, 0 da Claude) | 0.3s
+29/11 00:01:19 INFO       (-0.6 r1.0 claude) Ethereum Exchange Balances Jump $1.1 Billion in 11 Days; Put Open Interest Hits 1.74x Calls - BigGo Finance
+29/11 00:01:19 INFO       (-0.6 r1.0 claude) Ethereum Price Rebound Hits a Wall as Spot ETF Outflows Surge - Benzinga
+29/11 00:01:19 INFO       (-0.5 r1.0 claude) Ether Sits 63% Below Its Peak at a Five-Year Floor as Futures Bets Pile Up - BigGo Finance
+29/11 00:01:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.35)

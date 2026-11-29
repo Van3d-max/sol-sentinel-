@@ -2591,3 +2591,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-11-29T00:15:44+01:00;1505.55;1503.90;1504.78;giu;-0.354;36;2;2;0;no;attendi;trend 15 minuti non rialzista;"Ethereum Exchange Balances Jump $1.1 Billion in 11 Days; Put Open Interest Hits 1.74x Calls - BigGo Finance";0.241
 2026-11-29T00:31:23+01:00;1505.53;1503.94;1504.85;giu;-0.060;1;0;0;0;no;attendi;trend 15 minuti non rialzista;Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink;0.233
 2026-11-29T00:45:46+01:00;1505.55;1504.08;1504.88;giu;-0.313;46;1;1;0;no;attendi;trend 15 minuti non rialzista;"Ethereum Exchange Balances Jump $1.1 Billion in 11 Days; Put Open Interest Hits 1.74x Calls - BigGo Finance";0.23
+2026-11-29T01:01:19+01:00;1505.23;1504.90;1504.79;su;-0.346;37;0;0;0;no;attendi;notizie sotto la soglia (-0.35);"Ethereum Exchange Balances Jump $1.1 Billion in 11 Days; Put Open Interest Hits 1.74x Calls - BigGo Finance";0.219
