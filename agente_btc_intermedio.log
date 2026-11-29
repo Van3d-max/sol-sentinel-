@@ -2399,3 +2399,10 @@
 29/11 00:31:07 INFO       (-0.7 r0.9 claude) Bitcoin Slips Under $60,000 as ETF Outflows Hit $5.8 Billion and Whales Split on Direction - BigGo Finance
 29/11 00:31:07 INFO       (-0.3 r0.8 claude) Nik Bhatia: Questions whether traditional investors still defend bitcoin after turning bullish - Traders Union
 29/11 00:31:07 INFO    -> ATTENDI: trend orario non rialzista
+29/11 01:31:01 INFO    === btc_intermedio (BTC-EUR) ===
+29/11 01:31:01 INFO    Trend superiore (ONE_DAY): GIU
+29/11 01:31:01 INFO    Prezzo 54112.67 | medie 54331.86/54920.10 trend GIU | notizie -0.26 su 71 (0 nuove, 0 da Claude) | 0.4s
+29/11 01:31:01 INFO       (-0.7 r1.0 claude) Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - FXEmpire
+29/11 01:31:01 INFO       (-0.7 r0.9 claude) Bitcoin Slips Under $60,000 as ETF Outflows Hit $5.8 Billion and Whales Split on Direction - BigGo Finance
+29/11 01:31:01 INFO       (-0.7 r1.0 claude) Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows - BigGo Finance
+29/11 01:31:01 INFO    -> ATTENDI: trend orario non rialzista
