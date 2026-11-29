@@ -2490,3 +2490,10 @@
 29/11 13:31:07 INFO       (-0.6 r1.0 claude) Bitcoin’s Longest Bear Market Yet: Is a Drop to $44,000 Next? - Coinpedia
 29/11 13:31:07 INFO       (-0.7 r0.9 claude) Fed Rate Hike Odds at 95% as Bitcoin Price Nears $58,560 - KuCoin
 29/11 13:31:07 INFO    -> ATTENDI: trend orario non rialzista
+29/11 14:31:05 INFO    === btc_intermedio (BTC-EUR) ===
+29/11 14:31:05 INFO    Trend superiore (ONE_DAY): GIU
+29/11 14:31:05 INFO    Prezzo 54509.69 | medie 54158.06/54453.33 trend GIU | notizie -0.13 su 82 (8 nuove, 8 da Claude) | 0.4s
+29/11 14:31:05 INFO       (-0.7 r1.0 claude) Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms - CryptoPotato
+29/11 14:31:05 INFO       (-0.5 r0.9 claude) Jacob King: Bitcoin price returns to levels from over half a decade ago - Traders Union
+29/11 14:31:05 INFO       (-0.6 r1.0 claude) Bitcoin’s Longest Bear Market Yet: Is a Drop to $44,000 Next? - Coinpedia
+29/11 14:31:05 INFO    -> ATTENDI: trend orario non rialzista
