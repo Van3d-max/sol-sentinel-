@@ -7965,3 +7965,9 @@
 29/11 00:01:21 INFO    === xrp_veloce (XRP-EUR) ===
 29/11 00:01:21 INFO    Prezzo 0.859 | medie 0.859144/0.857948 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 29/11 00:01:21 INFO    -> ATTENDI: obiettivo +0.69% sotto il minimo +2.20% (commissioni)
+29/11 00:15:46 INFO    === xrp_veloce (XRP-EUR) ===
+29/11 00:15:46 INFO    Prezzo 0.8584 | medie 0.859133/0.857957 trend SU | notizie +0.00 su 30 (1 nuove, 1 da Claude) | 0.3s
+29/11 00:15:46 INFO       (+0.3 r0.9 claude) Could XRP Be Used to Settle Tokenized US Stocks? - Coinpaper
+29/11 00:15:46 INFO       (-0.3 r0.9 claude) Does JPMorgan's Blockchain Payment Network Make XRP Less Necessary? - Coinpaper
+29/11 00:15:46 INFO       (+0.4 r0.9 claude) XRP Ledger Hits 80% Lending Threshold as Deaton Says XRP Has More to Unlock - Coinpedia
+29/11 00:15:46 INFO    -> ATTENDI: obiettivo +0.69% sotto il minimo +2.20% (commissioni)
