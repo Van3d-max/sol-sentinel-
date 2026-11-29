@@ -8586,3 +8586,9 @@
 29/11 17:01:18 INFO       (-0.6 r0.8 claude) Ethereum risks dropping below $1,000 if it brea... - Pluang
 29/11 17:01:18 INFO       (-0.4 r0.9 claude) Ethereum whale unlocks $18M after 4 years amid ongoing market weakness and ETF outflows - Pluang
 29/11 17:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+29/11 17:15:48 INFO    === eth_veloce (ETH-EUR) ===
+29/11 17:15:49 INFO    Prezzo 1517.85 | medie 1518.07/1511.07 trend SU | notizie -0.10 su 26 (0 nuove, 0 da Claude) | 0.1s
+29/11 17:15:49 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years - Coinpaper
+29/11 17:15:49 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: Could ETH Drop to $1,000? - KuCoin
+29/11 17:15:49 INFO       (-0.3 r0.9 claude) Ethereum Whale Exits 11,106 ETH Stake Amid Loss Questions - Bitcoin Foundation
+29/11 17:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
