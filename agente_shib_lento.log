@@ -1972,3 +1972,9 @@
 29/11 01:31:03 INFO    === shib_lento (SHIB-EUR) ===
 29/11 01:31:04 INFO    Prezzo 3.25e-06 | medie 3.305e-06/3.715e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 29/11 01:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/11 02:31:08 INFO    === shib_lento (SHIB-EUR) ===
+29/11 02:31:08 INFO    Prezzo 3.25e-06 | medie 3.305e-06/3.715e-06 trend GIU | notizie +0.16 su 26 (0 nuove, 0 da Claude) | 0.1s
+29/11 02:31:08 INFO       (+0.4 r1.0 claude) Shiba Inu sees 283 billion SHIB withdrawn from exchanges, signaling bullish demand despite price drop. - Pluan
+29/11 02:31:08 INFO       (+0.4 r1.0 claude) 283 Billion SHIB in 24 Hours: Shiba Inu Bulls Make Massive Comeback - U.Today
+29/11 02:31:08 INFO       (-0.6 r0.9 claude) Shiba Inu Price Prediction: SHIB Rejection Forecasts 5% Drop as December Risk Looms - CryptoDaily
+29/11 02:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista
