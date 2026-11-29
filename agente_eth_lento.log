@@ -2092,3 +2092,9 @@
 29/11 06:31:03 INFO       (-0.6 r1.0 claude) Ethereum Price Rebound Hits a Wall as Spot ETF Outflows Surge - Benzinga
 29/11 06:31:03 INFO       (-0.5 r1.0 claude) Ether Sits 63% Below Its Peak at a Five-Year Floor as Futures Bets Pile Up - BigGo Finance
 29/11 06:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/11 07:31:06 INFO    === eth_lento (ETH-EUR) ===
+29/11 07:31:06 INFO    Prezzo 1512.32 | medie 1538.74/1764.39 trend GIU | notizie -0.05 su 3 (0 nuove, 0 da Claude) | 0.1s
+29/11 07:31:06 INFO       (-0.4 r0.2 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
+29/11 07:31:06 INFO       (-0.1 r1.0 claude) Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade
+29/11 07:31:06 INFO       (+0.1 r0.9 claude) What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond
+29/11 07:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista

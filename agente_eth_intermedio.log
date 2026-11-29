@@ -2435,3 +2435,8 @@
 29/11 06:31:03 INFO       (-0.6 r1.0 claude) Ethereum Exchange Balances Jump $1.1 Billion in 11 Days; Put Open Interest Hits 1.74x Calls - BigGo Finance
 29/11 06:31:03 INFO       (-0.4 r0.6 claude) Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh - BusinessToday Malaysia
 29/11 06:31:03 INFO    -> ATTENDI: trend orario non rialzista
+29/11 07:31:05 INFO    === eth_intermedio (ETH-EUR) ===
+29/11 07:31:06 INFO    Trend superiore (ONE_DAY): GIU
+29/11 07:31:06 INFO    Prezzo 1512.32 | medie 1505.60/1523.76 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
+29/11 07:31:06 INFO       (-0.4 r0.2 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
+29/11 07:31:06 INFO    -> ATTENDI: trend orario non rialzista
