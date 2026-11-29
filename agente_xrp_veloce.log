@@ -8325,3 +8325,9 @@
 29/11 16:01:37 INFO    === xrp_veloce (XRP-EUR) ===
 29/11 16:01:38 INFO    Prezzo 0.864 | medie 0.863122/0.854243 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 29/11 16:01:38 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
+29/11 16:15:57 INFO    === xrp_veloce (XRP-EUR) ===
+29/11 16:15:58 INFO    Prezzo 0.8642 | medie 0.863456/0.855462 trend SU | notizie -0.06 su 18 (2 nuove, 2 da Claude) | 0.2s
+29/11 16:15:58 INFO       (-0.4 r1.0 claude) XRP Faces Rising Selling Pressure: Here Are the Key Levels to Watch - Benzinga
+29/11 16:15:58 INFO       (-0.6 r1.0 claude) XRP Price Prediction: 29 of 30 Technical Indicators Remain Bearish - Coinpaper
+29/11 16:15:58 INFO       (+0.5 r0.9 claude) Ripple (XRP) ETFs Defy Bearish Trend as Investor Demand Rebounds - CryptoPotato
+29/11 16:15:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
