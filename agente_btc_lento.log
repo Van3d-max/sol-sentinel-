@@ -2122,3 +2122,9 @@
 29/11 11:31:10 INFO       (-0.7 r0.9 claude) US bitcoin ETFs lose a record $5.78 billion in November as outflows run eight sessions and bitcoin slips below
 29/11 11:31:10 INFO       (-0.7 r0.9 claude) Fed Rate Hike Odds at 95% as Bitcoin Price Nears $58,560 - KuCoin
 29/11 11:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/11 12:31:13 INFO    === btc_lento (BTC-EUR) ===
+29/11 12:31:13 INFO    Prezzo 53735.07 | medie 55067.11/61960.19 trend GIU | notizie -0.27 su 83 (5 nuove, 5 da Claude) | 0.1s
+29/11 12:31:13 INFO       (-0.7 r1.0 claude) Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms - CryptoPotato
+29/11 12:31:13 INFO       (-0.6 r1.0 claude) Bitcoin’s Longest Bear Market Yet: Is a Drop to $44,000 Next? - Coinpedia
+29/11 12:31:13 INFO       (-0.7 r0.9 claude) Fed Rate Hike Odds at 95% as Bitcoin Price Nears $58,560 - KuCoin
+29/11 12:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista
