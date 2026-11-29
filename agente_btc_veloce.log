@@ -8488,3 +8488,9 @@
 29/11 11:45:49 INFO       (-0.7 r0.9 claude) US bitcoin ETFs lose a record $5.78 billion in November as outflows run eight sessions and bitcoin slips below
 29/11 11:45:49 INFO       (-0.7 r0.9 claude) Fed Rate Hike Odds at 95% as Bitcoin Price Nears $58,560 - KuCoin
 29/11 11:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/11 12:01:12 INFO    === btc_veloce (BTC-EUR) ===
+29/11 12:01:12 INFO    Prezzo 53995.25 | medie 53675.18/53885.98 trend GIU | notizie -0.02 su 9 (0 nuove, 0 da Claude) | 0.2s
+29/11 12:01:12 INFO       (-0.6 r0.8 claude) Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
+29/11 12:01:12 INFO       (-0.3 r1.0 claude) Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?
+29/11 12:01:12 INFO       (-0.2 r0.6 claude) Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement
+29/11 12:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
