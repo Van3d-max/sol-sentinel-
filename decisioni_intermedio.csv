@@ -670,3 +670,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-11-29T20:31:01+01:00;66.0300;64.7940;64.9608;giu;+0.091;24;0;0;0;no;attendi;trend orario non rialzista;Solana (SOL) jumps 2.15% in one hour to $71.84 amid $910K short liquidations - Pluang;0.874
 2026-11-29T21:31:02+01:00;65.8600;64.8735;64.9656;giu;+0.034;24;0;0;0;no;attendi;trend orario non rialzista;"Solana faces risk from weak ETF demand; will higher flows strengthen price outlook? - Traders Union";0.868
 2026-11-29T22:31:03+01:00;64.9100;64.9500;64.9656;giu;+0.030;11;0;0;0;no;attendi;trend orario non rialzista;"Solana faces risk from weak ETF demand; will higher flows strengthen price outlook? - Traders Union";0.873
+2026-11-29T23:31:04+01:00;64.3200;64.9620;64.9428;su;+0.080;23;1;1;0;no;attendi;trend giornaliero non rialzista (filtro superiore);"Solana faces risk from weak ETF demand; will higher flows strengthen price outlook? - Traders Union";0.963
