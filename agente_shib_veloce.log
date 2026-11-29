@@ -8186,3 +8186,9 @@
 29/11 20:01:18 INFO    === shib_veloce (SHIB-EUR) ===
 29/11 20:01:19 INFO    Prezzo 3.33e-06 | medie 3.32e-06/3.26381e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 29/11 20:01:19 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+29/11 20:15:52 INFO    === shib_veloce (SHIB-EUR) ===
+29/11 20:15:52 INFO    Prezzo 3.33e-06 | medie 3.32333e-06/3.26762e-06 trend SU | notizie -0.31 su 15 (0 nuove, 0 da Claude) | 0.3s
+29/11 20:15:52 INFO       (-0.6 r1.0 claude) Shiba Inu struggles near yearly low with unlikely return to all-time high by 2028 due to huge supply. - Pluang
+29/11 20:15:52 INFO       (-1.0 r1.0 claude) Shiba Inu hits 2021 lows entering December amid... - Pluang
+29/11 20:15:52 INFO       (-0.4 r1.0 claude) 589 Trillion SHIB Still Circulate as Burns Fail to Lift Shiba Inu Off 2026 Lows - CryptoDaily
+29/11 20:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.31)
