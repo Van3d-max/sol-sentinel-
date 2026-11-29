@@ -8722,3 +8722,9 @@
 29/11 21:31:06 INFO       (-0.6 r0.9 claude) U.S. spot Bitcoin ETFs post record monthly outflows as tokenized asset push advances - Traders Union
 29/11 21:31:06 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November
 29/11 21:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/11 21:45:45 INFO    === btc_veloce (BTC-EUR) ===
+29/11 21:45:46 INFO    Prezzo 54197.24 | medie 54924.50/55019.15 trend GIU | notizie -0.06 su 90 (3 nuove, 3 da Claude) | 0.2s
+29/11 21:45:46 INFO       (+0.5 r0.9 claude) Michael Saylor Hints At Another Bitcoin Purchase - Cointribune
+29/11 21:45:46 INFO       (+0.3 r0.9 claude) Saylor Hints at More Bitcoin Buying as Strategy’s Unrealized Loss Reaches $13.2 Billion - bloomingbit
+29/11 21:45:46 INFO       (-0.6 r0.9 claude) U.S. spot Bitcoin ETFs post record monthly outflows as tokenized asset push advances - Traders Union
+29/11 21:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
