@@ -9069,3 +9069,7 @@
 30/11 13:31:08 INFO    Prezzo 1521.80 | medie 1519.26/1518.51 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 30/11 13:31:08 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
 30/11 13:31:08 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
+30/11 13:45:54 INFO    === eth_veloce (ETH-EUR) ===
+30/11 13:45:54 INFO    Prezzo 1511.28 | medie 1517.91/1518.17 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
+30/11 13:45:54 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
+30/11 13:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
