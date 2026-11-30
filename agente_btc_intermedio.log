@@ -2644,3 +2644,10 @@
 30/11 11:31:12 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: Levels to Watch After 5 Straight Weeks of Spot ETF Outflows - CoinGape
 30/11 11:31:12 INFO       (-0.7 r1.0 claude) Worst November since 2018: Three things to know in Bitcoin this week - TradingView
 30/11 11:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 12:31:22 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 12:31:22 INFO    Trend superiore (ONE_DAY): GIU
+30/11 12:31:22 INFO    Prezzo 54410.82 | medie 54845.89/54471.81 trend SU | notizie -0.27 su 111 (12 nuove, 12 da Claude) | 0.4s
+30/11 12:31:22 INFO       (-0.7 r1.0 claude) Bitcoin Falls for Eighth Straight Week as Options Market Adds $58,000 Downside Bets - bloomingbit
+30/11 12:31:22 INFO       (-0.7 r1.0 claude) Bitcoin plunges 23% in November amid record ETF outflows - Traders Union
+30/11 12:31:22 INFO       (-0.7 r1.0 claude) Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz
+30/11 12:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

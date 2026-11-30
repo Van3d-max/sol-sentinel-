@@ -8805,3 +8805,7 @@
 30/11 12:15:53 INFO       (-0.4 r0.9 claude) Ripple Price Forecast: XRP stalls amid $9B drop in futures trading in November - www.tmgm.com
 30/11 12:15:53 INFO       (-0.3 r0.9 claude) XRP News Today: Anodos Says Leaving XRPL Paid Off, Warns Ecosystem Needs a Wake-Up Call - Coinpedia
 30/11 12:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+30/11 12:31:23 INFO    === xrp_veloce (XRP-EUR) ===
+30/11 12:31:23 INFO    Prezzo 0.8589 | medie 0.861211/0.860638 trend SU | notizie +0.07 su 1 (0 nuove, 0 da Claude) | 0.2s
+30/11 12:31:23 INFO       (+0.3 r0.9 claude) Ripple's lending system wins enough votes to bring interest payments to XRP Ledger
+30/11 12:31:23 INFO    -> ATTENDI: obiettivo +0.99% sotto il minimo +2.20% (commissioni)

@@ -2593,3 +2593,8 @@
 30/11 11:31:14 INFO       (-0.2 r1.0 claude) XRP Escrow Unlock: Ripple’s Final 1 Billion of 2026 - Bitcoin Foundation
 30/11 11:31:14 INFO       (-0.2 r1.0 claude) XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance
 30/11 11:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 12:31:23 INFO    === xrp_intermedio (XRP-EUR) ===
+30/11 12:31:24 INFO    Trend superiore (ONE_DAY): GIU
+30/11 12:31:24 INFO    Prezzo 0.8589 | medie 0.8613/0.857826 trend SU | notizie +0.07 su 1 (0 nuove, 0 da Claude) | 0.4s
+30/11 12:31:24 INFO       (+0.3 r0.9 claude) Ripple's lending system wins enough votes to bring interest payments to XRP Ledger
+30/11 12:31:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

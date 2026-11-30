@@ -2607,3 +2607,8 @@
 30/11 11:31:06 INFO    Prezzo 65.4800 | medie 65.6080/64.9596 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
 30/11 11:31:06 INFO       (-0.1 r0.9 claude) A Solana update can cut off one supply feed while servers still look healthy
 30/11 11:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 12:31:15 INFO    === intermedio (SOL-EUR) ===
+30/11 12:31:15 INFO    Trend superiore (ONE_DAY): GIU
+30/11 12:31:15 INFO    Prezzo 65.2100 | medie 65.5665/64.9620 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.4s
+30/11 12:31:15 INFO       (-0.1 r0.9 claude) A Solana update can cut off one supply feed while servers still look healthy
+30/11 12:31:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
