@@ -9111,3 +9111,9 @@
 30/11 15:31:09 INFO    Prezzo 1491.66 | medie 1505.65/1514.37 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 30/11 15:31:09 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
 30/11 15:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/11 15:45:54 INFO    === eth_veloce (ETH-EUR) ===
+30/11 15:45:54 INFO    Prezzo 1501.03 | medie 1503.56/1513.36 trend GIU | notizie +0.06 su 36 (2 nuove, 2 da Claude) | 0.2s
+30/11 15:45:54 INFO       (-0.5 r1.0 claude) Ethereum’s November rebound fades as ETH sinks to $1,633 - Crypto News
+30/11 15:45:54 INFO       (+0.5 r0.9 claude) Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift - The Block
+30/11 15:45:54 INFO       (+0.5 r1.0 claude) Tom Lee’s BitMine Buys 7,640 Ethereum as ETH Holdings Reach 6.09 Million - CoinGape
+30/11 15:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -9154,3 +9154,9 @@
 30/11 15:31:11 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November
 30/11 15:31:11 INFO       (-0.5 r0.9 claude) Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
 30/11 15:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/11 15:45:57 INFO    === btc_veloce (BTC-EUR) ===
+30/11 15:45:57 INFO    Prezzo 54065.36 | medie 54177.00/54400.46 trend GIU | notizie -0.14 su 103 (6 nuove, 6 da Claude) | 0.3s
+30/11 15:45:57 INFO       (-0.7 r1.0 claude) Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 - Bitcoin Magazine
+30/11 15:45:57 INFO       (-0.8 r1.0 claude) Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holder
+30/11 15:45:57 INFO       (-0.7 r0.9 claude) Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation
+30/11 15:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
