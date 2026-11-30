@@ -2602,3 +2602,8 @@
 30/11 10:31:06 INFO       (+0.4 r0.9 claude) Solana’s DeFi TVL in stablecoins and tokenized assets grows 48.7x to $2.27 billion - Crypto Briefing
 30/11 10:31:06 INFO       (+0.4 r0.8 claude) Solana Says Weekly Stablecoin Transfers Doubled From a Year Ago to 114 Million - bloomingbit
 30/11 10:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 11:31:06 INFO    === intermedio (SOL-EUR) ===
+30/11 11:31:06 INFO    Trend superiore (ONE_DAY): GIU
+30/11 11:31:06 INFO    Prezzo 65.4800 | medie 65.6080/64.9596 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
+30/11 11:31:06 INFO       (-0.1 r0.9 claude) A Solana update can cut off one supply feed while servers still look healthy
+30/11 11:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

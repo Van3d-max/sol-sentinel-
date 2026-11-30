@@ -2637,3 +2637,10 @@
 30/11 10:31:10 INFO       (-0.6 r1.0 claude) Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus
 30/11 10:31:10 INFO       (-0.6 r1.0 claude) Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus - CryptoSlate
 30/11 10:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 11:31:12 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 11:31:12 INFO    Trend superiore (ONE_DAY): GIU
+30/11 11:31:12 INFO    Prezzo 54673.88 | medie 54869.38/54473.74 trend SU | notizie -0.18 su 106 (8 nuove, 8 da Claude) | 0.4s
+30/11 11:31:12 INFO       (-0.8 r1.0 claude) Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg.com
+30/11 11:31:12 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: Levels to Watch After 5 Straight Weeks of Spot ETF Outflows - CoinGape
+30/11 11:31:12 INFO       (-0.7 r1.0 claude) Worst November since 2018: Three things to know in Bitcoin this week - TradingView
+30/11 11:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

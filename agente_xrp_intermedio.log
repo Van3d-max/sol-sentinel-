@@ -2586,3 +2586,10 @@
 30/11 10:31:12 INFO       (+0.3 r0.9 claude) XRP Ledger Lending Nears December 11 Activation - Coinpedia
 30/11 10:31:12 INFO       (-0.2 r1.0 claude) XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance
 30/11 10:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 11:31:14 INFO    === xrp_intermedio (XRP-EUR) ===
+30/11 11:31:14 INFO    Trend superiore (ONE_DAY): GIU
+30/11 11:31:14 INFO    Prezzo 0.862 | medie 0.861615/0.857872 trend SU | notizie -0.06 su 43 (1 nuove, 1 da Claude) | 0.3s
+30/11 11:31:14 INFO       (-0.5 r1.0 claude) XRP Leverage Hits Two-Year Low Ahead of Ripple’s 1 Billion-Token Unlock, Sentiment Weakens - bloomingbit
+30/11 11:31:14 INFO       (-0.2 r1.0 claude) XRP Escrow Unlock: Ripple’s Final 1 Billion of 2026 - Bitcoin Foundation
+30/11 11:31:14 INFO       (-0.2 r1.0 claude) XRP Bulls and Bears Split as $1 Ceiling Holds and $0.80 Risk Resurfaces - BigGo Finance
+30/11 11:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
