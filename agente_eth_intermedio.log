@@ -2558,3 +2558,10 @@
 30/11 00:31:07 INFO       (+0.2 r1.0 claude) Ethereum price rises 1.27% in one hour, market cap hits $201.6B - Pluang
 30/11 00:31:07 INFO       (-0.4 r0.9 claude) Ethereum faces ETF outflow risk as traders consider further impacts on supply dynamics - Traders Union
 30/11 00:31:07 INFO    -> ATTENDI: trend orario non rialzista
+30/11 01:31:02 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 01:31:03 INFO    Trend superiore (ONE_DAY): GIU
+30/11 01:31:03 INFO    Prezzo 1515.36 | medie 1507.75/1508.88 trend GIU | notizie +0.05 su 21 (0 nuove, 0 da Claude) | 0.4s
+30/11 01:31:03 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
+30/11 01:31:03 INFO       (-0.4 r0.9 claude) Ethereum faces ETF outflow risk as traders consider further impacts on supply dynamics - Traders Union
+30/11 01:31:03 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Whale Unstakes 11,106 ETH After Four Years - Coinpaper
+30/11 01:31:03 INFO    -> ATTENDI: trend orario non rialzista

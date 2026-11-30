@@ -16770,3 +16770,9 @@
 30/11 01:15:46 INFO       (+0.5 r0.7 claude) USDC Treasury Mints $250 Million in New USDC on Solana - TOKENPOST
 30/11 01:15:46 INFO       (+0.3 r1.0 claude) Solana Climbs 2.01% in One Hour to $71.44 Amid $170,000 Short Liquidations - TOKENPOST
 30/11 01:15:46 INFO    -> ATTENDI: obiettivo +1.66% sotto il minimo +2.20% (commissioni)
+30/11 01:31:00 INFO    === veloce (SOL-EUR) ===
+30/11 01:31:01 INFO    Prezzo 65.1600 | medie 65.1856/64.9914 trend SU | notizie -0.14 su 11 (1 nuove, 1 da Claude) | 0.4s
+30/11 01:31:01 INFO       (-0.4 r1.0 claude) Solana holder's unrealized profit drops from $1... - Pluang
+30/11 01:31:01 INFO       (-0.2 r0.9 claude) Jake Wujastyk: Bitcoin and Solana weekly closes diverge for first time since September - Traders Union
+30/11 01:31:01 INFO       (-0.3 r0.9 claude) Solana faces risk from weak ETF demand; will higher flows strengthen price outlook? - Traders Union
+30/11 01:31:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
