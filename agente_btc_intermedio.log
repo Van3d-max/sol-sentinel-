@@ -2693,3 +2693,10 @@
 30/11 18:31:18 INFO       (-0.7 r1.0 claude) ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K - Finance Magnates
 30/11 18:31:18 INFO       (+0.5 r0.9 claude) BitMine Chairman Tom Lee Says Bitcoin Nears Bottom, Sees Sharp Rebound With Nasdaq - bloomingbit
 30/11 18:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 19:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 19:31:12 INFO    Trend superiore (ONE_DAY): GIU
+30/11 19:31:12 INFO    Prezzo 53433.47 | medie 54590.27/54460.10 trend SU | notizie -0.16 su 113 (3 nuove, 3 da Claude) | 0.2s
+30/11 19:31:12 INFO       (-0.7 r1.0 claude) Crypto Market Today, November 30, 2026: Bitcoin Ends Its Worst Month Since 2022 Below $60,000 - Eurasia Busine
+30/11 19:31:12 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November - CoinDesk
+30/11 19:31:12 INFO       (-0.6 r1.0 claude) Bitcoin Sinks 2% to $58,366 as Anthropic Tops $100 and Tech Stocks Rebound - BigGo Finance
+30/11 19:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
