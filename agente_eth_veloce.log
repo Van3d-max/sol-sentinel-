@@ -9285,3 +9285,9 @@
 30/11 22:45:46 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: What Lies Ahead as ETH ETF Outflows Exceed $3B and BitMine Faces a $10B Loss? - www.t
 30/11 22:45:46 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: BitMine faces $10B loss as ETH ETFs outflows top $3B - FXStreet
 30/11 22:45:46 INFO    -> ATTENDI: notizia shock: Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts 
+30/11 23:01:24 INFO    === eth_veloce (ETH-EUR) ===
+30/11 23:01:25 INFO    Prezzo 1523.26 | medie 1511.57/1502.91 trend SU | notizie +0.10 su 5 (0 nuove, 0 da Claude) | 0.4s
+30/11 23:01:25 INFO       (+0.4 r0.9 claude) Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked
+30/11 23:01:25 INFO       (-0.1 r0.2 claude) Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says
+30/11 23:01:25 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
+30/11 23:01:25 INFO    -> ATTENDI: obiettivo +1.49% sotto il minimo +2.20% (commissioni)
