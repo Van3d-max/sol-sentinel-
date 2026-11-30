@@ -2581,3 +2581,10 @@
 30/11 07:31:13 INFO       (-0.6 r0.9 claude) Solana Price Forecast: Weak ETF demand caps corrective rebound - FXStreet
 30/11 07:31:13 INFO       (-0.5 r0.9 claude) Solana ETFs Log $3.95 Million in Weekly Outflows - Wisevoter
 30/11 07:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 08:31:10 INFO    === intermedio (SOL-EUR) ===
+30/11 08:31:10 INFO    Trend superiore (ONE_DAY): GIU
+30/11 08:31:10 INFO    Prezzo 65.5000 | medie 65.5795/64.9374 trend SU | notizie -0.12 su 44 (2 nuove, 2 da Claude) | 0.3s
+30/11 08:31:10 INFO       (-0.5 r0.9 claude) Solana Price Forecast: Corrective recovery held back by weak ETF demand - www.tmgm.com
+30/11 08:31:10 INFO       (-0.5 r1.0 claude) Solana (SOL) Price Prediction: Bulls Still Have a Fight on Their Hands as Spot Rebounds Meet Heavy Derivatives
+30/11 08:31:10 INFO       (-0.3 r1.0 claude) Solana (SOL) trades at $72 with mixed momentum amid light spot volume and heavier futures selling. - Pluang
+30/11 08:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

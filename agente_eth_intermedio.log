@@ -2607,3 +2607,10 @@
 30/11 07:31:14 INFO       (+0.3 r0.9 claude) Analysis: Ethereum Short Liquidations Surge; Whether Daily Average Holds Above 8,500 ETH Is Key - bloomingbit
 30/11 07:31:14 INFO       (+0.1 r0.9 claude) Ethereum posts upward price move while overbought conditions may cap further gains - Traders Union
 30/11 07:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 08:31:12 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 08:31:13 INFO    Trend superiore (ONE_DAY): GIU
+30/11 08:31:13 INFO    Prezzo 1518.63 | medie 1519.14/1510.13 trend SU | notizie -0.06 su 37 (4 nuove, 4 da Claude) | 0.2s
+30/11 08:31:13 INFO       (-0.4 r1.0 claude) Two dormant Ethereum wallets transferred 4,823 ETH worth $8.08M to Coinbase after a year of inactivity - Pluan
+30/11 08:31:13 INFO       (-0.4 r1.0 claude) Two dormant addresses sent 4,823 ETH worth $8.0... - Pluang
+30/11 08:31:13 INFO       (+0.4 r0.9 claude) Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - Cryptonews.net
+30/11 08:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

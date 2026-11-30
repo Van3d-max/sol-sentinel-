@@ -2616,3 +2616,10 @@
 30/11 07:31:16 INFO       (+0.5 r1.0 claude) Bitcoin Rises Above $60,000, Tracking Recovery in Equities - Moomoo
 30/11 07:31:16 INFO       (-0.7 r0.9 claude) Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record - Crypto Briefing
 30/11 07:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 08:31:15 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 08:31:16 INFO    Trend superiore (ONE_DAY): GIU
+30/11 08:31:16 INFO    Prezzo 54466.13 | medie 54858.50/54479.81 trend SU | notizie -0.01 su 95 (6 nuove, 6 da Claude) | 0.2s
+30/11 08:31:16 INFO       (-0.6 r0.9 claude) Eight-week losing streak: Bitcoin price forecast as BTC struggles for direction - www.tmgm.com
+30/11 08:31:16 INFO       (-0.6 r0.9 claude) Bitcoin Falls 32%, Gold Drops 16%: Why Safe-Haven Assets Are Lagging Behind - Moomoo
+30/11 08:31:16 INFO       (-0.5 r0.9 claude) Bitcoin Recovers to $60,000 but Buyers Vanish… 7.7 Trillion Won Flees ETFs - BigGo Finance
+30/11 08:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
