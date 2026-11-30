@@ -2595,3 +2595,10 @@
 30/11 04:31:07 INFO       (+0.5 r0.9 claude) Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks
 30/11 04:31:07 INFO       (-1.0 r1.0 claude) Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea
 30/11 04:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 05:31:09 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 05:31:09 INFO    Trend superiore (ONE_DAY): GIU
+30/11 05:31:09 INFO    Prezzo 55009.72 | medie 54688.55/54473.55 trend SU | notizie +0.05 su 89 (6 nuove, 6 da Claude) | 0.3s
+30/11 05:31:09 INFO       (+0.6 r0.9 claude) Bitcoin Reclaims $60,000 as AI Tech Stock Rebound Boosts Sentiment - bloomingbit
+30/11 05:31:09 INFO       (-0.5 r0.9 claude) Spot Bitcoin ETFs See $1.643 Billion Net Outflows Last Week, Marking Five Consecutive Weeks of Outflows - PANe
+30/11 05:31:09 INFO       (+0.5 r1.0 claude) Bitcoin climbs back above $60,000 as AI stocks rebound - Crypto Briefing
+30/11 05:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

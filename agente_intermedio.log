@@ -2560,3 +2560,10 @@
 30/11 04:31:02 INFO    Trend superiore (ONE_DAY): GIU
 30/11 04:31:02 INFO    Prezzo 65.6600 | medie 65.1965/64.9070 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 30/11 04:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 05:31:04 INFO    === intermedio (SOL-EUR) ===
+30/11 05:31:04 INFO    Trend superiore (ONE_DAY): GIU
+30/11 05:31:04 INFO    Prezzo 65.7400 | medie 65.2975/64.9122 trend SU | notizie +0.06 su 32 (1 nuove, 1 da Claude) | 0.3s
+30/11 05:31:04 INFO       (-0.4 r0.9 claude) Solana spot ETFs see $3.95M net outflows as two funds' withdrawals surpass Morgan Stanley inflows. - Pluang
+30/11 05:31:04 INFO       (+0.4 r0.8 claude) Tokenized stocks on Solana hit $104M trading vo... - Pluang
+30/11 05:31:04 INFO       (+0.3 r0.8 claude) Solana Tokenized-Stock Trading Reaches About $104 Million on Thanksgiving - www.tokenpost.com
+30/11 05:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

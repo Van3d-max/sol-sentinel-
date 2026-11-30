@@ -2586,3 +2586,10 @@
 30/11 04:31:04 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
 30/11 04:31:04 INFO       (-0.1 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP attempt to stabilize as recovery remains 
 30/11 04:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 05:31:05 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 05:31:06 INFO    Trend superiore (ONE_DAY): GIU
+30/11 05:31:06 INFO    Prezzo 1532.73 | medie 1512.85/1509.53 trend SU | notizie +0.11 su 33 (0 nuove, 0 da Claude) | 0.5s
+30/11 05:31:06 INFO       (+0.3 r0.6 claude) Ether and Bitcoin may rally if Anthropic's stoc... - Pluang
+30/11 05:31:06 INFO       (+0.3 r0.9 claude) Analysis: Ethereum Short Liquidations Surge; Whether Daily Average Holds Above 8,500 ETH Is Key - bloomingbit
+30/11 05:31:06 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
+30/11 05:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
