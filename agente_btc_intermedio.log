@@ -2679,3 +2679,10 @@
 30/11 16:31:22 INFO       (-0.8 r1.0 claude) Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holder
 30/11 16:31:22 INFO       (-0.7 r0.9 claude) Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation
 30/11 16:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 17:31:14 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 17:31:14 INFO    Trend superiore (ONE_DAY): GIU
+30/11 17:31:14 INFO    Prezzo 54187.13 | medie 54638.61/54484.98 trend SU | notizie -0.11 su 122 (9 nuove, 9 da Claude) | 0.3s
+30/11 17:31:14 INFO       (-0.7 r1.0 claude) ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K - Finance Magnates
+30/11 17:31:14 INFO       (-0.6 r1.0 claude) Bitcoin is on track for its worst month since June 2022 - Yahoo Finance
+30/11 17:31:14 INFO       (-0.6 r1.0 claude) Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag - CryptoPotato
+30/11 17:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

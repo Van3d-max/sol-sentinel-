@@ -4459,3 +4459,9 @@
 30/11 16:31:17 INFO    Prezzo 65.1300 | medie 64.4740/71.7210 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.1s
 30/11 16:31:17 INFO       (-0.1 r0.9 claude) A Solana update can cut off one supply feed while servers still look healthy
 30/11 16:31:17 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/11 17:31:09 INFO    === lenta (SOL-EUR) ===
+30/11 17:31:09 INFO    Prezzo 65.1900 | medie 64.4740/71.7210 trend GIU | notizie +0.11 su 55 (4 nuove, 4 da Claude) | 0.2s
+30/11 17:31:09 INFO       (+0.5 r0.9 claude) DeFi Development Corp. grows Solana treasury to 2.63M SOL with 12 weeks of gains - Pluang
+30/11 17:31:09 INFO       (+0.4 r0.9 claude) DeFi Development extends Solana buying streak with 4,308 SOL treasury addition - Traders Union
+30/11 17:31:09 INFO       (+0.4 r0.9 claude) DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks - The Block
+30/11 17:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista

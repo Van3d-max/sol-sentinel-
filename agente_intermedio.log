@@ -2636,3 +2636,10 @@
 30/11 16:31:17 INFO    Prezzo 65.1300 | medie 65.3655/64.9938 trend SU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.4s
 30/11 16:31:17 INFO       (-0.1 r0.9 claude) A Solana update can cut off one supply feed while servers still look healthy
 30/11 16:31:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 17:31:08 INFO    === intermedio (SOL-EUR) ===
+30/11 17:31:09 INFO    Trend superiore (ONE_DAY): GIU
+30/11 17:31:09 INFO    Prezzo 65.1900 | medie 65.3380/65.0072 trend SU | notizie +0.13 su 49 (4 nuove, 4 da Claude) | 0.3s
+30/11 17:31:09 INFO       (+0.4 r0.9 claude) DeFi Development extends Solana buying streak with 4,308 SOL treasury addition - Traders Union
+30/11 17:31:09 INFO       (-0.4 r0.7 claude) Pump.fun app overtakes FOMO in trading terminal volume as Solana activity shrinks - Crypto Briefing
+30/11 17:31:09 INFO       (+0.4 r0.9 claude) DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks - The Block
+30/11 17:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
