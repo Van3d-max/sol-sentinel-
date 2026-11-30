@@ -17262,3 +17262,9 @@
 30/11 23:01:24 INFO    === veloce (SOL-EUR) ===
 30/11 23:01:24 INFO    Prezzo 65.9500 | medie 65.5267/65.0814 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 30/11 23:01:24 INFO    -> ATTENDI: obiettivo +1.48% sotto il minimo +2.20% (commissioni)
+30/11 23:15:44 INFO    === veloce (SOL-EUR) ===
+30/11 23:15:44 INFO    Prezzo 66.5300 | medie 65.6989/65.1390 trend SU | notizie +0.10 su 38 (3 nuove, 3 da Claude) | 0.2s
+30/11 23:15:44 INFO       (+0.6 r0.9 claude) DeFi Development Adds 4,308 More Solana Tokens, Extending Buying Streak to 12 Weeks - BigGo Finance
+30/11 23:15:44 INFO       (+0.5 r0.9 claude) DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks - bloomingbit
+30/11 23:15:44 INFO       (-0.5 r0.8 claude) New Wave of Sales from Trump’s Cryptocurrency Project: They’re Selling Ethereum and Solana - Cryptonews.net
+30/11 23:15:44 INFO    -> ATTENDI: obiettivo +1.54% sotto il minimo +2.20% (commissioni)
