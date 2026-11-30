@@ -2278,3 +2278,9 @@
 30/11 13:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Falls for Eighth Straight Week as Options Market Adds $58,000 Downside Bets - bloomingbit
 30/11 13:31:12 INFO       (-0.7 r1.0 claude) Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz
 30/11 13:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/11 14:31:19 INFO    === btc_lento (BTC-EUR) ===
+30/11 14:31:19 INFO    Prezzo 54585.07 | medie 54903.08/61480.01 trend GIU | notizie -0.18 su 21 (1 nuove, 1 da Claude) | 0.1s
+30/11 14:31:19 INFO       (-0.6 r1.0 claude) Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November
+30/11 14:31:19 INFO       (-0.6 r1.0 claude) Bitcoin on course to close worst month since June 2022
+30/11 14:31:19 INFO       (-0.5 r0.9 claude) Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
+30/11 14:31:19 INFO    -> ATTENDI: trend giornaliero non rialzista
