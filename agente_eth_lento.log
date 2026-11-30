@@ -2286,3 +2286,9 @@
 30/11 15:31:09 INFO    Prezzo 1491.66 | medie 1529.90/1747.84 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
 30/11 15:31:09 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
 30/11 15:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/11 16:31:20 INFO    === eth_lento (ETH-EUR) ===
+30/11 16:31:20 INFO    Prezzo 1501.33 | medie 1529.90/1747.84 trend GIU | notizie +0.02 su 67 (4 nuove, 4 da Claude) | 0.1s
+30/11 16:31:20 INFO       (+0.6 r1.0 claude) BitMine buys 7,640 ETH, nearing 5% Ethereum sup... - Pluang
+30/11 16:31:20 INFO       (-0.6 r1.0 claude) Ether falls 27% in November amid $592.7M withdr... - Pluang
+30/11 16:31:20 INFO       (+0.6 r0.9 claude) Tom Lee Lauds 'Unmatched' Streak as Bitmine Buys Another 7,640 ETH - Benzinga
+30/11 16:31:20 INFO    -> ATTENDI: trend giornaliero non rialzista

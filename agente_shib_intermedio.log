@@ -2564,3 +2564,10 @@
 30/11 15:31:14 INFO    Trend superiore (ONE_DAY): GIU
 30/11 15:31:14 INFO    Prezzo 3.34e-06 | medie 3.319e-06/3.2972e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 30/11 15:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 16:31:24 INFO    === shib_intermedio (SHIB-EUR) ===
+30/11 16:31:25 INFO    Trend superiore (ONE_DAY): GIU
+30/11 16:31:25 INFO    Prezzo 3.35e-06 | medie 3.3205e-06/3.2968e-06 trend SU | notizie -0.14 su 14 (0 nuove, 0 da Claude) | 0.4s
+30/11 16:31:25 INFO       (-0.6 r0.9 claude) Shiba Inu faces a tough December after heavy lo... - Pluang
+30/11 16:31:25 INFO       (-0.3 r0.7 claude) Shiba Inu insiders clash over Grok-themed meme coin amid market shifts and MSCI index changes. - Pluang
+30/11 16:31:25 INFO       (-0.3 r0.5 claude) Shib Account Denies Grok Meme Coin Link as Liquidations Near $330 Million - www.tokenpost.com
+30/11 16:31:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
