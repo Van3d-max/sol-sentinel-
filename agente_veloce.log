@@ -17017,3 +17017,9 @@
 30/11 12:01:18 INFO    Prezzo 64.9800 | medie 65.4811/65.5471 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.2s
 30/11 12:01:18 INFO       (-0.1 r0.9 claude) A Solana update can cut off one supply feed while servers still look healthy
 30/11 12:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/11 12:15:48 INFO    === veloce (SOL-EUR) ===
+30/11 12:15:48 INFO    Prezzo 65.1300 | medie 65.4633/65.5071 trend GIU | notizie +0.10 su 46 (3 nuove, 3 da Claude) | 0.2s
+30/11 12:15:48 INFO       (+0.5 r0.9 claude) Solana Tokenized Stock Holders Hit Record 2.2 Million, Up 27% in a Month - bloomingbit
+30/11 12:15:48 INFO       (+0.4 r0.8 claude) Tokenized equity holders on Solana jump 26.9% to a record 2.2 million - Crypto Briefing
+30/11 12:15:48 INFO       (+0.4 r0.7 claude) Solana Weekly Stablecoin Transfers Rise to 114 Million as Senders Reach 8.3 Million - www.tokenpost.com
+30/11 12:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
