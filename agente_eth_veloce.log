@@ -9077,3 +9077,9 @@
 30/11 14:01:19 INFO    Prezzo 1503.04 | medie 1515.67/1517.51 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 30/11 14:01:19 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
 30/11 14:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/11 14:15:48 INFO    === eth_veloce (ETH-EUR) ===
+30/11 14:15:49 INFO    Prezzo 1494.66 | medie 1513.52/1516.56 trend GIU | notizie -0.05 su 40 (7 nuove, 7 da Claude) | 0.2s
+30/11 14:15:49 INFO       (-0.6 r1.0 claude) Ethereum price faces short-term drop to $1,000 amid US midterm impact and rate hike fears. - Pluang
+30/11 14:15:49 INFO       (-0.5 r1.0 claude) Ethereum (ETH) Weekly Forecast: ETH Risks a 40% Drop If It Losses the 1.5K Support - FXEmpire
+30/11 14:15:49 INFO       (+0.4 r0.9 claude) BitMine adds 7,640 ETH, pushing its stash to 6.09 million - Crypto Briefing
+30/11 14:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
