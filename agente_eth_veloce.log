@@ -8847,3 +8847,9 @@
 30/11 04:01:15 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
 30/11 04:01:15 INFO       (+0.2 r1.0 claude) Ethereum price rises 1.27% in one hour, market cap hits $201.6B - Pluang
 30/11 04:01:15 INFO    -> ATTENDI: obiettivo +1.57% sotto il minimo +2.20% (commissioni)
+30/11 04:15:43 INFO    === eth_veloce (ETH-EUR) ===
+30/11 04:15:44 INFO    Prezzo 1533.50 | medie 1527.78/1518.53 trend SU | notizie +0.09 su 22 (0 nuove, 0 da Claude) | 0.2s
+30/11 04:15:44 INFO       (+0.3 r0.9 claude) Analysis: Ethereum Short Liquidations Surge; Whether Daily Average Holds Above 8,500 ETH Is Key - bloomingbit
+30/11 04:15:44 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
+30/11 04:15:44 INFO       (-0.1 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP attempt to stabilize as recovery remains 
+30/11 04:15:44 INFO    -> ATTENDI: obiettivo +1.51% sotto il minimo +2.20% (commissioni)
