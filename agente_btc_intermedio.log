@@ -2686,3 +2686,10 @@
 30/11 17:31:14 INFO       (-0.6 r1.0 claude) Bitcoin is on track for its worst month since June 2022 - Yahoo Finance
 30/11 17:31:14 INFO       (-0.6 r1.0 claude) Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag - CryptoPotato
 30/11 17:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 18:31:18 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 18:31:18 INFO    Trend superiore (ONE_DAY): GIU
+30/11 18:31:18 INFO    Prezzo 53646.98 | medie 54627.43/54479.87 trend SU | notizie -0.08 su 125 (10 nuove, 10 da Claude) | 0.4s
+30/11 18:31:18 INFO       (-0.7 r1.0 claude) Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg
+30/11 18:31:18 INFO       (-0.7 r1.0 claude) ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K - Finance Magnates
+30/11 18:31:18 INFO       (+0.5 r0.9 claude) BitMine Chairman Tom Lee Says Bitcoin Nears Bottom, Sees Sharp Rebound With Nasdaq - bloomingbit
+30/11 18:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
