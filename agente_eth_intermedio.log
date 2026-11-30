@@ -2701,3 +2701,10 @@
 30/11 21:31:07 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: BitMine faces $10B loss as ETH ETFs outflows top $3B - FXStreet
 30/11 21:31:07 INFO       (-0.7 r0.9 claude) Ethereum declines with ongoing US spot ETF redemptions and reduced institutional liquidity - Traders Union
 30/11 21:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 22:31:08 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 22:31:08 INFO    Trend superiore (ONE_DAY): GIU
+30/11 22:31:08 INFO    Prezzo 1515.23 | medie 1514.84/1509.96 trend SU | notizie -0.17 su 67 (1 nuove, 1 da Claude) | 0.4s
+30/11 22:31:08 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss - www.tmgm.com
+30/11 22:31:08 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: What Lies Ahead as ETH ETF Outflows Exceed $3B and BitMine Faces a $10B Loss? - www.t
+30/11 22:31:08 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: BitMine faces $10B loss as ETH ETFs outflows top $3B - FXStreet
+30/11 22:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
