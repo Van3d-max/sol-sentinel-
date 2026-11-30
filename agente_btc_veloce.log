@@ -8782,3 +8782,9 @@
 30/11 00:01:29 INFO       (-0.7 r0.9 claude) Gold, Bitcoin Plunge on Rate Hike Fears - 조선일보
 30/11 00:01:29 INFO       (-0.6 r1.0 claude) Bitcoin Briefly Falls Below $59,000 - bloomingbit
 30/11 00:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/11 00:15:47 INFO    === btc_veloce (BTC-EUR) ===
+30/11 00:15:47 INFO    Prezzo 54856.55 | medie 54387.62/54701.29 trend GIU | notizie -0.11 su 90 (1 nuove, 1 da Claude) | 0.1s
+30/11 00:15:47 INFO       (+0.6 r1.0 claude) Bitcoin Rises Above $60,000 - bloomingbit
+30/11 00:15:47 INFO       (-0.7 r0.9 claude) Gold, Bitcoin Plunge on Rate Hike Fears - 조선일보
+30/11 00:15:47 INFO       (-0.6 r1.0 claude) Bitcoin falls below $60,000 as US spot ETF outflows continue - Chosunbiz
+30/11 00:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
