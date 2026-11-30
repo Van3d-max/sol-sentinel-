@@ -8634,3 +8634,9 @@
 30/11 05:01:16 INFO       (-1.0 r1.0 claude) XRP Tests $0.92 Support as 22 of 30 Indicators Flash Bearish - BigGo Finance
 30/11 05:01:16 INFO       (-0.1 r0.4 claude) Top 3 price forecasts: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP seek stability amid a fragile recovery - w
 30/11 05:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+30/11 05:15:50 INFO    === xrp_veloce (XRP-EUR) ===
+30/11 05:15:50 INFO    Prezzo 0.8636 | medie 0.863567/0.860971 trend SU | notizie +0.04 su 32 (4 nuove, 4 da Claude) | 0.3s
+30/11 05:15:50 INFO       (+0.3 r0.9 claude) Ripple's lending system wins enough votes to bring interest payments to XRP Ledger
+30/11 05:15:50 INFO       (+0.6 r1.0 claude) XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nears $3 Billion - Benzinga
+30/11 05:15:50 INFO       (-1.0 r1.0 claude) XRP Tests $0.92 Support as 22 of 30 Indicators Flash Bearish - BigGo Finance
+30/11 05:15:50 INFO    -> ATTENDI: obiettivo +1.15% sotto il minimo +2.20% (commissioni)
