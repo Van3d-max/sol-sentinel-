@@ -2546,3 +2546,10 @@
 30/11 12:31:25 INFO    Trend superiore (ONE_DAY): GIU
 30/11 12:31:25 INFO    Prezzo 3.34e-06 | medie 3.312e-06/3.298e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.5s
 30/11 12:31:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 13:31:15 INFO    === shib_intermedio (SHIB-EUR) ===
+30/11 13:31:16 INFO    Trend superiore (ONE_DAY): GIU
+30/11 13:31:16 INFO    Prezzo 3.36e-06 | medie 3.317e-06/3.298e-06 trend SU | notizie -0.09 su 17 (3 nuove, 3 da Claude) | 0.3s
+30/11 13:31:16 INFO       (-0.6 r0.9 claude) Shiba Inu faces a tough December after heavy lo... - Pluang
+30/11 13:31:16 INFO       (+0.3 r1.0 claude) Shiba Inu News Today: Why Did SHIB Price Jump 4.4% After Burn Drop? - CoinGabbar
+30/11 13:31:16 INFO       (-0.3 r0.7 claude) Shiba Inu insiders clash over Grok-themed meme coin amid market shifts and MSCI index changes. - Pluang
+30/11 13:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

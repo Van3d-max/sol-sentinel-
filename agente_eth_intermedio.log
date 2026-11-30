@@ -2642,3 +2642,8 @@
 30/11 12:31:18 INFO       (-0.5 r0.5 claude) US Crypto ETFs Lose $459 Million as BlackRock Leads Bitcoin and Ethereum Withdrawals - FinanceFeeds
 30/11 12:31:18 INFO       (+0.4 r0.9 claude) Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - TradingView
 30/11 12:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 13:31:08 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 13:31:08 INFO    Trend superiore (ONE_DAY): GIU
+30/11 13:31:08 INFO    Prezzo 1521.80 | medie 1520.59/1510.80 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
+30/11 13:31:08 INFO       (+0.1 r0.2 claude) Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest
+30/11 13:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

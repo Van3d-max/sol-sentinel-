@@ -2651,3 +2651,10 @@
 30/11 12:31:22 INFO       (-0.7 r1.0 claude) Bitcoin plunges 23% in November amid record ETF outflows - Traders Union
 30/11 12:31:22 INFO       (-0.7 r1.0 claude) Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz
 30/11 12:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 13:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 13:31:12 INFO    Trend superiore (ONE_DAY): GIU
+30/11 13:31:12 INFO    Prezzo 54686.50 | medie 54830.44/54481.08 trend SU | notizie -0.17 su 113 (9 nuove, 9 da Claude) | 0.3s
+30/11 13:31:12 INFO       (-0.7 r1.0 claude) Bitcoin (BTC) price set for worst month since 2022 as stocks rally, put options dominate - CoinDesk
+30/11 13:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Falls for Eighth Straight Week as Options Market Adds $58,000 Downside Bets - bloomingbit
+30/11 13:31:12 INFO       (-0.7 r1.0 claude) Bitcoin is heading for its worst month since 2022 with record ETF outflows - Quartz
+30/11 13:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
