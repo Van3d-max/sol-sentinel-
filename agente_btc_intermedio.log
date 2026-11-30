@@ -2609,3 +2609,10 @@
 30/11 06:31:12 INFO       (-0.7 r0.9 claude) Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record - Crypto Briefing
 30/11 06:31:12 INFO       (+0.5 r0.9 claude) Bitcoin price reclaims $60K as analyst eyes $72K rally while 56% of supply remains underwater - Crypto News
 30/11 06:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 07:31:16 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 07:31:16 INFO    Trend superiore (ONE_DAY): GIU
+30/11 07:31:16 INFO    Prezzo 54777.05 | medie 54828.88/54479.72 trend SU | notizie +0.03 su 92 (3 nuove, 3 da Claude) | 0.2s
+30/11 07:31:16 INFO       (-0.7 r1.0 claude) Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record - TradingView
+30/11 07:31:16 INFO       (+0.5 r1.0 claude) Bitcoin Rises Above $60,000, Tracking Recovery in Equities - Moomoo
+30/11 07:31:16 INFO       (-0.7 r0.9 claude) Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record - Crypto Briefing
+30/11 07:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
