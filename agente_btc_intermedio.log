@@ -2581,3 +2581,10 @@
 30/11 02:31:07 INFO       (-0.7 r0.9 claude) Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook - 조선일보
 30/11 02:31:07 INFO       (+0.6 r1.0 claude) Bitcoin Rises Above $60,000 - bloomingbit
 30/11 02:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 03:31:03 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 03:31:04 INFO    Trend superiore (ONE_DAY): GIU
+30/11 03:31:04 INFO    Prezzo 55204.93 | medie 54564.58/54459.69 trend SU | notizie -0.15 su 85 (0 nuove, 0 da Claude) | 0.3s
+30/11 03:31:04 INFO       (-0.8 r0.9 claude) Bitcoin ETFs See Worst Month Since Launch With Over $5B In Outflows: Analyst Warns ‘Headwinds Are Just Too Gre
+30/11 03:31:04 INFO       (-0.7 r0.9 claude) Bitcoin ETFs See Worst Month Since Launch With Over $5B In Outflows: Analyst Warns ‘Headwinds Are Just Too Gre
+30/11 03:31:04 INFO       (-1.0 r1.0 claude) Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea
+30/11 03:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

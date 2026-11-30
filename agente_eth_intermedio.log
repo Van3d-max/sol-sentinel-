@@ -2572,3 +2572,10 @@
 30/11 02:31:04 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
 30/11 02:31:04 INFO       (+0.2 r1.0 claude) Ethereum price rises 1.27% in one hour, market cap hits $201.6B - Pluang
 30/11 02:31:04 INFO    -> ATTENDI: trend orario non rialzista
+30/11 03:31:02 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 03:31:03 INFO    Trend superiore (ONE_DAY): GIU
+30/11 03:31:03 INFO    Prezzo 1527.57 | medie 1509.05/1509.06 trend GIU | notizie +0.12 su 30 (0 nuove, 0 da Claude) | 0.3s
+30/11 03:31:03 INFO       (+0.3 r0.9 claude) Analysis: Ethereum Short Liquidations Surge; Whether Daily Average Holds Above 8,500 ETH Is Key - bloomingbit
+30/11 03:31:03 INFO       (+0.4 r0.7 claude) TradeFlow Capital Begins US$100 Million Note Programme on Ethereum - Securities.io
+30/11 03:31:03 INFO       (+0.2 r1.0 claude) Ethereum price rises 1.27% in one hour, market cap hits $201.6B - Pluang
+30/11 03:31:03 INFO    -> ATTENDI: trend orario non rialzista
