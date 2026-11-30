@@ -2707,3 +2707,10 @@
 30/11 20:31:13 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November
 30/11 20:31:13 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt
 30/11 20:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 21:31:09 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 21:31:09 INFO    Trend superiore (ONE_DAY): GIU
+30/11 21:31:09 INFO    Prezzo 53888.51 | medie 54439.98/54422.45 trend SU | notizie -0.17 su 131 (1 nuove, 1 da Claude) | 0.4s
+30/11 21:31:09 INFO       (-0.7 r1.0 claude) Bitcoin Notches Eight Straight Weekly Losses, Longest Slide Since 2022 - BigGo Finance
+30/11 21:31:09 INFO       (-0.7 r1.0 claude) Bitcoin Slides to $58,000 in Its Worst Month Since 2022 - www.trendingtopics.eu
+30/11 21:31:09 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November
+30/11 21:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
