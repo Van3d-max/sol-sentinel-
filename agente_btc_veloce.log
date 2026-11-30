@@ -8776,3 +8776,9 @@
 29/11 23:45:53 INFO       (-0.6 r0.7 claude) Strategy (NASDAQ: MSTR) Preferred Stock Buybacks Consume Capital As Bitcoin Rout Exposes Funding Model's Limit
 29/11 23:45:53 INFO       (+0.5 r0.9 claude) Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030 - Crypto Briefing
 29/11 23:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/11 00:01:29 INFO    === btc_veloce (BTC-EUR) ===
+30/11 00:01:29 INFO    Prezzo 54755.36 | medie 54328.45/54726.10 trend GIU | notizie -0.09 su 70 (3 nuove, 3 da Claude) | 0.1s
+30/11 00:01:29 INFO       (+0.6 r1.0 claude) Bitcoin Rises Above $60,000 - bloomingbit
+30/11 00:01:29 INFO       (-0.7 r0.9 claude) Gold, Bitcoin Plunge on Rate Hike Fears - 조선일보
+30/11 00:01:29 INFO       (-0.6 r1.0 claude) Bitcoin Briefly Falls Below $59,000 - bloomingbit
+30/11 00:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
