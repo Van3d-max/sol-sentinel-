@@ -2588,3 +2588,10 @@
 30/11 03:31:04 INFO       (-0.7 r0.9 claude) Bitcoin ETFs See Worst Month Since Launch With Over $5B In Outflows: Analyst Warns ‘Headwinds Are Just Too Gre
 30/11 03:31:04 INFO       (-1.0 r1.0 claude) Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea
 30/11 03:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 04:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 04:31:07 INFO    Trend superiore (ONE_DAY): GIU
+30/11 04:31:07 INFO    Prezzo 55132.73 | medie 54615.28/54466.07 trend SU | notizie +0.03 su 91 (4 nuove, 4 da Claude) | 0.3s
+30/11 04:31:07 INFO       (+0.5 r1.0 claude) Bitcoin climbs back above $60,000 as AI stocks rebound - Crypto Briefing
+30/11 04:31:07 INFO       (+0.5 r0.9 claude) Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks
+30/11 04:31:07 INFO       (-1.0 r1.0 claude) Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea
+30/11 04:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

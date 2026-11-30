@@ -2556,3 +2556,7 @@
 30/11 03:31:01 INFO       (+0.3 r1.0 claude) Solana (SOL) rises 2.01% in an hour, hitting $7... - Pluang
 30/11 03:31:01 INFO       (+0.2 r0.9 claude) Solana Privacy Rings Hold Over $600,000 as Helius Targets Business Payments - CCN.com
 30/11 03:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 04:31:02 INFO    === intermedio (SOL-EUR) ===
+30/11 04:31:02 INFO    Trend superiore (ONE_DAY): GIU
+30/11 04:31:02 INFO    Prezzo 65.6600 | medie 65.1965/64.9070 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+30/11 04:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

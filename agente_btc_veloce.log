@@ -8884,3 +8884,9 @@
 30/11 04:15:46 INFO       (-1.0 r1.0 claude) Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea
 30/11 04:15:46 INFO       (+0.3 r1.0 claude) Bitcoin Reclaims US$60,000 As Crypto Market Stages Cautious Recovery - BusinessToday Malaysia
 30/11 04:15:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+30/11 04:31:06 INFO    === btc_veloce (BTC-EUR) ===
+30/11 04:31:07 INFO    Prezzo 55132.73 | medie 55232.67/55008.84 trend SU | notizie +0.03 su 91 (4 nuove, 4 da Claude) | 0.2s
+30/11 04:31:07 INFO       (+0.5 r1.0 claude) Bitcoin climbs back above $60,000 as AI stocks rebound - Crypto Briefing
+30/11 04:31:07 INFO       (+0.5 r0.9 claude) Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks
+30/11 04:31:07 INFO       (-1.0 r1.0 claude) Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000 - Businesskorea
+30/11 04:31:07 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
