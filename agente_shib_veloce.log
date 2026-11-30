@@ -8519,3 +8519,9 @@
 30/11 10:01:24 INFO    === shib_veloce (SHIB-EUR) ===
 30/11 10:01:25 INFO    Prezzo 3.32e-06 | medie 3.31556e-06/3.30048e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 30/11 10:01:25 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
+30/11 10:15:53 INFO    === shib_veloce (SHIB-EUR) ===
+30/11 10:15:54 INFO    Prezzo 3.34e-06 | medie 3.32e-06/3.30095e-06 trend SU | notizie -0.08 su 14 (2 nuove, 2 da Claude) | 0.1s
+30/11 10:15:54 INFO       (-0.2 r1.0 claude) SHIB Has Fallen in Four of the Last Five Decembers, Cryptorank Data Shows - CryptoDaily
+30/11 10:15:54 INFO       (+0.2 r1.0 claude) Shiba Inu Dev Rejects Ryoshi Retirement Claims - Cryptonews.net
+30/11 10:15:54 INFO       (-0.3 r0.9 claude) Will Shiba Inu repeat December weakness as annual drop exceeds 48 percent - 디지털투데이
+30/11 10:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
