@@ -2588,3 +2588,10 @@
 30/11 08:31:10 INFO       (-0.5 r1.0 claude) Solana (SOL) Price Prediction: Bulls Still Have a Fight on Their Hands as Spot Rebounds Meet Heavy Derivatives
 30/11 08:31:10 INFO       (-0.3 r1.0 claude) Solana (SOL) trades at $72 with mixed momentum amid light spot volume and heavier futures selling. - Pluang
 30/11 08:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 09:31:08 INFO    === intermedio (SOL-EUR) ===
+30/11 09:31:08 INFO    Trend superiore (ONE_DAY): GIU
+30/11 09:31:08 INFO    Prezzo 65.3400 | medie 65.6220/64.9406 trend SU | notizie -0.13 su 23 (0 nuove, 0 da Claude) | 0.2s
+30/11 09:31:08 INFO       (-0.5 r0.9 claude) Solana Price Forecast: Corrective recovery held back by weak ETF demand - www.tmgm.com
+30/11 09:31:08 INFO       (-0.3 r1.0 claude) Solana price prediction: Can SOL reclaim $76 as on-chain activity weakens? - Traders Union
+30/11 09:31:08 INFO       (-0.3 r1.0 claude) Solana (SOL) trades at $72 with mixed momentum amid light spot volume and heavier futures selling. - Pluang
+30/11 09:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

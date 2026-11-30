@@ -2614,3 +2614,10 @@
 30/11 08:31:13 INFO       (-0.4 r1.0 claude) Two dormant addresses sent 4,823 ETH worth $8.0... - Pluang
 30/11 08:31:13 INFO       (+0.4 r0.9 claude) Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - Cryptonews.net
 30/11 08:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 09:31:09 INFO    === eth_intermedio (ETH-EUR) ===
+30/11 09:31:09 INFO    Trend superiore (ONE_DAY): GIU
+30/11 09:31:09 INFO    Prezzo 1511.99 | medie 1520.21/1510.16 trend SU | notizie -0.05 su 36 (0 nuove, 0 da Claude) | 0.2s
+30/11 09:31:09 INFO       (-0.4 r1.0 claude) Two dormant Ethereum wallets transferred 4,823 ETH worth $8.08M to Coinbase after a year of inactivity - Pluan
+30/11 09:31:09 INFO       (-0.5 r0.5 claude) US Crypto ETFs Lose $459 Million as BlackRock Leads Bitcoin and Ethereum Withdrawals - FinanceFeeds
+30/11 09:31:09 INFO       (+0.4 r0.9 claude) Ethereum Futures Volume Doubles to $27.7 Billion: Is ETH Finally Recovering? - Cryptonews.net
+30/11 09:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

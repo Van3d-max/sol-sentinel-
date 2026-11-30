@@ -2623,3 +2623,10 @@
 30/11 08:31:16 INFO       (-0.6 r0.9 claude) Bitcoin Falls 32%, Gold Drops 16%: Why Safe-Haven Assets Are Lagging Behind - Moomoo
 30/11 08:31:16 INFO       (-0.5 r0.9 claude) Bitcoin Recovers to $60,000 but Buyers Vanish… 7.7 Trillion Won Flees ETFs - BigGo Finance
 30/11 08:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 09:31:12 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 09:31:12 INFO    Trend superiore (ONE_DAY): GIU
+30/11 09:31:12 INFO    Prezzo 54241.15 | medie 54887.54/54477.35 trend SU | notizie -0.11 su 77 (6 nuove, 6 da Claude) | 0.2s
+30/11 09:31:12 INFO       (-0.6 r0.9 claude) Bitcoin ETFs near $6B in outflows before November’s final session
+30/11 09:31:12 INFO       (-0.6 r0.9 claude) Bitcoin Falls 32%, Gold Drops 16%: Why Safe-Haven Assets Are Lagging Behind - Moomoo
+30/11 09:31:12 INFO       (-0.5 r0.9 claude) Bitcoin Miner Revenue Hits Year’s Low, Signaling Market Correction May Persist - bloomingbit
+30/11 09:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
