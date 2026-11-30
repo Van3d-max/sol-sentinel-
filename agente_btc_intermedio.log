@@ -2665,3 +2665,10 @@
 30/11 14:31:19 INFO       (-0.5 r0.9 claude) Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
 30/11 14:31:19 INFO       (+0.4 r0.9 claude) Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI
 30/11 14:31:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 15:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 15:31:12 INFO    Trend superiore (ONE_DAY): GIU
+30/11 15:31:12 INFO    Prezzo 53721.11 | medie 54739.80/54485.84 trend SU | notizie -0.10 su 21 (2 nuove, 2 da Claude) | 0.4s
+30/11 15:31:12 INFO       (-0.4 r1.0 claude) Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022
+30/11 15:31:12 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November
+30/11 15:31:12 INFO       (-0.5 r0.9 claude) Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
+30/11 15:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
