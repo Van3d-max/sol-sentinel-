@@ -2700,3 +2700,10 @@
 30/11 19:31:12 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $59,000, eyeing almost a 25% loss for November - CoinDesk
 30/11 19:31:12 INFO       (-0.6 r1.0 claude) Bitcoin Sinks 2% to $58,366 as Anthropic Tops $100 and Tech Stocks Rebound - BigGo Finance
 30/11 19:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/11 20:31:13 INFO    === btc_intermedio (BTC-EUR) ===
+30/11 20:31:13 INFO    Trend superiore (ONE_DAY): GIU
+30/11 20:31:13 INFO    Prezzo 53197.86 | medie 54517.95/54439.83 trend SU | notizie -0.15 su 127 (5 nuove, 5 da Claude) | 0.4s
+30/11 20:31:13 INFO       (-0.7 r1.0 claude) Bitcoin Slides to $58,000 in Its Worst Month Since 2022 - www.trendingtopics.eu
+30/11 20:31:13 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November
+30/11 20:31:13 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt
+30/11 20:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
