@@ -9748,3 +9748,9 @@
 01/12 16:16:17 INFO       (+0.4 r0.9 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
 01/12 16:16:17 INFO       (+0.5 r0.8 claude) Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit
 01/12 16:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 16:31:27 INFO    === btc_veloce (BTC-EUR) ===
+01/12 16:31:27 INFO    Prezzo 55765.25 | medie 55860.21/55885.96 trend GIU | notizie -0.00 su 134 (10 nuove, 10 da Claude) | 0.1s
+01/12 16:31:27 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 16:31:27 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
+01/12 16:31:27 INFO       (+0.4 r1.0 claude) Bitcoin Rebounds Towards $61k -- Market Talk - Moomoo
+01/12 16:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -17649,3 +17649,9 @@
 01/12 16:16:01 INFO    === veloce (SOL-EUR) ===
 01/12 16:16:01 INFO    Prezzo 67.4200 | medie 67.2600/67.3690 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 01/12 16:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 16:31:22 INFO    === veloce (SOL-EUR) ===
+01/12 16:31:22 INFO    Prezzo 67.3300 | medie 67.3033/67.3695 trend GIU | notizie +0.13 su 49 (3 nuove, 3 da Claude) | 0.2s
+01/12 16:31:22 INFO       (+0.4 r0.9 claude) Solana Passes BNB Chain With 2M Tokenized Stock Holders - FinanceFeeds
+01/12 16:31:22 INFO       (+0.4 r0.7 claude) Meteora and Pump.fun gain Solana tokenized-stoc... - Pluang
+01/12 16:31:22 INFO       (-0.3 r1.0 claude) Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? - Coinpe
+01/12 16:31:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

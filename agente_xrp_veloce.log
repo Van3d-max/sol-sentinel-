@@ -9470,3 +9470,9 @@
 01/12 16:16:22 INFO       (-0.2 r0.5 claude) Who gets Ripple’s $2.9 billion in reserves if the RLUSD issuer collapses?
 01/12 16:16:22 INFO       (+0.3 r0.9 claude) XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds
 01/12 16:16:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 16:31:29 INFO    === xrp_veloce (XRP-EUR) ===
+01/12 16:31:29 INFO    Prezzo 0.8772 | medie 0.875978/0.875243 trend SU | notizie -0.04 su 64 (2 nuove, 2 da Claude) | 0.2s
+01/12 16:31:29 INFO       (-0.6 r1.0 claude) Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoRank
+01/12 16:31:29 INFO       (-0.6 r1.0 claude) Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoPotato
+01/12 16:31:29 INFO       (-0.4 r1.0 claude) Ripple Unlocks Its Final 1 Billion XRP of 2026: Where Will the Tokens Go? - Coinpaper
+01/12 16:31:29 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
