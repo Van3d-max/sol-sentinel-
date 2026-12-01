@@ -9610,3 +9610,9 @@
 01/12 10:31:14 INFO       (-0.5 r0.9 claude) Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion - FXS
 01/12 10:31:14 INFO       (-0.5 r0.8 claude) Trump Media repays $883.5m in convertible debt, plans Bitcoin sales - TRT World
 01/12 10:31:14 INFO    -> ATTENDI: notizia shock: Bitcoin ETFs post worst month on record with $6.2B in outflows
+01/12 10:46:03 INFO    === btc_veloce (BTC-EUR) ===
+01/12 10:46:04 INFO    Prezzo 56029.62 | medie 55833.89/55638.19 trend SU | notizie -0.07 su 35 (1 nuove, 1 da Claude) | 0.3s
+01/12 10:46:04 INFO       (-0.7 r0.9 claude) Bitcoin ETFs post worst month on record with $6.2B in outflows
+01/12 10:46:04 INFO       (+0.5 r0.8 claude) Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical
+01/12 10:46:04 INFO       (+0.4 r0.9 claude) Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed
+01/12 10:46:04 INFO    -> ATTENDI: notizia shock: Bitcoin ETFs post worst month on record with $6.2B in outflows
