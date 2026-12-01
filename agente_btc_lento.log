@@ -2428,3 +2428,9 @@
 01/12 14:31:15 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
 01/12 14:31:15 INFO       (-0.8 r1.0 claude) Spot Bitcoin ETFs Bleed a Record Sum as BTC Posts Steepest Monthly Drop Since June 2022 - unchainedcrypto.com
 01/12 14:31:15 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 15:31:11 INFO    === btc_lento (BTC-EUR) ===
+01/12 15:31:11 INFO    Prezzo 55997.33 | medie 55009.66/60989.63 trend GIU | notizie -0.05 su 144 (1 nuove, 1 da Claude) | 0.1s
+01/12 15:31:11 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 15:31:11 INFO       (-0.8 r1.0 claude) Spot Bitcoin ETFs Bleed a Record Sum as BTC Posts Steepest Monthly Drop Since June 2022 - unchainedcrypto.com
+01/12 15:31:11 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
+01/12 15:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista

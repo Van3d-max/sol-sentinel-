@@ -9724,3 +9724,9 @@
 01/12 15:15:53 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
 01/12 15:15:53 INFO       (+0.6 r0.9 claude) Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” - 
 01/12 15:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 15:31:10 INFO    === btc_veloce (BTC-EUR) ===
+01/12 15:31:11 INFO    Prezzo 55997.33 | medie 55714.30/55895.07 trend GIU | notizie -0.03 su 133 (1 nuove, 1 da Claude) | 0.4s
+01/12 15:31:11 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 15:31:11 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
+01/12 15:31:11 INFO       (+0.6 r0.9 claude) Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” - 
+01/12 15:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
