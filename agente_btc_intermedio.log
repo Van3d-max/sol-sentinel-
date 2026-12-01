@@ -2728,3 +2728,10 @@
 30/11 23:31:03 INFO       (-0.5 r1.0 claude) What's behind Bitcoin's worst month in four years? - www.marketplace.org
 30/11 23:31:03 INFO       (+0.5 r0.9 claude) Bitcoin Whales Hit Biggest Q4 Buying Spree Since 2020 Amid 30% Drop - Coinpedia
 30/11 23:31:03 INFO    -> ATTENDI: trend orario non rialzista
+01/12 00:31:06 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 00:31:06 INFO    Trend superiore (ONE_DAY): GIU
+01/12 00:31:06 INFO    Prezzo 54428.34 | medie 54333.92/54433.29 trend GIU | notizie -0.15 su 134 (4 nuove, 4 da Claude) | 0.3s
+01/12 00:31:06 INFO       (-0.6 r0.9 claude) What's behind Bitcoin's worst month in four years? - Marketplace.org
+01/12 00:31:06 INFO       (-0.6 r0.9 claude) Bitcoin’s December recovery in doubt as losses extend to eight weeks — Bitfinex - www.tmgm.com
+01/12 00:31:06 INFO       (-0.8 r1.0 claude) Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg.com
+01/12 00:31:06 INFO    -> ATTENDI: trend orario non rialzista

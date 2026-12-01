@@ -4498,3 +4498,9 @@
 30/11 23:30:58 INFO    === lenta (SOL-EUR) ===
 30/11 23:30:58 INFO    Prezzo 66.5000 | medie 64.4820/71.7220 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 30/11 23:30:58 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 00:31:02 INFO    === lenta (SOL-EUR) ===
+01/12 00:31:03 INFO    Prezzo 66.1200 | medie 64.8590/71.0933 trend GIU | notizie +0.09 su 62 (0 nuove, 0 da Claude) | 0.1s
+01/12 00:31:03 INFO       (+0.6 r0.9 claude) DeFi Development Adds 4,308 More Solana Tokens, Extending Buying Streak to 12 Weeks - BigGo Finance
+01/12 00:31:03 INFO       (+0.5 r0.9 claude) DeFi Development Adds 4,308 Solana, Extends Holdings Increase to 12 Straight Weeks - bloomingbit
+01/12 00:31:03 INFO       (-0.4 r0.9 claude) Stablecoins on Solana dropped $1.81B in November, reducing liquidity for trading and lending. - Pluang
+01/12 00:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
