@@ -2717,3 +2717,10 @@
 01/12 04:31:03 INFO       (+0.4 r1.0 claude) Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. - Pluang
 01/12 04:31:03 INFO       (-0.5 r1.0 claude) Stablecoins on Solana drop $1.81B in November a... - Pluang
 01/12 04:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 05:31:09 INFO    === intermedio (SOL-EUR) ===
+01/12 05:31:09 INFO    Trend superiore (ONE_DAY): GIU
+01/12 05:31:09 INFO    Prezzo 67.3200 | medie 65.7130/65.3902 trend SU | notizie +0.16 su 53 (1 nuove, 1 da Claude) | 0.2s
+01/12 05:31:09 INFO       (+0.3 r0.9 claude) Solana Led Bitcoin in Purchase Count in 15 Markets on Paybis - Global Banking & Finance Review
+01/12 05:31:09 INFO       (+0.6 r1.0 claude) Solana's on-chain activity surges with record s... - Pluang
+01/12 05:31:09 INFO       (+0.4 r1.0 claude) Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. - Pluang
+01/12 05:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
