@@ -9754,3 +9754,9 @@
 01/12 16:31:27 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
 01/12 16:31:27 INFO       (+0.4 r1.0 claude) Bitcoin Rebounds Towards $61k -- Market Talk - Moomoo
 01/12 16:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 16:45:51 INFO    === btc_veloce (BTC-EUR) ===
+01/12 16:45:52 INFO    Prezzo 55879.40 | medie 55900.49/55873.03 trend SU | notizie +0.04 su 127 (1 nuove, 1 da Claude) | 0.3s
+01/12 16:45:52 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 16:45:52 INFO       (+0.6 r0.9 claude) Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” - 
+01/12 16:45:52 INFO       (+0.4 r1.0 claude) Bitcoin Rebounds Towards $61k -- Market Talk - Moomoo
+01/12 16:45:52 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)
