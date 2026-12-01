@@ -9201,3 +9201,9 @@
 01/12 05:01:15 INFO       (+0.3 r0.9 claude) XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds
 01/12 05:01:15 INFO       (+0.4 r1.0 claude) Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger
 01/12 05:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+01/12 05:15:49 INFO    === xrp_veloce (XRP-EUR) ===
+01/12 05:15:50 INFO    Prezzo 0.8747 | medie 0.875044/0.868976 trend SU | notizie +0.13 su 58 (3 nuove, 3 da Claude) | 0.1s
+01/12 05:15:50 INFO       (+0.5 r0.7 claude) Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades - FXStreet
+01/12 05:15:50 INFO       (+0.4 r0.7 claude) Ripple and Stellar outlook: As selling pressure eases, XRP and XLM recovery gains momentum - www.tmgm.com
+01/12 05:15:50 INFO       (+0.4 r0.9 claude) XRP Ledger’s native lending protocol reportedly set for December 11 launch - Crypto Briefing
+01/12 05:15:50 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
