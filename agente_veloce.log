@@ -17577,3 +17577,9 @@
 01/12 13:01:21 INFO    === veloce (SOL-EUR) ===
 01/12 13:01:21 INFO    Prezzo 67.7100 | medie 67.5089/67.2986 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 01/12 13:01:21 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
+01/12 13:15:48 INFO    === veloce (SOL-EUR) ===
+01/12 13:15:48 INFO    Prezzo 67.6000 | medie 67.5267/67.3262 trend SU | notizie +0.14 su 44 (3 nuove, 3 da Claude) | 0.2s
+01/12 13:15:48 INFO       (+0.4 r1.0 claude) Solana tops monthly app revenue with $85.6M in November - Crypto Briefing
+01/12 13:15:48 INFO       (+0.4 r0.9 claude) Solana led November tokenized-equity spot tradi... - Pluang
+01/12 13:15:48 INFO       (+0.4 r0.9 claude) Solana led tokenized equity spot trading for a second month, reaching a record $5.5 billion in November. - Plu
+01/12 13:15:48 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
