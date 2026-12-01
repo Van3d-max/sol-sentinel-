@@ -9862,3 +9862,9 @@
 01/12 21:01:25 INFO       (-0.4 r0.9 claude) Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high
 01/12 21:01:25 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
 01/12 21:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 21:15:48 INFO    === btc_veloce (BTC-EUR) ===
+01/12 21:15:48 INFO    Prezzo 55465.74 | medie 55756.19/55789.73 trend GIU | notizie +0.01 su 121 (2 nuove, 2 da Claude) | 0.3s
+01/12 21:15:48 INFO       (-0.6 r1.0 claude) Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga
+01/12 21:15:48 INFO       (-0.5 r0.9 claude) Bitcoin whales reduce holdings as retail capitulation builds - TradingView
+01/12 21:15:48 INFO       (+0.5 r0.9 claude) Strategy adds more Bitcoin than miners are estimated to have produced - Crypto News
+01/12 21:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
