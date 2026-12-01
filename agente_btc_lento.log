@@ -2404,3 +2404,9 @@
 01/12 10:31:14 INFO       (-0.5 r0.9 claude) Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion - FXS
 01/12 10:31:14 INFO       (-0.7 r0.9 claude) Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block
 01/12 10:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 11:31:10 INFO    === btc_lento (BTC-EUR) ===
+01/12 11:31:10 INFO    Prezzo 56105.92 | medie 55009.66/60989.63 trend GIU | notizie -0.11 su 130 (1 nuove, 1 da Claude) | 0.1s
+01/12 11:31:10 INFO       (-0.8 r1.0 claude) Spot Bitcoin ETFs Bleed a Record Sum as BTC Posts Steepest Monthly Drop Since June 2022 - unchainedcrypto.com
+01/12 11:31:10 INFO       (-0.6 r1.0 claude) Bitcoin risks another sell-off near $60K as buying demand dries up, Wintermute warns - Crypto News
+01/12 11:31:10 INFO       (-0.7 r0.9 claude) Bitcoin ETFs post worst month on record with $6.2B in outflows
+01/12 11:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
