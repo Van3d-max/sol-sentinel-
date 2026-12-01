@@ -2701,3 +2701,10 @@
 01/12 03:31:07 INFO       (-0.5 r0.5 claude) Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Be
 01/12 03:31:07 INFO       (+0.3 r0.8 claude) XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin
 01/12 03:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 04:31:08 INFO    === xrp_intermedio (XRP-EUR) ===
+01/12 04:31:08 INFO    Trend superiore (ONE_DAY): GIU
+01/12 04:31:08 INFO    Prezzo 0.8751 | medie 0.85934/0.85811 trend SU | notizie -0.03 su 3 (0 nuove, 0 da Claude) | 0.4s
+01/12 04:31:08 INFO       (-0.3 r0.8 claude) XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment
+01/12 04:31:08 INFO       (+0.3 r0.9 claude) XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds
+01/12 04:31:08 INFO       (+0.4 r1.0 claude) Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger
+01/12 04:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

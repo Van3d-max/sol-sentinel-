@@ -2756,3 +2756,10 @@
 01/12 03:31:06 INFO       (-0.8 r1.0 claude) Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 - BigGo Finance
 01/12 03:31:06 INFO       (-0.7 r1.0 claude) Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businessk
 01/12 03:31:06 INFO    -> ATTENDI: trend orario non rialzista
+01/12 04:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 04:31:07 INFO    Trend superiore (ONE_DAY): GIU
+01/12 04:31:07 INFO    Prezzo 55545.00 | medie 54339.44/54493.49 trend GIU | notizie -0.12 su 123 (2 nuove, 2 da Claude) | 0.4s
+01/12 04:31:07 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows - TradingView
+01/12 04:31:07 INFO       (-0.5 r0.9 claude) Bitcoin Update Today: Dollar Near 20-Month High Keeps Pressure On BTC - Coinpedia
+01/12 04:31:07 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt
+01/12 04:31:07 INFO    -> ATTENDI: trend orario non rialzista
