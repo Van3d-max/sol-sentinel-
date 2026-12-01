@@ -9910,3 +9910,9 @@
 01/12 23:01:17 INFO       (-0.2 r0.9 claude) Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%
 01/12 23:01:17 INFO       (-0.4 r0.9 claude) Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high
 01/12 23:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 23:15:50 INFO    === btc_veloce (BTC-EUR) ===
+01/12 23:15:50 INFO    Prezzo 54996.98 | medie 55347.63/55593.01 trend GIU | notizie -0.01 su 116 (2 nuove, 2 da Claude) | 0.3s
+01/12 23:15:50 INFO       (+0.4 r0.8 claude) Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning 
+01/12 23:15:50 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Bleed Record $6.2B in November Amid Exchanges’ Withdrawal - Coinpedia
+01/12 23:15:50 INFO       (+0.4 r0.8 claude) Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” - Bitcoin Maga
+01/12 23:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
