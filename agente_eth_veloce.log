@@ -9513,3 +9513,8 @@
 01/12 08:15:43 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions - Big
 01/12 08:15:43 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs Post $130.7 Million in Net Outflows, Extending Streak to 10 Sessions - bloomingbit
 01/12 08:15:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 08:31:21 INFO    === eth_veloce (ETH-EUR) ===
+01/12 08:31:21 INFO    Prezzo 1554.08 | medie 1556.97/1558.36 trend GIU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.3s
+01/12 08:31:21 INFO       (+0.0 r0.4 claude) Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are saf
+01/12 08:31:21 INFO       (+0.0 r0.1 claude) Cryptographer Says Anthropic Result Does Not Affect Bitcoin
+01/12 08:31:21 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -2278,3 +2278,9 @@
 01/12 07:31:08 INFO    === shib_lento (SHIB-EUR) ===
 01/12 07:31:08 INFO    Prezzo 3.42e-06 | medie 3.3e-06/3.65233e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 01/12 07:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 08:31:29 INFO    === shib_lento (SHIB-EUR) ===
+01/12 08:31:29 INFO    Prezzo 3.41e-06 | medie 3.302e-06/3.65433e-06 trend GIU | notizie -0.24 su 9 (1 nuove, 1 da Claude) | 0.1s
+01/12 08:31:29 INFO       (-0.6 r1.0 claude) Shiba Inu Slips Below $0.0000036 as Bears Test $0.0000034 Support Floor - BigGo Finance
+01/12 08:31:29 INFO       (-0.3 r0.9 claude) Will Shiba Inu repeat December weakness as annual drop exceeds 48 percent - 디지털투데이
+01/12 08:31:29 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Blasts Grok-Themed Meme Coin: Main Crypto News This Morning - TradingView
+01/12 08:31:29 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -2729,3 +2729,10 @@
 01/12 07:31:06 INFO       (+0.3 r0.9 claude) Ripple news: You could soon earn interest directly on XRP Ledger - CoinDesk
 01/12 07:31:06 INFO       (+0.4 r0.6 claude) Ripple and Stellar outlook: XRP and XLM rebound gains momentum as selling pressure eases - www.tmgm.com
 01/12 07:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 08:31:27 INFO    === xrp_intermedio (XRP-EUR) ===
+01/12 08:31:27 INFO    Trend superiore (ONE_DAY): GIU
+01/12 08:31:27 INFO    Prezzo 0.8713 | medie 0.86203/0.859582 trend SU | notizie +0.06 su 60 (2 nuove, 2 da Claude) | 0.4s
+01/12 08:31:27 INFO       (-0.6 r1.0 claude) XRP Posts Worst-Ever November With 24% Drop as Ripple Unlocks 1 Billion XRP From Escrow - bloomingbit
+01/12 08:31:27 INFO       (+0.5 r0.9 claude) XRP and XLM Extend Bounce as Derivatives Mood Firms - TradingPedia
+01/12 08:31:27 INFO       (+0.3 r0.6 claude) Ripple's RLUSD Becomes Third-Largest Fiat-Backed Dollar Stablecoin With $2.8 Billion Supply - FinanceFeeds
+01/12 08:31:27 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -2771,3 +2771,9 @@
 01/12 07:31:02 INFO       (-0.1 r0.2 claude) Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says
 01/12 07:31:02 INFO       (+0.0 r0.4 claude) Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are saf
 01/12 07:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 08:31:21 INFO    === eth_intermedio (ETH-EUR) ===
+01/12 08:31:22 INFO    Trend superiore (ONE_DAY): GIU
+01/12 08:31:22 INFO    Prezzo 1554.08 | medie 1524.31/1518.07 trend SU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.3s
+01/12 08:31:22 INFO       (+0.0 r0.4 claude) Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are saf
+01/12 08:31:22 INFO       (+0.0 r0.1 claude) Cryptographer Says Anthropic Result Does Not Affect Bitcoin
+01/12 08:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

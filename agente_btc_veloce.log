@@ -9556,3 +9556,9 @@
 01/12 08:15:46 INFO       (+0.5 r0.9 claude) Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - CCN.com
 01/12 08:15:46 INFO       (-0.7 r0.9 claude) Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block
 01/12 08:15:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+01/12 08:31:23 INFO    === btc_veloce (BTC-EUR) ===
+01/12 08:31:24 INFO    Prezzo 55580.23 | medie 55498.65/55491.07 trend SU | notizie -0.09 su 114 (2 nuove, 2 da Claude) | 0.3s
+01/12 08:31:24 INFO       (+0.6 r0.9 claude) Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - Yahoo Finance
+01/12 08:31:24 INFO       (-0.7 r0.9 claude) Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block
+01/12 08:31:24 INFO       (-0.4 r0.9 claude) Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoPotato
+01/12 08:31:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
