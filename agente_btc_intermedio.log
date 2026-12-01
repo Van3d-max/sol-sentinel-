@@ -2882,3 +2882,10 @@
 01/12 21:31:18 INFO       (-0.6 r1.0 claude) Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga
 01/12 21:31:18 INFO       (-0.5 r0.9 claude) Bitcoin whales reduce holdings as retail capitulation builds - TradingView
 01/12 21:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 22:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 22:31:08 INFO    Trend superiore (ONE_DAY): GIU
+01/12 22:31:08 INFO    Prezzo 55443.04 | medie 55734.71/54988.63 trend SU | notizie +0.01 su 129 (6 nuove, 6 da Claude) | 0.4s
+01/12 22:31:08 INFO       (+0.4 r0.8 claude) Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning 
+01/12 22:31:08 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Bleed Record $6.2B in November Amid Exchanges’ Withdrawal - Coinpedia
+01/12 22:31:08 INFO       (+0.4 r0.8 claude) Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen” - Bitcoin Maga
+01/12 22:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
