@@ -17553,3 +17553,6 @@
 01/12 11:45:48 INFO    === veloce (SOL-EUR) ===
 01/12 11:45:48 INFO    Prezzo 67.4900 | medie 67.3489/67.1762 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 01/12 11:45:48 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
+01/12 12:01:20 INFO    === veloce (SOL-EUR) ===
+01/12 12:01:20 INFO    Prezzo 67.3500 | medie 67.3444/67.1981 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+01/12 12:01:20 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
