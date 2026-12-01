@@ -2724,3 +2724,7 @@
 01/12 05:31:09 INFO       (+0.6 r1.0 claude) Solana's on-chain activity surges with record s... - Pluang
 01/12 05:31:09 INFO       (+0.4 r1.0 claude) Solana's SOL/BTC ratio nears key resistance at 0.0015 amid rising on-chain and trading activity. - Pluang
 01/12 05:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 06:31:02 INFO    === intermedio (SOL-EUR) ===
+01/12 06:31:02 INFO    Trend superiore (ONE_DAY): GIU
+01/12 06:31:02 INFO    Prezzo 66.9900 | medie 65.8160/65.4508 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+01/12 06:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -2370,3 +2370,9 @@
 01/12 05:31:11 INFO       (+0.5 r1.0 claude) Ethereum Whales Show Accumulation Signs, Adding 18,600 ETH Worth $30.65 Million - bloomingbit
 01/12 05:31:11 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss - www.tmgm.com
 01/12 05:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 06:31:03 INFO    === eth_lento (ETH-EUR) ===
+01/12 06:31:03 INFO    Prezzo 1556.32 | medie 1534.94/1731.47 trend GIU | notizie -0.08 su 85 (1 nuove, 1 da Claude) | 0.1s
+01/12 06:31:03 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs Post $130.7 Million in Net Outflows, Extending Streak to 10 Sessions - bloomingbit
+01/12 06:31:03 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions - Big
+01/12 06:31:03 INFO       (+0.5 r1.0 claude) Bitmine lifts Ethereum holdings to 6.09 million - grafa.com
+01/12 06:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
