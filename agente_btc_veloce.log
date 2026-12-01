@@ -9802,3 +9802,9 @@
 01/12 18:31:12 INFO       (-0.6 r1.0 claude) Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines - Yahoo Finance
 01/12 18:31:12 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Bouncing Back Today - The Motley Fool
 01/12 18:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 18:46:18 INFO    === btc_veloce (BTC-EUR) ===
+01/12 18:46:19 INFO    Prezzo 55939.51 | medie 55784.51/55787.95 trend GIU | notizie +0.02 su 131 (4 nuove, 4 da Claude) | 0.2s
+01/12 18:46:19 INFO       (-0.6 r1.0 claude) Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga
+01/12 18:46:19 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Bouncing Back Today - The Globe and Mail
+01/12 18:46:19 INFO       (-0.6 r0.8 claude) Trump Dumps Bitcoin to Save Trump Media Merger - Yahoo Finance
+01/12 18:46:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
