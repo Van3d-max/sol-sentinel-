@@ -2245,3 +2245,9 @@
 01/12 01:31:10 INFO    === shib_lento (SHIB-EUR) ===
 01/12 01:31:10 INFO    Prezzo 3.39e-06 | medie 3.3e-06/3.65233e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 01/12 01:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 02:31:07 INFO    === shib_lento (SHIB-EUR) ===
+01/12 02:31:07 INFO    Prezzo 3.42e-06 | medie 3.3e-06/3.65233e-06 trend GIU | notizie -0.07 su 25 (0 nuove, 0 da Claude) | 0.3s
+01/12 02:31:07 INFO       (-0.6 r0.9 claude) Shiba Inu faces a tough December after heavy lo... - Pluang
+01/12 02:31:07 INFO       (+0.3 r1.0 claude) Shiba Inu News Today: Why Did SHIB Price Jump 4.4% After Burn Drop? - CoinGabbar
+01/12 02:31:07 INFO       (-0.3 r0.7 claude) Shiba Inu insiders clash over Grok-themed meme coin amid market shifts and MSCI index changes. - Pluang
+01/12 02:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista

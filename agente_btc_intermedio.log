@@ -2742,3 +2742,10 @@
 01/12 01:31:07 INFO       (-0.6 r0.9 claude) What's behind Bitcoin's worst month in four years? - Marketplace.org
 01/12 01:31:07 INFO       (-0.7 r0.9 claude) Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More
 01/12 01:31:07 INFO    -> ATTENDI: trend orario non rialzista
+01/12 02:31:05 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 02:31:05 INFO    Trend superiore (ONE_DAY): GIU
+01/12 02:31:05 INFO    Prezzo 55313.11 | medie 54283.01/54444.94 trend GIU | notizie -0.11 su 132 (4 nuove, 4 da Claude) | 0.3s
+01/12 02:31:05 INFO       (-0.7 r1.0 claude) Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businessk
+01/12 02:31:05 INFO       (-0.6 r0.8 claude) Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Be
+01/12 02:31:05 INFO       (-0.6 r1.0 claude) On the Chain: Bitcoin struggles below US$60,000 after worst month in four years - Proactive financial news
+01/12 02:31:05 INFO    -> ATTENDI: trend orario non rialzista
