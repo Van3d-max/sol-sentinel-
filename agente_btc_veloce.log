@@ -9718,3 +9718,9 @@
 01/12 15:01:21 INFO       (+0.5 r0.8 claude) Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit
 01/12 15:01:21 INFO       (-0.5 r1.0 claude) Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed
 01/12 15:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 15:15:53 INFO    === btc_veloce (BTC-EUR) ===
+01/12 15:15:53 INFO    Prezzo 55782.19 | medie 55701.89/55886.41 trend GIU | notizie -0.04 su 134 (10 nuove, 10 da Claude) | 0.2s
+01/12 15:15:53 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 15:15:53 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
+01/12 15:15:53 INFO       (+0.6 r0.9 claude) Strategy Soars 7% as Bitcoin Rebounds: Cryptographer Calls Anthropic Encryption Rumor “Silly to Begin With” - 
+01/12 15:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
