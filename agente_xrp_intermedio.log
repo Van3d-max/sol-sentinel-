@@ -2694,3 +2694,10 @@
 01/12 02:31:06 INFO       (+0.3 r0.8 claude) XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin
 01/12 02:31:06 INFO       (+0.4 r0.8 claude) XRP Ledger Tokenized Funds Surge 10-Fold to $3.2 Billion, Credit Strategies Lead: how 7 outlets framed it - Ne
 01/12 02:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 03:31:07 INFO    === xrp_intermedio (XRP-EUR) ===
+01/12 03:31:07 INFO    Trend superiore (ONE_DAY): GIU
+01/12 03:31:07 INFO    Prezzo 0.8782 | medie 0.858435/0.85763 trend SU | notizie +0.06 su 59 (0 nuove, 0 da Claude) | 0.4s
+01/12 03:31:07 INFO       (+0.4 r0.9 claude) XRP Ledger’s native lending protocol reportedly set for December 11 launch - Crypto Briefing
+01/12 03:31:07 INFO       (-0.5 r0.5 claude) Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Be
+01/12 03:31:07 INFO       (+0.3 r0.8 claude) XRP Ledger Tokenized Fund Market Surpasses $3.2 Billion in Annual Growth - KuCoin
+01/12 03:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
