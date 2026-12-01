@@ -9742,3 +9742,9 @@
 01/12 16:01:23 INFO       (-0.6 r1.0 claude) Wintermute warns Bitcoin risks a drop below $60,000 as demand fades - TradingView
 01/12 16:01:23 INFO       (+0.4 r1.0 claude) Bitcoin Rebounds Towards $61k -- Market Talk - Moomoo
 01/12 16:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 16:16:16 INFO    === btc_veloce (BTC-EUR) ===
+01/12 16:16:17 INFO    Prezzo 56023.89 | medie 55823.08/55897.18 trend GIU | notizie +0.05 su 38 (0 nuove, 0 da Claude) | 0.3s
+01/12 16:16:17 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 16:16:17 INFO       (+0.4 r0.9 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
+01/12 16:16:17 INFO       (+0.5 r0.8 claude) Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit
+01/12 16:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
