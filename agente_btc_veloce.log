@@ -9856,3 +9856,9 @@
 01/12 20:45:52 INFO       (+0.5 r0.9 claude) Strategy adds more Bitcoin than miners are estimated to have produced - Crypto News
 01/12 20:45:52 INFO       (+0.5 r1.0 claude) Bitcoin Rises From the Ashes on the Back of AI - Yahoo Finance
 01/12 20:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/12 21:01:25 INFO    === btc_veloce (BTC-EUR) ===
+01/12 21:01:25 INFO    Prezzo 55581.37 | medie 55797.94/55817.41 trend GIU | notizie -0.06 su 32 (1 nuove, 1 da Claude) | 0.3s
+01/12 21:01:25 INFO       (-0.2 r0.9 claude) Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%
+01/12 21:01:25 INFO       (-0.4 r0.9 claude) Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high
+01/12 21:01:25 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
+01/12 21:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
