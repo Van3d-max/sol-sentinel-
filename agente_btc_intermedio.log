@@ -2861,3 +2861,10 @@
 01/12 18:31:13 INFO       (-0.6 r1.0 claude) Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines - Yahoo Finance
 01/12 18:31:13 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Bouncing Back Today - The Motley Fool
 01/12 18:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 19:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 19:31:11 INFO    Trend superiore (ONE_DAY): GIU
+01/12 19:31:11 INFO    Prezzo 55911.58 | medie 55574.20/54959.47 trend SU | notizie +0.05 su 121 (1 nuove, 1 da Claude) | 0.4s
+01/12 19:31:11 INFO       (-0.6 r1.0 claude) Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga
+01/12 19:31:11 INFO       (+0.5 r1.0 claude) Bitcoin Rises From the Ashes on the Back of AI - Yahoo Finance
+01/12 19:31:11 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Bouncing Back Today - The Globe and Mail
+01/12 19:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
