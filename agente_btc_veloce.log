@@ -9790,3 +9790,9 @@
 01/12 18:01:31 INFO       (-0.6 r1.0 claude) Bitcoin falls back below $61,000 after a morning rebound
 01/12 18:01:31 INFO       (+0.4 r0.9 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
 01/12 18:01:31 INFO    -> ATTENDI: obiettivo +1.40% sotto il minimo +2.20% (commissioni)
+01/12 18:15:53 INFO    === btc_veloce (BTC-EUR) ===
+01/12 18:15:53 INFO    Prezzo 55572.80 | medie 55815.00/55794.71 trend SU | notizie +0.06 su 131 (10 nuove, 10 da Claude) | 0.2s
+01/12 18:15:53 INFO       (-0.6 r1.0 claude) Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines - Yahoo Finance
+01/12 18:15:53 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Bouncing Back Today - The Motley Fool
+01/12 18:15:53 INFO       (+0.5 r1.0 claude) Improving Economic Outlook Buoys Bitcoin -- Market Talk - Moomoo
+01/12 18:15:53 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
