@@ -2791,3 +2791,10 @@
 01/12 08:31:24 INFO       (-0.7 r0.9 claude) Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block
 01/12 08:31:24 INFO       (-0.4 r0.9 claude) Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst - CryptoPotato
 01/12 08:31:24 INFO    -> ATTENDI: trend orario non rialzista
+01/12 09:31:06 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 09:31:07 INFO    Trend superiore (ONE_DAY): GIU
+01/12 09:31:07 INFO    Prezzo 55931.11 | medie 54609.97/54621.80 trend GIU | notizie -0.09 su 36 (0 nuove, 0 da Claude) | 0.3s
+01/12 09:31:07 INFO       (-0.7 r0.9 claude) Bitcoin ETFs post worst month on record with $6.2B in outflows
+01/12 09:31:07 INFO       (+0.4 r0.6 claude) Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical
+01/12 09:31:07 INFO       (+0.4 r0.9 claude) Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed
+01/12 09:31:07 INFO    -> ATTENDI: trend orario non rialzista

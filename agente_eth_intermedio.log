@@ -2777,3 +2777,10 @@
 01/12 08:31:22 INFO       (+0.0 r0.4 claude) Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are saf
 01/12 08:31:22 INFO       (+0.0 r0.1 claude) Cryptographer Says Anthropic Result Does Not Affect Bitcoin
 01/12 08:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 09:31:05 INFO    === eth_intermedio (ETH-EUR) ===
+01/12 09:31:06 INFO    Trend superiore (ONE_DAY): GIU
+01/12 09:31:06 INFO    Prezzo 1564.72 | medie 1526.17/1519.05 trend SU | notizie -0.05 su 72 (0 nuove, 0 da Claude) | 0.4s
+01/12 09:31:06 INFO       (-0.5 r1.0 claude) Ethereum price prediction: Death cross deepens fears of selloff toward $1,400 - Traders Union
+01/12 09:31:06 INFO       (-0.7 r0.9 claude) Ethereum Plunge Triggers Forced Selling at Treasury Companies, 57,000 ETH Offloaded in a Week as Debt-Free Bit
+01/12 09:31:06 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See approximately $128 Million Net Outflow, Extending Losing Streak to 10 Sessions - Big
+01/12 09:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

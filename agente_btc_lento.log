@@ -2392,3 +2392,9 @@
 01/12 08:31:24 INFO       (+0.6 r0.9 claude) Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - Yahoo Finance
 01/12 08:31:24 INFO       (-0.6 r1.0 claude) Benjamin Cowen Highlights How Bitcoin Broke Its July Low: Is Worse Ahead? - BeInCrypto
 01/12 08:31:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 09:31:07 INFO    === btc_lento (BTC-EUR) ===
+01/12 09:31:07 INFO    Prezzo 55931.11 | medie 55009.66/60989.63 trend GIU | notizie -0.06 su 39 (0 nuove, 0 da Claude) | 0.2s
+01/12 09:31:07 INFO       (-0.7 r0.9 claude) Bitcoin ETFs post worst month on record with $6.2B in outflows
+01/12 09:31:07 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November
+01/12 09:31:07 INFO       (+0.4 r0.9 claude) Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed
+01/12 09:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista
