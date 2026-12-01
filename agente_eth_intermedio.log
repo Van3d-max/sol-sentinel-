@@ -2840,3 +2840,10 @@
 01/12 17:31:09 INFO       (-0.5 r0.9 claude) Ethereum price in danger as BitMine's losses explode past $10 billion - Cryptonews.net
 01/12 17:31:09 INFO       (+0.6 r0.9 claude) Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap
 01/12 17:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 18:31:09 INFO    === eth_intermedio (ETH-EUR) ===
+01/12 18:31:09 INFO    Trend superiore (ONE_DAY): GIU
+01/12 18:31:09 INFO    Prezzo 1547.26 | medie 1552.85/1530.16 trend SU | notizie -0.01 su 79 (1 nuove, 1 da Claude) | 0.5s
+01/12 18:31:09 INFO       (-0.6 r0.7 claude) Trump’s World Liberty Is Selling Ethereum and Solana to Repay Loans - 24/7 Wall St.
+01/12 18:31:09 INFO       (-0.5 r0.9 claude) Ethereum price in danger as BitMine's losses explode past $10 billion - Cryptonews.net
+01/12 18:31:09 INFO       (-0.2 r0.9 claude) Is BitMine’s $12M ETH purchase flagging a bull trap risk for Ethereum traders? - AMBCrypto
+01/12 18:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
