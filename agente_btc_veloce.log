@@ -9388,3 +9388,9 @@
 01/12 01:15:52 INFO       (-0.8 r1.0 claude) Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 - BigGo Finance
 01/12 01:15:52 INFO       (-0.7 r1.0 claude) Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businessk
 01/12 01:15:52 INFO    -> ATTENDI: notizia shock: Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Dr
+01/12 01:31:06 INFO    === btc_veloce (BTC-EUR) ===
+01/12 01:31:07 INFO    Prezzo 54444.01 | medie 54608.00/54245.20 trend SU | notizie -0.15 su 119 (1 nuove, 1 da Claude) | 0.3s
+01/12 01:31:07 INFO       (-0.6 r1.0 claude) On the Chain: Bitcoin struggles below US$60,000 after worst month in four years - Proactive financial news
+01/12 01:31:07 INFO       (-0.6 r0.9 claude) What's behind Bitcoin's worst month in four years? - Marketplace.org
+01/12 01:31:07 INFO       (-0.7 r0.9 claude) Crypto Market Today, Nov. 30: Crypto Sell-Off Deepens as Bitcoin Heads for Its Worst Month Since 2022. Is More
+01/12 01:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
