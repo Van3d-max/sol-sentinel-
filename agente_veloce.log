@@ -17664,3 +17664,9 @@
 01/12 17:01:19 INFO    === veloce (SOL-EUR) ===
 01/12 17:01:19 INFO    Prezzo 67.4000 | medie 67.3856/67.3614 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 01/12 17:01:19 INFO    -> ATTENDI: obiettivo +1.50% sotto il minimo +2.20% (commissioni)
+01/12 17:15:50 INFO    === veloce (SOL-EUR) ===
+01/12 17:15:50 INFO    Prezzo 67.4500 | medie 67.3756/67.3657 trend SU | notizie +0.08 su 42 (1 nuove, 1 da Claude) | 0.4s
+01/12 17:15:50 INFO       (-0.6 r0.6 claude) Trump’s World Liberty Is Selling Ethereum and Solana to Repay Loans - 24/7 Wall St.
+01/12 17:15:50 INFO       (+0.4 r0.9 claude) Solana Passes BNB Chain With 2M Tokenized Stock Holders - FinanceFeeds
+01/12 17:15:50 INFO       (-0.3 r1.0 claude) Solana Bulls Target $80, but Persistent Future Selling Puts SOL Price Recovery at Risk – What’s Next? - Coinpe
+01/12 17:15:50 INFO    -> ATTENDI: obiettivo +1.46% sotto il minimo +2.20% (commissioni)

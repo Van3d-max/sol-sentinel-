@@ -2852,3 +2852,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-01T17:31:27+01:00;55765.25;55860.21;55885.96;giu;-0.003;134;10;10;0;no;attendi;trend 15 minuti non rialzista;Bitcoin falls back below $61,000 after a morning rebound;0.515
 2026-12-01T17:45:52+01:00;55879.40;55900.49;55873.03;su;+0.038;127;1;1;0;no;attendi;obiettivo +1.52% sotto il minimo +2.20% (commissioni);Bitcoin falls back below $61,000 after a morning rebound;0.506
 2026-12-01T18:01:21+01:00;55833.95;55930.02;55860.58;su;+0.054;37;0;0;0;no;attendi;obiettivo +1.48% sotto il minimo +2.20% (commissioni);Bitcoin falls back below $61,000 after a morning rebound;0.492
+2026-12-01T18:15:56+01:00;55925.77;55910.30;55855.96;su;-0.009;130;4;4;0;no;attendi;notizie sotto la soglia (-0.01);Bitcoin falls back below $61,000 after a morning rebound;0.483
