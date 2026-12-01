@@ -2805,3 +2805,10 @@
 01/12 12:31:07 INFO       (+0.2 r0.2 claude) Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App
 01/12 12:31:07 INFO       (+0.4 r0.9 claude) Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked
 01/12 12:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 13:31:13 INFO    === eth_intermedio (ETH-EUR) ===
+01/12 13:31:13 INFO    Trend superiore (ONE_DAY): GIU
+01/12 13:31:13 INFO    Prezzo 1566.19 | medie 1538.56/1525.15 trend SU | notizie -0.06 su 87 (1 nuove, 1 da Claude) | 0.4s
+01/12 13:31:13 INFO       (-0.6 r0.9 claude) Ethereum Price Near $1,700 as ETF Outflows Streak Persist - FinanceFeeds
+01/12 13:31:13 INFO       (+0.6 r0.9 claude) Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap
+01/12 13:31:13 INFO       (-0.5 r0.8 claude) Trump-Linked WLFI Sells Ethereum to Cut Debt: ‘Not a Single WLFI Token Was Sold’ - TradingView
+01/12 13:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

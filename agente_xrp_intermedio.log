@@ -2764,3 +2764,10 @@
 01/12 12:31:12 INFO       (-0.6 r1.0 claude) XRP Posts Worst-Ever November With 24% Drop as Ripple Unlocks 1 Billion XRP From Escrow - bloomingbit
 01/12 12:31:12 INFO       (+0.5 r0.9 claude) XRP and XLM Extend Bounce as Derivatives Mood Firms - TradingPedia
 01/12 12:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 13:31:19 INFO    === xrp_intermedio (XRP-EUR) ===
+01/12 13:31:20 INFO    Trend superiore (ONE_DAY): GIU
+01/12 13:31:20 INFO    Prezzo 0.8712 | medie 0.86693/0.862672 trend SU | notizie -0.11 su 55 (3 nuove, 3 da Claude) | 0.5s
+01/12 13:31:20 INFO       (-0.6 r1.0 claude) Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoRank
+01/12 13:31:20 INFO       (-0.6 r1.0 claude) Ripple (XRP) Suffered Its Worst November Ever: More Pain in December? - CryptoPotato
+01/12 13:31:20 INFO       (-0.3 r1.0 claude) Ripple Unlocks 900 million XRP From Escrow Accounts - Cryptonews.net
+01/12 13:31:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
