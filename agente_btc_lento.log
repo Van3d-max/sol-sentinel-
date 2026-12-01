@@ -2398,3 +2398,9 @@
 01/12 09:31:07 INFO       (-0.6 r1.0 claude) Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November
 01/12 09:31:07 INFO       (+0.4 r0.9 claude) Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed
 01/12 09:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/12 10:31:14 INFO    === btc_lento (BTC-EUR) ===
+01/12 10:31:14 INFO    Prezzo 55898.41 | medie 55009.66/60989.63 trend GIU | notizie -0.15 su 126 (2 nuove, 2 da Claude) | 0.1s
+01/12 10:31:14 INFO       (-0.7 r0.9 claude) Bitcoin ETFs post worst month on record with $6.2B in outflows
+01/12 10:31:14 INFO       (-0.5 r0.9 claude) Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion - FXS
+01/12 10:31:14 INFO       (-0.7 r0.9 claude) Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block
+01/12 10:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista

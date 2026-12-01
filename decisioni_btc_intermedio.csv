@@ -706,3 +706,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-01T08:31:05+01:00;55531.50;54494.63;54572.22;giu;-0.104;123;1;1;1;no;attendi;trend orario non rialzista;Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows - The Block;0.883
 2026-12-01T09:31:24+01:00;55580.23;54554.14;54594.56;giu;-0.090;114;2;2;0;no;attendi;trend orario non rialzista;Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K - Yahoo Finance;0.852
 2026-12-01T10:31:07+01:00;55931.11;54609.97;54621.80;giu;-0.094;36;0;0;1;no;attendi;trend orario non rialzista;Bitcoin ETFs post worst month on record with $6.2B in outflows;0.835
+2026-12-01T11:31:14+01:00;55898.41;54686.22;54651.29;su;-0.153;118;2;2;1;no;attendi;trend giornaliero non rialzista (filtro superiore);Bitcoin ETFs post worst month on record with $6.2B in outflows;0.834
