@@ -2812,3 +2812,10 @@
 01/12 11:31:10 INFO       (-0.6 r1.0 claude) Bitcoin risks another sell-off near $60K as buying demand dries up, Wintermute warns - Crypto News
 01/12 11:31:10 INFO       (+0.5 r0.9 claude) Bitcoin Lifted by Improved Risk Appetite, Could Rise Further -- Market Talk - Moomoo
 01/12 11:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 12:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 12:31:11 INFO    Trend superiore (ONE_DAY): GIU
+01/12 12:31:11 INFO    Prezzo 56009.80 | medie 54874.07/54746.45 trend SU | notizie -0.12 su 126 (9 nuove, 9 da Claude) | 0.3s
+01/12 12:31:11 INFO       (-0.8 r1.0 claude) Spot Bitcoin ETFs Bleed a Record Sum as BTC Posts Steepest Monthly Drop Since June 2022 - unchainedcrypto.com
+01/12 12:31:11 INFO       (-0.6 r1.0 claude) Bitcoin Slips Back to $60,000s Even as Nasdaq Surges…Wintermute Says "New Buying Interest Has Vanished" - BigG
+01/12 12:31:11 INFO       (-0.5 r1.0 claude) Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed
+01/12 12:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -9119,3 +9119,9 @@
 01/12 12:15:59 INFO    === shib_veloce (SHIB-EUR) ===
 01/12 12:15:59 INFO    Prezzo 3.43e-06 | medie 3.42889e-06/3.42714e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 01/12 12:15:59 INFO    -> ATTENDI: obiettivo +0.68% sotto il minimo +2.20% (commissioni)
+01/12 12:31:16 INFO    === shib_veloce (SHIB-EUR) ===
+01/12 12:31:16 INFO    Prezzo 3.42e-06 | medie 3.42889e-06/3.42619e-06 trend SU | notizie -0.02 su 12 (2 nuove, 2 da Claude) | 0.2s
+01/12 12:31:16 INFO       (-0.6 r1.0 claude) Shiba Inu Slips Below $0.0000036 as Bears Test $0.0000034 Support Floor - BigGo Finance
+01/12 12:31:16 INFO       (+0.2 r1.0 claude) Shiba Inu’s new gaming fee model allocates 15% ... - Pluang
+01/12 12:31:16 INFO       (+0.3 r1.0 claude) Shiba Inu News Today: Why Did SHIB Price Jump 4.4% After Burn Drop? - CoinGabbar
+01/12 12:31:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
