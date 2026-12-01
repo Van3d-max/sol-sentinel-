@@ -2840,3 +2840,10 @@
 01/12 22:31:03 INFO       (-0.4 r0.3 claude) November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net
 01/12 22:31:03 INFO       (+0.3 r0.6 claude) GMX on Solana Leads All Venues in Open Interest - Howl.Link
 01/12 22:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 23:31:01 INFO    === intermedio (SOL-EUR) ===
+01/12 23:31:01 INFO    Trend superiore (ONE_DAY): GIU
+01/12 23:31:01 INFO    Prezzo 66.8900 | medie 67.3835/66.2394 trend SU | notizie +0.11 su 50 (1 nuove, 1 da Claude) | 0.4s
+01/12 23:31:01 INFO       (+0.4 r0.7 claude) USDC Treasury mints 250M USDC on Solana, boosting liquidity - Crypto Briefing
+01/12 23:31:01 INFO       (+0.4 r0.6 claude) Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning 
+01/12 23:31:01 INFO       (-0.4 r0.3 claude) November's Biggest ETF Panic: Bitcoin, Ether, Solana and XRP Ranked - Cryptonews.net
+01/12 23:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
