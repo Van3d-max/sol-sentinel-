@@ -9327,3 +9327,9 @@
 01/12 00:31:03 INFO       (-0.1 r0.2 claude) Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says
 01/12 00:31:03 INFO       (+0.0 r0.4 claude) Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are saf
 01/12 00:31:03 INFO    -> ATTENDI: obiettivo +1.44% sotto il minimo +2.20% (commissioni)
+01/12 00:45:46 INFO    === eth_veloce (ETH-EUR) ===
+01/12 00:45:47 INFO    Prezzo 1522.35 | medie 1525.36/1511.65 trend SU | notizie -0.15 su 64 (1 nuove, 1 da Claude) | 0.4s
+01/12 00:45:47 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K - FXEmpire
+01/12 00:45:47 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts $10B loss - www.tmgm.com
+01/12 00:45:47 INFO       (-0.7 r0.9 claude) Ethereum Price Forecast: What Lies Ahead as ETH ETF Outflows Exceed $3B and BitMine Faces a $10B Loss? - www.t
+01/12 00:45:47 INFO    -> ATTENDI: notizia shock: Ethereum Price Forecast: Outflows from ETH ETFs exceed $3B as BitMine confronts 
