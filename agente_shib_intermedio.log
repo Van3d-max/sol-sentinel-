@@ -2761,3 +2761,10 @@
 01/12 20:31:23 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange-Held Supply Returns to 84 Trillion SHIB - www.tokenpost.com
 01/12 20:31:23 INFO       (+0.3 r1.0 claude) Will Shiba Inu (SHIB) Drop Below the 84 Trillion Supply Threshold for the First Time in History? - U.Today
 01/12 20:31:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 21:31:20 INFO    === shib_intermedio (SHIB-EUR) ===
+01/12 21:31:20 INFO    Trend superiore (ONE_DAY): GIU
+01/12 21:31:20 INFO    Prezzo 3.38e-06 | medie 3.418e-06/3.3626e-06 trend SU | notizie -0.03 su 8 (0 nuove, 0 da Claude) | 0.2s
+01/12 21:31:20 INFO       (-0.2 r0.5 claude) PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga
+01/12 21:31:20 INFO       (-0.6 r1.0 claude) Shiba Inu Slips Below $0.0000036 as Bears Test $0.0000034 Support Floor - BigGo Finance
+01/12 21:31:20 INFO       (+0.2 r1.0 claude) Shiba Inu’s new gaming fee model allocates 15% ... - Pluang
+01/12 21:31:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

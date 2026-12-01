@@ -2861,3 +2861,10 @@
 01/12 20:31:18 INFO       (+0.2 r0.8 claude) SNB researchers explore a wholesale CBDC on Ethereum - Ledger Insights
 01/12 20:31:18 INFO       (-0.5 r0.9 claude) Ethereum price in danger as BitMine's losses explode past $10 billion - Cryptonews.net
 01/12 20:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 21:31:15 INFO    === eth_intermedio (ETH-EUR) ===
+01/12 21:31:15 INFO    Trend superiore (ONE_DAY): GIU
+01/12 21:31:15 INFO    Prezzo 1547.21 | medie 1556.95/1532.08 trend SU | notizie -0.03 su 71 (3 nuove, 3 da Claude) | 0.2s
+01/12 21:31:15 INFO       (-0.5 r0.6 claude) Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says - Benzinga
+01/12 21:31:15 INFO       (-0.6 r0.7 claude) Trump’s World Liberty Is Selling Ethereum and Solana to Repay Loans - 24/7 Wall St.
+01/12 21:31:15 INFO       (+0.2 r0.8 claude) SNB researchers explore a wholesale CBDC on Ethereum - Ledger Insights
+01/12 21:31:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
