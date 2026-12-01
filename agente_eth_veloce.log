@@ -9655,3 +9655,9 @@
 01/12 14:16:02 INFO       (+0.6 r0.9 claude) Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap
 01/12 14:16:02 INFO       (-0.5 r0.8 claude) Trump-Linked WLFI Sells Ethereum to Cut Debt: ‘Not a Single WLFI Token Was Sold’ - TradingView
 01/12 14:16:02 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+01/12 14:31:10 INFO    === eth_veloce (ETH-EUR) ===
+01/12 14:31:11 INFO    Prezzo 1548.30 | medie 1564.10/1564.05 trend SU | notizie -0.06 su 88 (1 nuove, 1 da Claude) | 0.3s
+01/12 14:31:11 INFO       (-0.5 r0.9 claude) Ethereum price in danger as BitMine's losses explode past $10 billion - Cryptonews.net
+01/12 14:31:11 INFO       (-0.6 r0.9 claude) Ethereum Price Near $1,700 as ETF Outflows Streak Persist - FinanceFeeds
+01/12 14:31:11 INFO       (+0.6 r0.9 claude) Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap
+01/12 14:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
