@@ -2868,3 +2868,10 @@
 01/12 19:31:11 INFO       (+0.5 r1.0 claude) Bitcoin Rises From the Ashes on the Back of AI - Yahoo Finance
 01/12 19:31:11 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Bouncing Back Today - The Globe and Mail
 01/12 19:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+01/12 20:31:21 INFO    === btc_intermedio (BTC-EUR) ===
+01/12 20:31:22 INFO    Trend superiore (ONE_DAY): GIU
+01/12 20:31:22 INFO    Prezzo 55691.74 | medie 55628.86/54977.62 trend SU | notizie +0.03 su 125 (5 nuove, 5 da Claude) | 0.2s
+01/12 20:31:22 INFO       (-0.6 r1.0 claude) Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga
+01/12 20:31:22 INFO       (+0.5 r0.9 claude) Strategy adds more Bitcoin than miners are estimated to have produced - Crypto News
+01/12 20:31:22 INFO       (+0.5 r1.0 claude) Bitcoin Rises From the Ashes on the Back of AI - Yahoo Finance
+01/12 20:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
