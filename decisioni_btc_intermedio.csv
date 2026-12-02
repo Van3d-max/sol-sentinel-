@@ -737,3 +737,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-02T15:31:12+01:00;54865.33;55225.82;55088.28;su;-0.172;110;6;6;4;no;attendi;trend giornaliero non rialzista (filtro superiore);Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow;0.699
 2026-12-02T16:31:21+01:00;54810.45;55176.85;55096.03;su;-0.146;118;4;4;2;no;attendi;trend giornaliero non rialzista (filtro superiore);Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow;0.729
 2026-12-02T17:31:12+01:00;54860.19;55134.31;55110.18;su;-0.150;117;9;9;3;no;attendi;trend giornaliero non rialzista (filtro superiore);Weak ADP jobs data pushes Bitcoin below $60K as fear deepens - Crypto Briefing;0.737
+2026-12-02T18:31:12+01:00;54894.69;55107.29;55127.07;giu;-0.196;117;13;13;5;no;attendi;trend orario non rialzista;Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms;0.766
