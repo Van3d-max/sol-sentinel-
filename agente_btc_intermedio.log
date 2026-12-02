@@ -3057,3 +3057,10 @@
 02/12 22:31:23 INFO       (-0.5 r1.0 claude) Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? - Cryptonews.net
 02/12 22:31:23 INFO       (-0.7 r1.0 claude) CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - TradingView
 02/12 22:31:23 INFO    -> ATTENDI: trend orario non rialzista
+02/12 23:31:02 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 23:31:03 INFO    Trend superiore (ONE_DAY): GIU
+02/12 23:31:03 INFO    Prezzo 54355.55 | medie 55015.83/55250.30 trend GIU | notizie -0.11 su 115 (2 nuove, 2 da Claude) | 0.3s
+02/12 23:31:03 INFO       (-0.6 r1.0 claude) Bitcoin Slips Below $60,000 as Dollar Strength and Sticky Yields Keep a Lid on the Rebound - BigGo Finance
+02/12 23:31:03 INFO       (-0.6 r1.0 claude) Bitcoin Slides Back Below $60,000 --2nd Update - Moomoo
+02/12 23:31:03 INFO       (-0.5 r1.0 claude) Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? - Cryptonews.net
+02/12 23:31:03 INFO    -> ATTENDI: trend orario non rialzista
