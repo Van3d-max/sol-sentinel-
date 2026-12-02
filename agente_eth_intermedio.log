@@ -2903,3 +2903,10 @@
 02/12 02:31:14 INFO       (+0.3 r0.6 claude) Burza v Abú Zabí zařadí ETF Grayscale na Bitcoin a Ethereum 9. prosince. - CoinMarketCap
 02/12 02:31:14 INFO       (+0.2 r0.6 claude) Perps roundup: Ethereum, Marvell, Zcash and Advanced Micro Devices gain - Kalshi News
 02/12 02:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 03:31:02 INFO    === eth_intermedio (ETH-EUR) ===
+02/12 03:31:02 INFO    Trend superiore (ONE_DAY): GIU
+02/12 03:31:02 INFO    Prezzo 1530.02 | medie 1551.45/1534.50 trend SU | notizie +0.01 su 3 (0 nuove, 0 da Claude) | 0.4s
+02/12 03:31:02 INFO       (+0.3 r0.4 claude) Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support
+02/12 03:31:02 INFO       (+0.1 r0.1 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
+02/12 03:31:02 INFO       (+0.0 r0.3 claude) Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
+02/12 03:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

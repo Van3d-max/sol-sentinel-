@@ -2868,3 +2868,8 @@
 02/12 02:31:13 INFO       (+0.2 r0.9 claude) U.S. spot Solana ETFs saw $1.5275 million in ne... - Pluang
 02/12 02:31:13 INFO       (-0.2 r0.7 claude) Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly - CryptoSlate
 02/12 02:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 03:31:01 INFO    === intermedio (SOL-EUR) ===
+02/12 03:31:01 INFO    Trend superiore (ONE_DAY): GIU
+02/12 03:31:01 INFO    Prezzo 66.4900 | medie 67.2325/66.3794 trend SU | notizie -0.09 su 1 (0 nuove, 0 da Claude) | 0.4s
+02/12 03:31:01 INFO       (-0.2 r0.6 claude) Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly
+02/12 03:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

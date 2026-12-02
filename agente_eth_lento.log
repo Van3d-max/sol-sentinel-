@@ -2496,3 +2496,9 @@
 02/12 02:31:14 INFO       (-0.5 r0.9 claude) Ethereum price in danger as BitMine's losses explode past $10 billion - Cryptonews.net
 02/12 02:31:14 INFO       (+0.6 r0.9 claude) Ethereum Gains 2.73% Amid Broad Crypto Rebound, Derivatives Surge - CoinMarketCap
 02/12 02:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 03:31:02 INFO    === eth_lento (ETH-EUR) ===
+02/12 03:31:02 INFO    Prezzo 1530.02 | medie 1534.57/1714.72 trend GIU | notizie +0.07 su 6 (0 nuove, 0 da Claude) | 0.1s
+02/12 03:31:02 INFO       (+0.3 r0.4 claude) Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support
+02/12 03:31:02 INFO       (+0.4 r0.9 claude) Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked
+02/12 03:31:02 INFO       (+0.1 r0.1 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
+02/12 03:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista
