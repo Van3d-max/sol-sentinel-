@@ -2994,3 +2994,10 @@
 02/12 13:31:11 INFO       (-0.7 r1.0 claude) Key facts: Bitcoin logs 8-week losing streak; ETF outflows, $1.5T volume - TradingView
 02/12 13:31:11 INFO       (-0.6 r1.0 claude) Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize
 02/12 13:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 14:31:12 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 14:31:12 INFO    Trend superiore (ONE_DAY): GIU
+02/12 14:31:12 INFO    Prezzo 54865.33 | medie 55225.82/55088.28 trend SU | notizie -0.17 su 110 (6 nuove, 6 da Claude) | 0.4s
+02/12 14:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
+02/12 14:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine
+02/12 14:31:12 INFO       (-0.6 r0.9 claude) Bitfinex Lays Out What Could Send Bitcoin to $48,200 as BlackRock’s ETF Sheds $398M - CCN.com
+02/12 14:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
