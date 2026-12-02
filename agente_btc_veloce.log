@@ -10024,3 +10024,9 @@
 02/12 03:46:00 INFO       (-0.3 r0.7 claude) Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge
 02/12 03:46:00 INFO       (+0.3 r0.9 claude) US Bitcoin ETFs Draw $63 Million in Early Flow Tally - The Defiant
 02/12 03:46:00 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)
+02/12 04:01:37 INFO    === btc_veloce (BTC-EUR) ===
+02/12 04:01:38 INFO    Prezzo 55099.11 | medie 55039.18/55003.61 trend SU | notizie -0.06 su 112 (3 nuove, 3 da Claude) | 0.1s
+02/12 04:01:38 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 04:01:38 INFO       (-0.4 r0.8 claude) Bitcoin L2 TVL Plunges 84%: 10,000 BTC Withdrawn - Moomoo
+02/12 04:01:38 INFO       (-0.5 r0.9 claude) Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea
+02/12 04:01:38 INFO    -> ATTENDI: notizia shock: Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fe
