@@ -18040,3 +18040,7 @@
 02/12 09:16:02 INFO       (+0.2 r0.9 claude) Solana activates SIMD-0512 upgrade to cut on-chain signature verification costs - Crypto News
 02/12 09:16:02 INFO       (+0.5 r0.7 claude) Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net
 02/12 09:16:02 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+02/12 09:31:20 INFO    === veloce (SOL-EUR) ===
+02/12 09:31:21 INFO    Prezzo 66.8000 | medie 67.0444/66.8671 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.1s
+02/12 09:31:21 INFO       (-0.2 r0.6 claude) Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly
+02/12 09:31:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)

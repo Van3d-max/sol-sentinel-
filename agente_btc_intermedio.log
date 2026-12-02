@@ -2959,3 +2959,10 @@
 02/12 08:31:09 INFO       (-0.5 r0.9 claude) Bitcoin Enters December With Growing Liquidation Risks - Cointribune
 02/12 08:31:09 INFO       (-0.6 r0.9 claude) Bitcoin just had its worst month since 2022 — has the crypto bull market broken? - Mitrade
 02/12 08:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 09:31:30 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 09:31:31 INFO    Trend superiore (ONE_DAY): GIU
+02/12 09:31:31 INFO    Prezzo 55074.80 | medie 55428.61/55035.77 trend SU | notizie -0.18 su 32 (0 nuove, 0 da Claude) | 0.2s
+02/12 09:31:31 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses
+02/12 09:31:31 INFO       (+0.3 r0.8 claude) Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country
+02/12 09:31:31 INFO       (-0.3 r0.9 claude) Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound
+02/12 09:31:31 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
