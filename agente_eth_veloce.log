@@ -10414,3 +10414,9 @@
 02/12 22:01:16 INFO       (-0.6 r0.8 claude) Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - BeInCrypto
 02/12 22:01:16 INFO       (-0.5 r0.8 claude) Ethereum Struggles As Fed Policy Outlook Weighs On Sentiment - MarketForces Africa
 02/12 22:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+02/12 22:15:47 INFO    === eth_veloce (ETH-EUR) ===
+02/12 22:15:47 INFO    Prezzo 1532.87 | medie 1538.46/1538.91 trend GIU | notizie -0.08 su 53 (1 nuove, 1 da Claude) | 0.4s
+02/12 22:15:47 INFO       (-0.6 r0.9 claude) Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - Yahoo Finance
+02/12 22:15:47 INFO       (-0.6 r0.8 claude) Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - BeInCrypto
+02/12 22:15:47 INFO       (+0.4 r0.9 claude) Ethereum Price Prediction: ETH Eyes $1,750 as $123M Flows In Despite Reddit Skepticism - Cryptonews.net
+02/12 22:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
