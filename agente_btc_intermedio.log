@@ -3043,3 +3043,10 @@
 02/12 20:31:06 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
 02/12 20:31:06 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
 02/12 20:31:06 INFO    -> ATTENDI: trend orario non rialzista
+02/12 21:31:12 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 21:31:13 INFO    Trend superiore (ONE_DAY): GIU
+02/12 21:31:13 INFO    Prezzo 54824.42 | medie 55060.62/55204.79 trend GIU | notizie -0.05 su 106 (6 nuove, 6 da Claude) | 0.4s
+02/12 21:31:13 INFO       (-0.6 r1.0 claude) Bitcoin Slides Back Below $60,000 --2nd Update - Moomoo
+02/12 21:31:13 INFO       (-0.7 r1.0 claude) CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak - The Block
+02/12 21:31:13 INFO       (+0.5 r0.9 claude) Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView
+02/12 21:31:13 INFO    -> ATTENDI: trend orario non rialzista
