@@ -10006,3 +10006,9 @@
 02/12 03:01:17 INFO       (+0.3 r0.9 claude) US Bitcoin ETFs Draw $63 Million in Early Flow Tally - The Defiant
 02/12 03:01:17 INFO       (+0.3 r0.9 claude) Bitcoin climbs back above $60,000 after Anthropic's encryption scare fades - Startup Fortune
 02/12 03:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 03:15:46 INFO    === btc_veloce (BTC-EUR) ===
+02/12 03:15:46 INFO    Prezzo 54894.97 | medie 55014.20/55038.62 trend GIU | notizie -0.06 su 122 (0 nuove, 0 da Claude) | 0.2s
+02/12 03:15:46 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides Under $60K as Whale and Retail Balances Fall - Cryptonews.net
+02/12 03:15:46 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 03:15:46 INFO       (-0.5 r0.9 claude) Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea
+02/12 03:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
