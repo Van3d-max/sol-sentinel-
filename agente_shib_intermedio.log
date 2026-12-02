@@ -2821,3 +2821,10 @@
 02/12 05:31:17 INFO       (-0.2 r0.4 claude) PEPE Trading Volume Hits $412.5M, Topping Shiba Inu by Eightfold as Shorts Get Squeezed - BigGo Finance
 02/12 05:31:17 INFO       (-0.6 r1.0 claude) Shiba Inu Slips Below $0.0000036 as Bears Test $0.0000034 Support Floor - BigGo Finance
 02/12 05:31:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 06:31:06 INFO    === shib_intermedio (SHIB-EUR) ===
+02/12 06:31:06 INFO    Trend superiore (ONE_DAY): GIU
+02/12 06:31:06 INFO    Prezzo 3.35e-06 | medie 3.379e-06/3.3708e-06 trend SU | notizie -0.02 su 6 (0 nuove, 0 da Claude) | 0.2s
+02/12 06:31:06 INFO       (-0.2 r0.5 claude) PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga
+02/12 06:31:06 INFO       (-0.2 r0.4 claude) PEPE Trading Volume Hits $412.5M, Topping Shiba Inu by Eightfold as Shorts Get Squeezed - BigGo Finance
+02/12 06:31:06 INFO       (-0.6 r1.0 claude) Shiba Inu Slips Below $0.0000036 as Bears Test $0.0000034 Support Floor - BigGo Finance
+02/12 06:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

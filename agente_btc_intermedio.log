@@ -2938,3 +2938,10 @@
 02/12 05:31:14 INFO       (-0.4 r0.9 claude) BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk
 02/12 05:31:14 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
 02/12 05:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 06:31:04 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 06:31:04 INFO    Trend superiore (ONE_DAY): GIU
+02/12 06:31:04 INFO    Prezzo 55096.37 | medie 55549.71/55023.56 trend SU | notizie -0.07 su 111 (1 nuove, 1 da Claude) | 0.2s
+02/12 06:31:04 INFO       (-0.7 r1.0 claude) On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Yahoo Finance
+02/12 06:31:04 INFO       (-0.4 r0.9 claude) BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk
+02/12 06:31:04 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 06:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
