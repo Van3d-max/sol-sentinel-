@@ -2896,3 +2896,10 @@
 02/12 07:31:12 INFO       (-0.4 r0.9 claude) XRP Price Stalls Below $1 After Futures Open Interest Falls 51% - CryptoRank
 02/12 07:31:12 INFO       (-0.3 r0.9 claude) XRP Ledger delays lending protocol launch after verification finds issues - Crypto News
 02/12 07:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 08:31:11 INFO    === xrp_intermedio (XRP-EUR) ===
+02/12 08:31:12 INFO    Trend superiore (ONE_DAY): GIU
+02/12 08:31:12 INFO    Prezzo 0.8755 | medie 0.8747/0.868216 trend SU | notizie -0.17 su 53 (1 nuove, 1 da Claude) | 0.4s
+02/12 08:31:12 INFO       (-0.6 r1.0 claude) Ripple Pulls Validator Votes on XRP Ledger Lending, Scrapping December Launch - BigGo Finance
+02/12 08:31:12 INFO       (-0.4 r0.9 claude) XRP Price Stalls Below $1 After Futures Open Interest Falls 51% - CryptoRank
+02/12 08:31:12 INFO       (-0.3 r0.9 claude) XRP Ledger delays lending protocol launch after verification finds issues - Crypto News
+02/12 08:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

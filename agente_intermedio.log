@@ -2899,3 +2899,10 @@
 02/12 07:31:06 INFO       (+0.5 r0.7 claude) Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net
 02/12 07:31:06 INFO       (+0.4 r0.7 claude) Solana-Based Tokenized Stocks Top $1.2 Billion in Market Value, Up 7.3-Fold in a Year - bloomingbit
 02/12 07:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 08:31:04 INFO    === intermedio (SOL-EUR) ===
+02/12 08:31:05 INFO    Trend superiore (ONE_DAY): GIU
+02/12 08:31:05 INFO    Prezzo 67.4700 | medie 67.1155/66.4850 trend SU | notizie -0.01 su 47 (0 nuove, 0 da Claude) | 0.4s
+02/12 08:31:05 INFO       (-0.4 r0.9 claude) Will Solana avoid deeper losses amid sustained technical weakness? - Traders Union
+02/12 08:31:05 INFO       (+0.5 r0.7 claude) Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net
+02/12 08:31:05 INFO       (+0.4 r0.7 claude) Solana-Based Tokenized Stocks Top $1.2 Billion in Market Value, Up 7.3-Fold in a Year - bloomingbit
+02/12 08:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
