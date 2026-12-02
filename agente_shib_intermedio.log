@@ -2893,3 +2893,7 @@
 02/12 17:31:16 INFO    Trend superiore (ONE_DAY): GIU
 02/12 17:31:16 INFO    Prezzo 3.38e-06 | medie 3.3565e-06/3.3784e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 02/12 17:31:16 INFO    -> ATTENDI: trend orario non rialzista
+02/12 18:31:19 INFO    === shib_intermedio (SHIB-EUR) ===
+02/12 18:31:19 INFO    Trend superiore (ONE_DAY): GIU
+02/12 18:31:19 INFO    Prezzo 3.38e-06 | medie 3.3555e-06/3.379e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+02/12 18:31:19 INFO    -> ATTENDI: trend orario non rialzista
