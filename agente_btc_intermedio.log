@@ -3029,3 +3029,10 @@
 02/12 18:31:16 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
 02/12 18:31:16 INFO       (-0.7 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms - Yahoo Finance
 02/12 18:31:16 INFO    -> ATTENDI: trend orario non rialzista
+02/12 19:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 19:31:12 INFO    Trend superiore (ONE_DAY): GIU
+02/12 19:31:12 INFO    Prezzo 55074.43 | medie 55056.99/55155.30 trend GIU | notizie -0.10 su 114 (3 nuove, 3 da Claude) | 0.3s
+02/12 19:31:12 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
+02/12 19:31:12 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
+02/12 19:31:12 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks - TradingView
+02/12 19:31:12 INFO    -> ATTENDI: trend orario non rialzista

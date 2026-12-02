@@ -2592,3 +2592,9 @@
 02/12 18:31:16 INFO       (+0.5 r1.0 claude) Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - CoinGape
 02/12 18:31:16 INFO       (-0.5 r0.9 claude) Ethereum falls 26% in November as ETF outflows hit $1.49B - Crypto News
 02/12 18:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 19:31:10 INFO    === eth_lento (ETH-EUR) ===
+02/12 19:31:10 INFO    Prezzo 1545.13 | medie 1534.39/1714.53 trend GIU | notizie -0.06 su 90 (2 nuove, 2 da Claude) | 0.1s
+02/12 19:31:10 INFO       (+0.4 r0.9 claude) Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - Cryptonews.net
+02/12 19:31:10 INFO       (-0.6 r1.0 claude) Ethereum Tumbles 26% in November as Spot ETF Redemptions Hit $3.11 Billion in Two Months - BigGo Finance
+02/12 19:31:10 INFO       (-0.5 r0.9 claude) Ethereum falls 26% in November as ETF outflows hit $1.49B - Crypto News
+02/12 19:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista

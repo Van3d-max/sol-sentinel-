@@ -2897,3 +2897,10 @@
 02/12 18:31:19 INFO    Trend superiore (ONE_DAY): GIU
 02/12 18:31:19 INFO    Prezzo 3.38e-06 | medie 3.3555e-06/3.379e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 02/12 18:31:19 INFO    -> ATTENDI: trend orario non rialzista
+02/12 19:31:13 INFO    === shib_intermedio (SHIB-EUR) ===
+02/12 19:31:13 INFO    Trend superiore (ONE_DAY): GIU
+02/12 19:31:13 INFO    Prezzo 3.38e-06 | medie 3.3555e-06/3.379e-06 trend GIU | notizie -0.02 su 10 (0 nuove, 0 da Claude) | 0.2s
+02/12 19:31:13 INFO       (+0.2 r1.0 claude) Shiba Inu Exchange Flows Near Balance as 360 Billion SHIB Exit Wallets - BigGo Finance
+02/12 19:31:13 INFO       (-0.4 r1.0 claude) Shib Inu (SHIB) Price Prediction: SHIB Faces Bearish Pressure - Coin Edition
+02/12 19:31:13 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Flows Near Balance as SHIB Recovery Loses Momentum - TOKENPOST
+02/12 19:31:13 INFO    -> ATTENDI: trend orario non rialzista
