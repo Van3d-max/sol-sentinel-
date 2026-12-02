@@ -9800,3 +9800,6 @@
 02/12 18:01:22 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Flows Near Balance as SHIB Recovery Loses Momentum - TOKENPOST
 02/12 18:01:22 INFO       (-0.2 r1.0 claude) Shiba Inu (SHIB) Has Burned 41% of Its Supply. Why Is the Price Still Struggling? - Coin Edition
 02/12 18:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+02/12 18:16:03 INFO    === shib_veloce (SHIB-EUR) ===
+02/12 18:16:03 INFO    Prezzo 3.38e-06 | medie 3.38111e-06/3.36524e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+02/12 18:16:03 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
