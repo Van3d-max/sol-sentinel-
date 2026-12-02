@@ -10042,3 +10042,8 @@
 02/12 16:15:50 INFO       (-0.6 r1.0 claude) Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet
 02/12 16:15:50 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP downside risk grows as profit-taking intensifies - www.tmgm.com
 02/12 16:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 16:31:12 INFO    === xrp_veloce (XRP-EUR) ===
+02/12 16:31:12 INFO    Prezzo 0.8596 | medie 0.861678/0.863505 trend GIU | notizie -0.03 su 2 (0 nuove, 0 da Claude) | 0.3s
+02/12 16:31:12 INFO       (-0.3 r0.9 claude) Ripple and XRP Ledger validators pause lending launch after last-minute checks
+02/12 16:31:12 INFO       (+0.1 r0.1 claude) Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year
+02/12 16:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista

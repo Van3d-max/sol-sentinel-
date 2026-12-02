@@ -10324,3 +10324,9 @@
 02/12 16:15:49 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine
 02/12 16:15:49 INFO       (-0.5 r0.9 claude) Bitcoin sentiment stays fragile after worst month in four years - FXStreet
 02/12 16:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 16:31:11 INFO    === btc_veloce (BTC-EUR) ===
+02/12 16:31:11 INFO    Prezzo 54860.19 | medie 54804.48/54969.48 trend GIU | notizie -0.15 su 117 (9 nuove, 9 da Claude) | 0.3s
+02/12 16:31:11 INFO       (-0.7 r1.0 claude) Weak ADP jobs data pushes Bitcoin below $60K as fear deepens - Crypto Briefing
+02/12 16:31:11 INFO       (-0.4 r1.0 claude) Live updates: Bitcoin holding near $60,000 with interest rates back on the rise - CoinDesk
+02/12 16:31:11 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
+02/12 16:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
