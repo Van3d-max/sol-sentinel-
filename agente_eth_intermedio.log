@@ -2910,3 +2910,10 @@
 02/12 03:31:02 INFO       (+0.1 r0.1 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
 02/12 03:31:02 INFO       (+0.0 r0.3 claude) Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
 02/12 03:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 04:31:02 INFO    === eth_intermedio (ETH-EUR) ===
+02/12 04:31:02 INFO    Trend superiore (ONE_DAY): GIU
+02/12 04:31:02 INFO    Prezzo 1539.72 | medie 1550.07/1534.86 trend SU | notizie +0.00 su 68 (1 nuove, 1 da Claude) | 0.2s
+02/12 04:31:02 INFO       (-0.3 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery - FXStreet
+02/12 04:31:02 INFO       (-0.2 r0.9 claude) Ethereum Whale Transfers 18,500 ETH From GMO Coin to a New Address - TradingView
+02/12 04:31:02 INFO       (+0.2 r0.8 claude) Ethereum Foundation Says Its Cryptographic World Computer Is Ready for Quantum and AI Threats - TradingView
+02/12 04:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
