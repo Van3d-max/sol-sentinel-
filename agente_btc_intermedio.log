@@ -3050,3 +3050,10 @@
 02/12 21:31:13 INFO       (-0.7 r1.0 claude) CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak - The Block
 02/12 21:31:13 INFO       (+0.5 r0.9 claude) Bitcoin accumulation addresses post largest 30-day inflow since December 2022 - TradingView
 02/12 21:31:13 INFO    -> ATTENDI: trend orario non rialzista
+02/12 22:31:22 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 22:31:23 INFO    Trend superiore (ONE_DAY): GIU
+02/12 22:31:23 INFO    Prezzo 54666.87 | medie 55038.62/55229.30 trend GIU | notizie -0.10 su 106 (2 nuove, 2 da Claude) | 0.4s
+02/12 22:31:23 INFO       (-0.6 r1.0 claude) Bitcoin Slides Back Below $60,000 --2nd Update - Moomoo
+02/12 22:31:23 INFO       (-0.5 r1.0 claude) Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? - Cryptonews.net
+02/12 22:31:23 INFO       (-0.7 r1.0 claude) CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - TradingView
+02/12 22:31:23 INFO    -> ATTENDI: trend orario non rialzista

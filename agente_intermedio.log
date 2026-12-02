@@ -2987,3 +2987,10 @@
 02/12 21:31:08 INFO    Trend superiore (ONE_DAY): GIU
 02/12 21:31:08 INFO    Prezzo 66.5800 | medie 66.6850/66.8514 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 02/12 21:31:08 INFO    -> ATTENDI: trend orario non rialzista
+02/12 22:31:17 INFO    === intermedio (SOL-EUR) ===
+02/12 22:31:17 INFO    Trend superiore (ONE_DAY): GIU
+02/12 22:31:17 INFO    Prezzo 66.0100 | medie 66.6610/66.8812 trend GIU | notizie +0.11 su 35 (2 nuove, 2 da Claude) | 0.4s
+02/12 22:31:17 INFO       (+0.5 r0.7 claude) BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing
+02/12 22:31:17 INFO       (-0.5 r0.6 claude) Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off C
+02/12 22:31:17 INFO       (+0.5 r0.7 claude) Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net
+02/12 22:31:17 INFO    -> ATTENDI: trend orario non rialzista
