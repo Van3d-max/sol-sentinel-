@@ -10342,3 +10342,9 @@
 02/12 17:01:23 INFO       (-0.4 r1.0 claude) Live updates: Bitcoin holding near $60,000 with interest rates back on the rise - CoinDesk
 02/12 17:01:23 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
 02/12 17:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 17:15:53 INFO    === btc_veloce (BTC-EUR) ===
+02/12 17:15:53 INFO    Prezzo 54786.73 | medie 54865.91/54954.84 trend GIU | notizie -0.17 su 105 (5 nuove, 5 da Claude) | 0.4s
+02/12 17:15:53 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
+02/12 17:15:53 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
+02/12 17:15:53 INFO       (-0.4 r1.0 claude) Live updates: Bitcoin holding near $60,000 with interest rates back on the rise - CoinDesk
+02/12 17:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista

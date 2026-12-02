@@ -10295,3 +10295,9 @@
 02/12 17:01:20 INFO       (+0.1 r0.7 claude) EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
 02/12 17:01:20 INFO       (+0.1 r0.1 claude) Japan’s SBI VC Trade to Offer Bitcoin-Backed Yen Loans Next Year
 02/12 17:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 17:15:50 INFO    === eth_veloce (ETH-EUR) ===
+02/12 17:15:50 INFO    Prezzo 1533.29 | medie 1534.88/1539.22 trend GIU | notizie -0.09 su 43 (2 nuove, 2 da Claude) | 0.3s
+02/12 17:15:50 INFO       (+0.5 r1.0 claude) Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal? - CoinGape
+02/12 17:15:50 INFO       (-0.5 r0.9 claude) Ethereum falls 26% in November as ETF outflows hit $1.49B - Crypto News
+02/12 17:15:50 INFO       (-0.6 r1.0 claude) Ethereum Tumbles 26% in November as Spot ETF Redemptions Hit $3.11 Billion in Two Months - BigGo Finance
+02/12 17:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
