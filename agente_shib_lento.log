@@ -2377,3 +2377,9 @@
 02/12 00:31:06 INFO    === shib_lento (SHIB-EUR) ===
 02/12 00:31:06 INFO    Prezzo 3.34e-06 | medie 3.304e-06/3.62333e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 02/12 00:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 01:31:09 INFO    === shib_lento (SHIB-EUR) ===
+02/12 01:31:09 INFO    Prezzo 3.33e-06 | medie 3.304e-06/3.62333e-06 trend GIU | notizie -0.07 su 12 (0 nuove, 0 da Claude) | 0.1s
+02/12 01:31:09 INFO       (-0.6 r1.0 claude) Shiba Inu Slips Below $0.0000036 as Bears Test $0.0000034 Support Floor - BigGo Finance
+02/12 01:31:09 INFO       (+0.2 r1.0 claude) Shiba Inu’s new gaming fee model allocates 15% ... - Pluang
+02/12 01:31:09 INFO       (-0.2 r0.5 claude) PEPE Outruns Dogecoin, Shiba Inu With 500% Volume Surge Over SHIB - Benzinga
+02/12 01:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista
