@@ -10048,3 +10048,9 @@
 02/12 04:45:57 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
 02/12 04:45:57 INFO       (-0.4 r0.8 claude) Bitcoin L2 TVL Plunges 84%: 10,000 BTC Withdrawn - Moomoo
 02/12 04:45:57 INFO    -> ATTENDI: notizia shock: On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weig
+02/12 05:01:18 INFO    === btc_veloce (BTC-EUR) ===
+02/12 05:01:18 INFO    Prezzo 55320.56 | medie 55161.02/55072.37 trend SU | notizie -0.13 su 31 (1 nuove, 1 da Claude) | 0.2s
+02/12 05:01:18 INFO       (-0.3 r0.9 claude) Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound
+02/12 05:01:18 INFO       (-0.3 r0.7 claude) Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge
+02/12 05:01:18 INFO       (+0.3 r0.9 claude) Chris Kline: Bitcoin Inflow from Retirement Accounts Could Be “Unlike Anything We’ve Ever Seen”
+02/12 05:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
