@@ -10060,3 +10060,9 @@
 02/12 05:15:47 INFO       (-0.4 r0.9 claude) BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk
 02/12 05:15:47 INFO       (+0.4 r0.9 claude) Glassnode Highlights 4 Bitcoin Bottom Signals After a Shallow Drop: Is This Capitulation? - Yahoo Finance
 02/12 05:15:47 INFO    -> ATTENDI: notizia shock: On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weig
+02/12 05:31:13 INFO    === btc_veloce (BTC-EUR) ===
+02/12 05:31:13 INFO    Prezzo 55346.95 | medie 55229.84/55106.17 trend SU | notizie -0.09 su 121 (7 nuove, 7 da Claude) | 0.3s
+02/12 05:31:13 INFO       (-0.7 r1.0 claude) On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Proactive fin
+02/12 05:31:13 INFO       (-0.4 r0.9 claude) BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk
+02/12 05:31:13 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 05:31:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)

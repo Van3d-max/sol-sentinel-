@@ -2931,3 +2931,10 @@
 02/12 04:31:04 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
 02/12 04:31:04 INFO       (-0.4 r0.8 claude) Bitcoin L2 TVL Plunges 84%: 10,000 BTC Withdrawn - Moomoo
 02/12 04:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 05:31:13 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 05:31:14 INFO    Trend superiore (ONE_DAY): GIU
+02/12 05:31:14 INFO    Prezzo 55346.95 | medie 55582.65/55027.20 trend SU | notizie -0.09 su 121 (7 nuove, 7 da Claude) | 0.4s
+02/12 05:31:14 INFO       (-0.7 r1.0 claude) On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Proactive fin
+02/12 05:31:14 INFO       (-0.4 r0.9 claude) BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk
+02/12 05:31:14 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 05:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
