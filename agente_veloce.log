@@ -18202,3 +18202,9 @@
 02/12 16:31:05 INFO    === veloce (SOL-EUR) ===
 02/12 16:31:05 INFO    Prezzo 66.2900 | medie 66.3344/66.4757 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 02/12 16:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 16:45:48 INFO    === veloce (SOL-EUR) ===
+02/12 16:45:48 INFO    Prezzo 66.6900 | medie 66.3767/66.4838 trend GIU | notizie -0.07 su 38 (4 nuove, 4 da Claude) | 0.3s
+02/12 16:45:48 INFO       (-0.7 r1.0 claude) Solana is down 42% in 2026 as falling DEX activity points to a possible retest of $65. - Pluang
+02/12 16:45:48 INFO       (-0.6 r0.9 claude) Solana Price Prediction: Depressed DEX Volumes Anticipate Drop to $65 or Lower - FXEmpire
+02/12 16:45:48 INFO       (-0.3 r0.9 claude) Solana Price Forecast: December’s bearish record poses a tough test for SOL - www.tmgm.com
+02/12 16:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
