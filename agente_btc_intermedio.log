@@ -2973,3 +2973,10 @@
 02/12 10:31:07 INFO       (-0.6 r0.9 claude) Bitcoin remains under pressure near yearly lows as Fed rate hike bets increase amid strong US data - investing
 02/12 10:31:07 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses
 02/12 10:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 11:31:09 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 11:31:10 INFO    Trend superiore (ONE_DAY): GIU
+02/12 11:31:10 INFO    Prezzo 55012.48 | medie 55333.90/55048.93 trend SU | notizie -0.16 su 124 (5 nuove, 5 da Claude) | 0.4s
+02/12 11:31:10 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses - FXStreet
+02/12 11:31:10 INFO       (-0.5 r0.9 claude) Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus
+02/12 11:31:10 INFO       (-0.7 r1.0 claude) Gold vs Bitcoin: Bitcoin’s 23% Drop Puts $50,000 Support at Risk - FXEmpire
+02/12 11:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

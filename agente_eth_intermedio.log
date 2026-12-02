@@ -2959,3 +2959,10 @@
 02/12 10:31:05 INFO       (+0.1 r0.1 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
 02/12 10:31:05 INFO       (+0.0 r0.3 claude) Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
 02/12 10:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 11:31:07 INFO    === eth_intermedio (ETH-EUR) ===
+02/12 11:31:07 INFO    Trend superiore (ONE_DAY): GIU
+02/12 11:31:07 INFO    Prezzo 1539.20 | medie 1540.90/1536.11 trend SU | notizie +0.00 su 3 (0 nuove, 0 da Claude) | 0.3s
+02/12 11:31:07 INFO       (+0.3 r0.4 claude) Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support
+02/12 11:31:07 INFO       (+0.1 r0.1 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
+02/12 11:31:07 INFO       (+0.0 r0.3 claude) Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
+02/12 11:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
