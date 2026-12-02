@@ -9982,3 +9982,9 @@
 02/12 02:01:15 INFO       (-0.2 r0.9 claude) Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%
 02/12 02:01:15 INFO       (-0.4 r0.9 claude) Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high
 02/12 02:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 02:16:04 INFO    === btc_veloce (BTC-EUR) ===
+02/12 02:16:04 INFO    Prezzo 54953.59 | medie 54992.47/55128.49 trend GIU | notizie -0.03 su 114 (1 nuove, 1 da Claude) | 0.3s
+02/12 02:16:04 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 02:16:04 INFO       (-0.5 r0.9 claude) Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea
+02/12 02:16:04 INFO       (+0.3 r0.9 claude) US Bitcoin ETFs Draw $63 Million in Early Flow Tally - The Defiant
+02/12 02:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
