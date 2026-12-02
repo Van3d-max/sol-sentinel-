@@ -2854,3 +2854,10 @@
 02/12 01:31:08 INFO       (-0.6 r0.9 claude) XRP ETFs lose their $600 million inflow streak as XRP suffers its worst November in history
 02/12 01:31:08 INFO       (+0.3 r1.0 claude) XRP’s New ATH Is “Inevitable,” Analyst Declares as Years of Accumulation Set Stage for Explosive $10 Rally— He
 02/12 01:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 02:31:16 INFO    === xrp_intermedio (XRP-EUR) ===
+02/12 02:31:17 INFO    Trend superiore (ONE_DAY): GIU
+02/12 02:31:17 INFO    Prezzo 0.8697 | medie 0.87614/0.867138 trend SU | notizie -0.13 su 52 (0 nuove, 0 da Claude) | 0.2s
+02/12 02:31:17 INFO       (-0.5 r1.0 claude) XRP Ledger lending feature launch hits brakes as Ripple withdraws validator vote - 디지털투데이
+02/12 02:31:17 INFO       (-0.6 r1.0 claude) Analysis: XRP Profit-Taking Accelerates, Bringing $0.90-$0.93 Range Into Focus - bloomingbit
+02/12 02:31:17 INFO       (-0.6 r0.9 claude) XRP ETFs lose their $600 million inflow streak as XRP suffers its worst November in history
+02/12 02:31:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

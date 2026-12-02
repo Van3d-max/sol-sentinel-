@@ -9988,3 +9988,9 @@
 02/12 02:16:04 INFO       (-0.5 r0.9 claude) Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea
 02/12 02:16:04 INFO       (+0.3 r0.9 claude) US Bitcoin ETFs Draw $63 Million in Early Flow Tally - The Defiant
 02/12 02:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 02:31:15 INFO    === btc_veloce (BTC-EUR) ===
+02/12 02:31:15 INFO    Prezzo 54969.09 | medie 54984.16/55102.76 trend GIU | notizie -0.05 su 125 (3 nuove, 3 da Claude) | 0.1s
+02/12 02:31:15 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides Under $60K as Whale and Retail Balances Fall - Cryptonews.net
+02/12 02:31:15 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
+02/12 02:31:15 INFO       (-0.5 r0.9 claude) Bitcoin Struggles to Hold $60,000 as Crypto Market Remains in ‘Extreme Fear’ - Businesskorea
+02/12 02:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
