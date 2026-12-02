@@ -2782,3 +2782,7 @@
 01/12 23:31:07 INFO       (-0.3 r0.9 claude) Shiba Inu's (SHIB) New Gaming Burn Model Hits a Shibarium Bridge Bottleneck - Cryptonews.net
 01/12 23:31:07 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange-Held Supply Returns to 84 Trillion SHIB - www.tokenpost.com
 01/12 23:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 00:31:05 INFO    === shib_intermedio (SHIB-EUR) ===
+02/12 00:31:06 INFO    Trend superiore (ONE_DAY): GIU
+02/12 00:31:06 INFO    Prezzo 3.34e-06 | medie 3.4055e-06/3.3642e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+02/12 00:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

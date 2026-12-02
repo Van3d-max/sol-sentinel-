@@ -2882,3 +2882,10 @@
 01/12 23:31:02 INFO       (+0.3 r0.6 claude) Burza v Abú Zabí zařadí ETF Grayscale na Bitcoin a Ethereum 9. prosince. - CoinMarketCap
 01/12 23:31:02 INFO       (+0.2 r0.6 claude) Perps roundup: Ethereum, Marvell, Zcash and Advanced Micro Devices gain - Kalshi News
 01/12 23:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 00:31:00 INFO    === eth_intermedio (ETH-EUR) ===
+02/12 00:31:00 INFO    Trend superiore (ONE_DAY): GIU
+02/12 00:31:00 INFO    Prezzo 1530.07 | medie 1555.60/1533.29 trend SU | notizie +0.05 su 67 (0 nuove, 0 da Claude) | 0.4s
+02/12 00:31:00 INFO       (+0.5 r0.4 claude) Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning 
+02/12 00:31:00 INFO       (+0.3 r0.6 claude) Burza v Abú Zabí zařadí ETF Grayscale na Bitcoin a Ethereum 9. prosince. - CoinMarketCap
+02/12 00:31:00 INFO       (+0.2 r0.6 claude) Perps roundup: Ethereum, Marvell, Zcash and Advanced Micro Devices gain - Kalshi News
+02/12 00:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

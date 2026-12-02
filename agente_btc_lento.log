@@ -2482,3 +2482,9 @@
 01/12 23:31:04 INFO       (-0.6 r1.0 claude) Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines - Yahoo Finance
 01/12 23:31:04 INFO       (+0.5 r1.0 claude) Bitcoin Rises From the Ashes on the Back of AI - Yahoo Finance
 01/12 23:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 00:31:03 INFO    === btc_lento (BTC-EUR) ===
+02/12 00:31:03 INFO    Prezzo 54968.30 | medie 55014.09/60481.66 trend GIU | notizie +0.01 su 140 (2 nuove, 2 da Claude) | 0.1s
+02/12 00:31:03 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Bleed Record $6.2B in November Amid Exchanges’ Withdrawal - Coinpedia
+02/12 00:31:03 INFO       (-0.6 r1.0 claude) Bitcoin Could Capitulate to $38,000 in Next 8 Weeks, Analyst Warns - Benzinga
+02/12 00:31:03 INFO       (-0.6 r1.0 claude) Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines - Yahoo Finance
+02/12 00:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
