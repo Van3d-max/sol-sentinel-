@@ -10420,3 +10420,9 @@
 02/12 20:15:54 INFO       (-0.7 r1.0 claude) CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak - The Block
 02/12 20:15:54 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
 02/12 20:15:54 INFO    -> ATTENDI: notizia shock: CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - Trad
+02/12 20:31:06 INFO    === btc_veloce (BTC-EUR) ===
+02/12 20:31:06 INFO    Prezzo 55085.14 | medie 54988.49/54925.88 trend SU | notizie -0.18 su 29 (0 nuove, 0 da Claude) | 0.3s
+02/12 20:31:06 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
+02/12 20:31:06 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
+02/12 20:31:06 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
+02/12 20:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
