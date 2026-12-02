@@ -10306,3 +10306,9 @@
 02/12 15:31:21 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine
 02/12 15:31:21 INFO       (-0.5 r0.9 claude) Bitcoin sentiment stays fragile after worst month in four years - FXStreet
 02/12 15:31:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 15:46:23 INFO    === btc_veloce (BTC-EUR) ===
+02/12 15:46:23 INFO    Prezzo 54709.29 | medie 54805.65/54962.02 trend GIU | notizie -0.12 su 27 (0 nuove, 0 da Claude) | 0.3s
+02/12 15:46:23 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
+02/12 15:46:23 INFO       (-0.6 r1.0 claude) Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize
+02/12 15:46:23 INFO       (-0.6 r0.9 claude) Spot bitcoin ETF outflow streak hits 10 days as price rebound fades
+02/12 15:46:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
