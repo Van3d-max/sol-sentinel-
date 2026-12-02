@@ -10210,3 +10210,9 @@
 02/12 11:31:09 INFO       (-0.5 r0.9 claude) Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus
 02/12 11:31:09 INFO       (-0.7 r1.0 claude) Gold vs Bitcoin: Bitcoin’s 23% Drop Puts $50,000 Support at Risk - FXEmpire
 02/12 11:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 11:45:51 INFO    === btc_veloce (BTC-EUR) ===
+02/12 11:45:51 INFO    Prezzo 55104.25 | medie 54922.35/55088.03 trend GIU | notizie -0.17 su 123 (4 nuove, 4 da Claude) | 0.2s
+02/12 11:45:51 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning - Yahoo Finance
+02/12 11:45:51 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses - FXStreet
+02/12 11:45:51 INFO       (-0.5 r0.9 claude) Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus
+02/12 11:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
