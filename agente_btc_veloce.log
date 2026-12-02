@@ -10228,3 +10228,9 @@
 02/12 12:15:54 INFO       (-0.7 r1.0 claude) Key facts: Bitcoin logs 8-week losing streak; ETF outflows, $1.5T volume - TradingView
 02/12 12:15:54 INFO       (-0.7 r1.0 claude) Spot bitcoin ETF outflow streak hits 10 days as price rebound fades - CoinDesk
 02/12 12:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 12:31:11 INFO    === btc_veloce (BTC-EUR) ===
+02/12 12:31:11 INFO    Prezzo 55206.00 | medie 55020.60/55107.03 trend GIU | notizie -0.22 su 29 (0 nuove, 0 da Claude) | 0.1s
+02/12 12:31:11 INFO       (-0.6 r0.9 claude) Spot bitcoin ETF outflow streak hits 10 days as price rebound fades
+02/12 12:31:11 INFO       (-0.5 r0.9 claude) Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus
+02/12 12:31:11 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses
+02/12 12:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista

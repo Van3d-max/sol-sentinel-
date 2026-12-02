@@ -4703,3 +4703,9 @@
 02/12 11:31:06 INFO    Prezzo 66.4900 | medie 65.1270/70.4943 trend GIU | notizie -0.07 su 1 (0 nuove, 0 da Claude) | 0.1s
 02/12 11:31:06 INFO       (-0.2 r0.6 claude) Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly
 02/12 11:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 12:31:09 INFO    === lenta (SOL-EUR) ===
+02/12 12:31:09 INFO    Prezzo 66.6900 | medie 65.1270/70.4943 trend GIU | notizie +0.10 su 61 (0 nuove, 0 da Claude) | 0.1s
+02/12 12:31:09 INFO       (+0.3 r0.9 claude) Solana activates SIMD-0512 upgrade to cut on-chain signature verification costs - WEEX
+02/12 12:31:09 INFO       (+0.3 r0.9 claude) Solana Holds Above $72 as Spot ETF Inflows Return, but December Track Record Weighs - BigGo Finance
+02/12 12:31:09 INFO       (-0.4 r0.9 claude) Will Solana avoid deeper losses amid sustained technical weakness? - Traders Union
+02/12 12:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista

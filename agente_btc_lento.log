@@ -2554,3 +2554,9 @@
 02/12 11:31:10 INFO       (-0.7 r1.0 claude) Gold vs Bitcoin: Bitcoin’s 23% Drop Puts $50,000 Support at Risk - FXEmpire
 02/12 11:31:10 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses
 02/12 11:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 12:31:11 INFO    === btc_lento (BTC-EUR) ===
+02/12 12:31:12 INFO    Prezzo 55206.00 | medie 55014.09/60481.66 trend GIU | notizie -0.15 su 47 (0 nuove, 0 da Claude) | 0.1s
+02/12 12:31:12 INFO       (-0.6 r0.9 claude) Spot bitcoin ETF outflow streak hits 10 days as price rebound fades
+02/12 12:31:12 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses
+02/12 12:31:12 INFO       (-0.5 r0.9 claude) Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus
+02/12 12:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista
