@@ -17954,3 +17954,9 @@
 02/12 05:31:09 INFO    Prezzo 66.9200 | medie 66.8156/66.7024 trend SU | notizie -0.07 su 1 (0 nuove, 0 da Claude) | 0.3s
 02/12 05:31:09 INFO       (-0.2 r0.6 claude) Binance’s staked Solana token can cost investors 74 days of rewards to exit instantly
 02/12 05:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+02/12 05:45:45 INFO    === veloce (SOL-EUR) ===
+02/12 05:45:45 INFO    Prezzo 66.7100 | medie 66.8344/66.7057 trend SU | notizie +0.07 su 44 (1 nuove, 1 da Claude) | 0.2s
+02/12 05:45:45 INFO       (+0.5 r0.7 claude) Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net
+02/12 05:45:45 INFO       (-0.3 r0.9 claude) Solana’s 6-year track record signals caution ahead of year-end - FXStreet
+02/12 05:45:45 INFO       (+0.5 r0.8 claude) Circle Mints 250 Million USDC on Solana - TradingView
+02/12 05:45:45 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
