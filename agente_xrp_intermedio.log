@@ -2945,3 +2945,10 @@
 02/12 14:31:14 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP downside risk grows as profit-taking intensifies - www.tmgm.com
 02/12 14:31:14 INFO       (+0.5 r1.0 claude) Key facts: Ripple Drops Two XRP Ledger Upgrades; XRP ETFs Draw $9.2M - TradingView
 02/12 14:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 15:31:22 INFO    === xrp_intermedio (XRP-EUR) ===
+02/12 15:31:22 INFO    Trend superiore (ONE_DAY): GIU
+02/12 15:31:22 INFO    Prezzo 0.8611 | medie 0.870905/0.868762 trend SU | notizie -0.10 su 46 (0 nuove, 0 da Claude) | 0.2s
+02/12 15:31:22 INFO       (-0.6 r1.0 claude) Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet
+02/12 15:31:22 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP downside risk grows as profit-taking intensifies - www.tmgm.com
+02/12 15:31:22 INFO       (+0.5 r1.0 claude) Key facts: Ripple Drops Two XRP Ledger Upgrades; XRP ETFs Draw $9.2M - TradingView
+02/12 15:31:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

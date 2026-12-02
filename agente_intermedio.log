@@ -2944,3 +2944,10 @@
 02/12 14:31:07 INFO       (-0.3 r0.9 claude) Solana Price Forecast: December’s bearish record poses a tough test for SOL - www.tmgm.com
 02/12 14:31:07 INFO       (+0.4 r0.6 claude) Meteora hits $949M record in Solana tokenized equities trading for November - Crypto Briefing
 02/12 14:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 15:31:16 INFO    === intermedio (SOL-EUR) ===
+02/12 15:31:17 INFO    Trend superiore (ONE_DAY): GIU
+02/12 15:31:17 INFO    Prezzo 66.2700 | medie 66.8375/66.6462 trend SU | notizie -0.02 su 40 (2 nuove, 2 da Claude) | 0.2s
+02/12 15:31:17 INFO       (-0.6 r0.9 claude) Solana Price Prediction: Depressed DEX Volumes Anticipate Drop to $65 or Lower - FXEmpire
+02/12 15:31:17 INFO       (-0.3 r0.9 claude) Solana Price Forecast: December’s bearish record poses a tough test for SOL - www.tmgm.com
+02/12 15:31:17 INFO       (+0.4 r0.6 claude) Meteora hits $949M record in Solana tokenized equities trading for November - Crypto Briefing
+02/12 15:31:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

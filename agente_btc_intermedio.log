@@ -3001,3 +3001,10 @@
 02/12 14:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine
 02/12 14:31:12 INFO       (-0.6 r0.9 claude) Bitfinex Lays Out What Could Send Bitcoin to $48,200 as BlackRock’s ETF Sheds $398M - CCN.com
 02/12 14:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 15:31:21 INFO    === btc_intermedio (BTC-EUR) ===
+02/12 15:31:21 INFO    Trend superiore (ONE_DAY): GIU
+02/12 15:31:21 INFO    Prezzo 54810.45 | medie 55176.85/55096.03 trend SU | notizie -0.15 su 118 (4 nuove, 4 da Claude) | 0.2s
+02/12 15:31:21 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
+02/12 15:31:21 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine
+02/12 15:31:21 INFO       (-0.5 r0.9 claude) Bitcoin sentiment stays fragile after worst month in four years - FXStreet
+02/12 15:31:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
