@@ -10312,3 +10312,9 @@
 02/12 15:46:23 INFO       (-0.6 r1.0 claude) Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize
 02/12 15:46:23 INFO       (-0.6 r0.9 claude) Spot bitcoin ETF outflow streak hits 10 days as price rebound fades
 02/12 15:46:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/12 16:01:24 INFO    === btc_veloce (BTC-EUR) ===
+02/12 16:01:24 INFO    Prezzo 54949.55 | medie 54787.46/54967.77 trend GIU | notizie -0.14 su 109 (3 nuove, 3 da Claude) | 0.4s
+02/12 16:01:24 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow
+02/12 16:01:24 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Under $60,000 as Fed Rate Hike Bets Grow - Bitcoin Magazine
+02/12 16:01:24 INFO       (-0.4 r1.0 claude) Live updates: Bitcoin holding near $60,000 with interest rates back on the rise - CoinDesk
+02/12 16:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
