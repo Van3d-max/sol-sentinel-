@@ -18307,3 +18307,9 @@
 02/12 21:31:07 INFO    === veloce (SOL-EUR) ===
 02/12 21:31:07 INFO    Prezzo 66.5800 | medie 66.9022/66.6943 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 02/12 21:31:07 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
+02/12 21:45:54 INFO    === veloce (SOL-EUR) ===
+02/12 21:45:55 INFO    Prezzo 65.8200 | medie 66.8089/66.6786 trend SU | notizie +0.14 su 35 (1 nuove, 1 da Claude) | 0.3s
+02/12 21:45:55 INFO       (+0.5 r0.7 claude) Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B - Cryptonews.net
+02/12 21:45:55 INFO       (+0.3 r0.7 claude) Kate Miller: New AI-powered meme movement launches on Solana - Traders Union
+02/12 21:45:55 INFO       (-0.6 r0.9 claude) Solana Price Prediction: Depressed DEX Volumes Anticipate Drop to $65 or Lower - FXEmpire
+02/12 21:45:55 INFO    -> ATTENDI: obiettivo +1.29% sotto il minimo +2.20% (commissioni)
