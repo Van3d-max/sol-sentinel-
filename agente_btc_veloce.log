@@ -10090,3 +10090,9 @@
 02/12 06:31:04 INFO       (-0.4 r0.9 claude) BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound - CoinDesk
 02/12 06:31:04 INFO       (-0.7 r1.0 claude) Bitcoin's $60,000 Recovery Collapses in a Day as Fear Index Hits 10, 'Extreme Fear' - BigGo Finance
 02/12 06:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+02/12 06:46:00 INFO    === btc_veloce (BTC-EUR) ===
+02/12 06:46:01 INFO    Prezzo 55089.62 | medie 55221.93/55135.50 trend SU | notizie -0.12 su 121 (8 nuove, 8 da Claude) | 0.3s
+02/12 06:46:01 INFO       (-0.7 r1.0 claude) Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters - Investing.com
+02/12 06:46:01 INFO       (-0.7 r0.9 claude) Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more - Crypt
+02/12 06:46:01 INFO       (-0.7 r1.0 claude) On the Chain: Bitcoin struggles to hold US$60,000 as record ETF withdrawals weigh on sentiment - Yahoo Finance
+02/12 06:46:01 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters - Investing
