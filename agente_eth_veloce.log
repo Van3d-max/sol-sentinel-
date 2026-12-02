@@ -10117,3 +10117,9 @@
 02/12 09:31:22 INFO       (+0.1 r0.1 claude) Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9
 02/12 09:31:22 INFO       (+0.0 r0.3 claude) Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes
 02/12 09:31:22 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
+02/12 09:45:50 INFO    === eth_veloce (ETH-EUR) ===
+02/12 09:45:50 INFO    Prezzo 1533.42 | medie 1543.99/1539.81 trend SU | notizie -0.06 su 58 (2 nuove, 2 da Claude) | 0.3s
+02/12 09:45:50 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH posts worst month since February 2025 - www.tmgm.com
+02/12 09:45:50 INFO       (+0.3 r0.9 claude) Ethereum to $22K? What Tom Lee’s Latest Wall Street Thesis Means for VanEck’s Wild 2030 Call - CCN.com
+02/12 09:45:50 INFO       (-0.3 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery - FXStreet
+02/12 09:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
