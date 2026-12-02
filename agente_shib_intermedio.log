@@ -2846,3 +2846,10 @@
 02/12 09:31:32 INFO    Trend superiore (ONE_DAY): GIU
 02/12 09:31:32 INFO    Prezzo 3.34e-06 | medie 3.371e-06/3.3722e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 02/12 09:31:32 INFO    -> ATTENDI: trend orario non rialzista
+02/12 10:31:10 INFO    === shib_intermedio (SHIB-EUR) ===
+02/12 10:31:11 INFO    Trend superiore (ONE_DAY): GIU
+02/12 10:31:11 INFO    Prezzo 3.33e-06 | medie 3.371e-06/3.3722e-06 trend GIU | notizie -0.10 su 15 (0 nuove, 0 da Claude) | 0.3s
+02/12 10:31:11 INFO       (-0.4 r0.9 claude) Shiba Inu (SHIB) Price Prediction: 24/7 Wall St. sees December capped below $0.0000052 as Binance spot drifts 
+02/12 10:31:11 INFO       (+0.1 r1.0 claude) Shiba Inu exchange holdings near 84 trillion tokens, focus on possible drop below level - 디지털투데이
+02/12 10:31:11 INFO       (+0.2 r0.9 claude) Shiba Inu Price: Boshi Pass Fees Go to the SHIB Burn - CryptoTicker.io
+02/12 10:31:11 INFO    -> ATTENDI: trend orario non rialzista

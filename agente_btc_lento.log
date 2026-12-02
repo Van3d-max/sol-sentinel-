@@ -2542,3 +2542,9 @@
 02/12 09:31:31 INFO       (+0.3 r0.8 claude) Russia brings Bitcoin to its stock exchanges while tightening control over money leaving the country
 02/12 09:31:31 INFO       (-0.3 r0.9 claude) Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound
 02/12 09:31:31 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/12 10:31:07 INFO    === btc_lento (BTC-EUR) ===
+02/12 10:31:08 INFO    Prezzo 54839.88 | medie 55014.09/60481.66 trend GIU | notizie -0.11 su 137 (2 nuove, 2 da Claude) | 0.1s
+02/12 10:31:08 INFO       (-0.7 r1.0 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses
+02/12 10:31:08 INFO       (-0.7 r0.9 claude) US Spot Bitcoin ETFs Shed $6.2 Billion in November, Largest Monthly Outflow on Record - BigGo Finance
+02/12 10:31:08 INFO       (-0.7 r0.9 claude) Bitcoin ETF outflow streak nears record as holders face 25% losses - TradingView
+02/12 10:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista
