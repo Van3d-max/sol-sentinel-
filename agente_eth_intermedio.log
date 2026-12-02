@@ -2931,3 +2931,10 @@
 02/12 06:31:02 INFO       (-0.2 r0.9 claude) Ethereum Whale Transfers 18,500 ETH From GMO Coin to a New Address - TradingView
 02/12 06:31:02 INFO       (+0.2 r0.8 claude) Ethereum Foundation Says Its Cryptographic World Computer Is Ready for Quantum and AI Threats - TradingView
 02/12 06:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 07:31:07 INFO    === eth_intermedio (ETH-EUR) ===
+02/12 07:31:07 INFO    Trend superiore (ONE_DAY): GIU
+02/12 07:31:07 INFO    Prezzo 1530.35 | medie 1546.53/1535.11 trend SU | notizie +0.01 su 61 (0 nuove, 0 da Claude) | 0.2s
+02/12 07:31:07 INFO       (-0.3 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery - FXStreet
+02/12 07:31:07 INFO       (-0.2 r0.9 claude) Ethereum Whale Transfers 18,500 ETH From GMO Coin to a New Address - TradingView
+02/12 07:31:07 INFO       (+0.2 r0.8 claude) Ethereum Foundation Says Its Cryptographic World Computer Is Ready for Quantum and AI Threats - TradingView
+02/12 07:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

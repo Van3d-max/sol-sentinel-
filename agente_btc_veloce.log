@@ -10108,3 +10108,9 @@
 02/12 07:15:53 INFO       (-0.5 r0.9 claude) Bitcoin Price Recovery Hits a Wall as Whales Shed 1.04% of Their Holdings: What Happens Next? - Coinpedia
 02/12 07:15:53 INFO       (-0.5 r0.8 claude) Bitcoin Gives Back Gains After Huang Congressional Testimony Damps Risk Sentiment - Moomoo
 02/12 07:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+02/12 07:31:11 INFO    === btc_veloce (BTC-EUR) ===
+02/12 07:31:11 INFO    Prezzo 54986.04 | medie 55106.42/55139.70 trend GIU | notizie -0.14 su 123 (4 nuove, 4 da Claude) | 0.2s
+02/12 07:31:11 INFO       (-0.7 r1.0 claude) Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters - Investing.com
+02/12 07:31:11 INFO       (-0.6 r0.9 claude) Bitcoin just had its worst month since 2022 — has the crypto bull market broken? - Mitrade
+02/12 07:31:11 INFO       (-0.5 r0.9 claude) Bitcoin Price Recovery Hits a Wall as Whales Shed 1.04% of Their Holdings: What Happens Next? - Coinpedia
+02/12 07:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
