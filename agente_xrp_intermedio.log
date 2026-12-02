@@ -2931,3 +2931,10 @@
 02/12 12:31:14 INFO       (-0.5 r0.9 claude) XRP Profit-Taking Surges to a Five-Week High: Is a Drop Below $0.90 Next? - BeInCrypto
 02/12 12:31:14 INFO       (-0.6 r1.0 claude) XRP Traders Are Cashing Out Early, And It’s Becoming a Problem For The Price - CryptoRank
 02/12 12:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+02/12 13:31:13 INFO    === xrp_intermedio (XRP-EUR) ===
+02/12 13:31:13 INFO    Trend superiore (ONE_DAY): GIU
+02/12 13:31:13 INFO    Prezzo 0.8637 | medie 0.87218/0.868572 trend SU | notizie -0.15 su 46 (1 nuove, 1 da Claude) | 0.3s
+02/12 13:31:13 INFO       (-0.6 r1.0 claude) Ripple Price Forecast: XRP risks fresh losses as profit-taking accelerates - FXStreet
+02/12 13:31:13 INFO       (+0.5 r1.0 claude) Key facts: Ripple Drops Two XRP Ledger Upgrades; XRP ETFs Draw $9.2M - TradingView
+02/12 13:31:13 INFO       (-0.4 r1.0 claude) XRP Stuck Near $0.90 as Traders Cash Out: What's Next? - Benzinga
+02/12 13:31:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
