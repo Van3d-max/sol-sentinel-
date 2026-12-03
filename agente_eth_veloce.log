@@ -10840,3 +10840,9 @@
 03/12 16:01:21 INFO       (-0.8 r1.0 claude) Ethereum Falls 10.08% In Rout By Investing.com - Investing.com Canada
 03/12 16:01:21 INFO       (-0.7 r1.0 claude) Ethereum Falls 10% In Selloff - Investing.com
 03/12 16:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
+03/12 16:15:49 INFO    === eth_veloce (ETH-EUR) ===
+03/12 16:15:49 INFO    Prezzo 1494.87 | medie 1467.13/1431.70 trend SU | notizie -0.26 su 69 (2 nuove, 2 da Claude) | 0.3s
+03/12 16:15:49 INFO       (-0.8 r1.0 claude) Ethereum Falls 10.08% In Rout By Investing.com - Investing.com Canada
+03/12 16:15:49 INFO       (-0.7 r1.0 claude) Ethereum Falls 10% In Selloff - Investing.com
+03/12 16:15:49 INFO       (-0.6 r0.9 claude) Why Is Ethereum Down Today? Ether Trades at $1,524.53 as Quantum Fears and Rate-Hike Bets Hit Crypto - Around 
+03/12 16:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.26)
