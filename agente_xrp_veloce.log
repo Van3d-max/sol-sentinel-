@@ -10529,3 +10529,9 @@
 03/12 13:01:22 INFO    === xrp_veloce (XRP-EUR) ===
 03/12 13:01:22 INFO    Prezzo 0.7932 | medie 0.799978/0.813895 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 03/12 13:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 13:15:59 INFO    === xrp_veloce (XRP-EUR) ===
+03/12 13:16:00 INFO    Prezzo 0.7999 | medie 0.798733/0.812419 trend GIU | notizie -0.21 su 44 (7 nuove, 7 da Claude) | 0.3s
+03/12 13:16:00 INFO       (-0.7 r0.9 claude) Ripple Forecast: XRP plunges below $1.00 amid fears of AI weakening cryptography - www.tmgm.com
+03/12 13:16:00 INFO       (-0.6 r1.0 claude) How Low Could XRP Go After Falling Below 90 Cents? - 24/7 Wall St.
+03/12 13:16:00 INFO       (-0.6 r1.0 claude) Key facts: ETF outflows; 1B XRP unlock; XRP Ledger post-quantum plan - TradingView
+03/12 13:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
