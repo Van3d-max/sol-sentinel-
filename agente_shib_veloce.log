@@ -10489,3 +10489,11 @@
 03/12 23:15:57 INFO       rialzista: Le notizie recenti sono nel complesso positive, con l'inclusione di SHIB in un indice Coinbase e un nuovo listing ETP, che potrebbero sostenere la domanda.
 03/12 23:15:57 INFO       ribassista: Il punteggio delle notizie è appena positivo (0.13), i titoli sono contrastanti, una fonte segnala perdite recenti e il prezzo potrebbe calare ulteriormente, mentre le medie mobili e l'ATR a zero indicano dati di mercato incompleti o non affidabili.
 03/12 23:15:57 INFO    -> BLOCCATO DAL DIBATTITO: I dati tecnici (media10, media30 e ATR a zero) sono mancanti o non validi, quindi non è possibile dimensionare il rischio né confermare il trend, e il segnale delle notizie è troppo debole per giustificare un acquisto spot.
+03/12 23:31:16 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 23:31:17 INFO    Prezzo 3.23e-06 | medie 3.26889e-06/3.24571e-06 trend SU | notizie +0.10 su 20 (0 nuove, 0 da Claude) | 0.3s
+03/12 23:31:17 INFO       (+0.4 r0.9 claude) Shiba Inu was added to Virtune’s Coinbase 50 ET... - Pluang
+03/12 23:31:17 INFO       (+0.4 r0.9 claude) Shiba Inu Breaks Into Europe’s Big-League ETPs - DailyCoin
+03/12 23:31:17 INFO       (-0.4 r1.0 claude) Shiba Inu Exchange Inflows Rise 59% as 221.9 Billion SHIB Moves to Trading Platforms - Hokanews
+03/12 23:31:20 INFO       rialzista: Le notizie positive su ETP europei e l'inclusione in un indice Coinbase suggeriscono crescente interesse istituzionale e accessibilità per SHIB.
+03/12 23:31:20 INFO       ribassista: Il sentiment è debole (punteggio 0.105), i flussi di 221,9 miliardi di SHIB verso le piattaforme di trading indicano possibile pressione di vendita, e le medie mobili e l'ATR a zero mostrano che non ci sono dati tecnici validi per valutare volatilità e trend.
+03/12 23:31:20 INFO    -> BLOCCATO DAL DIBATTITO: I dati tecnici (medie mobili e ATR) sono pari a zero, quindi non è possibile dimensionare il rischio né confermare il trend, e il sentiment neutro-positivo non giustifica un'esposizione spot su un asset altamente volatile.
