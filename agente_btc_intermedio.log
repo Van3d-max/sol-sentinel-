@@ -3169,3 +3169,10 @@
 03/12 14:31:10 INFO       (-0.9 r1.0 claude) U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000 - CoinDesk
 03/12 14:31:10 INFO       (-0.9 r0.9 claude) Bitcoin bloodbath: Crypto is crashing after urgent warning stirs fears of an encryption nightmare scenario - F
 03/12 14:31:10 INFO    -> ATTENDI: trend orario non rialzista
+03/12 15:31:20 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 15:31:21 INFO    Trend superiore (ONE_DAY): GIU
+03/12 15:31:21 INFO    Prezzo 49752.89 | medie 52296.22/54086.73 trend GIU | notizie -0.37 su 39 (4 nuove, 4 da Claude) | 0.2s
+03/12 15:31:21 INFO       (-0.8 r0.9 claude) Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now
+03/12 15:31:21 INFO       (-0.9 r1.0 claude) Bitcoin falls to 28-month low of $52K on quantum, AI security fears
+03/12 15:31:21 INFO       (-0.6 r1.0 claude) Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023
+03/12 15:31:21 INFO    -> ATTENDI: trend orario non rialzista

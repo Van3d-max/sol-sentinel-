@@ -10276,3 +10276,8 @@
 03/12 15:16:00 INFO       rialzista: Il sentiment resta in parte positivo grazie all'nuova quotazione ETP in Svezia e al possibile rimbalzo da condizioni di ipervenduto segnalate in una delle notizie.
 03/12 15:16:00 INFO       ribassista: I dati di mercato sono incompleti (medie mobili e ATR pari a zero), quindi non è possibile valutare trend, volatilità o un livello di stop-loss, mentre le notizie recenti sono nel complesso negative.
 03/12 15:16:00 INFO    -> BLOCCATO DAL DIBATTITO: Gli indicatori tecnici risultano nulli o non validi (media10, media30 e ATR a 0), il punteggio notizie è neutro (0.01) e il rischio non è quantificabile, quindi le evidenze sono troppo deboli per approvare l'acquisto.
+03/12 15:31:25 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 15:31:25 INFO    Prezzo 3.27e-06 | medie 3.21889e-06/3.19095e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+03/12 15:31:29 INFO       rialzista: Lo spot senza leva limita la perdita massima al capitale investito e il prezzo attuale è molto basso, quindi un eventuale rimbalzo potrebbe produrre un guadagno.
+03/12 15:31:29 INFO       ribassista: Le medie mobili e l'ATR a zero e l'assenza di notizie rendono impossibile valutare trend e volatilità di un asset speculativo come SHIB, che può perdere gran parte del valore in poco tempo.
+03/12 15:31:29 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti o non validi (medie mobili e ATR a zero, nessuna notizia), quindi non esistono evidenze sufficienti per assumere un rischio su un asset altamente volatile.
