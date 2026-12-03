@@ -3134,3 +3134,10 @@
 03/12 09:31:11 INFO       (-0.8 r1.0 claude) Bitcoin Plunges Below $56K, but the Bigger Problem Is Elsewhere - CryptoPotato
 03/12 09:31:11 INFO       (-0.8 r1.0 claude) AI Cryptography Warning Sends Bitcoin Down to $56,000 - www.trendingtopics.eu
 03/12 09:31:11 INFO    -> ATTENDI: trend orario non rialzista
+03/12 10:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 10:31:07 INFO    Trend superiore (ONE_DAY): GIU
+03/12 10:31:07 INFO    Prezzo 49386.36 | medie 53932.85/54842.68 trend GIU | notizie -0.61 su 126 (18 nuove, 18 da Claude) | 0.2s
+03/12 10:31:07 INFO       (-0.9 r1.0 claude) U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000
+03/12 10:31:07 INFO       (-0.9 r1.0 claude) Bitcoin plunges 10% as quantum security worries grow - CNBC
+03/12 10:31:07 INFO       (-0.9 r1.0 claude) Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel
+03/12 10:31:07 INFO    -> ATTENDI: trend orario non rialzista
