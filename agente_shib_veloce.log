@@ -10321,3 +10321,8 @@
 03/12 16:45:56 INFO       rialzista: Il prezzo di SHIB è molto basso e le notizie recenti includono un nuovo listing ETP con un gestore svedese, un possibile segnale di interesse istituzionale.
 03/12 16:45:56 INFO       ribassista: Le medie mobili e l'ATR sono a zero, quindi i dati tecnici mancano, le notizie sono contrastanti (punteggio aggregato 0.01) e i titoli segnalano perdite recenti e un forte aumento di un indicatore di mercato legato al ribasso.
 03/12 16:45:56 INFO    -> BLOCCATO DAL DIBATTITO: Con medie mobili e ATR assenti, nessun criterio di gestione del rischio può essere verificato, e il sentiment netto quasi neutro non giustifica un acquisto spot di SHIB.
+03/12 17:01:25 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 17:01:25 INFO    Prezzo 3.25e-06 | medie 3.26778e-06/3.20381e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+03/12 17:01:28 INFO       rialzista: Il prezzo di SHIB a 3,25e-06 potrebbe risalire se il sentiment di mercato per le memecoin migliorasse, ma i dati a disposizione non lo dimostrano.
+03/12 17:01:28 INFO       ribassista: Medie mobili a zero, ATR zero e assenza di notizie rendono impossibile valutare trend e volatilità, e SHIB resta un asset molto speculativo e volatile.
+03/12 17:01:28 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti o non validi (medie mobili, ATR e punteggio notizie tutti a zero, nessun titolo recente), quindi non c'è evidenza sufficiente per giustificare un acquisto spot su un asset ad alta volatilità.
