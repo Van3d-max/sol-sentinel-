@@ -3148,3 +3148,10 @@
 03/12 11:31:11 INFO       (-0.9 r1.0 claude) Bitcoin slumps over 10% on US encryption alert - Yahoo Finance Singapore
 03/12 11:31:11 INFO       (-0.9 r1.0 claude) Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption - Anadolu Ajansı
 03/12 11:31:11 INFO    -> ATTENDI: trend orario non rialzista
+03/12 12:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 12:31:07 INFO    Trend superiore (ONE_DAY): GIU
+03/12 12:31:07 INFO    Prezzo 48024.27 | medie 53301.56/54556.31 trend GIU | notizie -0.60 su 131 (5 nuove, 5 da Claude) | 0.3s
+03/12 12:31:07 INFO       (-0.9 r1.0 claude) Bitcoin sinks 14% to two-year low as AI warnings rattle crypto market - Investing.com
+03/12 12:31:07 INFO       (-0.9 r1.0 claude) Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion - The Block
+03/12 12:31:07 INFO       (-0.9 r1.0 claude) Bitcoin Sinks to $52K as NSA Quantum Warning Sparks Selloff - Bitbo
+03/12 12:31:07 INFO    -> ATTENDI: trend orario non rialzista
