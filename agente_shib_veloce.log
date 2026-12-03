@@ -10383,3 +10383,8 @@
 03/12 19:01:24 INFO       rialzista: Il prezzo di SHIB (3,19e-06) è in linea con i livelli recenti e un eventuale rimbalzo resta possibile se il mercato delle criptovalute si stabilizza.
 03/12 19:01:24 INFO       ribassista: Medie mobili, ATR e punteggio notizie sono tutti a zero e non ci sono titoli, quindi non c'è alcuna base per stimare trend o volatilità e il rischio di perdita è ignoto.
 03/12 19:01:24 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato risultano incompleti (medie mobili, ATR e notizie a zero, nessun titolo disponibile), quindi l'evidenza è insufficiente per approvare un acquisto spot di SHIB con un profilo di rischio valutabile.
+03/12 19:16:01 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 19:16:02 INFO    Prezzo 3.19e-06 | medie 3.24222e-06/3.21238e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+03/12 19:16:04 INFO       rialzista: Il prezzo di SHIB è molto basso (3,19e-06), quindi un piccolo movimento in valore assoluto può produrre un guadagno percentuale significativo se il titolo tornasse a salire.
+03/12 19:16:04 INFO       ribassista: Le medie mobili a 10 e 30 periodi e l'ATR sono tutti pari a zero e non ci sono notizie, quindi non esistono segnali di trend né misure di volatilità per giustificare l'ingresso.
+03/12 19:16:04 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti o assenti (medie mobili e ATR a zero, punteggio notizie nullo e nessun titolo disponibile), quindi non c'è evidenza sufficiente per approvare un acquisto spot con un rischio non quantificabile.
