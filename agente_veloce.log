@@ -18586,3 +18586,9 @@
 03/12 10:01:26 INFO    === veloce (SOL-EUR) ===
 03/12 10:01:26 INFO    Prezzo 60.0900 | medie 61.4522/62.3076 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 03/12 10:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 10:16:04 INFO    === veloce (SOL-EUR) ===
+03/12 10:16:04 INFO    Prezzo 60.4300 | medie 61.3144/62.0929 trend GIU | notizie +0.10 su 41 (1 nuove, 1 da Claude) | 0.2s
+03/12 10:16:04 INFO       (-0.5 r1.0 claude) Solana price prediction: Break below $66 could extend the selloff - Traders Union
+03/12 10:16:04 INFO       (+0.6 r0.9 claude) BlackRock Research Highlights Solana's 1,790 TPS, Outperforming Ethereum and TRON - KuCoin
+03/12 10:16:04 INFO       (+0.3 r0.9 claude) Solana Beats Bitcoin To Quantum Readiness With Firm 2027 Deadline - Coinpedia
+03/12 10:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
