@@ -10326,3 +10326,11 @@
 03/12 17:01:28 INFO       rialzista: Il prezzo di SHIB a 3,25e-06 potrebbe risalire se il sentiment di mercato per le memecoin migliorasse, ma i dati a disposizione non lo dimostrano.
 03/12 17:01:28 INFO       ribassista: Medie mobili a zero, ATR zero e assenza di notizie rendono impossibile valutare trend e volatilità, e SHIB resta un asset molto speculativo e volatile.
 03/12 17:01:28 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti o non validi (medie mobili, ATR e punteggio notizie tutti a zero, nessun titolo recente), quindi non c'è evidenza sufficiente per giustificare un acquisto spot su un asset ad alta volatilità.
+03/12 17:15:54 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 17:15:54 INFO    Prezzo 3.25e-06 | medie 3.26778e-06/3.20381e-06 trend SU | notizie +0.05 su 13 (0 nuove, 0 da Claude) | 0.2s
+03/12 17:15:54 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+03/12 17:15:54 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
+03/12 17:15:54 INFO       (+0.5 r0.9 claude) Virtune Adds Shiba Inu and PEPE to Coinbase 50 ETP - Demokratis.co.id
+03/12 17:15:57 INFO       rialzista: Le notizie recenti sono nel complesso leggermente positive, con nuovi prodotti ETP che allargano l'accesso istituzionale a SHIB e un potenziale supporto alla domanda.
+03/12 17:15:57 INFO       ribassista: Il calo prolungato del prezzo, il segnale di ipervenduto che non esclude ulteriori perdite e la forte volatilità tipica di SHIB rendono rischioso acquistare senza una direzione chiara.
+03/12 17:15:57 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti (medie mobili e ATR a zero), il punteggio delle notizie è quasi neutro (0,05) e non ci sono evidenze tecniche sufficienti per giustificare un acquisto spot.
