@@ -10342,3 +10342,11 @@
 03/12 17:31:17 INFO       rialzista: Le notizie recenti includono un nuovo listing ETP e l'inclusione di SHIB in un prodotto di Virtune, segnali di interesse istituzionale che potrebbero sostenere il prezzo.
 03/12 17:31:17 INFO       ribassista: I dati di mercato mancano: medie mobili e ATR sono a zero, quindi non si possono valutare trend, volatilità né livelli di stop, e il punteggio delle notizie (0,049) è sostanzialmente neutro.
 03/12 17:31:17 INFO    -> BLOCCATO DAL DIBATTITO: Con medie mobili e ATR pari a zero i dati tecnici non sono affidabili, il sentiment è neutro e il rischio di un acquisto spot senza parametri di uscita non è quantificabile, quindi l'operazione non è giustificata.
+03/12 17:45:57 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 17:45:57 INFO    Prezzo 3.24e-06 | medie 3.26222e-06/3.20714e-06 trend SU | notizie +0.05 su 13 (0 nuove, 0 da Claude) | 0.3s
+03/12 17:45:57 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+03/12 17:45:57 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
+03/12 17:45:57 INFO       (+0.5 r0.9 claude) Virtune Adds Shiba Inu and PEPE to Coinbase 50 ETP - Demokratis.co.id
+03/12 17:46:00 INFO       rialzista: Le notizie recenti includono nuovi listing ETP e l'aggiunta a prodotti di Coinbase 50, segnali di interesse istituzionale che potrebbero sostenere il prezzo.
+03/12 17:46:00 INFO       ribassista: I dati tecnici sono assenti (medie mobili e ATR pari a zero), il punteggio delle notizie è quasi neutro (0,048) e un titolo segnala perdite in corso con ipervenduto che non esclude ulteriori ribassi.
+03/12 17:46:00 INFO    -> BLOCCATO DAL DIBATTITO: Senza medie mobili e ATR validi non si può dimensionare il rischio o definire uno stop-loss, e il sentiment neutro non giustifica un acquisto spot su un asset altamente volatile.

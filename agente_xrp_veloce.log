@@ -10631,3 +10631,9 @@
 03/12 17:31:14 INFO       rialzista: Il prezzo (0,8047) è vicino ai minimi recenti e a una potenziale zona di rimbalzo, con una volatilità giornaliera contenuta (ATR 0,0074) che permette di gestire un rischio limitato.
 03/12 17:31:14 INFO       ribassista: Il prezzo è sotto sia la media mobile a 10 periodi (0,8157) sia quella a 30 periodi (0,8088), segnale di trend debole, e il punteggio delle notizie è neutro (0,0) senza titoli a sostegno dell'acquisto.
 03/12 17:31:14 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto entrambe le medie mobili e non ci sono notizie a supporto, quindi le evidenze per un acquisto spot sono troppo deboli per giustificare l'esposizione.
+03/12 17:45:56 INFO    === xrp_veloce (XRP-EUR) ===
+03/12 17:45:56 INFO    Prezzo 0.8005 | medie 0.813644/0.809286 trend SU | notizie -0.17 su 39 (0 nuove, 0 da Claude) | 0.3s
+03/12 17:45:56 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Quantum Fears Set Stage for Stronger Correction to $0.80 - FXEmpire
+03/12 17:45:56 INFO       (-0.6 r1.0 claude) How Low Could XRP Go After Falling Below 90 Cents? - 24/7 Wall St.
+03/12 17:45:56 INFO       (-0.5 r1.0 claude) Why is XRP falling? - FXStreet
+03/12 17:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
