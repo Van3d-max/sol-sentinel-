@@ -10390,3 +10390,9 @@
 03/12 07:01:20 INFO    Prezzo 0.8332 | medie 0.838356/0.849652 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.2s
 03/12 07:01:20 INFO       (-0.2 r0.8 claude) Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP
 03/12 07:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 07:15:52 INFO    === xrp_veloce (XRP-EUR) ===
+03/12 07:15:53 INFO    Prezzo 0.8308 | medie 0.836033/0.848276 trend GIU | notizie -0.18 su 42 (0 nuove, 0 da Claude) | 0.2s
+03/12 07:15:53 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Exchange Inflows Anticipate Big Drop Ahead for XRP - FXEmpire
+03/12 07:15:53 INFO       (-0.6 r0.8 claude) Ripple and Stellar outlook: XRP and XLM risk further losses as bulls struggle to regain control - FXStreet
+03/12 07:15:53 INFO       (-0.3 r0.9 claude) Ripple Withdraws XRP Ledger Lending Votes After Security Review - CryptoRank
+03/12 07:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
