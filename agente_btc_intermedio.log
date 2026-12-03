@@ -3155,3 +3155,10 @@
 03/12 12:31:07 INFO       (-0.9 r1.0 claude) Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion - The Block
 03/12 12:31:07 INFO       (-0.9 r1.0 claude) Bitcoin Sinks to $52K as NSA Quantum Warning Sparks Selloff - Bitbo
 03/12 12:31:07 INFO    -> ATTENDI: trend orario non rialzista
+03/12 13:31:13 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 13:31:14 INFO    Trend superiore (ONE_DAY): GIU
+03/12 13:31:14 INFO    Prezzo 47989.99 | medie 52916.31/54382.52 trend GIU | notizie -0.56 su 123 (12 nuove, 12 da Claude) | 0.4s
+03/12 13:31:14 INFO       (-0.9 r1.0 claude) Bitcoin sinks 14% to two-year low as AI warnings rattle crypto market - Investing.com
+03/12 13:31:14 INFO       (-0.9 r1.0 claude) Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread
+03/12 13:31:14 INFO       (-0.8 r1.0 claude) Bitcoin Dives, Cybersecurity Stocks Jump On Cryptography Warning - Investor's Business Daily
+03/12 13:31:14 INFO    -> ATTENDI: trend orario non rialzista

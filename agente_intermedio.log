@@ -3083,3 +3083,10 @@
 03/12 12:31:03 INFO    Trend superiore (ONE_DAY): GIU
 03/12 12:31:03 INFO    Prezzo 58.4100 | medie 64.2975/65.9270 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 03/12 12:31:03 INFO    -> ATTENDI: trend orario non rialzista
+03/12 13:31:08 INFO    === intermedio (SOL-EUR) ===
+03/12 13:31:09 INFO    Trend superiore (ONE_DAY): GIU
+03/12 13:31:09 INFO    Prezzo 59.1100 | medie 63.8785/65.7476 trend GIU | notizie -0.06 su 48 (1 nuove, 1 da Claude) | 0.4s
+03/12 13:31:09 INFO       (-0.8 r0.9 claude) Solana Price Prediction: SOL Crashes 11% as Bitcoin-Led Selloff Deepens - Coinpaper
+03/12 13:31:09 INFO       (-0.6 r0.9 claude) Solana extends losses as quantum computing fears add to mounting macro pressures. What's next? - investingLive
+03/12 13:31:09 INFO       (-0.3 r1.0 claude) Solana’s hourly RSI hits 20.7, but bearish trend holds - Cryptonews.net
+03/12 13:31:09 INFO    -> ATTENDI: trend orario non rialzista
