@@ -3162,3 +3162,10 @@
 03/12 13:31:14 INFO       (-0.9 r1.0 claude) Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread
 03/12 13:31:14 INFO       (-0.8 r1.0 claude) Bitcoin Dives, Cybersecurity Stocks Jump On Cryptography Warning - Investor's Business Daily
 03/12 13:31:14 INFO    -> ATTENDI: trend orario non rialzista
+03/12 14:31:10 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 14:31:10 INFO    Trend superiore (ONE_DAY): GIU
+03/12 14:31:10 INFO    Prezzo 49213.82 | medie 52596.03/54231.98 trend GIU | notizie -0.57 su 129 (3 nuove, 3 da Claude) | 0.2s
+03/12 14:31:10 INFO       (-0.9 r1.0 claude) Bitcoin crashes to a two-year low as Washington and Big Tech sounds an encryption alarm - Yahoo Finance
+03/12 14:31:10 INFO       (-0.9 r1.0 claude) U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000 - CoinDesk
+03/12 14:31:10 INFO       (-0.9 r0.9 claude) Bitcoin bloodbath: Crypto is crashing after urgent warning stirs fears of an encryption nightmare scenario - F
+03/12 14:31:10 INFO    -> ATTENDI: trend orario non rialzista
