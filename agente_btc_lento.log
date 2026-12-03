@@ -2632,3 +2632,9 @@
 03/12 00:31:18 INFO       (-0.7 r1.0 claude) CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking - TradingView
 03/12 00:31:18 INFO       (-0.7 r1.0 claude) CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak - The Block
 03/12 00:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+03/12 01:31:05 INFO    === btc_lento (BTC-EUR) ===
+03/12 01:31:05 INFO    Prezzo 54757.68 | medie 54864.69/60007.01 trend GIU | notizie -0.12 su 32 (0 nuove, 0 da Claude) | 0.1s
+03/12 01:31:05 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
+03/12 01:31:05 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
+03/12 01:31:05 INFO       (-0.6 r1.0 claude) Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize
+03/12 01:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista

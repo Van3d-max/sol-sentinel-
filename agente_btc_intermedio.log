@@ -3071,3 +3071,10 @@
 03/12 00:31:18 INFO       (-0.6 r1.0 claude) Bitcoin Slides Back Below $60,000 --2nd Update - Moomoo
 03/12 00:31:18 INFO       (-0.5 r1.0 claude) Bitcoin's $60,000 recovery is already cracking: is a bigger crash coming? - Cryptonews.net
 03/12 00:31:18 INFO    -> ATTENDI: trend orario non rialzista
+03/12 01:31:04 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 01:31:05 INFO    Trend superiore (ONE_DAY): GIU
+03/12 01:31:05 INFO    Prezzo 54757.68 | medie 54939.53/55257.25 trend GIU | notizie -0.05 su 28 (0 nuove, 0 da Claude) | 0.4s
+03/12 01:31:05 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
+03/12 01:31:05 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
+03/12 01:31:05 INFO       (+0.2 r0.9 claude) Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”
+03/12 01:31:05 INFO    -> ATTENDI: trend orario non rialzista

@@ -3056,3 +3056,9 @@
 03/12 00:31:15 INFO       (-0.3 r0.6 claude) World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy
 03/12 00:31:15 INFO       (+0.1 r0.7 claude) EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
 03/12 00:31:15 INFO    -> ATTENDI: trend orario non rialzista
+03/12 01:31:03 INFO    === eth_intermedio (ETH-EUR) ===
+03/12 01:31:03 INFO    Trend superiore (ONE_DAY): GIU
+03/12 01:31:03 INFO    Prezzo 1533.49 | medie 1537.28/1544.22 trend GIU | notizie -0.06 su 2 (0 nuove, 0 da Claude) | 0.4s
+03/12 01:31:03 INFO       (-0.3 r0.6 claude) World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy
+03/12 01:31:03 INFO       (+0.1 r0.7 claude) EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
+03/12 01:31:03 INFO    -> ATTENDI: trend orario non rialzista
