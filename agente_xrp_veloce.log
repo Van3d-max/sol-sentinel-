@@ -10761,3 +10761,9 @@
 03/12 23:01:24 INFO       rialzista: Il prezzo (0.7957) resta sopra la media mobile a 30 periodi (0.7909), quindi il trend di medio termine appare ancora positivo e un rimbalzo verso la media a 10 periodi (0.8009) è plausibile.
 03/12 23:01:24 INFO       ribassista: Il prezzo è sceso sotto la media a 10 periodi (0.8009), il punteggio delle notizie è neutro (0.0) e non ci sono titoli recenti a sostegno di un acquisto, con un ATR giornaliero dell'1% circa che rende il movimento poco prevedibile.
 03/12 23:01:24 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono contrastanti, non ci sono notizie a supporto (punteggio 0.0) e il rischio di un ritracciamento sotto la media a 30 periodi non è coperto da un'evidenza sufficiente per giustificare l'acquisto spot.
+03/12 23:15:54 INFO    === xrp_veloce (XRP-EUR) ===
+03/12 23:15:54 INFO    Prezzo 0.795 | medie 0.801222/0.790871 trend SU | notizie -0.23 su 45 (1 nuove, 1 da Claude) | 0.2s
+03/12 23:15:54 INFO       (-0.7 r0.9 claude) XRP Suffers Huge Loss As Top Cryptocurrencies Plunge - MarketForces Africa
+03/12 23:15:54 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Quantum Fears Set Stage for Stronger Correction to $0.80 - FXEmpire
+03/12 23:15:54 INFO       (-0.6 r1.0 claude) XRP News Today: Can XRP Avoid a Drop to $0.50 After Hitting a Two-Year Low? - Coinpaper
+03/12 23:15:54 INFO    -> ATTENDI: notizia shock: XRP Suffers Huge Loss As Top Cryptocurrencies Plunge - MarketForces Africa
