@@ -10370,3 +10370,11 @@
 03/12 18:31:10 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
 03/12 18:31:10 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
 03/12 18:31:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+03/12 18:46:00 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 18:46:01 INFO    Prezzo 3.17e-06 | medie 3.25111e-06/3.21048e-06 trend SU | notizie +0.03 su 11 (0 nuove, 0 da Claude) | 0.3s
+03/12 18:46:01 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+03/12 18:46:01 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
+03/12 18:46:01 INFO       (+0.5 r0.9 claude) Virtune Adds Shiba Inu and PEPE to Coinbase 50 ETP - cwibc.co.id
+03/12 18:46:03 INFO       rialzista: Le notizie recenti includono un nuovo listing ETP e l'inserimento di SHIB in un prodotto Coinbase 50, che potrebbero favorire l'interesse istituzionale e la liquidità.
+03/12 18:46:03 INFO       ribassista: Le medie mobili a 10 e 30 giorni e l'ATR sono pari a zero, quindi i dati tecnici sono incompleti o non validi, e il titolo risulta in calo con condizioni di ipercomprato o ipervenduto non verificabili.
+03/12 18:46:03 INFO    -> BLOCCATO DAL DIBATTITO: I dati tecnici (medie mobili e ATR) sono nulli, impedendo di valutare trend e rischio, e il punteggio delle notizie (0,032) è praticamente neutro, quindi le evidenze sono troppo deboli per un acquisto spot.
