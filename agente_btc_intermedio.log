@@ -3218,3 +3218,10 @@
 03/12 21:31:13 INFO       (-0.8 r0.9 claude) Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm - Yahoo Finance
 03/12 21:31:13 INFO       (-0.9 r1.0 claude) Bitcoin tumbles nearly 14% as encryption alert dents sentiment - Courthouse News
 03/12 21:31:13 INFO    -> ATTENDI: trend orario non rialzista
+03/12 22:31:09 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 22:31:10 INFO    Trend superiore (ONE_DAY): GIU
+03/12 22:31:10 INFO    Prezzo 50138.44 | medie 50278.55/53120.75 trend GIU | notizie -0.48 su 131 (3 nuove, 3 da Claude) | 0.5s
+03/12 22:31:10 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
+03/12 22:31:10 INFO       (-0.8 r1.0 claude) Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock - Los Angeles Times
+03/12 22:31:10 INFO       (-0.7 r0.9 claude) Bitcoin tumbles to a 2-year low as Senate grills Nvidia CEO - Boston Herald
+03/12 22:31:10 INFO    -> ATTENDI: trend orario non rialzista
