@@ -10816,3 +10816,9 @@
 03/12 12:45:52 INFO       (-0.9 r0.9 claude) Bitcoin Price Crashes 15% To Two-Year Low On Quantum Fears - Bitcoin Magazine
 03/12 12:45:52 INFO       (-0.9 r1.0 claude) Bitcoin sinks 14% to two-year low as AI warnings rattle crypto market - Investing.com
 03/12 12:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 13:01:21 INFO    === btc_veloce (BTC-EUR) ===
+03/12 13:01:21 INFO    Prezzo 47438.69 | medie 48191.33/49618.32 trend GIU | notizie -0.60 su 38 (3 nuove, 3 da Claude) | 0.1s
+03/12 13:01:21 INFO       (-0.9 r1.0 claude) Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread
+03/12 13:01:21 INFO       (-0.9 r1.0 claude) Bitcoin falls to 28-month low of $52K on quantum, AI security fears
+03/12 13:01:21 INFO       (-0.8 r1.0 claude) Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears
+03/12 13:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
