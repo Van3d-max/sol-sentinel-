@@ -10582,3 +10582,9 @@
 03/12 03:01:22 INFO       (-0.6 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Persist - Businesskorea
 03/12 03:01:22 INFO       (-0.6 r1.0 claude) Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance
 03/12 03:01:22 INFO    -> ATTENDI: notizia shock: Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64
+03/12 03:15:48 INFO    === btc_veloce (BTC-EUR) ===
+03/12 03:15:48 INFO    Prezzo 54809.21 | medie 54802.52/54642.13 trend SU | notizie -0.09 su 106 (2 nuove, 2 da Claude) | 0.3s
+03/12 03:15:48 INFO       (-0.6 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Persist - Businesskorea
+03/12 03:15:48 INFO       (+0.3 r1.0 claude) Bitcoin Holders Accumulate Most Since December 2022, but Price Only Holds Steady - BeInCrypto
+03/12 03:15:48 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
+03/12 03:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
