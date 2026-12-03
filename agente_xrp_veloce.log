@@ -10484,3 +10484,9 @@
 03/12 11:01:35 INFO    Prezzo 0.811 | medie 0.818811/0.826567 trend GIU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.3s
 03/12 11:01:35 INFO       (-0.2 r0.8 claude) Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP
 03/12 11:01:35 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 11:15:59 INFO    === xrp_veloce (XRP-EUR) ===
+03/12 11:15:59 INFO    Prezzo 0.8086 | medie 0.816289/0.825371 trend GIU | notizie -0.17 su 43 (4 nuove, 4 da Claude) | 0.4s
+03/12 11:15:59 INFO       (-0.9 r1.0 claude) XRP drops almost 7% after U.S. spot ETF outflows and Ripple withdraws support for protocol upgrades - Traders 
+03/12 11:15:59 INFO       (-0.2 r0.8 claude) Where does XRP fit when Ripple can move dollars with RLUSD? - Crypto News
+03/12 11:15:59 INFO       (-0.5 r0.7 claude) Is XRP Repeating Black Thursday? Analysts Compare Quantum Sell-Off to March 2020 - BeInCrypto
+03/12 11:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -10178,3 +10178,9 @@
 03/12 11:01:36 INFO    === shib_veloce (SHIB-EUR) ===
 03/12 11:01:36 INFO    Prezzo 3.15e-06 | medie 3.20222e-06/3.2581e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 03/12 11:01:36 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 11:16:00 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 11:16:00 INFO    Prezzo 3.15e-06 | medie 3.19222e-06/3.24857e-06 trend GIU | notizie +0.08 su 21 (0 nuove, 0 da Claude) | 0.3s
+03/12 11:16:00 INFO       (-0.4 r1.0 claude) Shiba Inu Price Prediction: SHIB Rejection Brings an 11% Drop Closer Despite ETP Entry - CryptoDaily
+03/12 11:16:00 INFO       (+0.5 r0.9 claude) Virtune Adds Shiba Inu and PEPE to Coinbase 50 ETP - Demokratis.co.id
+03/12 11:16:00 INFO       (+0.5 r0.9 claude) Virtune Adds Shiba Inu and PEPE to Coinbase 50 ETP - cwibc.co.id
+03/12 11:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista

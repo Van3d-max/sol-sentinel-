@@ -10774,3 +10774,9 @@
 03/12 11:01:35 INFO       (-0.9 r1.0 claude) Bitcoin (BTC) price crashes after U.S. government faster adoption of quantum-resistant encryption - CoinDesk
 03/12 11:01:35 INFO       (-0.9 r1.0 claude) U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000
 03/12 11:01:35 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 11:15:56 INFO    === btc_veloce (BTC-EUR) ===
+03/12 11:15:57 INFO    Prezzo 48866.36 | medie 49654.32/51068.95 trend GIU | notizie -0.61 su 113 (6 nuove, 6 da Claude) | 0.3s
+03/12 11:15:57 INFO       (-0.9 r1.0 claude) Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption - Anadolu Ajansı
+03/12 11:15:57 INFO       (-0.8 r1.0 claude) Bitcoin plunges more than 10% on AI cryptography fears - Mashable
+03/12 11:15:57 INFO       (-0.9 r1.0 claude) Bitcoin (BTC) price crashes after U.S. government faster adoption of quantum-resistant encryption - CoinDesk
+03/12 11:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
