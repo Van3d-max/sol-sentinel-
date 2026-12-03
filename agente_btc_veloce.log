@@ -10780,3 +10780,9 @@
 03/12 11:15:57 INFO       (-0.8 r1.0 claude) Bitcoin plunges more than 10% on AI cryptography fears - Mashable
 03/12 11:15:57 INFO       (-0.9 r1.0 claude) Bitcoin (BTC) price crashes after U.S. government faster adoption of quantum-resistant encryption - CoinDesk
 03/12 11:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 11:31:11 INFO    === btc_veloce (BTC-EUR) ===
+03/12 11:31:11 INFO    Prezzo 48649.97 | medie 49341.52/50911.65 trend GIU | notizie -0.63 su 116 (11 nuove, 11 da Claude) | 0.1s
+03/12 11:31:11 INFO       (-0.9 r1.0 claude) Bitcoin plunges 12 percent to lowest level since September 2024 - TRT World
+03/12 11:31:11 INFO       (-0.9 r1.0 claude) Bitcoin slumps over 10% on US encryption alert - Yahoo Finance Singapore
+03/12 11:31:11 INFO       (-0.9 r1.0 claude) Bitcoin plunges 12% to below $53,000 after tech giants back quantum-resistant encryption - Anadolu Ajansı
+03/12 11:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
