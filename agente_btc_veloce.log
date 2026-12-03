@@ -10588,3 +10588,9 @@
 03/12 03:15:48 INFO       (+0.3 r1.0 claude) Bitcoin Holders Accumulate Most Since December 2022, but Price Only Holds Steady - BeInCrypto
 03/12 03:15:48 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
 03/12 03:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+03/12 03:31:04 INFO    === btc_veloce (BTC-EUR) ===
+03/12 03:31:05 INFO    Prezzo 54802.36 | medie 54821.61/54643.86 trend SU | notizie -0.15 su 118 (2 nuove, 2 da Claude) | 0.3s
+03/12 03:31:05 INFO       (-0.7 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessions - BigGo Finance
+03/12 03:31:05 INFO       (-0.7 r0.9 claude) Bitcoin Stalls Below $60K as Rate-Hike Odds Hit 91% and ETF Outflows Reach $1.64B - BigGo Finance
+03/12 03:31:05 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
+03/12 03:31:05 INFO    -> ATTENDI: notizia shock: Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessio
