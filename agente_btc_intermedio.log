@@ -3176,3 +3176,10 @@
 03/12 15:31:21 INFO       (-0.9 r1.0 claude) Bitcoin falls to 28-month low of $52K on quantum, AI security fears
 03/12 15:31:21 INFO       (-0.6 r1.0 claude) Bitcoin Price Sinks Below Average Holder’s Cost Basis, First Time Since 2023
 03/12 15:31:21 INFO    -> ATTENDI: trend orario non rialzista
+03/12 16:31:13 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 16:31:13 INFO    Trend superiore (ONE_DAY): GIU
+03/12 16:31:13 INFO    Prezzo 50332.49 | medie 52064.36/53984.82 trend GIU | notizie -0.56 su 133 (7 nuove, 7 da Claude) | 0.5s
+03/12 16:31:13 INFO       (-0.9 r1.0 claude) Gold pushes above $3,750 as Bitcoin drops 11% on cybersecurity threats - Kitco
+03/12 16:31:13 INFO       (-0.8 r0.9 claude) Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure - Yahoo F
+03/12 16:31:13 INFO       (-0.9 r1.0 claude) Bitcoin crashes amid fears AI could break cryptocurrency - Yahoo Finance
+03/12 16:31:13 INFO    -> ATTENDI: trend orario non rialzista
