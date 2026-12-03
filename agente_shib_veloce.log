@@ -10358,3 +10358,9 @@
 03/12 18:01:26 INFO       rialzista: Le notizie recenti includono due catalizzatori positivi, un nuovo ETP su SHIB e l'inclusione in un prodotto ETP di Virtune, che potrebbero favorire l'interesse istituzionale.
 03/12 18:01:26 INFO       ribassista: Le medie mobili e l'ATR sono a zero, quindi non esistono dati tecnici affidabili, e il sentiment netto è quasi neutro (0,048) con un titolo che segnala perdite in corso e ipervenduto senza un fondo chiaro.
 03/12 18:01:26 INFO    -> BLOCCATO DAL DIBATTITO: I dati tecnici mancanti (medie mobili e ATR a zero) rendono impossibile valutare il rischio e il punto di ingresso, mentre il sentiment quasi neutro non giustifica un acquisto spot su un asset altamente volatile come SHIB.
+03/12 18:15:55 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 18:15:55 INFO    Prezzo 3.22e-06 | medie 3.25778e-06/3.20952e-06 trend SU | notizie -0.07 su 21 (1 nuove, 1 da Claude) | 0.2s
+03/12 18:15:55 INFO       (-0.4 r1.0 claude) Shiba Inu Exchange Inflows Rise 59% as 221.9 Billion SHIB Moves to Trading Platforms - Hokanews
+03/12 18:15:55 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+03/12 18:15:55 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
+03/12 18:15:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
