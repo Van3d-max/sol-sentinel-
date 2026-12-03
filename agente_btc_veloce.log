@@ -10660,3 +10660,9 @@
 03/12 06:15:57 INFO       (-0.8 r1.0 claude) BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk
 03/12 06:15:57 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $58,000 as Selling Intensifies - bloomingbit
 03/12 06:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 06:31:08 INFO    === btc_veloce (BTC-EUR) ===
+03/12 06:31:08 INFO    Prezzo 52960.98 | medie 53455.76/54229.09 trend GIU | notizie -0.24 su 31 (0 nuove, 0 da Claude) | 0.3s
+03/12 06:31:08 INFO       (-0.8 r1.0 claude) Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout
+03/12 06:31:08 INFO       (-0.5 r0.8 claude) Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan
+03/12 06:31:08 INFO       (+0.2 r0.9 claude) Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork
+03/12 06:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista

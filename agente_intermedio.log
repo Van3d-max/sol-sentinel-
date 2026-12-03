@@ -3037,3 +3037,10 @@
 03/12 05:31:04 INFO    Trend superiore (ONE_DAY): GIU
 03/12 05:31:04 INFO    Prezzo 63.7000 | medie 66.2140/66.7882 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 03/12 05:31:04 INFO    -> ATTENDI: trend orario non rialzista
+03/12 06:31:06 INFO    === intermedio (SOL-EUR) ===
+03/12 06:31:06 INFO    Trend superiore (ONE_DAY): GIU
+03/12 06:31:06 INFO    Prezzo 63.1700 | medie 66.0185/66.6860 trend GIU | notizie +0.13 su 37 (1 nuove, 1 da Claude) | 0.4s
+03/12 06:31:06 INFO       (+0.4 r0.9 claude) BlackRock’s first Solana research highlights its lead in blockchain activity - Crypto News
+03/12 06:31:06 INFO       (+0.1 r0.8 claude) SOLANA FOUNDATION JOINS THE TSF ECOSYSTEM TO ADVANCE MARKET PARTICIPATION & DIGITAL CAPITAL MARKET CONNECTIVIT
+03/12 06:31:06 INFO       (+0.5 r0.7 claude) BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing
+03/12 06:31:06 INFO    -> ATTENDI: trend orario non rialzista

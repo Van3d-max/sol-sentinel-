@@ -10607,3 +10607,8 @@
 03/12 06:15:54 INFO       (-0.6 r0.9 claude) Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - Yahoo Finance
 03/12 06:15:54 INFO       (-0.6 r0.8 claude) Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months - BeInCrypto
 03/12 06:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 06:31:07 INFO    === eth_veloce (ETH-EUR) ===
+03/12 06:31:07 INFO    Prezzo 1479.44 | medie 1497.90/1519.07 trend GIU | notizie -0.02 su 2 (0 nuove, 0 da Claude) | 0.3s
+03/12 06:31:07 INFO       (-0.3 r0.6 claude) World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy
+03/12 06:31:07 INFO       (+0.1 r0.7 claude) EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
+03/12 06:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista

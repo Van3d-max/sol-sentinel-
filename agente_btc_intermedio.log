@@ -3106,3 +3106,10 @@
 03/12 05:31:07 INFO       (+0.2 r0.9 claude) Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork
 03/12 05:31:07 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
 03/12 05:31:07 INFO    -> ATTENDI: trend orario non rialzista
+03/12 06:31:08 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 06:31:08 INFO    Trend superiore (ONE_DAY): GIU
+03/12 06:31:08 INFO    Prezzo 52960.98 | medie 54707.18/55188.18 trend GIU | notizie -0.24 su 31 (0 nuove, 0 da Claude) | 0.3s
+03/12 06:31:08 INFO       (-0.8 r1.0 claude) Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout
+03/12 06:31:08 INFO       (-0.5 r0.8 claude) Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan
+03/12 06:31:08 INFO       (+0.2 r0.9 claude) Bitcoin gets a new quantum defense that costs just $3 in computing power and needs no fork
+03/12 06:31:08 INFO    -> ATTENDI: trend orario non rialzista
