@@ -3078,3 +3078,10 @@
 03/12 01:31:05 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
 03/12 01:31:05 INFO       (+0.2 r0.9 claude) Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want to be a Late Bear”
 03/12 01:31:05 INFO    -> ATTENDI: trend orario non rialzista
+03/12 02:31:05 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 02:31:06 INFO    Trend superiore (ONE_DAY): GIU
+03/12 02:31:06 INFO    Prezzo 54783.19 | medie 54928.54/55260.88 trend GIU | notizie -0.14 su 116 (0 nuove, 0 da Claude) | 0.4s
+03/12 02:31:06 INFO       (-0.6 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Persist - Businesskorea
+03/12 02:31:06 INFO       (-0.6 r1.0 claude) Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance
+03/12 02:31:06 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
+03/12 02:31:06 INFO    -> ATTENDI: trend orario non rialzista
