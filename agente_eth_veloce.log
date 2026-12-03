@@ -10810,3 +10810,9 @@
 03/12 14:45:52 INFO       (-0.7 r1.0 claude) Ethereum Falls 10% In Selloff - Investing.com
 03/12 14:45:52 INFO       (-0.6 r0.9 claude) Why Is Ethereum Down Today? Ether Trades at $1,524.53 as Quantum Fears and Rate-Hike Bets Hit Crypto - Around 
 03/12 14:45:52 INFO    -> ATTENDI: notizia shock: Ethereum Falls 10.08% In Selloff By Investing.com - Investing.com Australia
+03/12 15:01:20 INFO    === eth_veloce (ETH-EUR) ===
+03/12 15:01:21 INFO    Prezzo 1447.08 | medie 1430.74/1415.05 trend SU | notizie -0.14 su 4 (0 nuove, 0 da Claude) | 0.3s
+03/12 15:01:21 INFO       (-0.8 r0.4 claude) Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel
+03/12 15:01:21 INFO       (-0.3 r1.0 claude) Ethereum could let 305,000 ETH leave staking each day under its next major upgrade
+03/12 15:01:21 INFO       (+0.1 r0.4 claude) Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack
+03/12 15:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
