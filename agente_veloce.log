@@ -18640,3 +18640,9 @@
 03/12 12:31:02 INFO    === veloce (SOL-EUR) ===
 03/12 12:31:02 INFO    Prezzo 58.4100 | medie 59.3078/60.5033 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 03/12 12:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 12:45:48 INFO    === veloce (SOL-EUR) ===
+03/12 12:45:48 INFO    Prezzo 58.2600 | medie 59.0800/60.3586 trend GIU | notizie +0.04 su 45 (2 nuove, 2 da Claude) | 0.4s
+03/12 12:45:48 INFO       (-0.6 r0.9 claude) Solana extends losses as quantum computing fears add to mounting macro pressures. What's next? - investingLive
+03/12 12:45:48 INFO       (+0.3 r0.9 claude) Solana ecosystem expands tokenization, payments ties in November - Traders Union
+03/12 12:45:48 INFO       (-0.5 r1.0 claude) Solana price prediction: Break below $66 could extend the selloff - Traders Union
+03/12 12:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
