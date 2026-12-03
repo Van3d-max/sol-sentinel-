@@ -10654,3 +10654,9 @@
 03/12 06:01:20 INFO       (-0.8 r1.0 claude) BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk
 03/12 06:01:20 INFO       (-0.6 r1.0 claude) Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A
 03/12 06:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 06:15:57 INFO    === btc_veloce (BTC-EUR) ===
+03/12 06:15:57 INFO    Prezzo 52076.46 | medie 53652.62/54307.24 trend GIU | notizie -0.23 su 106 (4 nuove, 4 da Claude) | 0.1s
+03/12 06:15:57 INFO       (-0.8 r1.0 claude) Bitcoin falls under $57,000 on renewed 50bps Fed hike talk, Trump Media loan fallout
+03/12 06:15:57 INFO       (-0.8 r1.0 claude) BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk
+03/12 06:15:57 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $58,000 as Selling Intensifies - bloomingbit
+03/12 06:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista

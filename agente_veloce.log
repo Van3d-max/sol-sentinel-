@@ -18496,3 +18496,9 @@
 03/12 06:01:18 INFO    === veloce (SOL-EUR) ===
 03/12 06:01:18 INFO    Prezzo 62.5500 | medie 64.7433/65.2543 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 03/12 06:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 06:15:54 INFO    === veloce (SOL-EUR) ===
+03/12 06:15:54 INFO    Prezzo 62.2600 | medie 64.3367/65.0990 trend GIU | notizie +0.12 su 36 (1 nuove, 1 da Claude) | 0.1s
+03/12 06:15:54 INFO       (+0.4 r0.9 claude) BlackRock’s first Solana research highlights its lead in blockchain activity - Crypto News
+03/12 06:15:54 INFO       (+0.5 r0.7 claude) BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing
+03/12 06:15:54 INFO       (+0.2 r0.9 claude) Solana Turns On Native SHA-512 Hashing, Cutting In-Program Signature Verification Below 5,000 Compute Units - 
+03/12 06:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

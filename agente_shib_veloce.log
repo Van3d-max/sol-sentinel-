@@ -10067,3 +10067,9 @@
 03/12 06:01:21 INFO    === shib_veloce (SHIB-EUR) ===
 03/12 06:01:22 INFO    Prezzo 3.25e-06 | medie 3.32556e-06/3.34905e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 03/12 06:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 06:15:59 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 06:15:59 INFO    Prezzo 3.24e-06 | medie 3.31444e-06/3.34238e-06 trend GIU | notizie +0.10 su 14 (2 nuove, 2 da Claude) | 0.1s
+03/12 06:15:59 INFO       (+0.3 r0.8 claude) Shiba Inu, PEPE Added to Virtune Coinbase 50 ETP - Cryptonews.net
+03/12 06:15:59 INFO       (+0.4 r0.9 claude) Shiba Inu Burn Rate Spikes 2,190%: What’s Going On? - Benzinga
+03/12 06:15:59 INFO       (+0.2 r1.0 claude) Shiba Inu Exchange Flows Near Balance as 360 Billion SHIB Exit Wallets - BigGo Finance
+03/12 06:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
