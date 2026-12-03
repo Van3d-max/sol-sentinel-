@@ -10378,3 +10378,8 @@
 03/12 18:46:03 INFO       rialzista: Le notizie recenti includono un nuovo listing ETP e l'inserimento di SHIB in un prodotto Coinbase 50, che potrebbero favorire l'interesse istituzionale e la liquidità.
 03/12 18:46:03 INFO       ribassista: Le medie mobili a 10 e 30 giorni e l'ATR sono pari a zero, quindi i dati tecnici sono incompleti o non validi, e il titolo risulta in calo con condizioni di ipercomprato o ipervenduto non verificabili.
 03/12 18:46:03 INFO    -> BLOCCATO DAL DIBATTITO: I dati tecnici (medie mobili e ATR) sono nulli, impedendo di valutare trend e rischio, e il punteggio delle notizie (0,032) è praticamente neutro, quindi le evidenze sono troppo deboli per un acquisto spot.
+03/12 19:01:21 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 19:01:22 INFO    Prezzo 3.19e-06 | medie 3.24222e-06/3.21238e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+03/12 19:01:24 INFO       rialzista: Il prezzo di SHIB (3,19e-06) è in linea con i livelli recenti e un eventuale rimbalzo resta possibile se il mercato delle criptovalute si stabilizza.
+03/12 19:01:24 INFO       ribassista: Medie mobili, ATR e punteggio notizie sono tutti a zero e non ci sono titoli, quindi non c'è alcuna base per stimare trend o volatilità e il rischio di perdita è ignoto.
+03/12 19:01:24 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato risultano incompleti (medie mobili, ATR e notizie a zero, nessun titolo disponibile), quindi l'evidenza è insufficiente per approvare un acquisto spot di SHIB con un profilo di rischio valutabile.
