@@ -3127,3 +3127,10 @@
 03/12 17:31:14 INFO    Trend superiore (ONE_DAY): GIU
 03/12 17:31:14 INFO    Prezzo 0.8047 | medie 0.83263/0.8554 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 03/12 17:31:14 INFO    -> ATTENDI: trend orario non rialzista
+03/12 18:31:09 INFO    === xrp_intermedio (XRP-EUR) ===
+03/12 18:31:10 INFO    Trend superiore (ONE_DAY): GIU
+03/12 18:31:10 INFO    Prezzo 0.7773 | medie 0.829295/0.853708 trend GIU | notizie -0.14 su 38 (0 nuove, 0 da Claude) | 0.4s
+03/12 18:31:10 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Quantum Fears Set Stage for Stronger Correction to $0.80 - FXEmpire
+03/12 18:31:10 INFO       (-0.6 r1.0 claude) How Low Could XRP Go After Falling Below 90 Cents? - 24/7 Wall St.
+03/12 18:31:10 INFO       (-0.5 r1.0 claude) Why is XRP falling? - FXStreet
+03/12 18:31:10 INFO    -> ATTENDI: trend orario non rialzista

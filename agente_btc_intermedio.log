@@ -3190,3 +3190,10 @@
 03/12 17:31:11 INFO       (-0.8 r0.9 claude) Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm - Yahoo Finance
 03/12 17:31:11 INFO       (-0.8 r1.0 claude) Bitcoin Hits Two-Year Low as AI, Quantum Concerns Rattle Crypto - Bloomberg
 03/12 17:31:11 INFO    -> ATTENDI: trend orario non rialzista
+03/12 18:31:08 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 18:31:08 INFO    Trend superiore (ONE_DAY): GIU
+03/12 18:31:08 INFO    Prezzo 47956.76 | medie 51526.28/53715.89 trend GIU | notizie -0.32 su 42 (0 nuove, 0 da Claude) | 0.3s
+03/12 18:31:08 INFO       (-0.7 r0.9 claude) Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics
+03/12 18:31:08 INFO       (-0.8 r1.0 claude) Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears
+03/12 18:31:08 INFO       (-0.6 r0.8 claude) Trump Media reveals Bitcoin loan terms as sell-off pressures collateral
+03/12 18:31:08 INFO    -> ATTENDI: trend orario non rialzista
