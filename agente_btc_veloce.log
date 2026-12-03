@@ -10570,3 +10570,9 @@
 03/12 02:31:05 INFO       (-0.6 r1.0 claude) Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance
 03/12 02:31:05 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
 03/12 02:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+03/12 02:45:50 INFO    === btc_veloce (BTC-EUR) ===
+03/12 02:45:50 INFO    Prezzo 54764.66 | medie 54772.06/54621.58 trend SU | notizie -0.13 su 107 (0 nuove, 0 da Claude) | 0.3s
+03/12 02:45:50 INFO       (-0.6 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Persist - Businesskorea
+03/12 02:45:50 INFO       (-0.6 r1.0 claude) Bitcoin Could Fall Below $50,000 If Demand Stays Weak, CryptoQuant Warns - BigGo Finance
+03/12 02:45:50 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
+03/12 02:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)

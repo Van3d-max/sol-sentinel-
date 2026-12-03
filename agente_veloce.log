@@ -18421,3 +18421,9 @@
 03/12 02:31:02 INFO       (+0.2 r0.9 claude) Solana Turns On Native SHA-512 Hashing, Cutting In-Program Signature Verification Below 5,000 Compute Units - 
 03/12 02:31:02 INFO       (-0.5 r0.6 claude) Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off C
 03/12 02:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 02:45:47 INFO    === veloce (SOL-EUR) ===
+03/12 02:45:47 INFO    Prezzo 65.6500 | medie 65.6144/65.5771 trend SU | notizie +0.02 su 36 (0 nuove, 0 da Claude) | 0.3s
+03/12 02:45:47 INFO       (+0.5 r0.7 claude) BlackRock publishes first research report on smart contract blockchains featuring Solana - Crypto Briefing
+03/12 02:45:47 INFO       (+0.2 r0.9 claude) Solana Turns On Native SHA-512 Hashing, Cutting In-Program Signature Verification Below 5,000 Compute Units - 
+03/12 02:45:47 INFO       (-0.5 r0.6 claude) Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off C
+03/12 02:45:47 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
