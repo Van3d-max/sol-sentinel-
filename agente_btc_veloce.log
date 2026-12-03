@@ -10606,3 +10606,9 @@
 03/12 04:01:22 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms
 03/12 04:01:22 INFO       (-0.7 r1.0 claude) Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks
 03/12 04:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+03/12 04:15:51 INFO    === btc_veloce (BTC-EUR) ===
+03/12 04:15:52 INFO    Prezzo 54763.20 | medie 54792.50/54667.48 trend SU | notizie -0.12 su 107 (5 nuove, 5 da Claude) | 0.3s
+03/12 04:15:52 INFO       (-0.7 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessions - BigGo Finance
+03/12 04:15:52 INFO       (-0.5 r0.9 claude) AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday - WSJ
+03/12 04:15:52 INFO       (-0.6 r0.9 claude) Bitcoin Fails to Hold $60,000 as ETF Outflows Persist - Businesskorea
+03/12 04:15:52 INFO    -> ATTENDI: notizia shock: Bitcoin Fails to Hold $60,000 as ETF Outflows Reach $4.18 Billion Over 10 Sessio
