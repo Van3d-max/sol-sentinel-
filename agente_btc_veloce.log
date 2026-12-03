@@ -10870,3 +10870,9 @@
 03/12 15:01:22 INFO       (-0.8 r0.9 claude) Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now
 03/12 15:01:22 INFO       (-0.9 r1.0 claude) Bitcoin falls to 28-month low of $52K on quantum, AI security fears
 03/12 15:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 15:15:53 INFO    === btc_veloce (BTC-EUR) ===
+03/12 15:15:53 INFO    Prezzo 49029.77 | medie 48582.51/48517.89 trend SU | notizie -0.57 su 133 (16 nuove, 16 da Claude) | 0.3s
+03/12 15:15:53 INFO       (-0.9 r1.0 claude) Bitcoin plunges 13% as quantum security worries grow - CNBC Africa
+03/12 15:15:53 INFO       (-0.9 r1.0 claude) Bitcoin Crashes 15% as Bernstein Warns ‘Doing Nothing Is Not a Choice Anymore’ - Benzinga
+03/12 15:15:53 INFO       (-0.9 r0.9 claude) Strategy Leads Crypto Bloodbath -- Bitcoin Suffers Its Steepest Sell-Off in Months - Yahoo Finance
+03/12 15:15:53 INFO    -> ATTENDI: notizia shock: Bitcoin Prices Fall After Quantum Computing Warnings - PYMNTS.com

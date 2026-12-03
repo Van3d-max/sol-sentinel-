@@ -10268,3 +10268,11 @@
 03/12 15:01:24 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
 03/12 15:01:24 INFO       (+0.5 r0.9 claude) Virtune Adds Shiba Inu and PEPE to Coinbase 50 ETP - Demokratis.co.id
 03/12 15:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+03/12 15:15:55 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 15:15:55 INFO    Prezzo 3.23e-06 | medie 3.20111e-06/3.18952e-06 trend SU | notizie +0.01 su 21 (0 nuove, 0 da Claude) | 0.3s
+03/12 15:15:55 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+03/12 15:15:55 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
+03/12 15:15:55 INFO       (-0.2 r1.0 claude) Shiba Inu (SHIB) Key Exchange Metric Goes Berserk, Up 132% Amid Market Downturn - U.Today
+03/12 15:16:00 INFO       rialzista: Il sentiment resta in parte positivo grazie all'nuova quotazione ETP in Svezia e al possibile rimbalzo da condizioni di ipervenduto segnalate in una delle notizie.
+03/12 15:16:00 INFO       ribassista: I dati di mercato sono incompleti (medie mobili e ATR pari a zero), quindi non è possibile valutare trend, volatilità o un livello di stop-loss, mentre le notizie recenti sono nel complesso negative.
+03/12 15:16:00 INFO    -> BLOCCATO DAL DIBATTITO: Gli indicatori tecnici risultano nulli o non validi (media10, media30 e ATR a 0), il punteggio notizie è neutro (0.01) e il rischio non è quantificabile, quindi le evidenze sono troppo deboli per approvare l'acquisto.
