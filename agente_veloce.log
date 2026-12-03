@@ -18864,3 +18864,10 @@
 03/12 21:46:01 INFO       rialzista: Il prezzo (64,47) è sopra sia la media mobile a 10 periodi (62,78) sia quella a 30 periodi (62,61), indicando un trend di breve-medio termine favorevole, e la notizia sull'adozione di Allfunds è positiva.
 03/12 21:46:01 INFO       ribassista: Due titoli su tre sono negativi per SOL, con timori su tassi Fed, avvertimenti su quantum e deflussi dagli ETF, e il punteggio notizie aggregato di 0,046 è praticamente neutro.
 03/12 21:46:01 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli e contrastanti: il sentiment è neutro, i titoli di prezzo ('scivola sotto 63 dollari') non coincidono con il prezzo di 64,47 dei dati di mercato, quindi i dati potrebbero essere non aggiornati, e il rischio macro resta elevato.
+03/12 22:01:10 INFO    === veloce (SOL-EUR) ===
+03/12 22:01:10 INFO    Prezzo 64.2100 | medie 63.0700/62.6386 trend SU | notizie +0.09 su 2 (0 nuove, 0 da Claude) | 0.3s
+03/12 22:01:10 INFO       (+0.2 r0.6 claude) Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice
+03/12 22:01:10 INFO       (-0.1 r0.2 claude) Crypto teams set timelines for quantum defenses after NSA warning
+03/12 22:01:15 INFO       rialzista: Il prezzo (64,21) si trova sopra sia la media mobile a 10 periodi (63,07) sia quella a 30 (62,64), indicando un trend rialzista di breve e medio periodo, con una volatilità giornaliera contenuta (ATR 0,81, circa l'1,3%).
+03/12 22:01:15 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,094), i titoli sono contrastanti (+0,2 contro -0,1) e riguardano temi di sicurezza quantistica senza un chiaro impatto sul prezzo, mentre il prezzo è già salito sopra le medie senza un livello di stop definito.
+03/12 22:01:15 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale complessivo è debole: il trend tecnico è favorevole ma le notizie sono quasi neutre e la proposta non definisce uno stop-loss né una dimensione della posizione, quindi si può riproporre con un piano di rischio esplicito.
