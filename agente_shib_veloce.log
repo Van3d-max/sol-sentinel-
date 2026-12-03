@@ -10289,3 +10289,11 @@
 03/12 15:45:56 INFO       rialzista: Le notizie recenti includono un nuovo listing ETP di un gestore svedese e un possibile rimbalzo da condizioni di ipervenduto, che potrebbero favorire un recupero del prezzo di SHIB.
 03/12 15:45:56 INFO       ribassista: Il prezzo è in calo, le medie mobili a 10 e 30 giorni e l'ATR risultano pari a zero (dati mancanti o non validi), e il sentiment complessivo è negativo, con titoli che parlano di perdite e di un mercato in ribasso.
 03/12 15:45:56 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti (medie mobili e ATR a zero), quindi non è possibile valutare il rischio o fissare uno stop loss, e il sentiment delle notizie è neutro-negativo: con evidenze deboli e rischio non quantificabile la proposta va respinta.
+03/12 16:01:22 INFO    === shib_veloce (SHIB-EUR) ===
+03/12 16:01:23 INFO    Prezzo 3.28e-06 | medie 3.24778e-06/3.19429e-06 trend SU | notizie +0.01 su 21 (0 nuove, 0 da Claude) | 0.2s
+03/12 16:01:23 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+03/12 16:01:23 INFO       (-0.4 r1.0 claude) Shiba Inu extends recent losses while oversold conditions suggest limited downside - Traders Union
+03/12 16:01:23 INFO       (-0.2 r1.0 claude) Shiba Inu (SHIB) Key Exchange Metric Goes Berserk, Up 132% Amid Market Downturn - U.Today
+03/12 16:01:25 INFO       rialzista: Il nuovo listing ETP di SHIB con un gestore patrimoniale svedese suggerisce un interesse istituzionale crescente, e il titolo potrebbe beneficiare di una eventuale ripresa dopo l'ipervenduto.
+03/12 16:01:25 INFO       ribassista: Le medie mobili e l'ATR a zero indicano dati di mercato mancanti o non validi, il punteggio delle notizie è quasi neutro (0,01) e i titoli recenti parlano di perdite in corso e di forte volatilità sugli exchange, quindi non c'è un segnale affidabile per entrare.
+03/12 16:01:25 INFO    -> BLOCCATO DAL DIBATTITO: Con indicatori tecnici a zero, sentiment neutro e segnali contrastanti, le prove sono troppo deboli per giustificare un acquisto spot di un asset molto volatile come SHIB.
