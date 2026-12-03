@@ -2611,3 +2611,9 @@
 03/12 19:31:14 INFO    === shib_lento (SHIB-EUR) ===
 03/12 19:31:14 INFO    Prezzo 3.19e-06 | medie 3.307e-06/3.59767e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 03/12 19:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista
+03/12 20:31:19 INFO    === shib_lento (SHIB-EUR) ===
+03/12 20:31:19 INFO    Prezzo 3.2e-06 | medie 3.307e-06/3.59767e-06 trend GIU | notizie +0.07 su 32 (0 nuove, 0 da Claude) | 0.1s
+03/12 20:31:19 INFO       (+0.4 r0.9 claude) Shiba Inu Breaks Into Europe’s Big-League ETPs - DailyCoin
+03/12 20:31:19 INFO       (+0.4 r0.9 claude) Shiba Inu was added to Virtune’s Coinbase 50 ET... - Pluang
+03/12 20:31:19 INFO       (-0.4 r1.0 claude) Shiba Inu Exchange Inflows Rise 59% as 221.9 Billion SHIB Moves to Trading Platforms - Hokanews
+03/12 20:31:19 INFO    -> ATTENDI: trend giornaliero non rialzista

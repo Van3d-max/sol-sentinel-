@@ -3204,3 +3204,10 @@
 03/12 19:31:09 INFO       (-0.8 r1.0 claude) Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears
 03/12 19:31:09 INFO       (-0.5 r0.8 claude) Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections
 03/12 19:31:09 INFO    -> ATTENDI: trend orario non rialzista
+03/12 20:31:15 INFO    === btc_intermedio (BTC-EUR) ===
+03/12 20:31:15 INFO    Trend superiore (ONE_DAY): GIU
+03/12 20:31:15 INFO    Prezzo 48515.45 | medie 50847.64/53391.34 trend GIU | notizie -0.21 su 41 (1 nuove, 1 da Claude) | 0.3s
+03/12 20:31:15 INFO       (-0.7 r0.9 claude) Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics
+03/12 20:31:15 INFO       (-0.8 r1.0 claude) Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears
+03/12 20:31:15 INFO       (-0.6 r0.6 claude) Strive (ASST) Stock Sinks 20% as Crypto Stocks Crash on Quantum Fears
+03/12 20:31:15 INFO    -> ATTENDI: trend orario non rialzista
