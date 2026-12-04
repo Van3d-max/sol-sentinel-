@@ -11254,3 +11254,9 @@
 04/12 07:01:16 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
 04/12 07:01:16 INFO       (-0.4 r0.9 claude) Bitcoin untouched since 2009 moves one day after NSA quantum security warning
 04/12 07:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 07:15:48 INFO    === btc_veloce (BTC-EUR) ===
+04/12 07:15:48 INFO    Prezzo 47340.74 | medie 47779.48/47972.02 trend GIU | notizie -0.41 su 121 (5 nuove, 5 da Claude) | 0.2s
+04/12 07:15:48 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+04/12 07:15:48 INFO       (-0.6 r1.0 claude) Quantum scare makes bitcoin nearly 3 times more risky than gold - CoinDesk
+04/12 07:15:48 INFO       (-0.8 r0.7 claude) Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - AP News
+04/12 07:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
