@@ -11326,3 +11326,9 @@
 04/12 10:01:15 INFO       (-0.3 r0.9 claude) Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
 04/12 10:01:15 INFO       (+0.1 r0.6 claude) Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin
 04/12 10:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 10:15:50 INFO    === btc_veloce (BTC-EUR) ===
+04/12 10:15:51 INFO    Prezzo 46762.82 | medie 46845.64/47296.81 trend GIU | notizie -0.51 su 117 (8 nuove, 8 da Claude) | 0.3s
+04/12 10:15:51 INFO       (-0.8 r0.9 claude) 'Code red': Coinbase CEO sounds the alarm as Bitcoin's collapse deepens - Yahoo Finance
+04/12 10:15:51 INFO       (-0.9 r1.0 claude) Bitcoin plunges to two-year-low as investors rattled by AI warnings - Yahoo Finance
+04/12 10:15:51 INFO       (-0.8 r1.0 claude) Bitcoin Falls Further on Mounting Encryption Security Concerns - WSJ
+04/12 10:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
