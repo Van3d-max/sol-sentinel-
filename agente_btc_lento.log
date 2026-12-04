@@ -2818,3 +2818,9 @@
 04/12 07:31:14 INFO       (-0.8 r1.0 claude) Bitcoin at two-year low over AI encryption fears - BBC
 04/12 07:31:14 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
 04/12 07:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 08:31:06 INFO    === btc_lento (BTC-EUR) ===
+04/12 08:31:06 INFO    Prezzo 46363.89 | medie 54132.45/59333.11 trend GIU | notizie -0.48 su 127 (3 nuove, 3 da Claude) | 0.1s
+04/12 08:31:06 INFO       (-0.9 r1.0 claude) Bitcoin hits two-year low over AI encryption fears - BBC
+04/12 08:31:06 INFO       (-0.9 r0.9 claude) Why Is Crypto Down Today: Market Value Falls Below $2 Trillion as Bitcoin Drops 9% - Bitcoin Foundation
+04/12 08:31:06 INFO       (-0.8 r1.0 claude) Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The Herald Journal
+04/12 08:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
