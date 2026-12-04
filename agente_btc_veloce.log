@@ -11632,3 +11632,9 @@
 04/12 22:45:47 INFO       (-0.9 r1.0 claude) Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
 04/12 22:45:47 INFO       (-0.8 r1.0 claude) Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance
 04/12 22:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 23:01:19 INFO    === btc_veloce (BTC-EUR) ===
+04/12 23:01:19 INFO    Prezzo 42427.65 | medie 44242.21/44865.50 trend GIU | notizie -0.47 su 112 (9 nuove, 9 da Claude) | 0.2s
+04/12 23:01:19 INFO       (-0.9 r1.0 claude) Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deep
+04/12 23:01:19 INFO       (-0.8 r0.9 claude) Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness - Investor's Business Daily
+04/12 23:01:19 INFO       (-0.9 r1.0 claude) Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
+04/12 23:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
