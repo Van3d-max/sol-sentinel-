@@ -3302,3 +3302,10 @@
 04/12 09:31:04 INFO       (-0.8 r0.9 claude) Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic 
 04/12 09:31:04 INFO       (-0.9 r0.9 claude) Why Is Crypto Down Today: Market Value Falls Below $2 Trillion as Bitcoin Drops 9% - Bitcoin Foundation
 04/12 09:31:04 INFO    -> ATTENDI: trend orario non rialzista
+04/12 10:31:09 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 10:31:09 INFO    Trend superiore (ONE_DAY): GIU
+04/12 10:31:09 INFO    Prezzo 47607.66 | medie 48349.57/51385.08 trend GIU | notizie -0.44 su 117 (4 nuove, 4 da Claude) | 0.4s
+04/12 10:31:09 INFO       (-0.8 r0.9 claude) 'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens - Yahoo Finance
+04/12 10:31:09 INFO       (-0.9 r1.0 claude) Bitcoin plunges to two-year-low as investors rattled by AI warnings - Yahoo Finance
+04/12 10:31:09 INFO       (-0.8 r1.0 claude) Bitcoin Falls Further on Mounting Encryption Security Concerns - WSJ
+04/12 10:31:09 INFO    -> ATTENDI: trend orario non rialzista
