@@ -18975,3 +18975,9 @@
 04/12 01:15:48 INFO       rialzista: Il prezzo (64,19) è sopra le medie mobili a 10 e 30 periodi (63,90 e 63,84), indicando un lieve trend rialzista, e la volatilità giornaliera contenuta (ATR 0,62) rende il rischio di ingresso relativamente basso.
 04/12 01:15:48 INFO       ribassista: Il vantaggio sul prezzo è minimo (circa 0,5% sopra le medie), il punteggio delle notizie è quasi neutro (0,056) e i titoli recenti più pesanti sono negativi, tra allarmi quantistici della NSA, timori sui tassi della Fed e deflussi dagli ETF.
 04/12 01:15:48 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il trend è appena positivo, il sentiment è neutro con titoli recenti prevalentemente negativi e non c'è un catalizzatore chiaro che giustifichi un ingresso spot.
+04/12 01:31:02 INFO    === veloce (SOL-EUR) ===
+04/12 01:31:03 INFO    Prezzo 63.9600 | medie 63.8733/63.8800 trend GIU | notizie +0.07 su 59 (1 nuove, 1 da Claude) | 0.1s
+04/12 01:31:03 INFO       (+0.1 r0.9 claude) Solana Foundation Sets Post-Quantum Roadmap, Targets Asset Protection by End of March 2027 - BigGo Finance
+04/12 01:31:03 INFO       (-0.7 r0.9 claude) Solana Slips Below $63 as NSA Quantum Warning and Fed Rate Fears Rattle Crypto Markets - BigGo Finance
+04/12 01:31:03 INFO       (+0.6 r0.9 claude) Allfunds selects Solana for $2T on-chain platform, boosting blockchain adoption - Crypto Briefing
+04/12 01:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
