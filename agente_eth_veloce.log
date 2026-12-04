@@ -11389,3 +11389,11 @@
 04/12 14:45:55 INFO       rialzista: Il prezzo ha una volatilità giornaliera contenuta (ATR circa 13 dollari, poco meno dell'1%) e i commenti di BlackRock sulla condivisione delle commissioni dei Layer-2 potrebbero sostenere il valore di ETH nel medio periodo.
 04/12 14:45:55 INFO       ribassista: Il prezzo (1439,46) è sotto sia la media a 10 periodi (1459,39) sia quella a 30 (1453,62), il punteggio delle notizie è quasi neutro (0,048) e il titolo sul calo verso 1.550 dollari segnala una pressione di vendita ancora in corso.
 04/12 14:45:55 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono contrastanti: il trend di breve termine è negativo, il sentiment è neutro e il segnale rialzista dei commenti di BlackRock non basta a giustificare un acquisto spot in un contesto di vendite attive.
+04/12 15:01:19 INFO    === eth_veloce (ETH-EUR) ===
+04/12 15:01:19 INFO    Prezzo 1442.84 | medie 1456.80/1454.24 trend SU | notizie +0.05 su 60 (0 nuove, 0 da Claude) | 0.3s
+04/12 15:01:19 INFO       (-1.0 r1.0 claude) Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - CryptoRank
+04/12 15:01:19 INFO       (+0.5 r0.9 claude) BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value - BigGo Finance
+04/12 15:01:19 INFO       (+0.4 r0.9 claude) BlackRock Says Ethereum Value Could Rise if Layer-2s Share Fees With Mainnet - bloomingbit
+04/12 15:01:22 INFO       rialzista: Il BlackRock pubblicato sulla condivisione delle commissioni dei Layer-2 con la mainnet di Ethereum potrebbe sostenere il valore del token nel medio periodo.
+04/12 15:01:22 INFO       ribassista: Il prezzo (1442,84) è sotto sia la media a 10 periodi (1456,80) sia quella a 30 (1454,24), e il titolo sul calo verso 1.550 segnala una pressione di vendita in corso.
+04/12 15:01:22 INFO    -> BLOCCATO DAL DIBATTITO: Con prezzo sotto entrambe le medie, notizie contrastanti e un punteggio sentiment quasi neutro (0,048), non ci sono segnali sufficienti per giustificare un acquisto spot senza leva con un ATR giornaliero di circa 13 punti.
