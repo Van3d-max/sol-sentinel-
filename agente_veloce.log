@@ -19215,3 +19215,9 @@
 04/12 11:31:00 INFO       (-0.6 r0.9 claude) Standard Chartered Trims Solana Year-End Call to $250 as SOL Sinks Below $68 - BigGo Finance
 04/12 11:31:00 INFO       (+0.1 r0.9 claude) Grok AI Predicts Solana Reversal to $181 by 2027 - Cryptonews
 04/12 11:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 11:45:45 INFO    === veloce (SOL-EUR) ===
+04/12 11:45:45 INFO    Prezzo 62.1000 | medie 62.0889/62.0719 trend SU | notizie -0.02 su 56 (1 nuove, 1 da Claude) | 0.2s
+04/12 11:45:45 INFO       (+0.3 r0.9 claude) Solana Foundation joins Hong Kong’s tokenized securities framework initiative - Crypto Briefing
+04/12 11:45:45 INFO       (-0.6 r0.9 claude) Standard Chartered Trims Solana Year-End Call to $250 as SOL Sinks Below $68 - BigGo Finance
+04/12 11:45:45 INFO       (+0.1 r0.9 claude) Grok AI Predicts Solana Reversal to $181 by 2027 - Cryptonews
+04/12 11:45:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
