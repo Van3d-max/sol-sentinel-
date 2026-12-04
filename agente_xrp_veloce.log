@@ -11323,3 +11323,9 @@
 04/12 23:01:20 INFO    === xrp_veloce (XRP-EUR) ===
 04/12 23:01:20 INFO    Prezzo 0.6693 | medie 0.707167/0.713519 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 04/12 23:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 23:15:46 INFO    === xrp_veloce (XRP-EUR) ===
+04/12 23:15:46 INFO    Prezzo 0.6454 | medie 0.698911/0.709657 trend GIU | notizie -0.23 su 59 (2 nuove, 2 da Claude) | 0.2s
+04/12 23:15:46 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security - FXEmpire
+04/12 23:15:46 INFO       (-0.7 r0.9 claude) XRP Lost 10% To $0.76 As Bitcoin Falls Rapidly - MarketForces Africa
+04/12 23:15:46 INFO       (-0.3 r0.9 claude) What's Behind XRP's Underperformance? Here's Why Dogecoin, Cardano and Shiba Inu Have Held Up Better Than XRP 
+04/12 23:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
