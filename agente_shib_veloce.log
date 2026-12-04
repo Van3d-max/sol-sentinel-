@@ -10667,3 +10667,6 @@
 04/12 06:46:34 INFO    === shib_veloce (SHIB-EUR) ===
 04/12 06:46:34 INFO    Prezzo 3.2e-06 | medie 3.21889e-06/3.23952e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 04/12 06:46:34 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 07:01:19 INFO    === shib_veloce (SHIB-EUR) ===
+04/12 07:01:19 INFO    Prezzo 3.21e-06 | medie 3.21556e-06/3.23667e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+04/12 07:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
