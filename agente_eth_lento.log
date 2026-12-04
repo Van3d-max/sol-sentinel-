@@ -2763,3 +2763,9 @@
 03/12 23:31:10 INFO       (+0.1 r0.7 claude) EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack
 03/12 23:31:10 INFO       (+0.0 r0.7 claude) Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography
 03/12 23:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 00:32:25 INFO    === eth_lento (ETH-EUR) ===
+04/12 00:32:25 INFO    Prezzo 1496.48 | medie 1521.51/1680.34 trend GIU | notizie -0.15 su 86 (0 nuove, 0 da Claude) | 0.1s
+04/12 00:32:25 INFO       (-0.7 r1.0 claude) Ethereum (ETH) Sinked Under $1.5K: Final Capitulation or Real Meltdown Ahead? - CryptoRank
+04/12 00:32:25 INFO       (-0.3 r1.0 claude) Ethereum Price Hits 20-Month Low, Recovers Above $1,600 - Cryptonews.net
+04/12 00:32:25 INFO       (-0.5 r1.0 claude) Ethereum (ETH) Sank Under $1.5K: Final Capitulation or Real Meltdown Ahead? - CryptoPotato
+04/12 00:32:25 INFO    -> ATTENDI: trend giornaliero non rialzista

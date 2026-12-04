@@ -18943,3 +18943,11 @@
 04/12 00:15:48 INFO       rialzista: Il prezzo (63,52) si mantiene sopra la media a 30 giorni (63,38) e la notizia di Allfunds che adotta Solana per una piattaforma on-chain da 2T$ offre un catalizzatore strutturale positivo.
 04/12 00:15:48 INFO       ribassista: Il prezzo è sceso sotto la media a 10 giorni (64,23), le notizie negative su rischi macro e flussi ETF pesano più di quelle positive, e il punteggio complessivo (0,048) è quasi neutro.
 04/12 00:15:48 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole e contraddittorio: il prezzo è sotto la media breve, il sentiment è neutro e non c'è un vantaggio chiaro che giustifichi l'esposizione spot senza leva con una volatilità giornaliera di circa 1%.
+04/12 00:32:20 INFO    === veloce (SOL-EUR) ===
+04/12 00:32:20 INFO    Prezzo 64.0400 | medie 64.1544/63.4705 trend SU | notizie +0.05 su 58 (1 nuove, 1 da Claude) | 0.2s
+04/12 00:32:20 INFO       (-0.7 r0.9 claude) Solana Slips Below $63 as NSA Quantum Warning and Fed Rate Fears Rattle Crypto Markets - BigGo Finance
+04/12 00:32:20 INFO       (-0.5 r1.0 claude) Solana closes lower with institutional ETF flows and liquidity concerns in focus - Traders Union
+04/12 00:32:20 INFO       (+0.6 r0.9 claude) Allfunds selects Solana for $2T on-chain platform, boosting blockchain adoption - Crypto Briefing
+04/12 00:32:24 INFO       rialzista: Il prezzo (64,04) resta sopra la media a 30 giorni (63,47) e la notizia di Allfunds che adotta Solana per una piattaforma on-chain da 2 trilioni di dollari offre un sostegno fondamentale.
+04/12 00:32:24 INFO       ribassista: Il prezzo è scivolato sotto la media a 10 giorni (64,15), due titoli su tre sono negativi (rischi macro legati alla NSA e alla Fed, deflussi dagli ETF) e il punteggio complessivo delle notizie è quasi neutro (0,051).
+04/12 00:32:24 INFO    -> BLOCCATO DAL DIBATTITO: Segnali tecnici e fondamentali contrastanti, punteggio delle notizie quasi neutro e rischio di ulteriore ribasso non compensato da evidenze abbastanza solide per giustificare un acquisto spot.

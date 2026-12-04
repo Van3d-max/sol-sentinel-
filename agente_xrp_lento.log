@@ -2715,3 +2715,9 @@
 03/12 23:31:16 INFO    === xrp_lento (XRP-EUR) ===
 03/12 23:31:16 INFO    Prezzo 0.7858 | medie 0.85954/0.918553 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 03/12 23:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 00:32:28 INFO    === xrp_lento (XRP-EUR) ===
+04/12 00:32:28 INFO    Prezzo 0.7961 | medie 0.85193/0.906823 trend GIU | notizie -0.23 su 64 (1 nuove, 1 da Claude) | 0.1s
+04/12 00:32:28 INFO       (-0.8 r1.0 claude) XRP Price Craters to $0.84 as Traders Brace for Even Deeper December Sell-Off - Cryptonews.net
+04/12 00:32:28 INFO       (-0.7 r0.9 claude) XRP Suffers Huge Loss As Top Cryptocurrencies Plunge - MarketForces Africa
+04/12 00:32:28 INFO       (-0.6 r1.0 claude) XRP News Today: Can XRP Avoid a Drop to $0.50 After Hitting a Two-Year Low? - Coinpaper
+04/12 00:32:28 INFO    -> ATTENDI: trend giornaliero non rialzista

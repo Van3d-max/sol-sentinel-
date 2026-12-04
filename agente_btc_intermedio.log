@@ -3232,3 +3232,10 @@
 03/12 23:31:12 INFO       (-0.8 r1.0 claude) Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - The Motley 
 03/12 23:31:12 INFO       (-0.7 r0.9 claude) Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ
 03/12 23:31:12 INFO    -> ATTENDI: trend orario non rialzista
+04/12 00:32:26 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 00:32:26 INFO    Trend superiore (ONE_DAY): GIU
+04/12 00:32:26 INFO    Prezzo 49104.81 | medie 49722.37/52864.67 trend GIU | notizie -0.44 su 136 (1 nuove, 1 da Claude) | 0.2s
+04/12 00:32:26 INFO       (-0.8 r1.0 claude) Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq
+04/12 00:32:26 INFO       (-0.7 r0.9 claude) Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ
+04/12 00:32:26 INFO       (-0.7 r0.9 claude) Bitcoin plummets on cryptography fears sparked by AI warnings - Axios
+04/12 00:32:26 INFO    -> ATTENDI: trend orario non rialzista
