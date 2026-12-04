@@ -10505,3 +10505,11 @@
 03/12 23:46:00 INFO       rialzista: Le notizie recenti sono prevalentemente positive (inclusione in ETP europei e nel Coinbase 50 ETF, e tenuta del prezzo nonostante afflussi di token verso gli exchange), e un rimbalzo è possibile.
 03/12 23:46:00 INFO       ribassista: Gli indicatori tecnici (media 10, media 30 e ATR) risultano tutti a 0,0, quindi non è possibile verificare trend o volatilità, e il punteggio delle notizie (0,133) è debole.
 03/12 23:46:00 INFO    -> BLOCCATO DAL DIBATTITO: I dati tecnici mancanti (medie mobili e ATR a zero) rendono impossibile valutare rischio e trend su un asset molto volatile come SHIB, e il segnale dalle notizie è troppo debole per giustificare l'acquisto.
+04/12 00:01:25 INFO    === shib_veloce (SHIB-EUR) ===
+04/12 00:01:25 INFO    Prezzo 3.24e-06 | medie 3.26778e-06/3.24333e-06 trend SU | notizie +0.13 su 21 (0 nuove, 0 da Claude) | 0.2s
+04/12 00:01:25 INFO       (+0.2 r1.0 claude) Shiba Inu holds up despite influx of over 700 billion tokens into exchanges; rebound possible - 디지털투데이
+04/12 00:01:25 INFO       (+0.4 r0.9 claude) Shiba Inu was added to Virtune’s Coinbase 50 ET... - Pluang
+04/12 00:01:25 INFO       (+0.4 r0.9 claude) Shiba Inu Breaks Into Europe’s Big-League ETPs - DailyCoin
+04/12 00:01:28 INFO       rialzista: Le notizie sono moderatamente positive, con l'inclusione di SHIB in nuovi prodotti ETP e un possibile rimbalzo dopo l'afflusso di token sugli exchange.
+04/12 00:01:28 INFO       ribassista: I dati di mercato sono incompleti (medie mobili a 0 e ATR a 0), quindi non è possibile valutare trend, volatilità o un livello di stop-loss, mentre SHIB resta un asset molto volatile e speculativo.
+04/12 00:01:28 INFO    -> BLOCCATO DAL DIBATTITO: Le medie mobili a 10 e 30 periodi e l'ATR risultano pari a zero, il che indica dati di mercato mancanti o non validi; senza questi indicatori non si può dimensionare il rischio né definire uno stop, e il punteggio delle notizie (0.131) è troppo debole per giustificare l'acquisto spot di un asset così volatile.

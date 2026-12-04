@@ -18927,3 +18927,11 @@
 03/12 23:45:49 INFO       rialzista: Il prezzo (63,7) resta sopra la media a 30 giorni (63,25), e il punteggio delle notizie è leggermente positivo (+0,048) grazie all'adozione di Solana da parte di Allfunds.
 03/12 23:45:49 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (64,39), il sentiment è misto con titoli negativi su tassi, flussi ETF e liquidità, e il rischio macro resta elevato.
 03/12 23:45:49 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti: il momentum di breve periodo è negativo, il punteggio delle notizie è quasi neutro e il contesto macro pesa sul sentiment, quindi non c'è un vantaggio sufficiente per aprire una posizione spot.
+04/12 00:01:18 INFO    === veloce (SOL-EUR) ===
+04/12 00:01:19 INFO    Prezzo 63.6200 | medie 64.2944/63.3067 trend SU | notizie +0.05 su 59 (0 nuove, 0 da Claude) | 0.2s
+04/12 00:01:19 INFO       (-0.7 r0.9 claude) Solana Slips Below $63 as NSA Quantum Warning and Fed Rate Fears Rattle Crypto Markets - BigGo Finance
+04/12 00:01:19 INFO       (-0.5 r1.0 claude) Solana closes lower with institutional ETF flows and liquidity concerns in focus - Traders Union
+04/12 00:01:19 INFO       (+0.6 r0.9 claude) Allfunds selects Solana for $2T on-chain platform, boosting blockchain adoption - Crypto Briefing
+04/12 00:01:21 INFO       rialzista: Il prezzo (63,62) resta sopra la media mobile a 30 periodi (63,31), suggerendo un trend di fondo ancora intatto, e l'adozione istituzionale come l'accordo Allfunds offre un catalizzatore potenziale.
+04/12 00:01:21 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (64,29) e il punteggio delle notizie è quasi neutro (0,048) con titoli negativi su ETF, liquidità e tassi, quindi il momentum a breve è debole.
+04/12 00:01:21 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono contrastanti e il segnale di momentum a breve termine è negativo con un sentiment neutro, quindi non giustifica un acquisto spot senza una conferma più chiara.
