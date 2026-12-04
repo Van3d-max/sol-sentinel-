@@ -18967,3 +18967,11 @@
 04/12 01:01:53 INFO       rialzista: Il prezzo (64,12) si trova sopra le medie mobili a 10 e 30 periodi, indicando un trend di breve-medio termine leggermente positivo, e il sentiment medio delle notizie è quasi neutro (+0,057).
 04/12 01:01:53 INFO       ribassista: Il titolo è appena sceso sotto 63 dollari su timori legati a un avvertimento della NSA sul quantum e alle preoccupazioni sui tassi della Fed, con flussi ETF istituzionali negativi e liquidità in calo.
 04/12 01:01:53 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è debole (prezzo a soli circa 0,3% sopra la media a 10 periodi) e le notizie recenti, con un titolo molto negativo e rischi macro e di liquidità, non giustificano un acquisto spot non leveraggiato.
+04/12 01:15:44 INFO    === veloce (SOL-EUR) ===
+04/12 01:15:44 INFO    Prezzo 64.1900 | medie 63.9000/63.8443 trend SU | notizie +0.06 su 59 (0 nuove, 0 da Claude) | 0.3s
+04/12 01:15:44 INFO       (+0.1 r0.9 claude) Solana Foundation Sets Post-Quantum Roadmap, Targets Asset Protection by End of March 2027 - BigGo Finance
+04/12 01:15:44 INFO       (-0.7 r0.9 claude) Solana Slips Below $63 as NSA Quantum Warning and Fed Rate Fears Rattle Crypto Markets - BigGo Finance
+04/12 01:15:44 INFO       (-0.5 r1.0 claude) Solana closes lower with institutional ETF flows and liquidity concerns in focus - Traders Union
+04/12 01:15:48 INFO       rialzista: Il prezzo (64,19) è sopra le medie mobili a 10 e 30 periodi (63,90 e 63,84), indicando un lieve trend rialzista, e la volatilità giornaliera contenuta (ATR 0,62) rende il rischio di ingresso relativamente basso.
+04/12 01:15:48 INFO       ribassista: Il vantaggio sul prezzo è minimo (circa 0,5% sopra le medie), il punteggio delle notizie è quasi neutro (0,056) e i titoli recenti più pesanti sono negativi, tra allarmi quantistici della NSA, timori sui tassi della Fed e deflussi dagli ETF.
+04/12 01:15:48 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il trend è appena positivo, il sentiment è neutro con titoli recenti prevalentemente negativi e non c'è un catalizzatore chiaro che giustifichi un ingresso spot.
