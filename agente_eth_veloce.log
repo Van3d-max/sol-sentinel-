@@ -11365,3 +11365,11 @@
 04/12 14:01:13 INFO       rialzista: Il prezzo (1456,32) resta sopra la media a 30 giorni (1450,11) e il sentiment delle notizie è leggermente positivo (0,214), con il commento di BlackRock sulla condivisione delle commissioni L2 che potrebbe sostenere il valore di ETH.
 04/12 14:01:13 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (1460,09), quindi non c'è un trend rialzista chiaro, e i titoli più recenti sono deboli o non riguardano ETH direttamente, come l'exploit di ApeChain.
 04/12 14:01:13 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti e il sentiment positivo è debole, con il prezzo tra le medie senza una direzione confermata, quindi il rischio di un acquisto spot non è giustificato.
+04/12 14:15:50 INFO    === eth_veloce (ETH-EUR) ===
+04/12 14:15:50 INFO    Prezzo 1456.78 | medie 1461.08/1451.25 trend SU | notizie +0.04 su 66 (3 nuove, 3 da Claude) | 0.3s
+04/12 14:15:50 INFO       (-1.0 r1.0 claude) Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - CryptoRank
+04/12 14:15:50 INFO       (+0.5 r0.9 claude) BlackRock: Layer-2 Fees Should Be Partly Shared With Ethereum to Boost Token Value - BigGo Finance
+04/12 14:15:50 INFO       (+0.4 r0.9 claude) BlackRock Says Ethereum Value Could Rise if Layer-2s Share Fees With Mainnet - bloomingbit
+04/12 14:15:53 INFO       rialzista: Il prezzo (1456,78) resta sopra la media a 30 periodi (1451,25) e i commenti di BlackRock sulla condivisione delle commissioni dei layer-2 possono sostenere il valore di ETH.
+04/12 14:15:53 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (1461,08), il titolo di sell-off con score -1,0 pesa sul sentiment e il punteggio medio delle notizie è quasi neutro (0,044).
+04/12 14:15:53 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti e deboli: il prezzo è tra le due medie, il sentiment delle notizie è neutro e la volatilità giornaliera (ATR 11,58) è elevata rispetto a un ingresso spot senza stop definito, quindi il rischio non è giustificato.
