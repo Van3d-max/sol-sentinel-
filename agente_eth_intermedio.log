@@ -3311,3 +3311,10 @@
 04/12 13:31:05 INFO       (+0.4 r0.9 claude) BlackRock Says Ethereum Value Could Rise if Layer-2s Share Fees With Mainnet - bloomingbit
 04/12 13:31:05 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
 04/12 13:31:05 INFO    -> ATTENDI: trend orario non rialzista
+04/12 14:31:08 INFO    === eth_intermedio (ETH-EUR) ===
+04/12 14:31:08 INFO    Trend superiore (ONE_DAY): GIU
+04/12 14:31:08 INFO    Prezzo 1464.43 | medie 1462.46/1482.77 trend GIU | notizie +0.20 su 3 (0 nuove, 0 da Claude) | 0.4s
+04/12 14:31:08 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+04/12 14:31:08 INFO       (+0.1 r0.9 claude) Ethereum’s next post-quantum test puts 65,536 validators on the clock
+04/12 14:31:08 INFO       (-0.1 r0.1 claude) ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers
+04/12 14:31:08 INFO    -> ATTENDI: trend orario non rialzista

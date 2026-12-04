@@ -11373,3 +11373,11 @@
 04/12 14:15:53 INFO       rialzista: Il prezzo (1456,78) resta sopra la media a 30 periodi (1451,25) e i commenti di BlackRock sulla condivisione delle commissioni dei layer-2 possono sostenere il valore di ETH.
 04/12 14:15:53 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (1461,08), il titolo di sell-off con score -1,0 pesa sul sentiment e il punteggio medio delle notizie è quasi neutro (0,044).
 04/12 14:15:53 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti e deboli: il prezzo è tra le due medie, il sentiment delle notizie è neutro e la volatilità giornaliera (ATR 11,58) è elevata rispetto a un ingresso spot senza stop definito, quindi il rischio non è giustificato.
+04/12 14:31:02 INFO    === eth_veloce (ETH-EUR) ===
+04/12 14:31:03 INFO    Prezzo 1465.15 | medie 1462.45/1453.01 trend SU | notizie +0.21 su 3 (0 nuove, 0 da Claude) | 0.3s
+04/12 14:31:03 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+04/12 14:31:03 INFO       (+0.1 r0.9 claude) Ethereum’s next post-quantum test puts 65,536 validators on the clock
+04/12 14:31:03 INFO       (-0.1 r0.1 claude) ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers
+04/12 14:31:07 INFO       rialzista: Il prezzo (1465,15) è sopra la media mobile a 10 periodi (1462,45) e quella a 30 (1453,01), con le medie in salita e un punteggio notizie positivo (0,206) trainato dal commento di BlackRock sulla condivisione delle commissioni L2.
+04/12 14:31:07 INFO       ribassista: Il prezzo supera la media a 10 periodi di appena lo 0,19%, circa un sedicesimo dell'ATR giornaliero, quindi il segnale di trend è marginale e le notizie sono miste, con un titolo negativo su ApeChain e un'altra solo debolmente positiva sui test post-quantistici.
+04/12 14:31:08 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio tecnico è troppo sottile (prezzo quasi sulla media a 10 periodi) e il sentiment misto non giustifica l'ingresso senza uno stop-loss definito, quindi l'evidenza è debole.
