@@ -11152,3 +11152,9 @@
 04/12 02:45:54 INFO       (-0.8 r0.9 claude) Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - WCTV
 04/12 02:45:54 INFO       (-0.9 r1.0 claude) Bitcoin plummets on fears sparked by AI warnings - Axios
 04/12 02:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 03:01:18 INFO    === btc_veloce (BTC-EUR) ===
+04/12 03:01:18 INFO    Prezzo 48110.60 | medie 48558.86/48993.88 trend GIU | notizie -0.18 su 41 (0 nuove, 0 da Claude) | 0.2s
+04/12 03:01:18 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
+04/12 03:01:18 INFO       (-0.4 r0.9 claude) Bitcoin untouched since 2009 moves one day after NSA quantum security warning
+04/12 03:01:18 INFO       (-0.7 r0.9 claude) Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks
+04/12 03:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
