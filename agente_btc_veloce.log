@@ -11218,3 +11218,9 @@
 04/12 05:31:05 INFO       (-0.3 r0.9 claude) Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’
 04/12 05:31:05 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
 04/12 05:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 05:45:50 INFO    === btc_veloce (BTC-EUR) ===
+04/12 05:45:50 INFO    Prezzo 47963.66 | medie 47906.27/48292.07 trend GIU | notizie -0.41 su 135 (6 nuove, 6 da Claude) | 0.3s
+04/12 05:45:50 INFO       (-0.8 r0.9 claude) Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low - U.S. News & World Report
+04/12 05:45:50 INFO       (-0.7 r1.0 claude) Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
+04/12 05:45:50 INFO       (-0.9 r1.0 claude) Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’ - South China Morning Post
+04/12 05:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
