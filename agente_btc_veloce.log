@@ -11416,3 +11416,9 @@
 04/12 13:45:50 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 04/12 13:45:50 INFO       (-0.7 r1.0 claude) Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Proactive financial news
 04/12 13:45:50 INFO    -> ATTENDI: notizia shock: Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Proactive 
+04/12 14:01:13 INFO    === btc_veloce (BTC-EUR) ===
+04/12 14:01:13 INFO    Prezzo 47908.17 | medie 47982.96/47549.88 trend SU | notizie -0.22 su 28 (0 nuove, 0 da Claude) | 0.2s
+04/12 14:01:13 INFO       (-0.6 r0.9 claude) Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal
+04/12 14:01:13 INFO       (-0.6 r0.9 claude) Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target
+04/12 14:01:13 INFO       (-0.7 r0.9 claude) Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse
+04/12 14:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.22)
