@@ -3266,3 +3266,10 @@
 04/12 14:31:16 INFO    Trend superiore (ONE_DAY): GIU
 04/12 14:31:16 INFO    Prezzo 0.7577 | medie 0.77701/0.815428 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 04/12 14:31:16 INFO    -> ATTENDI: trend orario non rialzista
+04/12 15:31:20 INFO    === xrp_intermedio (XRP-EUR) ===
+04/12 15:31:21 INFO    Trend superiore (ONE_DAY): GIU
+04/12 15:31:21 INFO    Prezzo 0.7403 | medie 0.77554/0.81317 trend GIU | notizie -0.05 su 50 (1 nuove, 1 da Claude) | 0.3s
+04/12 15:31:21 INFO       (+0.7 r0.9 claude) XRP ETF Record First December Inflows - Cointribune
+04/12 15:31:21 INFO       (-0.4 r1.0 claude) XRP price hits a two-year low: can Ripple’s quantum rescue plan stop the bleeding? - Cryptonews.net
+04/12 15:31:21 INFO       (-0.8 r1.0 claude) XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations - BigGo Finance
+04/12 15:31:21 INFO    -> ATTENDI: trend orario non rialzista

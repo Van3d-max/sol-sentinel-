@@ -11452,3 +11452,9 @@
 04/12 15:15:50 INFO       (-0.7 r1.0 claude) Cryptocurrencies tumble as Bitcoin falls below $52,000 - AP News
 04/12 15:15:50 INFO       (-0.9 r1.0 claude) Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Yahoo Finance
 04/12 15:15:50 INFO    -> ATTENDI: notizia shock: Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge - Yahoo Finance
+04/12 15:31:18 INFO    === btc_veloce (BTC-EUR) ===
+04/12 15:31:18 INFO    Prezzo 46866.90 | medie 47665.57/47694.13 trend GIU | notizie -0.33 su 102 (4 nuove, 4 da Claude) | 0.3s
+04/12 15:31:18 INFO       (-0.8 r1.0 claude) Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge - Yahoo Finance
+04/12 15:31:18 INFO       (-0.8 r0.9 claude) Bitcoin tumbles to $51,000 as AI security fears wipe $190 billion from crypto market - Yahoo Finance
+04/12 15:31:18 INFO       (-0.8 r1.0 claude) Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters
+04/12 15:31:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
