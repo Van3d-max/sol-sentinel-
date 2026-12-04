@@ -11183,3 +11183,9 @@
 04/12 06:31:04 INFO       (-0.7 r0.7 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025
 04/12 06:31:04 INFO       (+0.2 r0.9 claude) Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? - Crypto News
 04/12 06:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 06:46:10 INFO    === eth_veloce (ETH-EUR) ===
+04/12 06:46:10 INFO    Prezzo 1450.89 | medie 1447.66/1462.78 trend GIU | notizie +0.04 su 3 (0 nuove, 0 da Claude) | 0.2s
+04/12 06:46:10 INFO       (+0.3 r0.8 claude) Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice
+04/12 06:46:10 INFO       (-0.1 r0.1 claude) ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers
+04/12 06:46:10 INFO       (+0.0 r0.7 claude) Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography
+04/12 06:46:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
