@@ -11261,3 +11261,9 @@
 04/12 09:45:43 INFO       (-0.7 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreat
 04/12 09:45:43 INFO       (-0.7 r0.7 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025
 04/12 09:45:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 10:01:14 INFO    === eth_veloce (ETH-EUR) ===
+04/12 10:01:14 INFO    Prezzo 1429.38 | medie 1428.63/1436.55 trend GIU | notizie -0.02 su 68 (2 nuove, 2 da Claude) | 0.3s
+04/12 10:01:14 INFO       (-0.7 r1.0 claude) Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - Coinpedia
+04/12 10:01:14 INFO       (-0.7 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreat
+04/12 10:01:14 INFO       (-0.7 r0.7 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025
+04/12 10:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
