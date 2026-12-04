@@ -10679,3 +10679,9 @@
 04/12 07:31:16 INFO    === shib_veloce (SHIB-EUR) ===
 04/12 07:31:16 INFO    Prezzo 3.19e-06 | medie 3.20889e-06/3.23238e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 04/12 07:31:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 07:45:51 INFO    === shib_veloce (SHIB-EUR) ===
+04/12 07:45:51 INFO    Prezzo 3.19e-06 | medie 3.20889e-06/3.23238e-06 trend GIU | notizie -0.42 su 7 (1 nuove, 1 da Claude) | 0.1s
+04/12 07:45:51 INFO       (-0.8 r0.9 claude) Shiba Inu fell to its lowest Kraken level since 2021 as a quantum-computing warning preceded broad crypto sell
+04/12 07:45:51 INFO       (+0.2 r1.0 claude) Shiba Inu holds up despite influx of over 700 billion tokens into exchanges; rebound possible - 디지털투데이
+04/12 07:45:51 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+04/12 07:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

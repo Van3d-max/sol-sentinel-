@@ -10957,3 +10957,9 @@
 04/12 07:31:15 INFO    Prezzo 0.7801 | medie 0.777322/0.781229 trend GIU | notizie -0.14 su 1 (0 nuove, 0 da Claude) | 0.3s
 04/12 07:31:15 INFO       (-0.5 r0.9 claude) XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses
 04/12 07:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 07:45:50 INFO    === xrp_veloce (XRP-EUR) ===
+04/12 07:45:51 INFO    Prezzo 0.7744 | medie 0.776656/0.7806 trend GIU | notizie -0.23 su 51 (3 nuove, 3 da Claude) | 0.1s
+04/12 07:45:51 INFO       (-0.8 r0.9 claude) XRP Tumbles Below $0.85 as Quantum Fears Wipe $200 Billion From Crypto - BigGo Finance
+04/12 07:45:51 INFO       (-0.6 r1.0 claude) Why Is XRP Dropping So Much Today? - Coinpedia
+04/12 07:45:51 INFO       (-0.7 r0.9 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreat
+04/12 07:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

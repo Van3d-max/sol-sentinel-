@@ -11266,3 +11266,9 @@
 04/12 07:31:14 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
 04/12 07:31:14 INFO       (-0.8 r1.0 claude) Bitcoin at two-year low over AI encryption fears - BBC
 04/12 07:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 07:45:48 INFO    === btc_veloce (BTC-EUR) ===
+04/12 07:45:49 INFO    Prezzo 47271.10 | medie 47730.39/47888.10 trend GIU | notizie -0.41 su 119 (3 nuove, 3 da Claude) | 0.1s
+04/12 07:45:49 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures - TradingView
+04/12 07:45:49 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+04/12 07:45:49 INFO       (-0.6 r0.7 claude) Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target - The Block
+04/12 07:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
