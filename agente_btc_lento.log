@@ -2812,3 +2812,9 @@
 04/12 06:31:06 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
 04/12 06:31:06 INFO       (-0.7 r1.0 claude) Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
 04/12 06:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 07:31:14 INFO    === btc_lento (BTC-EUR) ===
+04/12 07:31:14 INFO    Prezzo 47679.52 | medie 54132.45/59333.11 trend GIU | notizie -0.47 su 127 (3 nuove, 3 da Claude) | 0.1s
+04/12 07:31:14 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures - TradingView
+04/12 07:31:14 INFO       (-0.8 r1.0 claude) Bitcoin at two-year low over AI encryption fears - BBC
+04/12 07:31:14 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+04/12 07:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista
