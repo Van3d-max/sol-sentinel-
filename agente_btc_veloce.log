@@ -11344,3 +11344,9 @@
 04/12 10:45:47 INFO       (-0.9 r1.0 claude) Bitcoin plunges to two-year-low as investors rattled by AI warnings - Yahoo Finance
 04/12 10:45:47 INFO       (-0.8 r1.0 claude) Bitcoin Falls Further on Mounting Encryption Security Concerns - WSJ
 04/12 10:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 11:01:19 INFO    === btc_veloce (BTC-EUR) ===
+04/12 11:01:19 INFO    Prezzo 47440.12 | medie 47188.03/47292.81 trend GIU | notizie -0.13 su 27 (1 nuove, 1 da Claude) | 0.2s
+04/12 11:01:19 INFO       (-0.6 r0.7 claude) Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
+04/12 11:01:19 INFO       (-0.1 r0.9 claude) Bitcoin price tags $50K as developers pledge January quantum ‘proposals’
+04/12 11:01:19 INFO       (-0.3 r0.9 claude) Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
+04/12 11:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
