@@ -3253,3 +3253,10 @@
 04/12 02:31:20 INFO       (-0.6 r0.7 claude) Asian shares rise on tech rally, bitcoin extends fall on encryption fear - Reuters
 04/12 02:31:20 INFO       (-0.7 r0.9 claude) Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned. - Yahoo Fi
 04/12 02:31:20 INFO    -> ATTENDI: trend orario non rialzista
+04/12 03:31:03 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 03:31:03 INFO    Trend superiore (ONE_DAY): GIU
+04/12 03:31:03 INFO    Prezzo 48551.26 | medie 49031.77/52470.73 trend GIU | notizie -0.45 su 136 (2 nuove, 2 da Claude) | 0.2s
+04/12 03:31:03 INFO       (-0.9 r1.0 claude) Bitcoin plummets on fears sparked by AI warnings - Axios
+04/12 03:31:03 INFO       (-0.9 r1.0 claude) Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’ - South China Morning Post
+04/12 03:31:03 INFO       (-0.8 r1.0 claude) Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - KOTA Territory News
+04/12 03:31:03 INFO    -> ATTENDI: trend orario non rialzista

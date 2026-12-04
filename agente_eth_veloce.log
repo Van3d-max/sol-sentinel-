@@ -11105,3 +11105,9 @@
 04/12 03:15:56 INFO    Prezzo 1471.16 | medie 1480.20/1492.27 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 04/12 03:15:56 INFO       (+0.0 r0.7 claude) Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography
 04/12 03:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 03:31:01 INFO    === eth_veloce (ETH-EUR) ===
+04/12 03:31:01 INFO    Prezzo 1479.17 | medie 1478.22/1490.37 trend GIU | notizie +0.07 su 3 (0 nuove, 0 da Claude) | 0.2s
+04/12 03:31:01 INFO       (+0.3 r0.8 claude) Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice
+04/12 03:31:01 INFO       (-0.1 r0.1 claude) ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers
+04/12 03:31:01 INFO       (+0.0 r0.7 claude) Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography
+04/12 03:31:01 INFO    -> ATTENDI: trend 15 minuti non rialzista

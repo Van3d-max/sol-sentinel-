@@ -2788,3 +2788,9 @@
 04/12 02:31:20 INFO       (-0.8 r1.0 claude) Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq
 04/12 02:31:20 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
 04/12 02:31:20 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 03:31:03 INFO    === btc_lento (BTC-EUR) ===
+04/12 03:31:04 INFO    Prezzo 48551.26 | medie 54132.45/59333.11 trend GIU | notizie -0.48 su 144 (2 nuove, 2 da Claude) | 0.1s
+04/12 03:31:04 INFO       (-0.9 r1.0 claude) Bitcoin plummets on fears sparked by AI warnings - Axios
+04/12 03:31:04 INFO       (-0.9 r1.0 claude) Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’ - South China Morning Post
+04/12 03:31:04 INFO       (-0.8 r1.0 claude) Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - KOTA Territory News
+04/12 03:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
