@@ -3372,3 +3372,10 @@
 04/12 19:31:06 INFO       (-0.7 r1.0 claude) Bitcoin falls below $50,000 threshold for 1st time since Feb-2024 - Anadolu Ajansı
 04/12 19:31:06 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024
 04/12 19:31:06 INFO    -> ATTENDI: trend orario non rialzista
+04/12 20:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 20:31:08 INFO    Trend superiore (ONE_DAY): GIU
+04/12 20:31:08 INFO    Prezzo 44252.81 | medie 47274.55/49745.38 trend GIU | notizie -0.42 su 120 (4 nuove, 4 da Claude) | 0.6s
+04/12 20:31:08 INFO       (-0.8 r1.0 claude) Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation
+04/12 20:31:08 INFO       (-0.8 r1.0 claude) Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Fox Business
+04/12 20:31:08 INFO       (-0.9 r1.0 claude) Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion - The Block
+04/12 20:31:08 INFO    -> ATTENDI: trend orario non rialzista
