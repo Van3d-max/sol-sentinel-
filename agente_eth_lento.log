@@ -2841,3 +2841,9 @@
 04/12 12:31:04 INFO       (-0.7 r0.7 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025
 04/12 12:31:04 INFO       (-0.7 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreat
 04/12 12:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 13:31:05 INFO    === eth_lento (ETH-EUR) ===
+04/12 13:31:05 INFO    Prezzo 1467.64 | medie 1521.51/1680.34 trend GIU | notizie -0.05 su 83 (4 nuove, 4 da Claude) | 0.1s
+04/12 13:31:05 INFO       (-1.0 r1.0 claude) Ethereum Price Falls Toward $1,550 as Crypto Sell-Off Deepens: What Is Driving ETH Lower? - CryptoRank
+04/12 13:31:05 INFO       (+0.4 r0.9 claude) BlackRock Says Ethereum Value Could Rise if Layer-2s Share Fees With Mainnet - bloomingbit
+04/12 13:31:05 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+04/12 13:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista

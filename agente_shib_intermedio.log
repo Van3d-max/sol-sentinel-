@@ -3167,3 +3167,10 @@
 04/12 12:31:09 INFO    Trend superiore (ONE_DAY): GIU
 04/12 12:31:09 INFO    Prezzo 3.17e-06 | medie 3.2055e-06/3.2654e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 04/12 12:31:09 INFO    -> ATTENDI: trend orario non rialzista
+04/12 13:31:10 INFO    === shib_intermedio (SHIB-EUR) ===
+04/12 13:31:10 INFO    Trend superiore (ONE_DAY): GIU
+04/12 13:31:10 INFO    Prezzo 3.2e-06 | medie 3.2015e-06/3.2618e-06 trend GIU | notizie -0.12 su 13 (0 nuove, 0 da Claude) | 0.3s
+04/12 13:31:10 INFO       (-0.8 r0.9 claude) Shiba Inu fell to its lowest Kraken level since 2021 as a quantum-computing warning preceded broad crypto sell
+04/12 13:31:10 INFO       (+0.3 r0.9 claude) Shiba Inu ambassador Shytoshi Kusama returned t... - Pluang
+04/12 13:31:10 INFO       (-0.7 r1.0 claude) Shiba Inu Falls 27% in 30 Days After Quantum Warning - www.tokenpost.com
+04/12 13:31:10 INFO    -> ATTENDI: trend orario non rialzista
