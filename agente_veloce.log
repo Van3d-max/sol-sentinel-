@@ -19235,3 +19235,11 @@
 04/12 12:15:48 INFO       rialzista: I partecipanti istituzionali stanno entrando nella tokenizzazione su Solana (Allfunds/Project Harmonia, Solana Foundation a Hong Kong), e il prezzo di 61,51 è vicino ai livelli recenti, con un ATR contenuto di 0,56 che limita il rischio giornaliero.
 04/12 12:15:48 INFO       ribassista: Il prezzo è sotto le medie mobili a 10 e 30 periodi (62,07 e 61,95), Standard Chartered ha tagliato il target di fine anno a 250 dollari, e il punteggio delle notizie è quasi neutro (0,025), quindi non c'è un catalizzatore sufficiente per un acquisto.
 04/12 12:15:48 INFO    -> BLOCCATO DAL DIBATTITO: Il trend di breve periodo è negativo, le notizie positive sono di natura istituzionale senza impatto immediato sul prezzo e il sentiment complessivo è neutro, quindi le prove a favore dell'acquisto sono troppo deboli per giustificare l'esposizione.
+04/12 12:30:59 INFO    === veloce (SOL-EUR) ===
+04/12 12:30:59 INFO    Prezzo 61.6900 | medie 62.0711/61.9248 trend SU | notizie +0.02 su 54 (0 nuove, 0 da Claude) | 0.2s
+04/12 12:30:59 INFO       (+0.3 r0.6 claude) Allfunds Blockchain and Solana Admit 29 Tokenised Funds to Project Harmonia - FF News
+04/12 12:30:59 INFO       (+0.3 r0.9 claude) Solana Foundation joins Hong Kong’s tokenized securities framework initiative - Crypto Briefing
+04/12 12:30:59 INFO       (-0.6 r0.9 claude) Standard Chartered Trims Solana Year-End Call to $250 as SOL Sinks Below $68 - BigGo Finance
+04/12 12:31:02 INFO       rialzista: Le notizie sull'adozione istituzionale (tokenizzazione con Allfunds, Solana Foundation a Hong Kong) suggeriscono un interesse di lungo periodo che potrebbe supportare un rimbalzo dal livello attuale.
+04/12 12:31:02 INFO       ribassista: Il prezzo (61,69) è sotto le medie mobili a 10 e 30 periodi, il sentiment è neutro (0,024) e il taglio del target da parte di Standard Chartered indica debolezza, quindi non c'è un segnale di acquisto convincente.
+04/12 12:31:02 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto entrambe le medie mobili, il punteggio delle notizie è neutro e il taglio del target di Standard Chartered segnala debolezza, quindi le prove a favore dell'acquisto sono insufficienti per assumere il rischio.

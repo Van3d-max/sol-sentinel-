@@ -3316,3 +3316,10 @@
 04/12 11:31:04 INFO       (-0.8 r1.0 claude) Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters
 04/12 11:31:04 INFO       (-0.8 r0.9 claude) Metaplanet May Sell 15% of Its Bitcoin Holdings, Scraps 100,000 BTC Target - Yahoo Finance
 04/12 11:31:04 INFO    -> ATTENDI: trend orario non rialzista
+04/12 12:31:06 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 12:31:06 INFO    Trend superiore (ONE_DAY): GIU
+04/12 12:31:06 INFO    Prezzo 48297.25 | medie 48119.92/51074.94 trend GIU | notizie -0.46 su 112 (2 nuove, 2 da Claude) | 0.2s
+04/12 12:31:06 INFO       (-0.8 r1.0 claude) Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations - 
+04/12 12:31:06 INFO       (-0.7 r1.0 claude) Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads - CoinDesk
+04/12 12:31:06 INFO       (-0.8 r0.9 claude) Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic 
+04/12 12:31:06 INFO    -> ATTENDI: trend orario non rialzista
