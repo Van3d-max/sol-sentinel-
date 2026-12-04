@@ -3241,3 +3241,10 @@
 04/12 10:31:12 INFO       (-0.7 r1.0 claude) XRP price hits a two-year low: can Ripple’s quantum rescue plan stop the bleeding? - TradingView
 04/12 10:31:12 INFO       (-0.5 r1.0 claude) What Is the True Price of XRP? This XRP Treasury Company Thinks It Might Be Zero. - Yahoo Finance
 04/12 10:31:12 INFO    -> ATTENDI: trend orario non rialzista
+04/12 11:31:06 INFO    === xrp_intermedio (XRP-EUR) ===
+04/12 11:31:06 INFO    Trend superiore (ONE_DAY): GIU
+04/12 11:31:06 INFO    Prezzo 0.7558 | medie 0.78448/0.821778 trend GIU | notizie -0.18 su 66 (2 nuove, 2 da Claude) | 0.2s
+04/12 11:31:06 INFO       (-0.8 r1.0 claude) XRP Slides to Two-Year Low as NSA Quantum Warning Triggers $33 Million in Liquidations - BigGo Finance
+04/12 11:31:06 INFO       (+0.5 r0.9 claude) XRP Ledger Payment Volume Jumps 584% as Funds Shift on Encryption Concerns - bloomingbit
+04/12 11:31:06 INFO       (-0.7 r1.0 claude) XRP price hits a two-year low: can Ripple’s quantum rescue plan stop the bleeding? - TradingView
+04/12 11:31:06 INFO    -> ATTENDI: trend orario non rialzista
