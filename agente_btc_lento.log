@@ -2902,3 +2902,9 @@
 04/12 21:31:08 INFO       (-0.8 r1.0 claude) Bitcoin drops below $50K - CNBC
 04/12 21:31:08 INFO       (-0.9 r1.0 claude) Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion - The Block
 04/12 21:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 22:31:07 INFO    === btc_lento (BTC-EUR) ===
+04/12 22:31:07 INFO    Prezzo 44390.26 | medie 54132.45/59333.11 trend GIU | notizie -0.43 su 143 (2 nuove, 2 da Claude) | 0.1s
+04/12 22:31:07 INFO       (-0.9 r1.0 claude) Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
+04/12 22:31:07 INFO       (-0.9 r1.0 claude) Bitcoin price news: BTC falls under $50,000 for first time since 2024 - CoinDesk
+04/12 22:31:07 INFO       (-0.8 r1.0 claude) Watch Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Bloomberg.com
+04/12 22:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista
