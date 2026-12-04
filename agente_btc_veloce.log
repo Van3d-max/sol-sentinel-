@@ -11236,3 +11236,9 @@
 04/12 06:15:49 INFO       (+0.6 r0.8 claude) JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts - Yahoo Finance
 04/12 06:15:49 INFO       (-0.7 r0.6 claude) Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - Yahoo Finance
 04/12 06:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 06:31:06 INFO    === btc_veloce (BTC-EUR) ===
+04/12 06:31:06 INFO    Prezzo 47966.64 | medie 47823.56/48118.04 trend GIU | notizie -0.33 su 137 (4 nuove, 4 da Claude) | 0.2s
+04/12 06:31:06 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+04/12 06:31:06 INFO       (-0.7 r1.0 claude) Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
+04/12 06:31:06 INFO       (+0.6 r0.8 claude) JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts - Yahoo Finance
+04/12 06:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -3274,3 +3274,10 @@
 04/12 05:31:05 INFO       (-0.3 r0.9 claude) Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’
 04/12 05:31:05 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
 04/12 05:31:05 INFO    -> ATTENDI: trend orario non rialzista
+04/12 06:31:06 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 06:31:06 INFO    Trend superiore (ONE_DAY): GIU
+04/12 06:31:06 INFO    Prezzo 47966.64 | medie 48584.25/52034.54 trend GIU | notizie -0.33 su 137 (4 nuove, 4 da Claude) | 0.3s
+04/12 06:31:06 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+04/12 06:31:06 INFO       (-0.7 r1.0 claude) Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
+04/12 06:31:06 INFO       (+0.6 r0.8 claude) JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts - Yahoo Finance
+04/12 06:31:06 INFO    -> ATTENDI: trend orario non rialzista

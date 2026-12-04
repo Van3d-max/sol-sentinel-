@@ -3255,3 +3255,10 @@
 04/12 05:31:04 INFO       (-0.7 r0.7 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025
 04/12 05:31:04 INFO       (+0.5 r1.0 claude) Ethereum Recoups 80% of Plunge as Bitcoin Recovers Only 25% - bloomingbit
 04/12 05:31:04 INFO    -> ATTENDI: trend orario non rialzista
+04/12 06:31:04 INFO    === eth_intermedio (ETH-EUR) ===
+04/12 06:31:04 INFO    Trend superiore (ONE_DAY): GIU
+04/12 06:31:04 INFO    Prezzo 1437.76 | medie 1461.87/1497.99 trend GIU | notizie -0.06 su 72 (0 nuove, 0 da Claude) | 0.2s
+04/12 06:31:04 INFO       (-0.7 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC falls to lowest level since August 2024 as ETH retreat
+04/12 06:31:04 INFO       (-0.7 r0.7 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC hits lowest since August 2024, ETH sinks to April 2025
+04/12 06:31:04 INFO       (+0.2 r0.9 claude) Ethereum price prediction: Can Vitalik’s quantum security plan spark an ETH recovery? - Crypto News
+04/12 06:31:04 INFO    -> ATTENDI: trend orario non rialzista

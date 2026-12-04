@@ -2806,3 +2806,9 @@
 04/12 05:31:05 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
 04/12 05:31:05 INFO       (-0.7 r0.9 claude) Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks
 04/12 05:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 06:31:06 INFO    === btc_lento (BTC-EUR) ===
+04/12 06:31:06 INFO    Prezzo 47966.64 | medie 54132.45/59333.11 trend GIU | notizie -0.41 su 145 (4 nuove, 4 da Claude) | 0.1s
+04/12 06:31:06 INFO       (-0.9 r1.0 claude) Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’ - South China Morning Post
+04/12 06:31:06 INFO       (-0.7 r0.9 claude) Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters
+04/12 06:31:06 INFO       (-0.7 r1.0 claude) Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
+04/12 06:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
