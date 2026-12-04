@@ -3344,3 +3344,10 @@
 04/12 15:31:19 INFO       (-0.8 r0.9 claude) Bitcoin tumbles to $51,000 as AI security fears wipe $190 billion from crypto market - Yahoo Finance
 04/12 15:31:19 INFO       (-0.8 r1.0 claude) Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters
 04/12 15:31:19 INFO    -> ATTENDI: trend orario non rialzista
+04/12 16:31:16 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 16:31:17 INFO    Trend superiore (ONE_DAY): GIU
+04/12 16:31:17 INFO    Prezzo 47008.07 | medie 47944.16/50478.06 trend GIU | notizie -0.36 su 110 (4 nuove, 4 da Claude) | 0.4s
+04/12 16:31:17 INFO       (-0.8 r1.0 claude) Bitcoin value plunges -- what’s going wrong? - Audacy
+04/12 16:31:17 INFO       (-0.8 r1.0 claude) Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Reuters
+04/12 16:31:17 INFO       (-0.8 r1.0 claude) Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge - Yahoo Finance
+04/12 16:31:17 INFO    -> ATTENDI: trend orario non rialzista
