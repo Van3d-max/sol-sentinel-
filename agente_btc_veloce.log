@@ -11158,3 +11158,9 @@
 04/12 03:01:18 INFO       (-0.4 r0.9 claude) Bitcoin untouched since 2009 moves one day after NSA quantum security warning
 04/12 03:01:18 INFO       (-0.7 r0.9 claude) Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks
 04/12 03:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 03:15:58 INFO    === btc_veloce (BTC-EUR) ===
+04/12 03:15:58 INFO    Prezzo 48274.38 | medie 48500.91/48933.36 trend GIU | notizie -0.48 su 131 (2 nuove, 2 da Claude) | 0.3s
+04/12 03:15:58 INFO       (-0.9 r1.0 claude) Bitcoin plummets on fears sparked by AI warnings - Axios
+04/12 03:15:58 INFO       (-0.9 r1.0 claude) Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’ - South China Morning Post
+04/12 03:15:58 INFO       (-0.8 r1.0 claude) Bitcoin tumbles to 2-year low following ‘significant threat’ discovered by AI companies - KCTV
+04/12 03:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
