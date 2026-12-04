@@ -3379,3 +3379,10 @@
 04/12 20:31:08 INFO       (-0.8 r1.0 claude) Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Fox Business
 04/12 20:31:08 INFO       (-0.9 r1.0 claude) Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion - The Block
 04/12 20:31:08 INFO    -> ATTENDI: trend orario non rialzista
+04/12 21:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 21:31:08 INFO    Trend superiore (ONE_DAY): GIU
+04/12 21:31:08 INFO    Prezzo 44291.36 | medie 47082.03/49550.05 trend GIU | notizie -0.42 su 106 (4 nuove, 4 da Claude) | 0.5s
+04/12 21:31:08 INFO       (-0.8 r1.0 claude) Bitcoin drops below $50K - CNBC
+04/12 21:31:08 INFO       (-0.9 r1.0 claude) Bitcoin sinks below $49,000, heads for worst 2-day slide in 4 years - MarketWatch
+04/12 21:31:08 INFO       (-0.8 r1.0 claude) Bitcoin breaks below $50,000 as quantum computing fears test investor confidence - Yahoo Finance
+04/12 21:31:08 INFO    -> ATTENDI: trend orario non rialzista
