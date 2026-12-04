@@ -10513,3 +10513,11 @@
 04/12 00:01:28 INFO       rialzista: Le notizie sono moderatamente positive, con l'inclusione di SHIB in nuovi prodotti ETP e un possibile rimbalzo dopo l'afflusso di token sugli exchange.
 04/12 00:01:28 INFO       ribassista: I dati di mercato sono incompleti (medie mobili a 0 e ATR a 0), quindi non è possibile valutare trend, volatilità o un livello di stop-loss, mentre SHIB resta un asset molto volatile e speculativo.
 04/12 00:01:28 INFO    -> BLOCCATO DAL DIBATTITO: Le medie mobili a 10 e 30 periodi e l'ATR risultano pari a zero, il che indica dati di mercato mancanti o non validi; senza questi indicatori non si può dimensionare il rischio né definire uno stop, e il punteggio delle notizie (0.131) è troppo debole per giustificare l'acquisto spot di un asset così volatile.
+04/12 00:15:53 INFO    === shib_veloce (SHIB-EUR) ===
+04/12 00:15:53 INFO    Prezzo 3.23e-06 | medie 3.25889e-06/3.24095e-06 trend SU | notizie +0.15 su 11 (0 nuove, 0 da Claude) | 0.3s
+04/12 00:15:53 INFO       (+0.2 r1.0 claude) Shiba Inu holds up despite influx of over 700 billion tokens into exchanges; rebound possible - 디지털투데이
+04/12 00:15:53 INFO       (+0.4 r0.9 claude) Shiba Inu was added to Virtune’s Coinbase 50 ET... - Pluang
+04/12 00:15:53 INFO       (+0.5 r0.9 claude) SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio - TradingView
+04/12 00:15:56 INFO       rialzista: Le notizie recenti su nuove quotazioni ETP e l'inclusione in un indice Coinbase suggeriscono un interesse istituzionale crescente che potrebbe sostenere un rimbalzo del prezzo.
+04/12 00:15:56 INFO       ribassista: Afflussi di oltre 700 miliardi di token verso gli exchange indicano una possibile pressione di vendita, e le medie mobili e l'ATR a zero mostrano che mancano dati tecnici affidabili per valutare il trend e il rischio.
+04/12 00:15:56 INFO    -> BLOCCATO DAL DIBATTITO: Le medie mobili e l'ATR sono pari a zero, quindi i dati di mercato sono incompleti o non validi, e con un punteggio notizie debole (0,152) e segnali contrastanti non c'è una base sufficiente per aprire una posizione spot su SHIB.
