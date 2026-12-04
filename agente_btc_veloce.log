@@ -11446,3 +11446,9 @@
 04/12 15:01:23 INFO       (-0.6 r0.9 claude) Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target
 04/12 15:01:23 INFO       (-0.7 r0.9 claude) Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse
 04/12 15:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+04/12 15:15:50 INFO    === btc_veloce (BTC-EUR) ===
+04/12 15:15:50 INFO    Prezzo 47000.20 | medie 47779.68/47678.37 trend SU | notizie -0.31 su 109 (5 nuove, 5 da Claude) | 0.3s
+04/12 15:15:50 INFO       (-0.8 r1.0 claude) Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge - Yahoo Finance
+04/12 15:15:50 INFO       (-0.7 r1.0 claude) Cryptocurrencies tumble as Bitcoin falls below $52,000 - AP News
+04/12 15:15:50 INFO       (-0.9 r1.0 claude) Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Yahoo Finance
+04/12 15:15:50 INFO    -> ATTENDI: notizia shock: Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge - Yahoo Finance
