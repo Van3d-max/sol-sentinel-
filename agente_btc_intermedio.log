@@ -3393,3 +3393,10 @@
 04/12 22:31:07 INFO       (-0.8 r1.0 claude) Watch Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers - Bloomberg.com
 04/12 22:31:07 INFO       (-0.8 r1.0 claude) Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance
 04/12 22:31:07 INFO    -> ATTENDI: trend orario non rialzista
+04/12 23:31:02 INFO    === btc_intermedio (BTC-EUR) ===
+04/12 23:31:02 INFO    Trend superiore (ONE_DAY): GIU
+04/12 23:31:02 INFO    Prezzo 41680.28 | medie 46600.20/49086.56 trend GIU | notizie -0.47 su 113 (3 nuove, 3 da Claude) | 0.8s
+04/12 23:31:02 INFO       (-0.9 r1.0 claude) Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deep
+04/12 23:31:02 INFO       (-0.8 r0.9 claude) Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness - Investor's Business Daily
+04/12 23:31:02 INFO       (-0.9 r1.0 claude) Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
+04/12 23:31:02 INFO    -> ATTENDI: trend orario non rialzista

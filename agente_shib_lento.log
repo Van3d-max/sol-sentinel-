@@ -2752,3 +2752,9 @@
 04/12 22:31:10 INFO    === shib_lento (SHIB-EUR) ===
 04/12 22:31:10 INFO    Prezzo 2.96e-06 | medie 3.298e-06/3.56767e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 04/12 22:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
+04/12 23:31:06 INFO    === shib_lento (SHIB-EUR) ===
+04/12 23:31:06 INFO    Prezzo 2.71e-06 | medie 3.298e-06/3.56767e-06 trend GIU | notizie -0.18 su 13 (1 nuove, 1 da Claude) | 0.1s
+04/12 23:31:06 INFO       (-0.6 r1.0 claude) Shiba Inu price outlook: Bearish momentum persists as sellers maintain control - Traders Union
+04/12 23:31:06 INFO       (-0.8 r0.9 claude) Shiba Inu fell to its lowest Kraken level since 2021 as a quantum-computing warning preceded broad crypto sell
+04/12 23:31:06 INFO       (-0.2 r0.9 claude) Dogecoin or Shiba Inu: Which Meme Coin Faces the Tougher Road Back to Its All-Time High? - 24/7 Wall St.
+04/12 23:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -3373,3 +3373,10 @@
 04/12 22:31:05 INFO       (-0.5 r1.0 claude) Ethereum price slips to $1,553 as $1,600 caps rebound - Crypto News
 04/12 22:31:05 INFO       (-0.3 r1.0 claude) ETH’s daily downtrend holds as RSI reaches oversold 26.3 - Cryptonews.net
 04/12 22:31:05 INFO    -> ATTENDI: trend orario non rialzista
+04/12 23:30:58 INFO    === eth_intermedio (ETH-EUR) ===
+04/12 23:30:59 INFO    Trend superiore (ONE_DAY): GIU
+04/12 23:30:59 INFO    Prezzo 1310.93 | medie 1430.37/1459.49 trend GIU | notizie -0.19 su 69 (1 nuove, 1 da Claude) | 0.4s
+04/12 23:30:59 INFO       (-0.8 r1.0 claude) Ethereum Falls 11% In Rout - Investing.com
+04/12 23:30:59 INFO       (-0.8 r1.0 claude) Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK
+04/12 23:30:59 INFO       (-0.7 r0.8 claude) Bitcoin slides below $45,000 as Ethereum breaks under $1,400 - TradingView
+04/12 23:30:59 INFO    -> ATTENDI: trend orario non rialzista
