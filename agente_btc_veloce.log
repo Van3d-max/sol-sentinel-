@@ -11602,3 +11602,9 @@
 04/12 21:31:07 INFO       (-0.9 r1.0 claude) Bitcoin sinks below $49,000, heads for worst 2-day slide in 4 years - MarketWatch
 04/12 21:31:07 INFO       (-0.8 r1.0 claude) Bitcoin breaks below $50,000 as quantum computing fears test investor confidence - Yahoo Finance
 04/12 21:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 21:45:47 INFO    === btc_veloce (BTC-EUR) ===
+04/12 21:45:48 INFO    Prezzo 44350.84 | medie 44655.95/45502.93 trend GIU | notizie -0.42 su 107 (2 nuove, 2 da Claude) | 0.2s
+04/12 21:45:48 INFO       (-0.8 r1.0 claude) Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance
+04/12 21:45:48 INFO       (-0.8 r1.0 claude) Bitcoin drops below $50K - CNBC
+04/12 21:45:48 INFO       (-0.8 r1.0 claude) Bitcoin breaks below $50,000 as quantum computing fears test investor confidence - Yahoo Finance
+04/12 21:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
