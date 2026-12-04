@@ -19251,3 +19251,9 @@
 04/12 12:45:58 INFO       rialzista: Le notizie istituzionali sulla tokenizzazione (Allfunds, Hong Kong) sono positive e il prezzo è vicino alle medie mobili, quindi un rimbalzo è possibile.
 04/12 12:45:58 INFO       ribassista: Il prezzo (61,49) è sotto sia la media a 10 giorni (61,90) sia quella a 30 giorni (61,87), il sentiment è quasi neutro (0,037) e Standard Chartered ha tagliato il target di fine anno a 250 dollari.
 04/12 12:45:58 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole e contraddittorio: il prezzo è sotto le medie, il sentiment è neutro e il taglio del target di Standard Chartered pesa più delle notizie istituzionali positive, quindi non ci sono prove sufficienti per un acquisto spot.
+04/12 13:01:17 INFO    === veloce (SOL-EUR) ===
+04/12 13:01:18 INFO    Prezzo 60.9600 | medie 61.7589/61.8190 trend GIU | notizie +0.09 su 55 (1 nuove, 1 da Claude) | 0.3s
+04/12 13:01:18 INFO       (+0.5 r0.8 claude) Tokenized stock holders on Solana surge 25.3x to 2.2 million - Crypto Briefing
+04/12 13:01:18 INFO       (+0.3 r0.6 claude) Allfunds Blockchain and Solana Admit 29 Tokenised Funds to Project Harmonia - FF News
+04/12 13:01:18 INFO       (+0.3 r0.9 claude) Solana Foundation joins Hong Kong’s tokenized securities framework initiative - Crypto Briefing
+04/12 13:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
