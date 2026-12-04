@@ -19315,3 +19315,9 @@
 04/12 15:31:13 INFO    Prezzo 59.2200 | medie 60.2967/61.1805 trend GIU | notizie -0.05 su 1 (0 nuove, 0 da Claude) | 0.2s
 04/12 15:31:13 INFO       (-0.3 r0.5 claude) Jupiter users could see valid swap prices on Solana and still be unable to complete their trades
 04/12 15:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+04/12 15:45:45 INFO    === veloce (SOL-EUR) ===
+04/12 15:45:45 INFO    Prezzo 59.3600 | medie 60.1422/61.0071 trend GIU | notizie +0.01 su 51 (2 nuove, 2 da Claude) | 0.2s
+04/12 15:45:45 INFO       (-0.5 r1.0 claude) Solana slides back to $65, can bulls reclaim $70? - Crypto News
+04/12 15:45:45 INFO       (-0.5 r0.9 claude) Large cryptocurrencies fall as Solana declines - MarketWatch
+04/12 15:45:45 INFO       (+0.5 r0.8 claude) Fidelity, Schroders, State Street among 22 managers in Allfunds Solana tokenized fund venture - Ledger Insight
+04/12 15:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
