@@ -11410,3 +11410,9 @@
 04/12 13:31:07 INFO       (-0.7 r0.9 claude) World’s 2nd-largest corporate Bitcoin holder may sell about 15% of its holdings - Anadolu Ajansı
 04/12 13:31:07 INFO       (-0.7 r1.0 claude) Bitcoin (BTC) price tests $50,000, eyes ninth weekly loss as AI stock selloff spreads - CoinDesk
 04/12 13:31:07 INFO    -> ATTENDI: notizia shock: World’s 2nd-largest corporate Bitcoin holder may sell about 15% of its holdings 
+04/12 13:45:50 INFO    === btc_veloce (BTC-EUR) ===
+04/12 13:45:50 INFO    Prezzo 48381.83 | medie 47929.40/47504.29 trend SU | notizie -0.31 su 118 (7 nuove, 7 da Claude) | 0.2s
+04/12 13:45:50 INFO       (-0.6 r1.0 claude) Live news: Bitcoin slips to $50,000 as AI stocks slide and the dollar strengthens - CoinDesk
+04/12 13:45:50 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+04/12 13:45:50 INFO       (-0.7 r1.0 claude) Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Proactive financial news
+04/12 13:45:50 INFO    -> ATTENDI: notizia shock: Bitcoin falls to $50,000 as quantum fears and AI selloff hit crypto - Proactive 
