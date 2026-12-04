@@ -10529,3 +10529,9 @@
 04/12 00:32:32 INFO       rialzista: Le notizie recenti sono prevalentemente positive, con l'ingresso in un indice Coinbase e nuovi ETP europei, e il titolo tiene nonostante l'afflusso di oltre 700 miliardi di token sugli exchange, il che potrebbe favorire un rimbalzo.
 04/12 00:32:32 INFO       ribassista: I dati tecnici sono assenti (medie mobili a 10 e 30 periodi e ATR a zero), quindi non ci sono conferme di trend né una base per fissare stop-loss, e l'afflusso massiccio di token sugli exchange può preannunciare pressione di vendita.
 04/12 00:32:32 INFO    -> BLOCCATO DAL DIBATTITO: Con medie mobili e ATR a zero non è possibile valutare trend, volatilità né dimensionare un stop-loss, e il sentiment positivo (0,129) non basta a compensare un rischio non quantificabile su un asset molto volatile.
+04/12 00:45:51 INFO    === shib_veloce (SHIB-EUR) ===
+04/12 00:45:51 INFO    Prezzo 3.26e-06 | medie 3.25556e-06/3.23952e-06 trend SU | notizie +0.13 su 21 (0 nuove, 0 da Claude) | 0.3s
+04/12 00:45:51 INFO       (+0.2 r1.0 claude) Shiba Inu holds up despite influx of over 700 billion tokens into exchanges; rebound possible - 디지털투데이
+04/12 00:45:51 INFO       (+0.4 r0.9 claude) Shiba Inu was added to Virtune’s Coinbase 50 ET... - Pluang
+04/12 00:45:51 INFO       (+0.4 r0.9 claude) Shiba Inu Breaks Into Europe’s Big-League ETPs - DailyCoin
+04/12 00:45:51 INFO    -> ATTENDI: obiettivo +2.20% sotto il minimo +2.20% (commissioni)

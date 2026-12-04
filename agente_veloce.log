@@ -18951,3 +18951,11 @@
 04/12 00:32:24 INFO       rialzista: Il prezzo (64,04) resta sopra la media a 30 giorni (63,47) e la notizia di Allfunds che adotta Solana per una piattaforma on-chain da 2 trilioni di dollari offre un sostegno fondamentale.
 04/12 00:32:24 INFO       ribassista: Il prezzo è scivolato sotto la media a 10 giorni (64,15), due titoli su tre sono negativi (rischi macro legati alla NSA e alla Fed, deflussi dagli ETF) e il punteggio complessivo delle notizie è quasi neutro (0,051).
 04/12 00:32:24 INFO    -> BLOCCATO DAL DIBATTITO: Segnali tecnici e fondamentali contrastanti, punteggio delle notizie quasi neutro e rischio di ulteriore ribasso non compensato da evidenze abbastanza solide per giustificare un acquisto spot.
+04/12 00:45:44 INFO    === veloce (SOL-EUR) ===
+04/12 00:45:44 INFO    Prezzo 64.2300 | medie 64.0311/63.5919 trend SU | notizie +0.05 su 59 (1 nuove, 1 da Claude) | 0.3s
+04/12 00:45:44 INFO       (-0.7 r0.9 claude) Solana Slips Below $63 as NSA Quantum Warning and Fed Rate Fears Rattle Crypto Markets - BigGo Finance
+04/12 00:45:44 INFO       (-0.5 r1.0 claude) Solana closes lower with institutional ETF flows and liquidity concerns in focus - Traders Union
+04/12 00:45:44 INFO       (+0.6 r0.9 claude) Allfunds selects Solana for $2T on-chain platform, boosting blockchain adoption - Crypto Briefing
+04/12 00:45:48 INFO       rialzista: Il prezzo (64,23) si trova sopra la media a 10 periodi (64,03) e a 30 periodi (63,59), segnale di un lieve trend rialzista, e la notizia positiva di Allfunds indica un possibile interesse istituzionale.
+04/12 00:45:48 INFO       ribassista: Le notizie negative su tassi della Fed, rischi quantistici e deflussi dagli ETF pesano più di quella positiva, il punteggio complessivo è quasi nullo (0,051) e un titolo riporta il prezzo sotto 63$, quindi il rialzo appare fragile.
+04/12 00:45:48 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il vantaggio sulle medie è minimo, il sentiment è neutro con titoli contrastanti e il titolo che segnala il calo sotto 63$ non è coerente con il prezzo attuale, quindi non c'è abbastanza evidenza per un acquisto spot.

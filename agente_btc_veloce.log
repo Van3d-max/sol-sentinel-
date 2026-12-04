@@ -11098,3 +11098,9 @@
 04/12 00:32:26 INFO       (-0.7 r0.9 claude) Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates - WSJ
 04/12 00:32:26 INFO       (-0.7 r0.9 claude) Bitcoin plummets on cryptography fears sparked by AI warnings - Axios
 04/12 00:32:26 INFO    -> ATTENDI: notizia shock: Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 40
+04/12 00:45:49 INFO    === btc_veloce (BTC-EUR) ===
+04/12 00:45:49 INFO    Prezzo 49084.02 | medie 49152.47/49006.18 trend SU | notizie -0.43 su 136 (0 nuove, 0 da Claude) | 0.3s
+04/12 00:45:49 INFO       (-0.8 r1.0 claude) Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off - Nasdaq
+04/12 00:45:49 INFO       (-0.7 r0.9 claude) Bitcoin plummets on cryptography fears sparked by AI warnings - Axios
+04/12 00:45:49 INFO       (-0.8 r1.0 claude) BlackRock’s Bitcoin ETF trades $3.7 billion in one hour as Bitcoin crashes to a two-year low
+04/12 00:45:49 INFO    -> ATTENDI: notizia shock: Bitcoin plummets on cryptography fears sparked by AI warnings - Axios
