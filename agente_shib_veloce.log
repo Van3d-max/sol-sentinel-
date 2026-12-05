@@ -11265,3 +11265,9 @@
 05/12 09:01:18 INFO       rialzista: Il prezzo di SHIB (2.8e-06) è un livello molto basso, che in teoria potrebbe offrire spazio di recupero se il sentiment di mercato dovesse migliorare.
 05/12 09:01:18 INFO       ribassista: Medie mobili e ATR pari a zero e nessuna notizia disponibile indicano dati mancanti o non validi, quindi non c'è alcuna base per stimare il rischio o la direzione del prezzo.
 05/12 09:01:18 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti o non validi (medie mobili, ATR e punteggio notizie a zero, nessun titolo disponibile), quindi non è possibile valutare il rischio e l'operazione va respinta.
+05/12 09:15:52 INFO    === shib_veloce (SHIB-EUR) ===
+05/12 09:15:52 INFO    Prezzo 2.77e-06 | medie 2.77667e-06/2.76476e-06 trend SU | notizie -0.35 su 10 (1 nuove, 1 da Claude) | 0.3s
+05/12 09:15:52 INFO       (-0.6 r1.0 claude) Why is Shiba Inu price down 12.2% today? - Traders Union
+05/12 09:15:52 INFO       (-0.5 r0.9 claude) Will Shiba Inu avoid deeper losses amid continuing seller dominance? - Traders Union
+05/12 09:15:52 INFO       (-0.6 r1.0 claude) Shiba Inu price outlook: Bearish momentum persists as sellers maintain control - Traders Union
+05/12 09:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.35)

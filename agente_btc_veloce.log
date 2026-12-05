@@ -11878,3 +11878,9 @@
 05/12 09:01:14 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
 05/12 09:01:14 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Wipe Out All Their Gains Since Launch - Yahoo Finance
 05/12 09:01:14 INFO    -> ATTENDI: notizia shock: Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 09:15:49 INFO    === btc_veloce (BTC-EUR) ===
+05/12 09:15:50 INFO    Prezzo 41622.56 | medie 41652.04/41462.17 trend SU | notizie -0.39 su 108 (1 nuove, 1 da Claude) | 0.3s
+05/12 09:15:50 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 09:15:50 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
+05/12 09:15:50 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Wipe Out All Their Gains Since Launch - Yahoo Finance
+05/12 09:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.39)
