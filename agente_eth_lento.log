@@ -2997,3 +2997,9 @@
 05/12 14:31:00 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
 05/12 14:31:00 INFO       (+0.1 r0.9 claude) Ethereum’s next post-quantum test puts 65,536 validators on the clock
 05/12 14:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 15:31:01 INFO    === eth_lento (ETH-EUR) ===
+05/12 15:31:01 INFO    Prezzo 1214.73 | medie 1499.24/1652.05 trend GIU | notizie -0.16 su 3 (0 nuove, 0 da Claude) | 0.1s
+05/12 15:31:01 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
+05/12 15:31:01 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+05/12 15:31:01 INFO       (+0.1 r0.9 claude) Ethereum’s next post-quantum test puts 65,536 validators on the clock
+05/12 15:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista
