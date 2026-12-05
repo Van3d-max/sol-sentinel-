@@ -3441,3 +3441,10 @@
 05/12 08:31:01 INFO       (-0.4 r0.9 claude) Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - Crypt
 05/12 08:31:01 INFO       (-0.5 r1.0 claude) Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.
 05/12 08:31:01 INFO    -> ATTENDI: trend orario non rialzista
+05/12 09:31:01 INFO    === eth_intermedio (ETH-EUR) ===
+05/12 09:31:01 INFO    Trend superiore (ONE_DAY): GIU
+05/12 09:31:01 INFO    Prezzo 1286.64 | medie 1354.11/1414.55 trend GIU | notizie -0.31 su 62 (0 nuove, 0 da Claude) | 0.3s
+05/12 09:31:01 INFO       (-0.8 r0.6 claude) Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia
+05/12 09:31:01 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
+05/12 09:31:01 INFO       (-0.4 r0.9 claude) Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - Crypt
+05/12 09:31:01 INFO    -> ATTENDI: trend orario non rialzista
