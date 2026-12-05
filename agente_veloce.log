@@ -19713,3 +19713,10 @@
 05/12 07:45:43 INFO       (-1.0 r1.0 claude) Solana Price Plunges 19.33% to $55.50 - JournalArta
 05/12 07:45:43 INFO       (-0.3 r0.8 claude) Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next? - 24/7 Wall St.
 05/12 07:45:43 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+05/12 08:01:11 INFO    === veloce (SOL-EUR) ===
+05/12 08:01:11 INFO    Prezzo 53.3100 | medie 53.3111/52.9319 trend SU | notizie +0.04 su 2 (0 nuove, 0 da Claude) | 0.3s
+05/12 08:01:11 INFO       (+0.1 r0.9 claude) How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked
+05/12 08:01:11 INFO       (+0.1 r0.8 claude) ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
+05/12 08:01:15 INFO       rialzista: Il prezzo (53.31) è sopra la media mobile a 30 periodi (52.93), suggerendo un leggero trend positivo di medio termine, e i titoli recenti sono moderatamente favorevoli, in particolare il lancio di ETF staked da parte di Bitwise.
+05/12 08:01:15 INFO       ribassista: Il prezzo è praticamente fermo sulla media a 10 periodi (53.31 contro 53.31), il punteggio delle notizie è quasi neutro (0.037) e l'ATR giornaliero di 0.67 (circa l'1,3%) è di grandezza simile allo scarto dalle medie, quindi il segnale è facilmente rumore.
+05/12 08:01:15 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è allineato alla media a 10 periodi, il sentiment delle notizie è quasi neutro e la volatilità giornaliera è dello stesso ordine del movimento atteso, quindi non c'è un vantaggio sufficiente a giustificare l'ingresso spot.
