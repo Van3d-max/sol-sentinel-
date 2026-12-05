@@ -3046,3 +3046,9 @@
 05/12 21:31:02 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
 05/12 21:31:02 INFO       (-0.6 r1.0 claude) Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Fi
 05/12 21:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 22:31:05 INFO    === btc_lento (BTC-EUR) ===
+05/12 22:31:05 INFO    Prezzo 40466.49 | medie 52885.23/58347.85 trend GIU | notizie -0.34 su 112 (1 nuove, 1 da Claude) | 0.1s
+05/12 22:31:05 INFO       (-0.6 r1.0 claude) Bitcoin Falls to $40,833, Its Lowest Price Since January 2024 - Yahoo Finance
+05/12 22:31:05 INFO       (-0.7 r0.9 claude) Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears - Yahoo Finance
+05/12 22:31:05 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
+05/12 22:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista
