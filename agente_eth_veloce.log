@@ -12142,3 +12142,9 @@
 05/12 22:31:02 INFO       (-0.2 r0.6 claude) Tether Overtakes Ethereum to Become the World's Second-Largest Cryptocurrency - Coinpaper
 05/12 22:31:02 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
 05/12 22:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 22:45:43 INFO    === eth_veloce (ETH-EUR) ===
+05/12 22:45:43 INFO    Prezzo 1235.54 | medie 1236.26/1233.74 trend SU | notizie -0.20 su 43 (0 nuove, 0 da Claude) | 0.4s
+05/12 22:45:43 INFO       (-0.6 r0.8 claude) Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga
+05/12 22:45:43 INFO       (-0.2 r0.6 claude) Tether Overtakes Ethereum to Become the World's Second-Largest Cryptocurrency - Coinpaper
+05/12 22:45:43 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
+05/12 22:45:43 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
