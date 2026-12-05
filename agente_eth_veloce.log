@@ -11803,3 +11803,9 @@
 05/12 08:01:16 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
 05/12 08:01:16 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
 05/12 08:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
+05/12 08:15:43 INFO    === eth_veloce (ETH-EUR) ===
+05/12 08:15:43 INFO    Prezzo 1303.51 | medie 1301.90/1297.24 trend SU | notizie -0.31 su 64 (1 nuove, 1 da Claude) | 0.3s
+05/12 08:15:43 INFO       (-0.8 r0.6 claude) Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia
+05/12 08:15:43 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
+05/12 08:15:43 INFO       (-0.4 r0.9 claude) Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - Crypt
+05/12 08:15:43 INFO    -> ATTENDI: notizia shock: Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collaps
