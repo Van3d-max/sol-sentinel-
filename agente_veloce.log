@@ -19635,3 +19635,11 @@
 05/12 04:45:48 INFO       rialzista: Il prezzo (52,82) si trova sopra le medie mobili a 10 e 30 periodi, e l'interesse istituzionale per Solana potrebbe sostenere un movimento al rialzo.
 05/12 04:45:48 INFO       ribassista: Il death cross segnalato, il crollo di BTC sotto 48.000 dollari con SOL in perdita fino al 10% e un punteggio di notizie quasi neutro indicano un contesto di mercato fragile.
 05/12 04:45:48 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è debole (prezzo solo leggermente sopra le medie con una volatilità giornaliera di circa 1,9%), le notizie sono contrastanti e il titolo sul crollo potrebbe non essere aggiornato, quindi il rischio non è giustificato dalle prove disponibili.
+05/12 05:01:09 INFO    === veloce (SOL-EUR) ===
+05/12 05:01:09 INFO    Prezzo 52.7500 | medie 52.5022/52.2071 trend SU | notizie +0.01 su 34 (0 nuove, 0 da Claude) | 0.3s
+05/12 05:01:09 INFO       (-0.3 r0.8 claude) Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next? - 24/7 Wall St.
+05/12 05:01:09 INFO       (-0.8 r0.6 claude) Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper
+05/12 05:01:09 INFO       (+0.4 r0.9 claude) Solana attracts institutional interest as memecoin era gives way to tokenized funds - Cryptonews.net
+05/12 05:01:13 INFO       rialzista: Il prezzo (52,75) sopra le medie mobili a 10 e 30 giorni (52,50 e 52,21) indica un trend di breve-medio periodo ancora positivo, e l'interesse istituzionale per Solana resta un sostegno di fondo.
+05/12 05:01:13 INFO       ribassista: Il crollo di BTC sotto 48.000 con SOL in calo fino al 10% segnala un forte rischio di mercato, la volatilità giornaliera (ATR 0,95, circa 1,8%) è elevata e il punteggio delle notizie è neutro (0,012), quindi non c'è un catalizzatore chiaro che giustifichi l'ingresso.
+05/12 05:01:13 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono deboli (trend modesto, sentiment neutro e notizie di crollo recenti) mentre il rischio di mercato è alto, quindi l'acquisto spot non è giustificato in questo momento.

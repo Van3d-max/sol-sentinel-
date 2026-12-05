@@ -11776,3 +11776,9 @@
 05/12 04:45:51 INFO       (-0.7 r1.0 claude) Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed - CoinDesk
 05/12 04:45:51 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
 05/12 04:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 05:01:19 INFO    === btc_veloce (BTC-EUR) ===
+05/12 05:01:19 INFO    Prezzo 41196.70 | medie 41020.67/41000.58 trend SU | notizie -0.43 su 114 (2 nuove, 2 da Claude) | 0.3s
+05/12 05:01:19 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
+05/12 05:01:19 INFO       (-0.7 r1.0 claude) Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed - CoinDesk
+05/12 05:01:19 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
+05/12 05:01:19 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrow
