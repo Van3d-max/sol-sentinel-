@@ -11734,3 +11734,9 @@
 05/12 03:01:12 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
 05/12 03:01:12 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
 05/12 03:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 03:15:52 INFO    === btc_veloce (BTC-EUR) ===
+05/12 03:15:52 INFO    Prezzo 40619.86 | medie 40681.22/41580.30 trend GIU | notizie -0.42 su 110 (2 nuove, 2 da Claude) | 0.1s
+05/12 03:15:52 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
+05/12 03:15:52 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
+05/12 03:15:52 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
+05/12 03:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
