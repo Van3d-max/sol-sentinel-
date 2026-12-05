@@ -11553,3 +11553,9 @@
 05/12 08:45:43 INFO       (-0.6 r0.9 claude) Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha
 05/12 08:45:43 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security - FXEmpire
 05/12 08:45:43 INFO    -> ATTENDI: notizia shock: Ripple News Today: Why Is XRP Crashing So Hard This Week? - Coinpedia
+05/12 09:01:14 INFO    === xrp_veloce (XRP-EUR) ===
+05/12 09:01:14 INFO    Prezzo 0.6962 | medie 0.693/0.685857 trend SU | notizie -0.26 su 34 (0 nuove, 0 da Claude) | 0.3s
+05/12 09:01:14 INFO       (-0.7 r1.0 claude) Ripple News Today: Why Is XRP Crashing So Hard This Week? - Coinpedia
+05/12 09:01:14 INFO       (-0.6 r0.9 claude) Bitwise XRP ETF: Down 53% This Year, And I Still Don't See A Floor (NYSEARCA:XRP) - Seeking Alpha
+05/12 09:01:14 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security - FXEmpire
+05/12 09:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.26)
