@@ -11656,3 +11656,9 @@
 04/12 23:45:46 INFO       (-0.8 r0.9 claude) Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness - Investor's Business Daily
 04/12 23:45:46 INFO       (-0.9 r1.0 claude) Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
 04/12 23:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 00:01:23 INFO    === btc_veloce (BTC-EUR) ===
+05/12 00:01:23 INFO    Prezzo 42152.27 | medie 42932.87/44045.89 trend GIU | notizie -0.48 su 119 (3 nuove, 3 da Claude) | 0.3s
+05/12 00:01:23 INFO       (-0.7 r1.0 claude) Bitcoin plunges below $42,000 as quantum computing fears mount - Yahoo! Finance Canada
+05/12 00:01:23 INFO       (-0.7 r1.0 claude) Bitcoin plunges below $42,000 as quantum computing fears mount - Yahoo Finance
+05/12 00:01:23 INFO       (-0.9 r1.0 claude) Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deep
+05/12 00:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
