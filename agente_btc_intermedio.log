@@ -3456,3 +3456,10 @@
 05/12 07:30:58 INFO       (+0.3 r0.8 claude) Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder
 05/12 07:30:58 INFO       (-0.7 r1.0 claude) Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K
 05/12 07:30:58 INFO    -> ATTENDI: trend orario non rialzista
+05/12 08:31:02 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 08:31:03 INFO    Trend superiore (ONE_DAY): GIU
+05/12 08:31:03 INFO    Prezzo 41647.68 | medie 43751.83/46692.80 trend GIU | notizie -0.43 su 110 (1 nuove, 1 da Claude) | 0.2s
+05/12 08:31:03 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 08:31:03 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
+05/12 08:31:03 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Wipe Out All Their Gains Since Launch - Yahoo Finance
+05/12 08:31:03 INFO    -> ATTENDI: trend orario non rialzista

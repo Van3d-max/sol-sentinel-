@@ -2803,3 +2803,9 @@
 05/12 07:31:04 INFO    === shib_lento (SHIB-EUR) ===
 05/12 07:31:04 INFO    Prezzo 2.79e-06 | medie 3.248e-06/3.51733e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 05/12 07:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 08:31:05 INFO    === shib_lento (SHIB-EUR) ===
+05/12 08:31:06 INFO    Prezzo 2.77e-06 | medie 3.248e-06/3.51733e-06 trend GIU | notizie -0.19 su 12 (0 nuove, 0 da Claude) | 0.1s
+05/12 08:31:06 INFO       (-0.5 r0.9 claude) Will Shiba Inu avoid deeper losses amid continuing seller dominance? - Traders Union
+05/12 08:31:06 INFO       (-0.6 r1.0 claude) Shiba Inu price outlook: Bearish momentum persists as sellers maintain control - Traders Union
+05/12 08:31:06 INFO       (-0.2 r0.9 claude) Dogecoin or Shiba Inu: Which Meme Coin Faces the Tougher Road Back to Its All-Time High? - 24/7 Wall St.
+05/12 08:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista

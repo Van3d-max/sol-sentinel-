@@ -3291,3 +3291,10 @@
 05/12 07:31:04 INFO    Trend superiore (ONE_DAY): GIU
 05/12 07:31:04 INFO    Prezzo 2.79e-06 | medie 2.924e-06/3.0956e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 05/12 07:31:04 INFO    -> ATTENDI: trend orario non rialzista
+05/12 08:31:05 INFO    === shib_intermedio (SHIB-EUR) ===
+05/12 08:31:05 INFO    Trend superiore (ONE_DAY): GIU
+05/12 08:31:05 INFO    Prezzo 2.77e-06 | medie 2.905e-06/3.086e-06 trend GIU | notizie -0.20 su 9 (0 nuove, 0 da Claude) | 0.2s
+05/12 08:31:05 INFO       (-0.5 r0.9 claude) Will Shiba Inu avoid deeper losses amid continuing seller dominance? - Traders Union
+05/12 08:31:05 INFO       (-0.6 r1.0 claude) Shiba Inu price outlook: Bearish momentum persists as sellers maintain control - Traders Union
+05/12 08:31:05 INFO       (+0.1 r0.9 claude) +542 Billion Shiba Inu (SHIB) Added in 24 Hours: Market Does Not Calm Down - Cryptonews.net
+05/12 08:31:05 INFO    -> ATTENDI: trend orario non rialzista
