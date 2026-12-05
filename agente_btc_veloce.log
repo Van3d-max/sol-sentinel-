@@ -11890,3 +11890,9 @@
 05/12 09:31:02 INFO       (-0.1 r0.8 claude) Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
 05/12 09:31:02 INFO       (+0.3 r0.8 claude) Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder
 05/12 09:31:02 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+05/12 09:45:44 INFO    === btc_veloce (BTC-EUR) ===
+05/12 09:45:44 INFO    Prezzo 41158.18 | medie 41570.06/41447.10 trend SU | notizie -0.37 su 106 (0 nuove, 0 da Claude) | 0.2s
+05/12 09:45:44 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 09:45:44 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
+05/12 09:45:44 INFO       (-0.4 r0.9 claude) Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance
+05/12 09:45:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.37)
