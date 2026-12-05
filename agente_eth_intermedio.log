@@ -3513,3 +3513,10 @@
 05/12 19:31:04 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
 05/12 19:31:04 INFO       (-0.6 r0.9 claude) Why Is Ethereum Down Today? Ether Drops to $1,253.93 as AI Stock Sell-Off and Quantum Fears Hit Crypto - Aroun
 05/12 19:31:04 INFO    -> ATTENDI: trend orario non rialzista
+05/12 20:31:00 INFO    === eth_intermedio (ETH-EUR) ===
+05/12 20:31:00 INFO    Trend superiore (ONE_DAY): GIU
+05/12 20:31:00 INFO    Prezzo 1221.11 | medie 1258.93/1368.87 trend GIU | notizie -0.20 su 42 (1 nuove, 1 da Claude) | 0.3s
+05/12 20:31:00 INFO       (-0.5 r0.9 claude) Markets ignore Joseph Lubin optimism as Ethereum slides to $1343.12 on sell-off - Traders Union
+05/12 20:31:00 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
+05/12 20:31:00 INFO       (-0.6 r0.9 claude) Why Is Ethereum Down Today? Ether Drops to $1,253.93 as AI Stock Sell-Off and Quantum Fears Hit Crypto - Aroun
+05/12 20:31:00 INFO    -> ATTENDI: trend orario non rialzista
