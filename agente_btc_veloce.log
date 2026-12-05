@@ -12136,3 +12136,9 @@
 05/12 19:45:47 INFO       (-0.6 r1.0 claude) Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Fi
 05/12 19:45:47 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
 05/12 19:45:47 INFO    -> ATTENDI: notizia shock: Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption 
+05/12 20:01:17 INFO    === btc_veloce (BTC-EUR) ===
+05/12 20:01:17 INFO    Prezzo 40118.63 | medie 40397.18/40092.63 trend SU | notizie -0.15 su 21 (1 nuove, 1 da Claude) | 0.2s
+05/12 20:01:17 INFO       (-0.6 r1.0 claude) I called a $49,000 Bitcoin bottom. It fell below $42,000
+05/12 20:01:17 INFO       (-0.8 r0.9 claude) Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion
+05/12 20:01:17 INFO       (-0.4 r0.8 claude) Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets
+05/12 20:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
