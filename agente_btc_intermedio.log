@@ -3498,3 +3498,10 @@
 05/12 13:31:02 INFO       (-0.5 r1.0 claude) Bitcoin Price Prediction: Can BTC Defend $40,000 as Selling Pressure Mounts? - Coinpaper
 05/12 13:31:02 INFO       (-0.8 r0.9 claude) Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion
 05/12 13:31:02 INFO    -> ATTENDI: trend orario non rialzista
+05/12 14:31:01 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 14:31:01 INFO    Trend superiore (ONE_DAY): GIU
+05/12 14:31:01 INFO    Prezzo 40152.23 | medie 41638.25/45476.04 trend GIU | notizie -0.41 su 95 (0 nuove, 0 da Claude) | 0.2s
+05/12 14:31:01 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - WTVB
+05/12 14:31:01 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
+05/12 14:31:01 INFO       (-0.8 r1.0 claude) Bitcoin Down 13.8% at $41,399 - US News Money
+05/12 14:31:01 INFO    -> ATTENDI: trend orario non rialzista
