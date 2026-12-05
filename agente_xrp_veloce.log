@@ -11857,3 +11857,9 @@
 05/12 21:45:43 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
 05/12 21:45:43 INFO       (-0.8 r1.0 claude) XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026 - Bitcoin News
 05/12 21:45:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 22:01:13 INFO    === xrp_veloce (XRP-EUR) ===
+05/12 22:01:13 INFO    Prezzo 0.6875 | medie 0.681933/0.68181 trend SU | notizie -0.27 su 25 (0 nuove, 0 da Claude) | 0.2s
+05/12 22:01:13 INFO       (-1.0 r1.0 claude) XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026 - Cryptonews.net
+05/12 22:01:13 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
+05/12 22:01:13 INFO       (-0.8 r1.0 claude) XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026 - Bitcoin News
+05/12 22:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.27)

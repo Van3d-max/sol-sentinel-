@@ -12184,3 +12184,9 @@
 05/12 21:45:43 INFO       (-0.7 r0.9 claude) Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears - Yahoo Finance
 05/12 21:45:43 INFO       (-0.6 r1.0 claude) Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Fi
 05/12 21:45:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 22:01:13 INFO    === btc_veloce (BTC-EUR) ===
+05/12 22:01:13 INFO    Prezzo 40495.22 | medie 40208.06/40385.87 trend GIU | notizie -0.28 su 64 (1 nuove, 1 da Claude) | 0.2s
+05/12 22:01:13 INFO       (-0.7 r0.9 claude) Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears - Yahoo Finance
+05/12 22:01:13 INFO       (-0.6 r1.0 claude) Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Fi
+05/12 22:01:13 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
+05/12 22:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
