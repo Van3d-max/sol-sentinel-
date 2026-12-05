@@ -11698,3 +11698,9 @@
 05/12 01:31:08 INFO       (-0.9 r1.0 claude) Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets - Bitcoin News
 05/12 01:31:08 INFO       (-0.9 r1.0 claude) Bitcoin plunges 20pc in 10 hours as encryption fears sweep market - AFR
 05/12 01:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 01:45:45 INFO    === btc_veloce (BTC-EUR) ===
+05/12 01:45:45 INFO    Prezzo 40301.88 | medie 41318.86/42693.16 trend GIU | notizie -0.50 su 117 (3 nuove, 3 da Claude) | 0.2s
+05/12 01:45:45 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
+05/12 01:45:45 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
+05/12 01:45:45 INFO       (-0.8 r1.0 claude) Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies - CryptoPotato
+05/12 01:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
