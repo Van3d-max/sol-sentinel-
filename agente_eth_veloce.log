@@ -11731,3 +11731,9 @@
 05/12 05:01:17 INFO       rialzista: Il prezzo (1296,96) si trova sopra le medie mobili a 10 e 30 periodi, con un leggero trend rialzista e notizie a favore di un maggiore valore accumulato dall'Ether.
 05/12 05:01:17 INFO       ribassista: Il vantaggio sulle medie è inferiore all'1% e il punteggio delle notizie è quasi neutro (0,018), mentre la volatilità giornaliera di circa 19 punti (1,5%) rende fragile un segnale così debole.
 05/12 05:01:17 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è troppo debole: il prezzo supera di poco le medie, il sentiment è sostanzialmente neutro e la volatilità giornaliera è elevata, quindi il rischio non è giustificato dalle prove disponibili.
+05/12 05:15:42 INFO    === eth_veloce (ETH-EUR) ===
+05/12 05:15:42 INFO    Prezzo 1301.48 | medie 1292.54/1288.30 trend SU | notizie -0.23 su 68 (1 nuove, 1 da Claude) | 0.2s
+05/12 05:15:42 INFO       (-0.5 r1.0 claude) Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.
+05/12 05:15:42 INFO       (-0.8 r1.0 claude) Ethereum Falls 11% In Rout - Investing.com
+05/12 05:15:42 INFO       (-0.7 r0.8 claude) Bitcoin slides below $45,000 as Ethereum breaks under $1,400 - TradingView
+05/12 05:15:42 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
