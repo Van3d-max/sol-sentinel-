@@ -3484,3 +3484,10 @@
 05/12 11:31:03 INFO       (-0.6 r0.9 claude) Why bitcoin and crypto are falling due to cybersecurity scare - ABC News & Headlines – Australian Broadcasting
 05/12 11:31:03 INFO       (-0.3 r0.9 claude) What did Elon Musk say about Bitcoin? He called it 'engineered scarcity' as the price fell - Nacionale
 05/12 11:31:03 INFO    -> ATTENDI: trend orario non rialzista
+05/12 12:30:59 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 12:30:59 INFO    Trend superiore (ONE_DAY): GIU
+05/12 12:30:59 INFO    Prezzo 38804.80 | medie 42421.45/45873.50 trend GIU | notizie -0.35 su 100 (0 nuove, 0 da Claude) | 0.3s
+05/12 12:30:59 INFO       (-0.8 r0.9 claude) Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion
+05/12 12:30:59 INFO       (-0.4 r0.8 claude) Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets
+05/12 12:30:59 INFO       (-0.3 r1.0 claude) 800 BTC in Bitcoin Mining Rewards Move After Nearly 17 Years - Bitcoin Foundation
+05/12 12:30:59 INFO    -> ATTENDI: trend orario non rialzista
