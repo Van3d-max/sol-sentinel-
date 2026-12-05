@@ -3512,3 +3512,10 @@
 05/12 15:31:04 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
 05/12 15:31:04 INFO       (-0.6 r0.8 claude) Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - WLKY
 05/12 15:31:04 INFO    -> ATTENDI: trend orario non rialzista
+05/12 16:31:03 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 16:31:04 INFO    Trend superiore (ONE_DAY): GIU
+05/12 16:31:04 INFO    Prezzo 39360.93 | medie 41074.94/45136.94 trend GIU | notizie -0.31 su 91 (0 nuove, 0 da Claude) | 0.4s
+05/12 16:31:04 INFO       (-0.7 r1.0 claude) Bitcoin Falls to 2-Year Low on Quantum Computing Fears - La Voce di New York
+05/12 16:31:04 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Cryptonews.net
+05/12 16:31:04 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
+05/12 16:31:04 INFO    -> ATTENDI: trend orario non rialzista

@@ -3003,3 +3003,9 @@
 05/12 15:31:01 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
 05/12 15:31:01 INFO       (+0.1 r0.9 claude) Ethereum’s next post-quantum test puts 65,536 validators on the clock
 05/12 15:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 16:31:03 INFO    === eth_lento (ETH-EUR) ===
+05/12 16:31:03 INFO    Prezzo 1193.51 | medie 1499.24/1652.05 trend GIU | notizie -0.23 su 80 (1 nuove, 1 da Claude) | 0.1s
+05/12 16:31:03 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
+05/12 16:31:03 INFO       (-0.6 r0.9 claude) Why Is Ethereum Down Today? Ether Drops to $1,253.93 as AI Stock Sell-Off and Quantum Fears Hit Crypto - Aroun
+05/12 16:31:03 INFO       (-0.7 r0.9 claude) Ethereum Price Hits Coinbase Low Last Seen in January 2023 - Bitcoin Foundation
+05/12 16:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
