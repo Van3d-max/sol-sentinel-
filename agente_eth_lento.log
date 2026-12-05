@@ -2931,3 +2931,9 @@
 05/12 03:30:57 INFO       (-0.8 r1.0 claude) Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK
 05/12 03:30:57 INFO       (-0.5 r1.0 claude) Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.
 05/12 03:30:57 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 04:31:01 INFO    === eth_lento (ETH-EUR) ===
+05/12 04:31:01 INFO    Prezzo 1299.68 | medie 1499.24/1652.05 trend GIU | notizie +0.12 su 3 (0 nuove, 0 da Claude) | 0.1s
+05/12 04:31:01 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+05/12 04:31:01 INFO       (+0.1 r0.9 claude) Ethereum’s next post-quantum test puts 65,536 validators on the clock
+05/12 04:31:01 INFO       (+0.0 r0.7 claude) Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography
+05/12 04:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista
