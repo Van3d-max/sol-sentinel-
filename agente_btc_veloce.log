@@ -12022,3 +12022,9 @@
 05/12 15:01:23 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
 05/12 15:01:23 INFO       (-0.8 r1.0 claude) Bitcoin Down 13.8% at $41,399 - US News Money
 05/12 15:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 15:15:46 INFO    === btc_veloce (BTC-EUR) ===
+05/12 15:15:46 INFO    Prezzo 39455.25 | medie 39414.57/39840.83 trend GIU | notizie -0.37 su 97 (2 nuove, 2 da Claude) | 0.2s
+05/12 15:15:46 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - WTVB
+05/12 15:15:46 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
+05/12 15:15:46 INFO       (-0.8 r1.0 claude) Bitcoin Down 13.8% at $41,399 - US News Money
+05/12 15:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
