@@ -2950,3 +2950,9 @@
 05/12 05:31:01 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
 05/12 05:31:01 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
 05/12 05:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 06:31:10 INFO    === btc_lento (BTC-EUR) ===
+05/12 06:31:10 INFO    Prezzo 41469.11 | medie 52885.23/58347.85 trend GIU | notizie -0.44 su 140 (0 nuove, 0 da Claude) | 0.1s
+05/12 06:31:10 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 06:31:10 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
+05/12 06:31:10 INFO       (-0.6 r0.9 claude) Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation
+05/12 06:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista

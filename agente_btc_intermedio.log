@@ -3442,3 +3442,10 @@
 05/12 05:31:01 INFO       (-0.7 r1.0 claude) Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed - CoinDesk
 05/12 05:31:01 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
 05/12 05:31:01 INFO    -> ATTENDI: trend orario non rialzista
+05/12 06:31:10 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 06:31:10 INFO    Trend superiore (ONE_DAY): GIU
+05/12 06:31:10 INFO    Prezzo 41469.11 | medie 44333.50/47165.03 trend GIU | notizie -0.44 su 112 (0 nuove, 0 da Claude) | 0.3s
+05/12 06:31:10 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 06:31:10 INFO       (-0.6 r0.9 claude) Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation
+05/12 06:31:10 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
+05/12 06:31:10 INFO    -> ATTENDI: trend orario non rialzista
