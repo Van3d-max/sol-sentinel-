@@ -11740,3 +11740,9 @@
 05/12 03:15:52 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine
 05/12 03:15:52 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
 05/12 03:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 03:30:57 INFO    === btc_veloce (BTC-EUR) ===
+05/12 03:30:57 INFO    Prezzo 41103.26 | medie 40664.75/41407.57 trend GIU | notizie -0.18 su 34 (0 nuove, 0 da Claude) | 0.2s
+05/12 03:30:57 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
+05/12 03:30:57 INFO       (+0.3 r0.8 claude) Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder
+05/12 03:30:57 INFO       (-0.7 r1.0 claude) Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K
+05/12 03:30:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
