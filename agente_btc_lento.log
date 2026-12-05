@@ -3016,3 +3016,9 @@
 05/12 16:31:04 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
 05/12 16:31:04 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Cryptonews.net
 05/12 16:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 17:31:03 INFO    === btc_lento (BTC-EUR) ===
+05/12 17:31:03 INFO    Prezzo 40873.79 | medie 52885.23/58347.85 trend GIU | notizie -0.37 su 125 (1 nuove, 1 da Claude) | 0.1s
+05/12 17:31:03 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
+05/12 17:31:03 INFO       (-0.7 r1.0 claude) Bitcoin Falls to 2-Year Low on Quantum Computing Fears - La Voce di New York
+05/12 17:31:03 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
+05/12 17:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
