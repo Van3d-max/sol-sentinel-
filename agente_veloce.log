@@ -19663,3 +19663,9 @@
 05/12 05:45:50 INFO       rialzista: Il prezzo (53.08) è sopra sia la media a 10 giorni (52.76) sia quella a 30 giorni (52.25), con l'interesse istituzionale per Solana che potrebbe sostenere un movimento al rialzo.
 05/12 05:45:50 INFO       ribassista: I titoli segnalano un death cross tra media mobili, un forte crollo generalizzato del mercato cripto con SOL in calo fino al 10% e uno score di notizie quasi neutro, quindi il contesto di rischio resta negativo.
 05/12 05:45:50 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è debole e i titoli sono contrastanti, con un recente crollo di mercato e un death cross che rendono l'evidenza insufficiente per un acquisto spot, anche senza leva.
+05/12 06:01:11 INFO    === veloce (SOL-EUR) ===
+05/12 06:01:11 INFO    Prezzo 52.6100 | medie 52.7989/52.2662 trend SU | notizie -0.11 su 34 (0 nuove, 0 da Claude) | 0.2s
+05/12 06:01:11 INFO       (-1.0 r1.0 claude) Solana Price Plunges 19.33% to $55.50 - JournalArta
+05/12 06:01:11 INFO       (-0.3 r0.8 claude) Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next? - 24/7 Wall St.
+05/12 06:01:11 INFO       (-0.8 r0.6 claude) Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper
+05/12 06:01:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
