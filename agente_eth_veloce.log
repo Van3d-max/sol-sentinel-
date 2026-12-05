@@ -11768,3 +11768,9 @@
 05/12 06:31:09 INFO       rialzista: Il prezzo (1300,82) è sopra sia la media a 10 periodi (1299,29) sia quella a 30 (1288,84), e il titolo di BlackRock sulla condivisione delle commissioni L2 suggerisce un possibile miglior accumulo di valore per ETH.
 05/12 06:31:09 INFO       ribassista: Il prezzo supera la media a 10 periodi di appena 1,5 dollari, il punteggio delle notizie è quasi nullo (0,013) e la seconda notizia sui 65.536 validatori non ha un impatto chiaro sul prezzo, quindi il segnale è debole in un mercato con ATR giornaliero di circa 16,6 dollari.
 05/12 06:31:09 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è troppo debole: il prezzo è appena sopra le medie, il sentiment delle notizie è neutro e la volatilità giornaliera è elevata rispetto al vantaggio atteso, quindi il rischio non è giustificato.
+05/12 06:45:55 INFO    === eth_veloce (ETH-EUR) ===
+05/12 06:45:56 INFO    Prezzo 1296.51 | medie 1298.96/1289.96 trend SU | notizie -0.29 su 66 (3 nuove, 3 da Claude) | 0.3s
+05/12 06:45:56 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
+05/12 06:45:56 INFO       (-0.4 r0.9 claude) Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - Crypt
+05/12 06:45:56 INFO       (-0.5 r1.0 claude) Ethereum drops to $1,413.95, a fresh 52-week low - 24/7 Wall St.
+05/12 06:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.29)
