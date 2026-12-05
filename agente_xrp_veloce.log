@@ -11651,3 +11651,9 @@
 05/12 13:01:14 INFO    Prezzo 0.6568 | medie 0.677178/0.688405 trend GIU | notizie -0.05 su 1 (0 nuove, 0 da Claude) | 0.3s
 05/12 13:01:14 INFO       (-0.5 r0.9 claude) XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan
 05/12 13:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 13:15:46 INFO    === xrp_veloce (XRP-EUR) ===
+05/12 13:15:47 INFO    Prezzo 0.655 | medie 0.673289/0.686786 trend GIU | notizie -0.31 su 33 (3 nuove, 3 da Claude) | 0.2s
+05/12 13:15:47 INFO       (-1.0 r1.0 claude) Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? - CryptoRank
+05/12 13:15:47 INFO       (-0.7 r1.0 claude) XRP Price Crash to $0.68 as Quantum Fears Trigger Heavy Selling - Coinpedia
+05/12 13:15:47 INFO       (-0.7 r1.0 claude) Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? - CryptoPotato
+05/12 13:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
