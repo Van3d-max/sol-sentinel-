@@ -11976,3 +11976,9 @@
 05/12 15:31:00 INFO    Prezzo 1214.73 | medie 1210.61/1239.27 trend GIU | notizie -0.10 su 1 (0 nuove, 0 da Claude) | 0.3s
 05/12 15:31:00 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
 05/12 15:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 15:45:46 INFO    === eth_veloce (ETH-EUR) ===
+05/12 15:45:46 INFO    Prezzo 1208.21 | medie 1212.68/1235.46 trend GIU | notizie -0.27 su 56 (3 nuove, 3 da Claude) | 0.2s
+05/12 15:45:46 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
+05/12 15:45:46 INFO       (-0.6 r0.9 claude) Why Is Ethereum Down Today? Ether Drops to $1,253.93 as AI Stock Sell-Off and Quantum Fears Hit Crypto - Aroun
+05/12 15:45:46 INFO       (-0.5 r0.7 claude) This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash - 24/7 Wall St.
+05/12 15:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
