@@ -3449,3 +3449,10 @@
 05/12 06:31:10 INFO       (-0.6 r0.9 claude) Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation
 05/12 06:31:10 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
 05/12 06:31:10 INFO    -> ATTENDI: trend orario non rialzista
+05/12 07:30:58 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 07:30:58 INFO    Trend superiore (ONE_DAY): GIU
+05/12 07:30:58 INFO    Prezzo 41773.85 | medie 44039.61/46911.99 trend GIU | notizie -0.15 su 31 (0 nuove, 0 da Claude) | 0.2s
+05/12 07:30:58 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
+05/12 07:30:58 INFO       (+0.3 r0.8 claude) Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder
+05/12 07:30:58 INFO       (-0.7 r1.0 claude) Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K
+05/12 07:30:58 INFO    -> ATTENDI: trend orario non rialzista
