@@ -11319,3 +11319,9 @@
 05/12 11:31:04 INFO    === shib_veloce (SHIB-EUR) ===
 05/12 11:31:04 INFO    Prezzo 2.73e-06 | medie 2.76e-06/2.77048e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 05/12 11:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 11:45:50 INFO    === shib_veloce (SHIB-EUR) ===
+05/12 11:45:50 INFO    Prezzo 2.74e-06 | medie 2.75667e-06/2.76905e-06 trend GIU | notizie -0.65 su 11 (1 nuove, 1 da Claude) | 0.1s
+05/12 11:45:50 INFO       (-1.0 r1.0 claude) Shiba Inu Token Flows Hit Exchanges in Billions as Price Support Crumbles - BigGo Finance
+05/12 11:45:50 INFO       (-1.0 r0.9 claude) Mike McGlone says Dogecoin and Shiba Inu should fall to zero before Bitcoin may find a bottom. - Pluang
+05/12 11:45:50 INFO       (-0.6 r1.0 claude) Shiba Inu fell 17% in two hours to $0.000002701 as a broader crypto selloff outweighed its tiny new ETP alloca
+05/12 11:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
