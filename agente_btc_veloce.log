@@ -11824,3 +11824,9 @@
 05/12 06:45:56 INFO       (+0.3 r0.8 claude) Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder
 05/12 06:45:56 INFO       (-0.7 r1.0 claude) Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K
 05/12 06:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+05/12 07:01:13 INFO    === btc_veloce (BTC-EUR) ===
+05/12 07:01:13 INFO    Prezzo 41491.01 | medie 41312.20/41058.06 trend SU | notizie -0.38 su 109 (1 nuove, 1 da Claude) | 0.1s
+05/12 07:01:13 INFO       (-0.6 r0.9 claude) Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation
+05/12 07:01:13 INFO       (-0.9 r1.0 claude) Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
+05/12 07:01:13 INFO       (+0.3 r0.9 claude) Elon Musk agrees Bitcoin can recover from crash - Yahoo Finance
+05/12 07:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.38)
