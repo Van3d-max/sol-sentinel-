@@ -11896,3 +11896,9 @@
 05/12 09:45:44 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
 05/12 09:45:44 INFO       (-0.4 r0.9 claude) Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance
 05/12 09:45:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.37)
+05/12 10:01:13 INFO    === btc_veloce (BTC-EUR) ===
+05/12 10:01:13 INFO    Prezzo 41065.47 | medie 41512.04/41436.80 trend SU | notizie -0.38 su 105 (2 nuove, 2 da Claude) | 0.4s
+05/12 10:01:13 INFO       (-0.6 r0.9 claude) Why bitcoin and crypto are falling due to cybersecurity scare - ABC News & Headlines – Australian Broadcasting
+05/12 10:01:13 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
+05/12 10:01:13 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
+05/12 10:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.38)
