@@ -11881,3 +11881,8 @@
 05/12 11:15:43 INFO       (-0.8 r0.6 claude) Crypto Market Crash: Bitcoin Plunges 13% Toward $44K as Ethereum and XRP Collapse - Coinpedia
 05/12 11:15:43 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
 05/12 11:15:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 11:31:00 INFO    === eth_veloce (ETH-EUR) ===
+05/12 11:31:01 INFO    Prezzo 1297.80 | medie 1294.56/1299.24 trend GIU | notizie -0.18 su 2 (0 nuove, 0 da Claude) | 0.2s
+05/12 11:31:01 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
+05/12 11:31:01 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+05/12 11:31:01 INFO    -> ATTENDI: trend 15 minuti non rialzista

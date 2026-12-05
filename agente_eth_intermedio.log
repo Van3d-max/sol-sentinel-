@@ -3455,3 +3455,9 @@
 05/12 10:30:59 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
 05/12 10:30:59 INFO       (-0.4 r0.9 claude) Ethereum's anti-censorship upgrade loses support from two of its own authors as quantum concerns mount - Crypt
 05/12 10:30:59 INFO    -> ATTENDI: trend orario non rialzista
+05/12 11:31:01 INFO    === eth_intermedio (ETH-EUR) ===
+05/12 11:31:01 INFO    Trend superiore (ONE_DAY): GIU
+05/12 11:31:01 INFO    Prezzo 1297.80 | medie 1338.07/1408.10 trend GIU | notizie -0.18 su 2 (0 nuove, 0 da Claude) | 0.3s
+05/12 11:31:01 INFO       (-0.5 r0.9 claude) Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount
+05/12 11:31:01 INFO       (+0.4 r0.9 claude) BlackRock says L2 fee sharing may improve Ether value accrual
+05/12 11:31:01 INFO    -> ATTENDI: trend orario non rialzista
