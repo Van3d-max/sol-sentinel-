@@ -3022,3 +3022,9 @@
 05/12 17:31:03 INFO       (-0.7 r1.0 claude) Bitcoin Falls to 2-Year Low on Quantum Computing Fears - La Voce di New York
 05/12 17:31:03 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
 05/12 17:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
+05/12 18:31:04 INFO    === btc_lento (BTC-EUR) ===
+05/12 18:31:04 INFO    Prezzo 40600.43 | medie 52885.23/58347.85 trend GIU | notizie -0.26 su 39 (1 nuove, 1 da Claude) | 0.1s
+05/12 18:31:04 INFO       (-0.6 r1.0 claude) I called a $49,000 Bitcoin bottom. It fell below $42,000
+05/12 18:31:04 INFO       (-0.8 r0.9 claude) Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion
+05/12 18:31:04 INFO       (-0.8 r1.0 claude) Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour
+05/12 18:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
