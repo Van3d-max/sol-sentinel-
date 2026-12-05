@@ -12106,3 +12106,9 @@
 05/12 18:31:04 INFO       (-0.8 r0.9 claude) Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion
 05/12 18:31:04 INFO       (-0.4 r0.8 claude) Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets
 05/12 18:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+05/12 18:45:43 INFO    === btc_veloce (BTC-EUR) ===
+05/12 18:45:43 INFO    Prezzo 40221.39 | medie 40609.32/39993.71 trend SU | notizie -0.31 su 81 (1 nuove, 1 da Claude) | 0.2s
+05/12 18:45:43 INFO       (-0.6 r1.0 claude) Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Fi
+05/12 18:45:43 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
+05/12 18:45:43 INFO       (-0.5 r1.0 claude) How Low Can Bitcoin Go? Historical Trends Point to $40,000s - Benzinga
+05/12 18:45:43 INFO    -> ATTENDI: notizia shock: Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryp
