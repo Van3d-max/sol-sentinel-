@@ -11998,3 +11998,9 @@
 05/12 14:01:17 INFO       (-0.8 r1.0 claude) Bitcoin Down 13.8% at $41,399 - US News Money
 05/12 14:01:17 INFO       (-0.6 r1.0 claude) I called a $49,000 Bitcoin bottom. It fell below $42,000
 05/12 14:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 14:15:43 INFO    === btc_veloce (BTC-EUR) ===
+05/12 14:15:43 INFO    Prezzo 39876.19 | medie 39049.23/40122.02 trend GIU | notizie -0.42 su 96 (2 nuove, 2 da Claude) | 0.1s
+05/12 14:15:43 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - WTVB
+05/12 14:15:43 INFO       (-0.8 r1.0 claude) Bitcoin down 13.8% at $41,399 - Reuters
+05/12 14:15:43 INFO       (-0.8 r1.0 claude) Bitcoin Down 13.8% at $41,399 - US News Money
+05/12 14:15:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
