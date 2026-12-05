@@ -3470,3 +3470,10 @@
 05/12 09:31:03 INFO       (-0.1 r0.8 claude) Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report
 05/12 09:31:03 INFO       (+0.3 r0.8 claude) Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder
 05/12 09:31:03 INFO    -> ATTENDI: trend orario non rialzista
+05/12 10:31:00 INFO    === btc_intermedio (BTC-EUR) ===
+05/12 10:31:01 INFO    Trend superiore (ONE_DAY): GIU
+05/12 10:31:01 INFO    Prezzo 40011.66 | medie 43099.33/46261.75 trend GIU | notizie -0.34 su 102 (2 nuove, 2 da Claude) | 0.3s
+05/12 10:31:01 INFO       (-0.6 r0.9 claude) Why bitcoin and crypto are falling due to cybersecurity scare - ABC News & Headlines – Australian Broadcasting
+05/12 10:31:01 INFO       (-0.6 r0.9 claude) Crypto Sell-off Today – How Low Can Bitcoin Price Go? - Coinpedia
+05/12 10:31:01 INFO       (-0.4 r0.9 claude) Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance
+05/12 10:31:01 INFO    -> ATTENDI: trend orario non rialzista
