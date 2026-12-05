@@ -3343,3 +3343,10 @@
 05/12 01:31:09 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security - FXEmpire
 05/12 01:31:09 INFO       (-0.7 r0.9 claude) XRP Lost 10% To $0.76 As Bitcoin Falls Rapidly - MarketForces Africa
 05/12 01:31:09 INFO    -> ATTENDI: trend orario non rialzista
+05/12 02:31:05 INFO    === xrp_intermedio (XRP-EUR) ===
+05/12 02:31:05 INFO    Trend superiore (ONE_DAY): GIU
+05/12 02:31:05 INFO    Prezzo 0.662 | medie 0.729145/0.777992 trend GIU | notizie -0.27 su 54 (1 nuove, 1 da Claude) | 0.5s
+05/12 02:31:05 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security - FXEmpire
+05/12 02:31:05 INFO       (-0.5 r0.9 claude) XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan
+05/12 02:31:05 INFO       (-0.7 r0.9 claude) XRP Lost 10% To $0.76 As Bitcoin Falls Rapidly - MarketForces Africa
+05/12 02:31:05 INFO    -> ATTENDI: trend orario non rialzista

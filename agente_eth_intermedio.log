@@ -3394,3 +3394,10 @@
 05/12 01:31:05 INFO       (-0.8 r1.0 claude) Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK
 05/12 01:31:05 INFO       (-0.7 r0.8 claude) Bitcoin slides below $45,000 as Ethereum breaks under $1,400 - TradingView
 05/12 01:31:05 INFO    -> ATTENDI: trend orario non rialzista
+05/12 02:31:00 INFO    === eth_intermedio (ETH-EUR) ===
+05/12 02:31:00 INFO    Trend superiore (ONE_DAY): GIU
+05/12 02:31:00 INFO    Prezzo 1286.23 | medie 1405.77/1445.17 trend GIU | notizie -0.23 su 70 (1 nuove, 1 da Claude) | 0.3s
+05/12 02:31:00 INFO       (-0.8 r1.0 claude) Ethereum Falls 11% In Rout - Investing.com
+05/12 02:31:00 INFO       (-0.8 r1.0 claude) Ethereum Falls 11.04% In Bearish Trade By Investing.com - Investing.com UK
+05/12 02:31:00 INFO       (-0.7 r0.8 claude) Bitcoin slides below $45,000 as Ethereum breaks under $1,400 - TradingView
+05/12 02:31:00 INFO    -> ATTENDI: trend orario non rialzista
