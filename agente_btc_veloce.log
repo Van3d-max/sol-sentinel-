@@ -11662,3 +11662,9 @@
 05/12 00:01:23 INFO       (-0.7 r1.0 claude) Bitcoin plunges below $42,000 as quantum computing fears mount - Yahoo Finance
 05/12 00:01:23 INFO       (-0.9 r1.0 claude) Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deep
 05/12 00:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 00:15:49 INFO    === btc_veloce (BTC-EUR) ===
+05/12 00:15:49 INFO    Prezzo 41471.84 | medie 42600.46/43864.03 trend GIU | notizie -0.46 su 116 (5 nuove, 5 da Claude) | 0.2s
+05/12 00:15:49 INFO       (-0.8 r1.0 claude) Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance
+05/12 00:15:49 INFO       (-0.9 r1.0 claude) Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deep
+05/12 00:15:49 INFO       (-0.7 r1.0 claude) Bitcoin price news: BTC falls under $46,000 for first time since 2024 - CoinDesk
+05/12 00:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
