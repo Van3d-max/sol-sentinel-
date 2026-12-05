@@ -19627,3 +19627,11 @@
 05/12 04:31:00 INFO       (-0.8 r0.6 claude) Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper
 05/12 04:31:00 INFO       (+0.4 r0.9 claude) Solana attracts institutional interest as memecoin era gives way to tokenized funds - Cryptonews.net
 05/12 04:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+05/12 04:45:44 INFO    === veloce (SOL-EUR) ===
+05/12 04:45:44 INFO    Prezzo 52.8200 | medie 52.3344/52.2576 trend SU | notizie +0.01 su 35 (0 nuove, 0 da Claude) | 0.2s
+05/12 04:45:44 INFO       (-0.3 r0.8 claude) Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next? - 24/7 Wall St.
+05/12 04:45:44 INFO       (-0.8 r0.6 claude) Crypto Market Live: BTC Crashes Below $48,000 as ETH, BNB & SOL Lose Up to 10% - Coinpaper
+05/12 04:45:44 INFO       (+0.4 r0.9 claude) Solana attracts institutional interest as memecoin era gives way to tokenized funds - Cryptonews.net
+05/12 04:45:48 INFO       rialzista: Il prezzo (52,82) si trova sopra le medie mobili a 10 e 30 periodi, e l'interesse istituzionale per Solana potrebbe sostenere un movimento al rialzo.
+05/12 04:45:48 INFO       ribassista: Il death cross segnalato, il crollo di BTC sotto 48.000 dollari con SOL in perdita fino al 10% e un punteggio di notizie quasi neutro indicano un contesto di mercato fragile.
+05/12 04:45:48 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è debole (prezzo solo leggermente sopra le medie con una volatilità giornaliera di circa 1,9%), le notizie sono contrastanti e il titolo sul crollo potrebbe non essere aggiornato, quindi il rischio non è giustificato dalle prove disponibili.
