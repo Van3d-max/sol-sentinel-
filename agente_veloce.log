@@ -20188,3 +20188,11 @@
 06/12 03:31:03 INFO       rialzista: Il prezzo (55,2) è sopra la media mobile a 10 giorni (54,58) e a 30 giorni (53,46), con un trend di breve e medio periodo positivo e una volatilità giornaliera contenuta (ATR 0,52), oltre al titolo sull'integrazione DTCC e sulla quota del 42% nel trading di azioni tokenizzate.
 06/12 03:31:03 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,044), il titolo di Kalshi parla di Solana ai minimi triennali e il rialzo recente è modesto (circa +1% sulla media a 10 giorni), quindi il segnale potrebbe essere un rimbalzo in un trend debole.
 06/12 03:31:03 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono contrastanti e deboli: il sentiment è neutro, un titolo segnala minimi triennali recenti e il trend positivo è troppo limitato per giustificare un acquisto spot ora.
+06/12 03:45:42 INFO    === veloce (SOL-EUR) ===
+06/12 03:45:42 INFO    Prezzo 55.0200 | medie 54.7200/53.5614 trend SU | notizie +0.04 su 17 (0 nuove, 0 da Claude) | 0.2s
+06/12 03:45:42 INFO       (+0.6 r0.9 claude) Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing
+06/12 03:45:42 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Motley Fool
+06/12 03:45:42 INFO       (-0.6 r0.8 claude) Perps roundup: Nvidia delays filing as Oracle, Solana fall to three-year lows - Kalshi News
+06/12 03:45:45 INFO       rialzista: Il prezzo (55,02) è sopra sia la media a 10 giorni (54,72) sia quella a 30 giorni (53,56), e l'integrazione DTCC con la quota del 42% nel trading di azioni tokenizzate è un catalizzatore positivo.
+06/12 03:45:45 INFO       ribassista: Il vantaggio sulla media a 10 giorni è solo dello 0,55%, meno di un ATR giornaliero (0,515), il punteggio delle notizie è quasi neutro (0,043) e un titolo recente segnala SOL ai minimi di tre anni, quindi il segnale è debole.
+06/12 03:45:45 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono marginali, il sentiment è neutro con notizie contrastanti e il movimento rispetto alle medie è inferiore alla volatilità giornaliera, quindi le prove non giustificano l'ingresso spot.
