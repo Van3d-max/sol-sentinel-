@@ -20469,3 +20469,11 @@
 06/12 14:01:14 INFO       rialzista: Il prezzo (56,29) è sopra la media mobile a 30 periodi (55,74) e il sentiment delle notizie è leggermente positivo (0,195), con segnali di interesse istituzionale e memecoin legati a Solana.
 06/12 14:01:14 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (56,41), non c'è un trend rialzista chiaro, i titoli sono in parte promozionali e il riferimento a un crollo quasi dell'80% indica un profilo di rischio elevato.
 06/12 14:01:14 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti: il prezzo è sotto la MA10, il sentiment è solo lievemente positivo, le notizie sono poco affidabili e la proposta non definisce uno stop-loss né un obiettivo, quindi il rischio non è controllato.
+06/12 14:15:48 INFO    === veloce (SOL-EUR) ===
+06/12 14:15:49 INFO    Prezzo 56.4200 | medie 56.5144/55.8257 trend SU | notizie +0.17 su 20 (0 nuove, 0 da Claude) | 0.3s
+06/12 14:15:49 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 14:15:49 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 14:15:49 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 14:15:52 INFO       rialzista: Il prezzo (56,42) è sopra la media mobile a 30 periodi (55,83) e le notizie hanno un punteggio leggermente positivo (0,17), con possibili catalizzatori come l'interesse dei mercati tradizionali verso Solana.
+06/12 14:15:52 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (56,51), il segnale di trend è debole, le notizie sono solo moderatamente positive e il titolo sul rimbalzo dopo un crollo quasi dell'80% indica una forte fragilità e alta volatilità del asset.
+06/12 14:15:52 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole e contrastato (prezzo tra le medie, notizie solo leggermente positive e titoli che segnalano un crollo recente quasi dell'80%), quindi il rischio di un acquisto spot senza stop-loss definito non è giustificato.
