@@ -12362,3 +12362,9 @@
 06/12 17:31:14 INFO       rialzista: Il prezzo tiene sopra la media a 30 giorni (0,7193) e vicino alla media a 10 giorni (0,724), con un rimbalzo recente e notizie leggermente positive, incluso il lancio di un nuovo marketplace di prestiti sul XRP Ledger.
 06/12 17:31:14 INFO       ribassista: Il prezzo resta sotto la media a 10 giorni, il punteggio delle notizie è quasi neutro (0,083), e il rimbalzo non è confermato perché il momentum è vicino a zero dopo un calo del 13,5%.
 06/12 17:31:14 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il prezzo è sotto la media a 10 giorni, le notizie sono quasi neutrali, il momentum non conferma il rimbalzo e non esiste un vantaggio chiaro che giustifichi l'ingresso.
+06/12 17:45:54 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 17:45:55 INFO    Prezzo 0.718 | medie 0.723289/0.719957 trend SU | notizie -0.01 su 23 (1 nuove, 1 da Claude) | 0.1s
+06/12 17:45:55 INFO       (-0.4 r0.9 claude) How Low Could XRP Go Before Institutional Loans Face a Margin Call? - 24/7 Wall St.
+06/12 17:45:55 INFO       (+0.3 r0.9 claude) XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa
+06/12 17:45:55 INFO       (+0.1 r0.9 claude) XRP Ledger Lending Network Debuts Broker Marketplace as Native Lending Proposal Stalls - BigGo Finance
+06/12 17:45:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
