@@ -12786,3 +12786,9 @@
 06/12 22:45:50 INFO       (+0.3 r0.9 claude) Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Nasdaq
 06/12 22:45:50 INFO       (+0.5 r0.9 claude) Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk - Barron's
 06/12 22:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+06/12 23:01:21 INFO    === btc_veloce (BTC-EUR) ===
+06/12 23:01:21 INFO    Prezzo 42368.00 | medie 42881.93/42905.60 trend GIU | notizie +0.02 su 41 (2 nuove, 2 da Claude) | 0.3s
+06/12 23:01:21 INFO       (+0.4 r0.9 claude) Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase - The Block
+06/12 23:01:21 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+06/12 23:01:21 INFO       (+0.5 r0.9 claude) Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance
+06/12 23:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
