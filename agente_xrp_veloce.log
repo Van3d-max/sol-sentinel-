@@ -11937,3 +11937,9 @@
 06/12 01:15:46 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
 06/12 01:15:46 INFO       (-0.1 r1.0 claude) Ripple CEO Says 2028 Too Late for Quantum-Resistant XRP, Sets 2027 as Top Priority - bloomingbit
 06/12 01:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+06/12 01:31:02 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 01:31:03 INFO    Prezzo 0.6899 | medie 0.682656/0.682357 trend SU | notizie -0.17 su 23 (0 nuove, 0 da Claude) | 0.3s
+06/12 01:31:03 INFO       (-1.0 r1.0 claude) XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026 - Cryptonews.net
+06/12 01:31:03 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
+06/12 01:31:03 INFO       (-0.1 r1.0 claude) Ripple CEO Says 2028 Too Late for Quantum-Resistant XRP, Sets 2027 as Top Priority - bloomingbit
+06/12 01:31:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
