@@ -12306,3 +12306,11 @@
 06/12 15:45:55 INFO       rialzista: Il prezzo (0,7225) si trova sopra le medie mobili a 10 e 30 periodi (0,7164 e 0,7097), un segnale di lieve trend positivo, e la volatilità giornaliera contenuta (ATR 0,0066, circa lo 0,9%) rende più prevedibile un ulteriore rimbalzo.
 06/12 15:45:55 INFO       ribassista: Il titolo ha appena subito un crollo del 33% in una settimana, lo slancio è vicino allo zero, il punteggio delle notizie è quasi neutro (0,048) e il rischio di ribasso fino a 0,50 dollari resta aperto.
 06/12 15:45:55 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio tecnico è modesto, le notizie sono neutre o contrastanti e non è definito uno stop-loss in un contesto di forte crollo recente, quindi le prove non giustificano l'esposizione al rischio.
+06/12 16:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 16:01:21 INFO    Prezzo 0.7211 | medie 0.717489/0.710919 trend SU | notizie +0.09 su 27 (1 nuove, 1 da Claude) | 0.3s
+06/12 16:01:21 INFO       (+0.3 r0.9 claude) XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa
+06/12 16:01:21 INFO       (+0.1 r1.0 claude) XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance
+06/12 16:01:21 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
+06/12 16:01:25 INFO       rialzista: Il prezzo (0.7211) supera sia la media a 10 periodi (0.7175) sia quella a 30 (0.7109), e le notizie di rimbalzo del mercato crypto suggeriscono un possibile proseguimento del recupero.
+06/12 16:01:25 INFO       ribassista: Il punteggio notizie è quasi neutro (0.089), i titoli sono contrastanti, e il recente crollo settimanale del 33% con il rischio di ritorno a 0.50 indica un regime di rischio elevato che i segnali di breve periodo non bastano a compensare.
+06/12 16:01:25 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore dell'acquisto sono deboli (allineamento delle medie appena marginale e sentiment quasi neutro con titoli discordanti) mentre il rischio di ribasso dopo un calo settimanale del 33% resta alto, quindi non si approva l'ingresso spot.
