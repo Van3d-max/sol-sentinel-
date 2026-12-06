@@ -12381,3 +12381,9 @@
 06/12 18:16:06 INFO       rialzista: Il prezzo (0.7172) è vicino alla media mobile a 30 periodi (0.7195), che potrebbe fungere da supporto per un rimbalzo verso la media a 10 periodi (0.722).
 06/12 18:16:06 INFO       ribassista: Il prezzo è sotto entrambe le medie mobili (10 e 30 periodi) e il punteggio delle notizie è neutro (0.0), senza catalizzatori che giustifichino un'inversione di tendenza.
 06/12 18:16:06 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto entrambe le medie mobili, non ci sono notizie a supporto (punteggio 0.0) e l'ATR giornaliero di 0.0055 implica una volatilità non trascurabile, quindi le evidenze per un acquisto sono troppo deboli.
+06/12 18:31:19 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 18:31:19 INFO    Prezzo 0.7144 | medie 0.720778/0.718976 trend SU | notizie -0.03 su 25 (2 nuove, 2 da Claude) | 0.3s
+06/12 18:31:19 INFO       (-0.5 r0.9 claude) How Low Could XRP Go Before Institutional Loans Face a Margin Call? - Yahoo Finance
+06/12 18:31:19 INFO       (-0.4 r0.9 claude) How Low Could XRP Go Before Institutional Loans Face a Margin Call? - 24/7 Wall St.
+06/12 18:31:19 INFO       (+0.3 r0.9 claude) Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk - CryptoRank
+06/12 18:31:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

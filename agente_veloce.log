@@ -20602,3 +20602,11 @@
 06/12 18:16:00 INFO       rialzista: Il prezzo si trova sopra la media mobile a 30 periodi (57,11) e le notizie positive su memecoin e rimbalzi offrono un possibile supporto alla ripresa.
 06/12 18:16:00 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (57,67), il sentiment è quasi neutro (0,054), i titoli sono contraddittori e rispetto al picco SOL è ancora circa l'80% più in basso, senza un segnale di inversione confermato.
 06/12 18:16:00 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il segnale tecnico è misto, il sentiment è neutro, i titoli non sono coerenti con il prezzo attuale (61,24 contro 57,35) e il trend di lungo periodo resta negativo, quindi il rischio non è giustificato.
+06/12 18:31:07 INFO    === veloce (SOL-EUR) ===
+06/12 18:31:08 INFO    Prezzo 57.1300 | medie 57.5956/57.1195 trend SU | notizie +0.05 su 19 (0 nuove, 0 da Claude) | 0.3s
+06/12 18:31:08 INFO       (-0.3 r1.0 claude) Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Pragu
+06/12 18:31:08 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 18:31:08 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 18:31:11 INFO       rialzista: Il prezzo (57,13) è quasi in linea con la media a 30 periodi (57,12) e il sentiment medio è leggermente positivo, con titoli che parlano di rimbalzo e di interesse da parte dei memecoin verso Solana.
+06/12 18:31:11 INFO       ribassista: Il prezzo resta sotto la media a 10 periodi (57,60), il punteggio notizie è quasi neutro (0,053), i titoli sono contrastanti e uno di essi cita un livello di 61,24 incoerente con il prezzo di mercato, mentre SOL resta circa l'80% sotto il massimo storico.
+06/12 18:31:11 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contraddittorie: il segnale di sentiment è quasi neutro, il prezzo non conferma un trend rialzista e i dati di mercato non sono coerenti con i titoli, quindi il rischio non giustifica un acquisto spot.
