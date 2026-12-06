@@ -3674,3 +3674,10 @@
 06/12 18:31:13 INFO       (-0.3 r0.8 claude) BN254 declared insecure, Ethereum Foundation advises Tornado Cash users to withdraw - Pasquale Pillitteri
 06/12 18:31:13 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
 06/12 18:31:13 INFO    -> ATTENDI: trend orario non rialzista
+06/12 19:31:09 INFO    === eth_intermedio (ETH-EUR) ===
+06/12 19:31:09 INFO    Trend superiore (ONE_DAY): GIU
+06/12 19:31:09 INFO    Prezzo 1331.30 | medie 1298.25/1290.64 trend SU | notizie -0.12 su 39 (1 nuove, 1 da Claude) | 0.4s
+06/12 19:31:09 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally - Investing.com India
+06/12 19:31:09 INFO       (-0.3 r0.6 claude) Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks - KuCoin
+06/12 19:31:09 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
+06/12 19:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

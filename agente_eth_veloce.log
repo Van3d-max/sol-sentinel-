@@ -12636,3 +12636,9 @@
 06/12 19:15:51 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
 06/12 19:15:51 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
 06/12 19:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+06/12 19:31:08 INFO    === eth_veloce (ETH-EUR) ===
+06/12 19:31:09 INFO    Prezzo 1331.30 | medie 1336.50/1336.21 trend SU | notizie -0.12 su 39 (1 nuove, 1 da Claude) | 0.3s
+06/12 19:31:09 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally - Investing.com India
+06/12 19:31:09 INFO       (-0.3 r0.6 claude) Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks - KuCoin
+06/12 19:31:09 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
+06/12 19:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)

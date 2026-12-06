@@ -3701,3 +3701,10 @@
 06/12 18:31:17 INFO       (-0.5 r0.8 claude) Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters - The Defiant
 06/12 18:31:17 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
 06/12 18:31:17 INFO    -> ATTENDI: trend orario non rialzista
+06/12 19:31:11 INFO    === btc_intermedio (BTC-EUR) ===
+06/12 19:31:12 INFO    Trend superiore (ONE_DAY): GIU
+06/12 19:31:12 INFO    Prezzo 42722.94 | medie 41498.10/41396.37 trend SU | notizie -0.13 su 40 (3 nuove, 3 da Claude) | 0.5s
+06/12 19:31:12 INFO       (+0.5 r0.9 claude) Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk - Barron's
+06/12 19:31:12 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 19:31:12 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+06/12 19:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
