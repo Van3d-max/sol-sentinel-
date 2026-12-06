@@ -12690,3 +12690,9 @@
 06/12 18:45:51 INFO       (-0.5 r0.8 claude) Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters - The Defiant
 06/12 18:45:51 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
 06/12 18:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+06/12 19:01:17 INFO    === btc_veloce (BTC-EUR) ===
+06/12 19:01:17 INFO    Prezzo 42781.00 | medie 42996.03/42988.05 trend SU | notizie -0.15 su 38 (3 nuove, 3 da Claude) | 0.2s
+06/12 19:01:17 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 19:01:17 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+06/12 19:01:17 INFO       (-0.5 r1.0 claude) Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance
+06/12 19:01:17 INFO    -> ATTENDI: notizia shock: Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine

@@ -20618,3 +20618,8 @@
 06/12 18:45:49 INFO       rialzista: Il prezzo ha un margine di rimbalzo possibile sul supporto attuale, con una volatilità giornaliera contenuta (ATR 0,44) che rende lo stop facile da collocare vicino al livello di ingresso.
 06/12 18:45:49 INFO       ribassista: Il prezzo (56,95) è sotto sia la media a 10 periodi (57,47) sia quella a 30 (57,14), il punteggio notizie è quasi neutro (0,052) e i titoli sono contrastanti, con un'ulteriore caduta del 2024 che resta una debolezza strutturale.
 06/12 18:45:49 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il trend di breve termine è negativo, le notizie sono contrastanti e quasi neutre, e non ci sono evidenze sufficienti per giustificare un acquisto spot non leveraged in questo momento.
+06/12 19:01:09 INFO    === veloce (SOL-EUR) ===
+06/12 19:01:09 INFO    Prezzo 57.2900 | medie 57.3644/57.2000 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+06/12 19:01:12 INFO       rialzista: Il prezzo (57,29) si mantiene sopra la media mobile a 30 periodi (57,20), e la bassa volatilità giornaliera (ATR 0,43) permetterebbe di posizionare uno stop stretto con rischio contenuto.
+06/12 19:01:12 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (57,36), il punteggio delle notizie è neutro (0,0) senza titoli rilevanti, e il segnale di trend è debole e privo di conferme.
+06/12 19:01:12 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore dell'acquisto sono deboli: il prezzo è sotto la media a 10 periodi, non ci sono notizie di supporto e lo slancio è piatto, quindi non giustifica l'esposizione.
