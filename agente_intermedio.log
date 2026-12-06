@@ -3645,3 +3645,7 @@
 06/12 21:31:02 INFO       (+0.1 r1.0 claude) Solana price forecast as network prepares for quantum security upgrade - CoinGape
 06/12 21:31:02 INFO       (-0.3 r1.0 claude) Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Pragu
 06/12 21:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+06/12 22:30:59 INFO    === intermedio (SOL-EUR) ===
+06/12 22:30:59 INFO    Trend superiore (ONE_DAY): GIU
+06/12 22:30:59 INFO    Prezzo 56.6400 | medie 55.9720/53.9314 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+06/12 22:30:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

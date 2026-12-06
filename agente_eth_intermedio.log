@@ -3695,3 +3695,10 @@
 06/12 21:31:03 INFO       (-0.4 r0.9 claude) Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' - The Block
 06/12 21:31:03 INFO       (-0.4 r0.9 claude) Selling ETH Over The "Quantum Crash", But Few Have Seen This Idea (NYSEARCA:ETH) - Seeking Alpha
 06/12 21:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+06/12 22:31:00 INFO    === eth_intermedio (ETH-EUR) ===
+06/12 22:31:00 INFO    Trend superiore (ONE_DAY): GIU
+06/12 22:31:00 INFO    Prezzo 1324.40 | medie 1313.29/1285.36 trend SU | notizie -0.08 su 3 (0 nuove, 0 da Claude) | 0.4s
+06/12 22:31:00 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
+06/12 22:31:00 INFO       (-0.3 r0.7 claude) Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw
+06/12 22:31:00 INFO       (+0.0 r0.6 claude) Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines
+06/12 22:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
