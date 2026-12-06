@@ -3687,3 +3687,10 @@
 06/12 16:31:07 INFO       (-0.4 r0.9 claude) Why Bitcoin Faces Its 'First Real Existential Crisis' - Benzinga
 06/12 16:31:07 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
 06/12 16:31:07 INFO    -> ATTENDI: trend orario non rialzista
+06/12 17:31:09 INFO    === btc_intermedio (BTC-EUR) ===
+06/12 17:31:10 INFO    Trend superiore (ONE_DAY): GIU
+06/12 17:31:10 INFO    Prezzo 43262.67 | medie 41222.98/41559.83 trend GIU | notizie -0.09 su 40 (1 nuove, 1 da Claude) | 0.3s
+06/12 17:31:10 INFO       (-0.5 r0.8 claude) Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters - The Defiant
+06/12 17:31:10 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+06/12 17:31:10 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000
+06/12 17:31:10 INFO    -> ATTENDI: trend orario non rialzista

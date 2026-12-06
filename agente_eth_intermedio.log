@@ -3660,3 +3660,10 @@
 06/12 16:31:04 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
 06/12 16:31:04 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
 06/12 16:31:04 INFO    -> ATTENDI: trend orario non rialzista
+06/12 17:31:07 INFO    === eth_intermedio (ETH-EUR) ===
+06/12 17:31:08 INFO    Trend superiore (ONE_DAY): GIU
+06/12 17:31:08 INFO    Prezzo 1340.63 | medie 1287.83/1294.58 trend GIU | notizie -0.15 su 35 (2 nuove, 2 da Claude) | 0.2s
+06/12 17:31:08 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally - Investing.com India
+06/12 17:31:08 INFO       (-0.3 r0.8 claude) BN254 declared insecure, Ethereum Foundation advises Tornado Cash users to withdraw - Pasquale Pillitteri
+06/12 17:31:08 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
+06/12 17:31:08 INFO    -> ATTENDI: trend orario non rialzista
