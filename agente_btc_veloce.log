@@ -12684,3 +12684,9 @@
 06/12 18:31:16 INFO       (-0.5 r0.8 claude) Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters - The Defiant
 06/12 18:31:16 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
 06/12 18:31:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+06/12 18:45:51 INFO    === btc_veloce (BTC-EUR) ===
+06/12 18:45:51 INFO    Prezzo 42685.84 | medie 43067.19/42983.19 trend SU | notizie -0.16 su 37 (1 nuove, 1 da Claude) | 0.2s
+06/12 18:45:51 INFO       (-0.5 r1.0 claude) Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance
+06/12 18:45:51 INFO       (-0.5 r0.8 claude) Trump Media Got Margin Call on Bitcoin-Backed Loan: Reuters - The Defiant
+06/12 18:45:51 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+06/12 18:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)

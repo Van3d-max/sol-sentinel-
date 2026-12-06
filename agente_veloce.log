@@ -20610,3 +20610,11 @@
 06/12 18:31:11 INFO       rialzista: Il prezzo (57,13) è quasi in linea con la media a 30 periodi (57,12) e il sentiment medio è leggermente positivo, con titoli che parlano di rimbalzo e di interesse da parte dei memecoin verso Solana.
 06/12 18:31:11 INFO       ribassista: Il prezzo resta sotto la media a 10 periodi (57,60), il punteggio notizie è quasi neutro (0,053), i titoli sono contrastanti e uno di essi cita un livello di 61,24 incoerente con il prezzo di mercato, mentre SOL resta circa l'80% sotto il massimo storico.
 06/12 18:31:11 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contraddittorie: il segnale di sentiment è quasi neutro, il prezzo non conferma un trend rialzista e i dati di mercato non sono coerenti con i titoli, quindi il rischio non giustifica un acquisto spot.
+06/12 18:45:45 INFO    === veloce (SOL-EUR) ===
+06/12 18:45:46 INFO    Prezzo 56.9500 | medie 57.4722/57.1433 trend SU | notizie +0.05 su 19 (0 nuove, 0 da Claude) | 0.2s
+06/12 18:45:46 INFO       (-0.3 r1.0 claude) Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Pragu
+06/12 18:45:46 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 18:45:46 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 18:45:49 INFO       rialzista: Il prezzo ha un margine di rimbalzo possibile sul supporto attuale, con una volatilità giornaliera contenuta (ATR 0,44) che rende lo stop facile da collocare vicino al livello di ingresso.
+06/12 18:45:49 INFO       ribassista: Il prezzo (56,95) è sotto sia la media a 10 periodi (57,47) sia quella a 30 (57,14), il punteggio notizie è quasi neutro (0,052) e i titoli sono contrastanti, con un'ulteriore caduta del 2024 che resta una debolezza strutturale.
+06/12 18:45:49 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il trend di breve termine è negativo, le notizie sono contrastanti e quasi neutre, e non ci sono evidenze sufficienti per giustificare un acquisto spot non leveraged in questo momento.
