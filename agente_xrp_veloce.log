@@ -12298,3 +12298,11 @@
 06/12 15:31:12 INFO       rialzista: Il prezzo (0,7247) è sopra la media mobile a 10 giorni (0,7157) e a 30 giorni (0,7083), con un rimbalzo dai minimi e un punteggio notizie leggermente positivo.
 06/12 15:31:12 INFO       ribassista: Le notizie recenti parlano di un crollo settimanale del 33% e di un rischio di ritorno a 0,50 dollari, quindi il rimbalzo potrebbe essere un movimento correttivo all'interno di un trend debole.
 06/12 15:31:12 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio è marginale (prezzo solo circa il 2% sopra la media a 30 giorni, notizie quasi neutre e titoli contrastanti dopo un forte ribasso), mentre lo spot senza leva espone a una perdita integrale in caso di nuovo calo.
+06/12 15:45:51 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 15:45:51 INFO    Prezzo 0.7225 | medie 0.716367/0.70971 trend SU | notizie +0.05 su 27 (0 nuove, 0 da Claude) | 0.2s
+06/12 15:45:51 INFO       (+0.1 r1.0 claude) XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance
+06/12 15:45:51 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
+06/12 15:45:51 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
+06/12 15:45:55 INFO       rialzista: Il prezzo (0,7225) si trova sopra le medie mobili a 10 e 30 periodi (0,7164 e 0,7097), un segnale di lieve trend positivo, e la volatilità giornaliera contenuta (ATR 0,0066, circa lo 0,9%) rende più prevedibile un ulteriore rimbalzo.
+06/12 15:45:55 INFO       ribassista: Il titolo ha appena subito un crollo del 33% in una settimana, lo slancio è vicino allo zero, il punteggio delle notizie è quasi neutro (0,048) e il rischio di ribasso fino a 0,50 dollari resta aperto.
+06/12 15:45:55 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio tecnico è modesto, le notizie sono neutre o contrastanti e non è definito uno stop-loss in un contesto di forte crollo recente, quindi le prove non giustificano l'esposizione al rischio.
