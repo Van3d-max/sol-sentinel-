@@ -11913,3 +11913,9 @@
 06/12 00:15:43 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
 06/12 00:15:43 INFO       (-0.2 r0.5 claude) Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell
 06/12 00:15:43 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+06/12 00:31:00 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 00:31:00 INFO    Prezzo 0.6853 | medie 0.680867/0.681057 trend GIU | notizie -0.21 su 23 (0 nuove, 0 da Claude) | 0.3s
+06/12 00:31:00 INFO       (-1.0 r1.0 claude) XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026 - Cryptonews.net
+06/12 00:31:00 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
+06/12 00:31:00 INFO       (-0.2 r0.5 claude) Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell
+06/12 00:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista

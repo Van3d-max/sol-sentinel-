@@ -2994,3 +2994,9 @@
 05/12 23:31:04 INFO    Prezzo 0.6748 | medie 0.83561/0.890803 trend GIU | notizie -0.10 su 1 (0 nuove, 0 da Claude) | 0.1s
 05/12 23:31:04 INFO       (-0.2 r0.9 claude) Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP
 05/12 23:31:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 00:31:01 INFO    === xrp_lento (XRP-EUR) ===
+06/12 00:31:01 INFO    Prezzo 0.6853 | medie 0.81856/0.877747 trend GIU | notizie -0.26 su 63 (0 nuove, 0 da Claude) | 0.1s
+06/12 00:31:01 INFO       (-1.0 r1.0 claude) XRP Price Crashes to $0.64, the Worst of the Top Coins in 2026 - Cryptonews.net
+06/12 00:31:01 INFO       (-0.7 r1.0 claude) XRP Price Plunges 24% as Ripple Moves Quantum Deadline to 2027 - Cryptonews.net
+06/12 00:31:01 INFO       (-1.0 r1.0 claude) Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom? - CryptoRank
+06/12 00:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista
