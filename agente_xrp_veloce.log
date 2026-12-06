@@ -12290,3 +12290,11 @@
 06/12 15:15:55 INFO       rialzista: Il prezzo (0,7138) resta sopra la media mobile a 30 giorni (0,7067) e il rimbalzo recente dal crollo settimanale suggerisce una possibile ripresa.
 06/12 15:15:55 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (0,7157), il punteggio delle notizie è neutro, il titolo ha perso il 33% in una settimana e il momentum è vicino allo zero, con il rischio di un ritorno verso 0,50.
 06/12 15:15:55 INFO    -> BLOCCATO DAL DIBATTITO: Non c'è un vantaggio chiaro: i segnali tecnici sono contrastanti, le notizie sono neutre o negative, la volatilità è elevata dopo un forte calo e l'ingresso non è giustificato dai dati disponibili.
+06/12 15:31:08 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 15:31:08 INFO    Prezzo 0.7247 | medie 0.715733/0.708295 trend SU | notizie +0.04 su 28 (1 nuove, 1 da Claude) | 0.2s
+06/12 15:31:08 INFO       (+0.1 r1.0 claude) XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance
+06/12 15:31:08 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
+06/12 15:31:08 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
+06/12 15:31:12 INFO       rialzista: Il prezzo (0,7247) è sopra la media mobile a 10 giorni (0,7157) e a 30 giorni (0,7083), con un rimbalzo dai minimi e un punteggio notizie leggermente positivo.
+06/12 15:31:12 INFO       ribassista: Le notizie recenti parlano di un crollo settimanale del 33% e di un rischio di ritorno a 0,50 dollari, quindi il rimbalzo potrebbe essere un movimento correttivo all'interno di un trend debole.
+06/12 15:31:12 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio è marginale (prezzo solo circa il 2% sopra la media a 30 giorni, notizie quasi neutre e titoli contrastanti dopo un forte ribasso), mentre lo spot senza leva espone a una perdita integrale in caso di nuovo calo.

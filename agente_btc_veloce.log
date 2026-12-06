@@ -12604,3 +12604,9 @@
 06/12 15:15:51 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
 06/12 15:15:51 INFO       (+0.4 r1.0 claude) Bitcoin rebounds after testing $40K (BTC-USD:Cryptocurrency) - Seeking Alpha
 06/12 15:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+06/12 15:31:06 INFO    === btc_veloce (BTC-EUR) ===
+06/12 15:31:06 INFO    Prezzo 43239.89 | medie 42794.59/42452.31 trend SU | notizie -0.08 su 40 (0 nuove, 0 da Claude) | 0.2s
+06/12 15:31:06 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 15:31:06 INFO       (+0.4 r1.0 claude) Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News
+06/12 15:31:06 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
+06/12 15:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)

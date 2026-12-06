@@ -3141,3 +3141,9 @@
 06/12 14:31:12 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
 06/12 14:31:12 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
 06/12 14:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 15:31:06 INFO    === eth_lento (ETH-EUR) ===
+06/12 15:31:06 INFO    Prezzo 1334.72 | medie 1468.20/1626.70 trend GIU | notizie -0.20 su 72 (4 nuove, 4 da Claude) | 0.1s
+06/12 15:31:06 INFO       (-0.7 r0.9 claude) Ether Slumps to $1,400 as Traders Weigh a Repeat of the 2018 Collapse - BigGo Finance
+06/12 15:31:06 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
+06/12 15:31:06 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
+06/12 15:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
