@@ -3479,3 +3479,10 @@
 06/12 12:31:11 INFO    Trend superiore (ONE_DAY): GIU
 06/12 12:31:11 INFO    Prezzo 2.93e-06 | medie 2.763e-06/2.8548e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 06/12 12:31:11 INFO    -> ATTENDI: trend orario non rialzista
+06/12 13:31:15 INFO    === shib_intermedio (SHIB-EUR) ===
+06/12 13:31:15 INFO    Trend superiore (ONE_DAY): GIU
+06/12 13:31:15 INFO    Prezzo 2.98e-06 | medie 2.7785e-06/2.851e-06 trend GIU | notizie +0.29 su 4 (0 nuove, 0 da Claude) | 0.5s
+06/12 13:31:15 INFO       (+0.4 r0.9 claude) Shiba Inu technical analysis: Price strength persists as bullish momentum signals persist - Traders Union
+06/12 13:31:15 INFO       (+0.5 r1.0 claude) Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows - TradingView
+06/12 13:31:15 INFO       (+0.2 r0.6 claude) Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery - Yahoo Finance
+06/12 13:31:15 INFO    -> ATTENDI: trend orario non rialzista

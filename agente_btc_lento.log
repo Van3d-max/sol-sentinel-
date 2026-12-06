@@ -3136,3 +3136,9 @@
 06/12 12:31:09 INFO       (-0.3 r0.9 claude) BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff
 06/12 12:31:09 INFO       (-0.2 r0.7 claude) Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports
 06/12 12:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 13:31:09 INFO    === btc_lento (BTC-EUR) ===
+06/12 13:31:10 INFO    Prezzo 43192.00 | medie 51369.06/57420.77 trend GIU | notizie -0.18 su 104 (3 nuove, 3 da Claude) | 0.1s
+06/12 13:31:10 INFO       (+0.6 r1.0 claude) Bitcoin climbs to $47,000 as $115 million in shorts get wiped out - TradingView
+06/12 13:31:10 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
+06/12 13:31:10 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+06/12 13:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista
