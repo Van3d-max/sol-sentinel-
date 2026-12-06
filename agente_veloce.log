@@ -20461,3 +20461,11 @@
 06/12 13:45:49 INFO       rialzista: Il prezzo (55,93) è sopra la media a 30 giorni (55,66) e il sentiment delle notizie è leggermente positivo (0,173), con titoli sull'interesse istituzionale e su un rimbalzo.
 06/12 13:45:49 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (56,37), il segnale di trend di breve periodo è debole, i titoli sono in gran parte di tipo promozionale o di cronaca di un rimbalzo dopo un crollo di quasi l'80%, e non ci sono un livello di stop o un piano di gestione del rischio.
 06/12 13:45:49 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti (prezzo sotto la media a 10 giorni, sentiment solo moderatamente positivo, notizie poco informative) e manca un piano di uscita, quindi il rischio non è giustificato.
+06/12 14:01:10 INFO    === veloce (SOL-EUR) ===
+06/12 14:01:10 INFO    Prezzo 56.2900 | medie 56.4133/55.7357 trend SU | notizie +0.20 su 19 (0 nuove, 0 da Claude) | 0.1s
+06/12 14:01:10 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 14:01:10 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 14:01:10 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 14:01:14 INFO       rialzista: Il prezzo (56,29) è sopra la media mobile a 30 periodi (55,74) e il sentiment delle notizie è leggermente positivo (0,195), con segnali di interesse istituzionale e memecoin legati a Solana.
+06/12 14:01:14 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (56,41), non c'è un trend rialzista chiaro, i titoli sono in parte promozionali e il riferimento a un crollo quasi dell'80% indica un profilo di rischio elevato.
+06/12 14:01:14 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti: il prezzo è sotto la MA10, il sentiment è solo lievemente positivo, le notizie sono poco affidabili e la proposta non definisce uno stop-loss né un obiettivo, quindi il rischio non è controllato.

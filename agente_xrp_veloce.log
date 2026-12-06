@@ -12245,3 +12245,11 @@
 06/12 13:45:55 INFO       rialzista: Il prezzo (0.711) è sopra la media a 10 giorni (0.7097) e a 30 giorni (0.6994), e le notizie su adozione bancaria e infrastrutture di regolamento sono positive.
 06/12 13:45:55 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0.028), il prezzo è appena lo 0,2% sopra la media a 10 giorni, e il recente crollo del 33% settimanale con il rischio a 0,50 dollari indica una struttura fragile.
 06/12 13:45:55 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio statistico è troppo debole, con un segnale di trend minimo e notizie neutre, mentre il contesto recente di forte volatilità e il rischio di ribasso verso 0,50 dollari rendono l'acquisto spot non giustificato.
+06/12 14:01:17 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 14:01:17 INFO    Prezzo 0.7132 | medie 0.711678/0.700538 trend SU | notizie +0.03 su 29 (0 nuove, 0 da Claude) | 0.2s
+06/12 14:01:17 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
+06/12 14:01:17 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
+06/12 14:01:17 INFO       (+0.1 r0.9 claude) XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpaper
+06/12 14:01:20 INFO       rialzista: Il prezzo (0,7132) è sopra la media mobile a 10 giorni (0,7117) e a 30 giorni (0,7005), segnalando un lieve momentum positivo dopo il rimbalzo verso 0,75.
+06/12 14:01:20 INFO       ribassista: Il rimbalzo segue un crollo settimanale del 33%, il tetto a 0,89 resiste e il rischio di un ritorno verso 0,50 non è escluso, con un punteggio notizie quasi neutro (0,028).
+06/12 14:01:20 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è troppo debole (prezzo appena sopra le medie con differenza minima) e il contesto di forte volatilità e rischio di ribasso dopo il crollo recente non giustifica un acquisto spot.
