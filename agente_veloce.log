@@ -20453,3 +20453,11 @@
 06/12 13:31:04 INFO       rialzista: Il prezzo (56,53) è sopra sia la media a 10 periodi (56,35) sia quella a 30 (55,61), e il punteggio delle notizie è leggermente positivo (0,175), con segnali di interesse istituzionale e ripresa.
 06/12 13:31:04 INFO       ribassista: Il vantaggio tecnico è minimo, con il prezzo solo lo 0,3% sopra la media a 10 periodi, le notizie sono deboli e basate su titoli, e il riferimento a un crollo quasi dell'80% indica un'asset molto volatile e con rischio di ribasso elevato.
 06/12 13:31:04 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza a favore è troppo debole: il segnale di trend è marginale, il sentiment è modesto e poco supportato, e la storia recente di forte volatilità non giustifica un ingresso ora.
+06/12 13:45:45 INFO    === veloce (SOL-EUR) ===
+06/12 13:45:46 INFO    Prezzo 55.9300 | medie 56.3678/55.6629 trend SU | notizie +0.17 su 21 (0 nuove, 0 da Claude) | 0.3s
+06/12 13:45:46 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 13:45:46 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 13:45:46 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 13:45:49 INFO       rialzista: Il prezzo (55,93) è sopra la media a 30 giorni (55,66) e il sentiment delle notizie è leggermente positivo (0,173), con titoli sull'interesse istituzionale e su un rimbalzo.
+06/12 13:45:49 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (56,37), il segnale di trend di breve periodo è debole, i titoli sono in gran parte di tipo promozionale o di cronaca di un rimbalzo dopo un crollo di quasi l'80%, e non ci sono un livello di stop o un piano di gestione del rischio.
+06/12 13:45:49 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti (prezzo sotto la media a 10 giorni, sentiment solo moderatamente positivo, notizie poco informative) e manca un piano di uscita, quindi il rischio non è giustificato.
