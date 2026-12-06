@@ -12340,3 +12340,7 @@
 06/12 06:45:50 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
 06/12 06:45:50 INFO       (+0.2 r0.7 claude) Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing
 06/12 06:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+06/12 07:01:09 INFO    === eth_veloce (ETH-EUR) ===
+06/12 07:01:09 INFO    Prezzo 1286.06 | medie 1286.90/1281.79 trend SU | notizie +0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
+06/12 07:01:09 INFO       (+0.1 r0.4 claude) Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans
+06/12 07:01:09 INFO    -> ATTENDI: obiettivo +2.15% sotto il minimo +2.20% (commissioni)
