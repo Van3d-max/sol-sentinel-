@@ -20244,3 +20244,11 @@
 06/12 05:15:45 INFO       rialzista: Il prezzo (54.2) tiene sulla media a 30 giorni (54.23) e il titolo DTCC sull'integrazione nel 2027 con il 42% degli scambi di azioni tokenizzate è un catalizzatore potenzialmente rilevante.
 06/12 05:15:45 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (54.67), il punteggio delle notizie è quasi neutro (0.068) e due dei tre titoli sono articoli generici di tipo 'crypto da battere', quindi il segnale è debole.
 06/12 05:15:45 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto la media a 10 giorni, il sentiment è quasi neutro e gran parte delle notizie è promozionale, quindi non c'è un vantaggio sufficiente per giustificare l'acquisto spot.
+06/12 05:30:56 INFO    === veloce (SOL-EUR) ===
+06/12 05:30:56 INFO    Prezzo 54.4800 | medie 54.6433/54.3138 trend SU | notizie +0.07 su 18 (0 nuove, 0 da Claude) | 0.2s
+06/12 05:30:56 INFO       (+0.6 r0.9 claude) Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing
+06/12 05:30:56 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Globe and Mail
+06/12 05:30:56 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Motley Fool
+06/12 05:30:59 INFO       rialzista: Il prezzo (54.48) sta sopra la media a 30 giorni (54.31) e la notizia sull'integrazione DTCC con Solana per la tokenizzazione dei titoli è un catalizzatore strutturale di rilievo.
+06/12 05:30:59 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (54.64), il punteggio delle notizie è quasi neutro (0.069), gli altri titoli sono articoli promozionali e l'integrazione DTCC è prevista solo per il 2027.
+06/12 05:30:59 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono contrastanti, il sentiment è quasi neutro e il catalizzatore principale è lontano nel tempo, quindi le prove non giustificano un acquisto spot senza leva.
