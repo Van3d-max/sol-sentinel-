@@ -12232,3 +12232,9 @@
 06/12 02:15:47 INFO       (-0.6 r0.8 claude) Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga
 06/12 02:15:47 INFO       (-0.2 r0.6 claude) Tether Overtakes Ethereum to Become the World's Second-Largest Cryptocurrency - Coinpaper
 06/12 02:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.26)
+06/12 02:30:57 INFO    === eth_veloce (ETH-EUR) ===
+06/12 02:30:57 INFO    Prezzo 1264.14 | medie 1247.01/1240.03 trend SU | notizie -0.31 su 31 (4 nuove, 4 da Claude) | 0.2s
+06/12 02:30:57 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
+06/12 02:30:57 INFO       (-0.7 r0.9 claude) Tether’s USDT Market Cap Tops Ethereum’s as ETH Slides 14% in 24 Hours - The Crypto Times
+06/12 02:30:57 INFO       (-0.6 r0.8 claude) Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga
+06/12 02:30:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.31)

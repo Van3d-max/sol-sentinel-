@@ -3063,3 +3063,9 @@
 06/12 01:31:00 INFO       (-0.5 r0.9 claude) Markets ignore Joseph Lubin optimism as Ethereum slides to $1343.12 on sell-off - Traders Union
 06/12 01:31:00 INFO       (-0.7 r0.9 claude) Ethereum Crashes Below $1,300 as Investors Brace for Further Losses - Coinpaper
 06/12 01:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 02:30:58 INFO    === eth_lento (ETH-EUR) ===
+06/12 02:30:58 INFO    Prezzo 1264.14 | medie 1468.20/1626.70 trend GIU | notizie -0.32 su 73 (4 nuove, 4 da Claude) | 0.1s
+06/12 02:30:58 INFO       (-0.9 r1.0 claude) Ethereum Price Crashes 19% Below $1,300 as ETH Liquidations Reach $780M - The Crypto Times
+06/12 02:30:58 INFO       (-0.7 r0.9 claude) Tether’s USDT Market Cap Tops Ethereum’s as ETH Slides 14% in 24 Hours - The Crypto Times
+06/12 02:30:58 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
+06/12 02:30:58 INFO    -> ATTENDI: trend giornaliero non rialzista

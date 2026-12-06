@@ -3070,3 +3070,9 @@
 06/12 01:31:02 INFO       (-0.7 r0.9 claude) Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears - Yahoo Finance
 06/12 01:31:02 INFO       (-0.8 r0.9 claude) Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's
 06/12 01:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 02:31:00 INFO    === btc_lento (BTC-EUR) ===
+06/12 02:31:00 INFO    Prezzo 40442.90 | medie 51369.06/57420.77 trend GIU | notizie -0.33 su 114 (3 nuove, 3 da Claude) | 0.1s
+06/12 02:31:00 INFO       (-0.8 r1.0 claude) Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit - shattered.io
+06/12 02:31:00 INFO       (-0.6 r1.0 claude) Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io
+06/12 02:31:00 INFO       (-0.6 r0.9 claude) AI Encryption Threat: Bitcoin Down 14%, Cyber Up 17% - shattered.io
+06/12 02:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista

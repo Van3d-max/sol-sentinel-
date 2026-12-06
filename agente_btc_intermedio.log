@@ -3582,3 +3582,10 @@
 06/12 01:31:02 INFO       (+0.2 r1.0 claude) Bitcoin Price Prediction: BTC Floor May Not Be Far as Panic-Selling Hits Extreme Levels - FXEmpire
 06/12 01:31:02 INFO       (-0.7 r0.9 claude) Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears - Yahoo Finance
 06/12 01:31:02 INFO    -> ATTENDI: trend orario non rialzista
+06/12 02:31:00 INFO    === btc_intermedio (BTC-EUR) ===
+06/12 02:31:00 INFO    Trend superiore (ONE_DAY): GIU
+06/12 02:31:00 INFO    Prezzo 40442.90 | medie 40261.13/43380.53 trend GIU | notizie -0.34 su 47 (3 nuove, 3 da Claude) | 0.3s
+06/12 02:31:00 INFO       (-0.8 r1.0 claude) Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit - shattered.io
+06/12 02:31:00 INFO       (-0.6 r1.0 claude) Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io
+06/12 02:31:00 INFO       (-0.6 r0.9 claude) AI Encryption Threat: Bitcoin Down 14%, Cyber Up 17% - shattered.io
+06/12 02:31:00 INFO    -> ATTENDI: trend orario non rialzista
