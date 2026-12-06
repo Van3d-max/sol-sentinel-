@@ -12277,3 +12277,8 @@
 06/12 14:45:54 INFO       rialzista: Il prezzo (0.7167) sta sopra la media mobile a 30 periodi (0.7045), suggerendo un trend di fondo ancora positivo, e il rimbalzo verso 0.75 mostra domanda di acquisto.
 06/12 14:45:54 INFO       ribassista: Il prezzo resta sotto la media a 10 periodi (0.7172), il rimbalzo è dopo un crollo del 33% settimanale con resistenza a 0.89 e rischio di ritorno verso 0.50, mentre le notizie sono sostanzialmente neutre (punteggio 0.027).
 06/12 14:45:54 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti, le notizie sono neutre e la volatilità resta elevata dopo il recente crollo, quindi le prove a favore dell'acquisto sono troppo deboli per giustificare il rischio.
+06/12 15:01:25 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 15:01:25 INFO    Prezzo 0.715 | medie 0.716311/0.7057 trend SU | notizie -0.01 su 2 (0 nuove, 0 da Claude) | 0.2s
+06/12 15:01:25 INFO       (-0.2 r0.5 claude) Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell
+06/12 15:01:25 INFO       (-0.2 r0.9 claude) Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP
+06/12 15:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

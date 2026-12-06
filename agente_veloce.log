@@ -20493,3 +20493,11 @@
 06/12 14:45:48 INFO       rialzista: Il prezzo (56,54) resta sopra la media mobile a 30 periodi (55,99) e il sentiment delle notizie è leggermente positivo (0,19), con titoli su un possibile ingresso di Solana nel mercato tradizionale e su un rimbalzo del prezzo.
 06/12 14:45:48 INFO       ribassista: Il prezzo è sceso sotto la media a 10 periodi (56,59), il segnale di momentum è debole e i titoli ricordano un crollo di quasi l'80%, il che indica una forte fragilità e un rischio di coda elevato per un acquisto spot.
 06/12 14:45:48 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti (prezzo sotto la MA10, sentiment solo modestamente positivo) mentre la storia recente di un crollo quasi dell'80% implica un rischio di ribasso troppo alto per giustificare un acquisto spot.
+06/12 15:01:16 INFO    === veloce (SOL-EUR) ===
+06/12 15:01:17 INFO    Prezzo 56.6700 | medie 56.5056/56.0733 trend SU | notizie +0.18 su 18 (1 nuove, 1 da Claude) | 0.2s
+06/12 15:01:17 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 15:01:17 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 15:01:17 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 15:01:21 INFO       rialzista: Il prezzo (56,67) si trova sopra la media a 10 giorni (56,51) e la media a 30 giorni (56,07), e il punteggio delle notizie è leggermente positivo (0,181), con un possibile interesse istituzionale legato ai memecoin.
+06/12 15:01:21 INFO       ribassista: Il vantaggio rispetto alle medie è minimo, il punteggio delle notizie è debole e i titoli recenti parlano di un crollo quasi dell'80% seguito da un semplice rimbalzo, segnale di volatilità estrema e di fiducia fragile.
+06/12 15:01:21 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono deboli e marginali (trend appena positivo, sentiment modesto, nessuno stop-loss o dimensionamento definito) mentre il rischio di ribasso improvviso in un asset così volatile resta elevato, quindi non si approva l'acquisto spot.

@@ -12592,3 +12592,9 @@
 06/12 14:45:51 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
 06/12 14:45:51 INFO       (+0.5 r0.9 claude) 'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin - Forbes
 06/12 14:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+06/12 15:01:24 INFO    === btc_veloce (BTC-EUR) ===
+06/12 15:01:25 INFO    Prezzo 42632.09 | medie 42824.64/42301.44 trend SU | notizie -0.13 su 44 (1 nuove, 1 da Claude) | 0.2s
+06/12 15:01:25 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 15:01:25 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
+06/12 15:01:25 INFO       (+0.5 r1.0 claude) ‘No Immediate Threat’: Bitcoin Recovers to $45,000 - www.trendingtopics.eu
+06/12 15:01:25 INFO    -> ATTENDI: notizia shock: Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
