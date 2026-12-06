@@ -12356,3 +12356,7 @@
 06/12 07:31:01 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
 06/12 07:31:01 INFO       (-0.3 r0.4 claude) What’s Next for Bitcoin, Ethereum and XRP Prices After the Massive Crash? - Coinpedia
 06/12 07:31:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+06/12 07:46:04 INFO    === eth_veloce (ETH-EUR) ===
+06/12 07:46:04 INFO    Prezzo 1293.19 | medie 1288.40/1286.43 trend SU | notizie +0.03 su 1 (0 nuove, 0 da Claude) | 0.1s
+06/12 07:46:04 INFO       (+0.1 r0.4 claude) Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans
+06/12 07:46:04 INFO    -> ATTENDI: obiettivo +2.10% sotto il minimo +2.20% (commissioni)
