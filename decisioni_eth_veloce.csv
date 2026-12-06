@@ -3350,3 +3350,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-06T22:01:14+01:00;1342.03;1339.99;1340.22;giu;-0.228;42;2;2;0;no;attendi;trend 15 minuti non rialzista;Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing;0.643
 2026-12-06T22:15:49+01:00;1335.71;1339.82;1340.48;giu;-0.194;45;4;4;0;no;attendi;trend 15 minuti non rialzista;Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing;0.646
 2026-12-06T22:31:03+01:00;1337.01;1339.72;1339.88;giu;-0.194;45;0;0;0;no;attendi;trend 15 minuti non rialzista;Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing;0.625
+2026-12-06T22:45:46+01:00;1335.51;1340.07;1339.29;su;-0.197;45;1;1;0;no;attendi;notizie sotto la soglia (-0.20);Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing;0.607
