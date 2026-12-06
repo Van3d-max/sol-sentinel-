@@ -12582,3 +12582,9 @@
 06/12 17:01:19 INFO       (-0.3 r0.8 claude) BN254 declared insecure, Ethereum Foundation advises Tornado Cash users to withdraw - Pasquale Pillitteri
 06/12 17:01:19 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
 06/12 17:01:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+06/12 17:15:54 INFO    === eth_veloce (ETH-EUR) ===
+06/12 17:15:54 INFO    Prezzo 1343.17 | medie 1340.02/1329.83 trend SU | notizie -0.17 su 33 (1 nuove, 1 da Claude) | 0.2s
+06/12 17:15:54 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
+06/12 17:15:54 INFO       (-0.3 r0.8 claude) BN254 declared insecure, Ethereum Foundation advises Tornado Cash users to withdraw - Pasquale Pillitteri
+06/12 17:15:54 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
+06/12 17:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)

@@ -12648,3 +12648,9 @@
 06/12 17:01:22 INFO       rialzista: Il prezzo (43.178,54) è sopra la media mobile a 10 periodi e a 30 periodi, con un leggero trend positivo di breve termine.
 06/12 17:01:22 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,048), i titoli sono contraddittori e non coerenti con il prezzo di mercato, e la volatilità giornaliera (ATR 432) è elevata rispetto al margine del segnale.
 06/12 17:01:22 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli: il segnale tecnico è marginale, le notizie sono contraddittorie e in parte non allineate al prezzo attuale, quindi il rischio non è giustificato.
+06/12 17:15:56 INFO    === btc_veloce (BTC-EUR) ===
+06/12 17:15:56 INFO    Prezzo 43333.77 | medie 43210.22/42970.05 trend SU | notizie -0.04 su 39 (3 nuove, 3 da Claude) | 0.2s
+06/12 17:15:56 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+06/12 17:15:56 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000
+06/12 17:15:56 INFO       (+0.4 r0.9 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 - Bitcoin Magazine
+06/12 17:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
