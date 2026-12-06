@@ -12205,3 +12205,11 @@
 06/12 12:31:10 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
 06/12 12:31:10 INFO       (+0.1 r0.9 claude) XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpaper
 06/12 12:31:10 INFO    -> ATTENDI: obiettivo +1.75% sotto il minimo +2.20% (commissioni)
+06/12 12:45:56 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 12:45:57 INFO    Prezzo 0.7194 | medie 0.699356/0.694467 trend SU | notizie +0.03 su 30 (0 nuove, 0 da Claude) | 0.3s
+06/12 12:45:57 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
+06/12 12:45:57 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
+06/12 12:45:57 INFO       (+0.1 r0.9 claude) XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpaper
+06/12 12:46:01 INFO       rialzista: Il prezzo (0,7194) si trova sopra le medie mobili a 10 e 30 periodi (0,6994 e 0,6945), segnalando un momentum di breve termine positivo e un rimbalzo dopo il crollo settimanale.
+06/12 12:46:01 INFO       ribassista: Il rimbalzo segue un crollo del 33% in una settimana, con una resistenza a 0,89 e un rischio di ritorno a 0,50 ancora attivo, mentre il punteggio delle notizie (0,027) è sostanzialmente neutro.
+06/12 12:46:01 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il punteggio delle notizie è neutro, il trend è modesto, e l'ATR giornaliero di 0,0053 appare incoerente con il crollo del 33% settimanale, quindi la stima di volatilità non è affidabile per dimensionare un rischio con stop.

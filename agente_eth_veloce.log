@@ -12474,3 +12474,9 @@
 06/12 12:31:07 INFO       (-0.2 r0.9 claude) Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? - CryptoRank
 06/12 12:31:07 INFO       (+0.2 r0.5 claude) Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? - Investing.com
 06/12 12:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+06/12 12:45:55 INFO    === eth_veloce (ETH-EUR) ===
+06/12 12:45:55 INFO    Prezzo 1342.16 | medie 1311.32/1303.99 trend SU | notizie +0.02 su 29 (4 nuove, 4 da Claude) | 0.3s
+06/12 12:45:55 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally - Investing.com India
+06/12 12:45:55 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
+06/12 12:45:55 INFO       (+0.6 r0.9 claude) Ethereum Climbs 11% In a Green Day - Investing.com
+06/12 12:45:55 INFO    -> ATTENDI: notizia shock: Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo 

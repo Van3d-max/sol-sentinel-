@@ -11899,3 +11899,9 @@
 06/12 12:31:11 INFO    === shib_veloce (SHIB-EUR) ===
 06/12 12:31:11 INFO    Prezzo 2.93e-06 | medie 2.88111e-06/2.84857e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 06/12 12:31:11 INFO    -> ATTENDI: obiettivo +1.71% sotto il minimo +2.20% (commissioni)
+06/12 12:46:02 INFO    === shib_veloce (SHIB-EUR) ===
+06/12 12:46:03 INFO    Prezzo 2.99e-06 | medie 2.89444e-06/2.85762e-06 trend SU | notizie +0.31 su 4 (1 nuove, 1 da Claude) | 0.3s
+06/12 12:46:03 INFO       (+0.4 r0.9 claude) Shiba Inu technical analysis: Price strength persists as bullish momentum signals persist - Traders Union
+06/12 12:46:03 INFO       (+0.5 r1.0 claude) Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows - TradingView
+06/12 12:46:03 INFO       (+0.2 r0.6 claude) Meme Coin Prediction: The Dogecoin and Shiba Inu Prices That Could Signal a Recovery - Yahoo Finance
+06/12 12:46:03 INFO    -> ATTENDI: obiettivo +1.99% sotto il minimo +2.20% (commissioni)

@@ -20421,3 +20421,11 @@
 06/12 12:31:06 INFO       (+0.6 r0.9 claude) Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing
 06/12 12:31:06 INFO       (-0.2 r0.9 claude) Solana price forecast: Bullish interest meets resistance as overbought signals emerge - Traders Union
 06/12 12:31:06 INFO    -> ATTENDI: obiettivo +2.04% sotto il minimo +2.20% (commissioni)
+06/12 12:45:47 INFO    === veloce (SOL-EUR) ===
+06/12 12:45:48 INFO    Prezzo 57.2000 | medie 55.9022/55.3124 trend SU | notizie +0.14 su 20 (1 nuove, 1 da Claude) | 0.4s
+06/12 12:45:48 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 12:45:48 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 12:45:48 INFO       (+0.6 r0.9 claude) Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing
+06/12 12:45:52 INFO       rialzista: Il prezzo (57.2) è sopra sia la media mobile a 10 periodi (55.90) sia quella a 30 (55.31), e il punteggio delle notizie è leggermente positivo (0.139), con titoli che citano adozione istituzionale e quota nel trading di titoli tokenizzati.
+06/12 12:45:52 INFO       ribassista: Il vantaggio rispetto alle medie è modesto (circa 2-3%), il punteggio delle notizie è debole, i titoli sono promozionali e non verificabili, e l'ATR giornaliero indica una volatilità così bassa che né stop né target risultano definiti con chiarezza.
+06/12 12:45:52 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e in parte promozionali, con un segnale di trend e di sentiment troppo modesto e senza livelli di stop e target definiti, quindi è preferibile attendere una conferma più solida.
