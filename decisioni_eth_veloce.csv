@@ -3270,3 +3270,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-06T02:01:06+01:00;1236.18;1231.46;1231.73;giu;-0.228;32;0;0;0;no;attendi;trend 15 minuti non rialzista;Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga;0.96
 2026-12-06T02:15:44+01:00;1239.84;1233.10;1232.77;su;-0.210;30;0;0;0;no;attendi;notizie sotto la soglia (-0.21);Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga;0.942
 2026-12-06T02:31:00+01:00;1249.59;1235.13;1234.15;su;-0.221;33;0;0;0;no;attendi;notizie sotto la soglia (-0.22);Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga;0.956
+2026-12-06T02:45:41+01:00;1249.51;1238.11;1235.41;su;-0.264;30;1;1;0;no;attendi;notizie sotto la soglia (-0.26);Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing;0.94
