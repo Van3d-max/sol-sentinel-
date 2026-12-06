@@ -12750,3 +12750,9 @@
 06/12 21:15:50 INFO       (+0.5 r0.9 claude) Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk - Barron's
 06/12 21:15:50 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 06/12 21:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+06/12 21:31:04 INFO    === btc_veloce (BTC-EUR) ===
+06/12 21:31:04 INFO    Prezzo 43207.19 | medie 43103.84/43056.09 trend SU | notizie -0.05 su 37 (0 nuove, 0 da Claude) | 0.2s
+06/12 21:31:04 INFO       (+0.5 r0.9 claude) Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk - Barron's
+06/12 21:31:04 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 21:31:04 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+06/12 21:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)

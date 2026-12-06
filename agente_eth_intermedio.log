@@ -3688,3 +3688,10 @@
 06/12 20:31:12 INFO       (-0.4 r0.9 claude) Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' - The Block
 06/12 20:31:12 INFO       (-0.3 r0.6 claude) Ethereum Foundation Urges Withdrawal of $490M from Tornado Cash Over BN254 Security Risks - KuCoin
 06/12 20:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+06/12 21:31:03 INFO    === eth_intermedio (ETH-EUR) ===
+06/12 21:31:03 INFO    Trend superiore (ONE_DAY): GIU
+06/12 21:31:03 INFO    Prezzo 1337.01 | medie 1309.25/1287.27 trend SU | notizie -0.19 su 45 (0 nuove, 0 da Claude) | 0.2s
+06/12 21:31:03 INFO       (-0.4 r0.9 claude) Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing
+06/12 21:31:03 INFO       (-0.4 r0.9 claude) Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' - The Block
+06/12 21:31:03 INFO       (-0.4 r0.9 claude) Selling ETH Over The "Quantum Crash", But Few Have Seen This Idea (NYSEARCA:ETH) - Seeking Alpha
+06/12 21:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
