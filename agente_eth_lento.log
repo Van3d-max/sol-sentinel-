@@ -3171,3 +3171,9 @@
 06/12 19:31:09 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
 06/12 19:31:09 INFO       (+0.6 r0.9 claude) Ethereum Climbs 11% In a Green Day - Investing.com
 06/12 19:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 20:31:12 INFO    === eth_lento (ETH-EUR) ===
+06/12 20:31:12 INFO    Prezzo 1345.00 | medie 1468.20/1626.70 trend GIU | notizie -0.20 su 71 (2 nuove, 2 da Claude) | 0.1s
+06/12 20:31:12 INFO       (-0.4 r0.9 claude) Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing
+06/12 20:31:12 INFO       (-0.4 r0.9 claude) Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe' - The Block
+06/12 20:31:12 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
+06/12 20:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista
