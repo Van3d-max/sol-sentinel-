@@ -20196,3 +20196,11 @@
 06/12 03:45:45 INFO       rialzista: Il prezzo (55,02) è sopra sia la media a 10 giorni (54,72) sia quella a 30 giorni (53,56), e l'integrazione DTCC con la quota del 42% nel trading di azioni tokenizzate è un catalizzatore positivo.
 06/12 03:45:45 INFO       ribassista: Il vantaggio sulla media a 10 giorni è solo dello 0,55%, meno di un ATR giornaliero (0,515), il punteggio delle notizie è quasi neutro (0,043) e un titolo recente segnala SOL ai minimi di tre anni, quindi il segnale è debole.
 06/12 03:45:45 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono marginali, il sentiment è neutro con notizie contrastanti e il movimento rispetto alle medie è inferiore alla volatilità giornaliera, quindi le prove non giustificano l'ingresso spot.
+06/12 04:01:09 INFO    === veloce (SOL-EUR) ===
+06/12 04:01:09 INFO    Prezzo 54.9400 | medie 54.8144/53.6690 trend SU | notizie +0.07 su 18 (1 nuove, 1 da Claude) | 0.2s
+06/12 04:01:09 INFO       (+0.6 r0.9 claude) Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing
+06/12 04:01:09 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Globe and Mail
+06/12 04:01:09 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Motley Fool
+06/12 04:01:13 INFO       rialzista: Il prezzo (54,94) è sopra sia la media mobile a 10 periodi (54,81) sia quella a 30 (53,67), indicando un trend di breve-medio termine leggermente positivo, e il titolo DTCC sull'integrazione con Solana per i titoli tokenizzati è un catalizzatore reale.
+06/12 04:01:13 INFO       ribassista: Il prezzo è appena lo 0,2% sopra la media a 10 periodi, il punteggio delle notizie è quasi neutro (0,071) e due dei tre titoli sono articoli promozionali generici, quindi il vantaggio informativo è debole.
+06/12 04:01:13 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è marginale: il trend è appena positivo, le notizie sono prevalentemente generiche e il rischio di movimento sfavorevole di giornata (ATR 0,509) non è compensato da un'evidenza sufficientemente forte.
