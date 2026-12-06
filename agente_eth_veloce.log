@@ -12702,3 +12702,9 @@
 06/12 22:01:17 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally - Investing.com India
 06/12 22:01:17 INFO       (-0.4 r0.9 claude) Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing
 06/12 22:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.19)
+06/12 22:15:47 INFO    === eth_veloce (ETH-EUR) ===
+06/12 22:15:47 INFO    Prezzo 1332.12 | medie 1338.88/1337.98 trend SU | notizie -0.26 su 46 (2 nuove, 2 da Claude) | 0.3s
+06/12 22:15:47 INFO       (-0.7 r0.9 claude) Ethereum Foundation Urges Tornado Cash Withdrawals as Cryptographic Flaw Threatens $444 Million - FinanceFeeds
+06/12 22:15:47 INFO       (-0.5 r0.8 claude) Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a "Demand Shortage" - BigGo Finance
+06/12 22:15:47 INFO       (-0.3 r0.9 claude) Vitalik Buterin Says Ethereum Cryptography No Longer Safe Enough, Speeds Quantum-Resistant Shift - bloomingbit
+06/12 22:15:47 INFO    -> ATTENDI: notizia shock: Ethereum Foundation Urges Tornado Cash Withdrawals as Cryptographic Flaw Threate

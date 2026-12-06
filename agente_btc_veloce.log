@@ -12768,3 +12768,9 @@
 06/12 22:01:19 INFO       (+0.3 r0.9 claude) Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Yahoo Finance
 06/12 22:01:19 INFO       (+0.3 r0.9 claude) Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Nasdaq
 06/12 22:01:19 INFO    -> ATTENDI: obiettivo +2.06% sotto il minimo +2.20% (commissioni)
+06/12 22:15:47 INFO    === btc_veloce (BTC-EUR) ===
+06/12 22:15:48 INFO    Prezzo 42897.78 | medie 43146.86/43018.04 trend SU | notizie -0.04 su 39 (0 nuove, 0 da Claude) | 0.2s
+06/12 22:15:48 INFO       (+0.3 r0.9 claude) Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Nasdaq
+06/12 22:15:48 INFO       (+0.5 r0.9 claude) Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk - Barron's
+06/12 22:15:48 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 22:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
