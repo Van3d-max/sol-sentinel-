@@ -12338,3 +12338,11 @@
 06/12 16:45:59 INFO       rialzista: Il prezzo (0.7266) è sopra la media mobile a 10 giorni (0.7216) e a 30 giorni (0.7154), e i titoli recenti segnalano un rimbalzo del mercato crypto con XRP in recupero del 9%.
 06/12 16:45:59 INFO       ribassista: Il rimbalzo arriva dopo un calo del 13.5% con il momentum vicino a zero, il punteggio delle notizie è quasi neutro (0.082) e il margine sulla media a 10 giorni è inferiore all'1%, quindi il segnale è debole e facilmente invertibile.
 06/12 16:45:59 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è troppo debole: il trend è appena positivo, il sentiment delle notizie è quasi neutro e il rimbalzo segue un forte ribasso con momentum ancora fragile, senza uno stop-loss definito.
+06/12 17:01:23 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 17:01:23 INFO    Prezzo 0.7235 | medie 0.722244/0.716714 trend SU | notizie +0.08 su 26 (0 nuove, 0 da Claude) | 0.2s
+06/12 17:01:23 INFO       (+0.3 r0.9 claude) XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa
+06/12 17:01:23 INFO       (+0.1 r0.9 claude) XRP Ledger Lending Network Debuts Broker Marketplace as Native Lending Proposal Stalls - BigGo Finance
+06/12 17:01:23 INFO       (+0.1 r1.0 claude) XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance
+06/12 17:01:26 INFO       rialzista: Il prezzo (0,7235) è sopra la media mobile a 10 periodi (0,7222) e a 30 periodi (0,7167), e i titoli recenti segnalano un rimbalzo del mercato crypto con un punteggio notizie leggermente positivo.
+06/12 17:01:26 INFO       ribassista: Il vantaggio tecnico è minimo, con il prezzo appena 0,1% sopra la media a 10 periodi, il punteggio notizie è quasi neutro (0,081) e i titoli citano un ritracciamento del 13,5% e un prezzo di 0,76 incoerente con il dato di mercato.
+06/12 17:01:26 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli: il segnale di trend è marginale, il sentiment quasi neutro e i titoli sono in parte incoerenti con il prezzo attuale, quindi il rischio di un acquisto spot non è giustificato.

@@ -12640,3 +12640,11 @@
 06/12 16:45:54 INFO       (+0.4 r0.9 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 - Bitcoin Magazine
 06/12 16:45:54 INFO       (-0.4 r0.9 claude) Why Bitcoin Faces Its 'First Real Existential Crisis' - Benzinga
 06/12 16:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+06/12 17:01:19 INFO    === btc_veloce (BTC-EUR) ===
+06/12 17:01:20 INFO    Prezzo 43178.54 | medie 43131.93/42893.36 trend SU | notizie +0.05 su 10 (0 nuove, 0 da Claude) | 0.2s
+06/12 17:01:20 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000
+06/12 17:01:20 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
+06/12 17:01:20 INFO       (+0.1 r0.8 claude) This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop
+06/12 17:01:22 INFO       rialzista: Il prezzo (43.178,54) è sopra la media mobile a 10 periodi e a 30 periodi, con un leggero trend positivo di breve termine.
+06/12 17:01:22 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,048), i titoli sono contraddittori e non coerenti con il prezzo di mercato, e la volatilità giornaliera (ATR 432) è elevata rispetto al margine del segnale.
+06/12 17:01:22 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli: il segnale tecnico è marginale, le notizie sono contraddittorie e in parte non allineate al prezzo attuale, quindi il rischio non è giustificato.
