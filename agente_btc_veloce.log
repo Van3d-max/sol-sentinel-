@@ -12586,3 +12586,9 @@
 06/12 14:31:13 INFO       (-0.3 r0.9 claude) BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff
 06/12 14:31:13 INFO       (-0.2 r0.7 claude) Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports
 06/12 14:31:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+06/12 14:45:50 INFO    === btc_veloce (BTC-EUR) ===
+06/12 14:45:51 INFO    Prezzo 42791.27 | medie 42948.59/42224.67 trend SU | notizie -0.05 su 42 (1 nuove, 1 da Claude) | 0.2s
+06/12 14:45:51 INFO       (+0.4 r1.0 claude) Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News
+06/12 14:45:51 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
+06/12 14:45:51 INFO       (+0.5 r0.9 claude) 'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin - Forbes
+06/12 14:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
