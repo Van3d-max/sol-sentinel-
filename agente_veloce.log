@@ -20429,3 +20429,11 @@
 06/12 12:45:52 INFO       rialzista: Il prezzo (57.2) è sopra sia la media mobile a 10 periodi (55.90) sia quella a 30 (55.31), e il punteggio delle notizie è leggermente positivo (0.139), con titoli che citano adozione istituzionale e quota nel trading di titoli tokenizzati.
 06/12 12:45:52 INFO       ribassista: Il vantaggio rispetto alle medie è modesto (circa 2-3%), il punteggio delle notizie è debole, i titoli sono promozionali e non verificabili, e l'ATR giornaliero indica una volatilità così bassa che né stop né target risultano definiti con chiarezza.
 06/12 12:45:52 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e in parte promozionali, con un segnale di trend e di sentiment troppo modesto e senza livelli di stop e target definiti, quindi è preferibile attendere una conferma più solida.
+06/12 13:01:11 INFO    === veloce (SOL-EUR) ===
+06/12 13:01:11 INFO    Prezzo 56.7500 | medie 56.0833/55.4233 trend SU | notizie +0.18 su 21 (1 nuove, 1 da Claude) | 0.2s
+06/12 13:01:11 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 13:01:11 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 13:01:11 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 13:01:15 INFO       rialzista: Il prezzo (56,75) si trova sopra la media mobile a 10 periodi (56,08) e a 30 periodi (55,42), con un sentiment di notizie leggermente positivo (0,178) e titoli che segnalano interesse istituzionale e un rimbalzo.
+06/12 13:01:15 INFO       ribassista: I segnali tecnici sono deboli, con il prezzo appena sopra le medie e un margine minimo, mentre i titoli citano un crollo quasi dell'80% e il rimbalzo potrebbe essere temporaneo, senza stop-loss o dimensione di posizione definiti.
+06/12 13:01:15 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono troppo deboli: il trend è appena positivo, il sentiment è modesto e poco affidabile, e la proposta non definisce gestione del rischio (stop-loss o dimensione), quindi il rischio non è giustificato.
