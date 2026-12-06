@@ -12376,3 +12376,8 @@
 06/12 18:01:20 INFO       rialzista: Il prezzo si mantiene vicino ai minimi recenti e un titolo segnala un rimbalzo del 20% dal minimo di 0,65 dollari, mentre la bassa volatilità (ATR 0,0057) limita il rischio di ingresso.
 06/12 18:01:20 INFO       ribassista: Il prezzo (0,7167) è sotto sia la media a 10 periodi (0,7225) sia quella a 30 (0,7196), i titoli su possibili margin call istituzionali sono negativi e il punteggio complessivo delle notizie è praticamente neutro (0,007).
 06/12 18:01:20 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto entrambe le medie mobili, le notizie sono contrastanti con un punteggio neutro e non esiste un catalizzatore chiaro che giustifichi un acquisto spot.
+06/12 18:16:03 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 18:16:03 INFO    Prezzo 0.7172 | medie 0.722022/0.719481 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+06/12 18:16:06 INFO       rialzista: Il prezzo (0.7172) è vicino alla media mobile a 30 periodi (0.7195), che potrebbe fungere da supporto per un rimbalzo verso la media a 10 periodi (0.722).
+06/12 18:16:06 INFO       ribassista: Il prezzo è sotto entrambe le medie mobili (10 e 30 periodi) e il punteggio delle notizie è neutro (0.0), senza catalizzatori che giustifichino un'inversione di tendenza.
+06/12 18:16:06 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto entrambe le medie mobili, non ci sono notizie a supporto (punteggio 0.0) e l'ATR giornaliero di 0.0055 implica una volatilità non trascurabile, quindi le evidenze per un acquisto sono troppo deboli.
