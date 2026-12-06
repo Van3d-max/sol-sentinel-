@@ -12666,3 +12666,9 @@
 06/12 17:45:52 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000
 06/12 17:45:52 INFO       (+0.4 r0.9 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 - Bitcoin Magazine
 06/12 17:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+06/12 18:01:13 INFO    === btc_veloce (BTC-EUR) ===
+06/12 18:01:13 INFO    Prezzo 43010.47 | medie 43216.72/43036.97 trend SU | notizie -0.08 su 40 (3 nuove, 3 da Claude) | 0.1s
+06/12 18:01:13 INFO       (-0.5 r1.0 claude) Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance
+06/12 18:01:13 INFO       (+0.4 r1.0 claude) Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News
+06/12 18:01:13 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+06/12 18:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
