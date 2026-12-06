@@ -12486,3 +12486,9 @@
 06/12 13:01:18 INFO       rialzista: Il prezzo (1324,47) sta sopra la media mobile a 10 periodi (1313,84) e a 30 periodi (1305,72), segnale di trend rialzista di breve e medio periodo, con una proposta Aave che potrebbe sostenere la domanda di ETH come collaterale.
 06/12 13:01:18 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,01), la proposta Aave è un'indicazione minore e il prezzo è solo circa l'1,5% sopra la media a 30 periodi, quindi il vantaggio statistico è modesto e un ritracciamento di un ATR giornaliero (10,94) non sarebbe anomalo.
 06/12 13:01:19 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli: il trend è positivo ma marginale, le notizie sono neutre e l'ingresso spot senza stop definito espone a una volatilità giornaliera non compensata da un segnale chiaro.
+06/12 13:15:49 INFO    === eth_veloce (ETH-EUR) ===
+06/12 13:15:49 INFO    Prezzo 1329.32 | medie 1315.98/1307.14 trend SU | notizie -0.10 su 28 (2 nuove, 2 da Claude) | 0.2s
+06/12 13:15:49 INFO       (-0.7 r0.9 claude) Ether Slumps to $1,400 as Traders Weigh a Repeat of the 2018 Collapse - BigGo Finance
+06/12 13:15:49 INFO       (+0.7 r0.9 claude) Ethereum Climbs 11.35% In Rally By Investing.com - Investing.com UK
+06/12 13:15:49 INFO       (-0.7 r0.9 claude) Ethereum Tumbles to $1,630 as Spot ETF Outflows Stretch Into Ninth Week - BigGo Finance
+06/12 13:15:49 INFO    -> ATTENDI: notizia shock: Ether Slumps to $1,400 as Traders Weigh a Repeat of the 2018 Collapse - BigGo Fi

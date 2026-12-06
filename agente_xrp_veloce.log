@@ -12221,3 +12221,11 @@
 06/12 13:01:23 INFO       rialzista: Il prezzo (0.7167) è sopra le medie mobili a 10 e 30 periodi (0.702 e 0.6957), con un rimbalzo a 0.75 dopo il crollo e un sentiment di fondo leggermente positivo grazie ai titoli su adozione bancaria e CLS.
 06/12 13:01:23 INFO       ribassista: Il rimbalzo segue un crollo del 33% in una settimana, il tetto a 0.89 e il rischio di scendere a 0.50 restano aperti, e il punteggio notizie di 0.027 è sostanzialmente neutro.
 06/12 13:01:23 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole (trend moderato, notizie neutre) e il rischio è elevato dopo un crollo settimanale del 33%, con un ATR giornaliero di 0.0055 che appare poco coerente con la volatilità riportata dai titoli, quindi conviene attendere conferme.
+06/12 13:15:53 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 13:15:53 INFO    Prezzo 0.7245 | medie 0.705378/0.697238 trend SU | notizie +0.03 su 29 (1 nuove, 1 da Claude) | 0.2s
+06/12 13:15:53 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
+06/12 13:15:53 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
+06/12 13:15:53 INFO       (+0.1 r0.9 claude) XRP Adoption: Could Ripple Compete With the $9 Trillion CLS Settlement Network? - Coinpaper
+06/12 13:15:57 INFO       rialzista: Il prezzo (0.7245) è sopra le medie mobili a 10 e 30 giorni, con un ATR giornaliero contenuto (0.0058), e il rimbalzo verso 0.75 suggerisce che la pressione venditrice si stia esaurendo.
+06/12 13:15:57 INFO       ribassista: Il rimbalzo segue un crollo del 33% in una settimana, il punteggio delle notizie è quasi neutro (0.028), la resistenza a 0.89 limita il potenziale e il rischio di ritorno a 0.50 resta concreto.
+06/12 13:15:57 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono deboli: il trend è modesto, il sentiment è neutro e il rimbalzo dopo un crollo così ampio non basta a giustificare un acquisto spot con un rischio di ribasso significativo.
