@@ -12388,3 +12388,9 @@
 06/12 06:15:48 INFO       (-0.8 r0.9 claude) Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January - Yahoo Finance
 06/12 06:15:48 INFO       (-0.7 r0.9 claude) AI Encryption Scare: Bitcoin Down 14%, Cyber Stocks +17% - shattered.io
 06/12 06:15:48 INFO    -> ATTENDI: notizia shock: Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defen
+06/12 06:31:00 INFO    === btc_veloce (BTC-EUR) ===
+06/12 06:31:00 INFO    Prezzo 40704.95 | medie 40786.09/40682.37 trend SU | notizie -0.23 su 46 (1 nuove, 1 da Claude) | 0.2s
+06/12 06:31:00 INFO       (-0.8 r0.9 claude) Bitcoin tumbles toward three-year low as quantum fears trigger crypto rout - Korea JoongAng Daily
+06/12 06:31:00 INFO       (-0.8 r0.9 claude) Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January - Yahoo Finance
+06/12 06:31:00 INFO       (-0.6 r1.0 claude) Bitcoin Sinks to $41,666 as $3.62B in Liquidations - shattered.io
+06/12 06:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
