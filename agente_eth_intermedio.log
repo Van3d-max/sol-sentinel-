@@ -3569,3 +3569,10 @@
 06/12 03:31:06 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
 06/12 03:31:06 INFO       (-0.6 r0.8 claude) Tom Lee Tested as Bitmine and BMNP Stocks Drop and Ethereum ETF Outflows Jump - Benzinga
 06/12 03:31:06 INFO    -> ATTENDI: trend orario non rialzista
+06/12 04:31:05 INFO    === eth_intermedio (ETH-EUR) ===
+06/12 04:31:05 INFO    Trend superiore (ONE_DAY): GIU
+06/12 04:31:05 INFO    Prezzo 1296.15 | medie 1241.83/1330.54 trend GIU | notizie -0.22 su 29 (0 nuove, 0 da Claude) | 0.2s
+06/12 04:31:05 INFO       (-1.0 r1.0 claude) Ethereum drops 6.1% to $1,328, a new low for 2026 - 24/7 Wall St.
+06/12 04:31:05 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
+06/12 04:31:05 INFO       (+0.2 r0.7 claude) Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing
+06/12 04:31:05 INFO    -> ATTENDI: trend orario non rialzista
