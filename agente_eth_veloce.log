@@ -12292,3 +12292,9 @@
 06/12 04:45:46 INFO       (-0.4 r0.9 claude) Ethereum staking exits outpace entries for the first time since December 2025 - Crypto Briefing
 06/12 04:45:46 INFO       (+0.2 r0.7 claude) Ethereum leads the blockchain push toward quantum-safe cryptography - Crypto Briefing
 06/12 04:45:46 INFO    -> ATTENDI: notizia shock: Ethereum drops 6.1% to $1,328, a new low for 2026 - 24/7 Wall St.
+06/12 05:01:12 INFO    === eth_veloce (ETH-EUR) ===
+06/12 05:01:12 INFO    Prezzo 1287.93 | medie 1287.39/1263.95 trend SU | notizie +0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
+06/12 05:01:12 INFO       (+0.1 r0.4 claude) Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans
+06/12 05:01:16 INFO       rialzista: Il prezzo (1287,93) è sopra sia la media a 10 giorni (1287,39) sia quella a 30 giorni (1263,95), indicando un trend di fondo positivo, e la volatilità giornaliera contenuta (ATR 11,52) rende il rischio dell'acquisto spot relativamente limitato.
+06/12 05:01:16 INFO       ribassista: Il prezzo è praticamente sovrapposto alla media a 10 giorni senza un breakout chiaro, il punteggio delle notizie (0,042) è sostanzialmente neutro e l'unico titolo a supporto è una proposta Aave non ancora approvata, quindi il segnale è debole.
+06/12 05:01:16 INFO    -> BLOCCATO DAL DIBATTITO: Il trend positivo è modesto, il sentiment è neutro e l'unico catalizzatore è una proposta non ancora attuata, quindi le evidenze non giustificano l'esposizione.
