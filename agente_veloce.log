@@ -20533,3 +20533,11 @@
 06/12 16:01:15 INFO       rialzista: Il prezzo (57,18) si trova sopra la media a 10 periodi (56,77) e quella a 30 periodi (56,43), indicando un lieve trend rialzista di breve e medio periodo, con spot senza leva che limita il rischio.
 06/12 16:01:15 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,032), i titoli sono contrastanti e uno di essi cita un prezzo di 61,24 incompatibile con i dati di mercato, e il segnale tecnico è debole con un ATR di soli 0,50 che non offre un chiaro vantaggio.
 06/12 16:01:15 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è modesto, le notizie sono neutre e incoerenti tra loro (un titolo non concorda con il prezzo attuale), quindi le prove non sono sufficienti per giustificare l'acquisto.
+06/12 16:15:44 INFO    === veloce (SOL-EUR) ===
+06/12 16:15:45 INFO    Prezzo 57.6800 | medie 56.9400/56.5410 trend SU | notizie +0.06 su 19 (0 nuove, 0 da Claude) | 0.3s
+06/12 16:15:45 INFO       (-0.3 r1.0 claude) Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Pragu
+06/12 16:15:45 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 16:15:45 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 16:15:49 INFO       rialzista: Il prezzo (57,68) si trova sopra la media a 10 periodi (56,94) e quella a 30 (56,541), indicando un leggero trend rialzista, e il titolo Coinpaper segnala un rimbalzo recente.
+06/12 16:15:49 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,059), i titoli sono contraddittori e uno di essi cita un prezzo di 61,24 incompatibile con i dati di mercato, mentre il token resta circa l'80% sotto il massimo storico.
+06/12 16:15:49 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il trend è modesto, il sentiment è neutro, le notizie sono in conflitto e i dati non sono coerenti tra loro, quindi non si giustifica un acquisto spot su un asset così volatile.
