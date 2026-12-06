@@ -20268,3 +20268,9 @@
 06/12 06:01:10 INFO       rialzista: La notizia dell'integrazione DTCC prevista per il 2027, con SOL al 42% degli scambi di azioni tokenizzate, è un catalizzatore strutturale potenzialmente rilevante e il prezzo è vicino alla media mobile a 30 periodi, quindi una ripresa è plausibile.
 06/12 06:01:10 INFO       ribassista: Il prezzo è sotto entrambe le medie mobili (54,41 contro 54,50 e 54,44), il sentiment complessivo è quasi neutro (0,067) e gli altri due titoli sono articoli generici senza sostanza.
 06/12 06:01:10 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto entrambe le medie mobili, il punteggio delle notizie è quasi neutro, il catalizzatore DTCC è lontano nel 2027 e l'ATR giornaliero (circa 0,8%) non giustifica un ingresso spot senza una conferma più solida.
+06/12 06:15:45 INFO    === veloce (SOL-EUR) ===
+06/12 06:15:45 INFO    Prezzo 54.5400 | medie 54.4811/54.5100 trend GIU | notizie +0.07 su 18 (0 nuove, 0 da Claude) | 0.2s
+06/12 06:15:45 INFO       (+0.6 r0.9 claude) Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration - Crypto Briefing
+06/12 06:15:45 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Globe and Mail
+06/12 06:15:45 INFO       (+0.2 r0.9 claude) Is Solana the Crypto to Beat in 2027? - The Motley Fool
+06/12 06:15:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
