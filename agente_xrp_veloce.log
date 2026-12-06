@@ -12330,3 +12330,11 @@
 06/12 16:31:11 INFO       rialzista: Il prezzo è sopra sia la media a 10 giorni sia quella a 30 giorni, e i titoli recenti segnalano un rimbalzo del mercato crypto con XRP in recupero.
 06/12 16:31:11 INFO       ribassista: Il prezzo supera la media a 10 giorni di appena lo 0,9%, il sentiment è debole (0,085) e il titolo sul calo del 13,5% con momentum vicino a zero mostra una tendenza fragile.
 06/12 16:31:11 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale rialzista è troppo debole: il vantaggio sulle medie è minimo, il sentiment quasi neutro e la recente oscillazione del 13,5% rende instabile un ingresso spot senza leva.
+06/12 16:45:56 INFO    === xrp_veloce (XRP-EUR) ===
+06/12 16:45:56 INFO    Prezzo 0.7266 | medie 0.721611/0.715362 trend SU | notizie +0.08 su 27 (1 nuove, 1 da Claude) | 0.2s
+06/12 16:45:56 INFO       (+0.3 r0.9 claude) XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa
+06/12 16:45:56 INFO       (+0.1 r0.9 claude) XRP Ledger Lending Network Debuts Broker Marketplace as Native Lending Proposal Stalls - BigGo Finance
+06/12 16:45:56 INFO       (+0.1 r1.0 claude) XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance
+06/12 16:45:59 INFO       rialzista: Il prezzo (0.7266) è sopra la media mobile a 10 giorni (0.7216) e a 30 giorni (0.7154), e i titoli recenti segnalano un rimbalzo del mercato crypto con XRP in recupero del 9%.
+06/12 16:45:59 INFO       ribassista: Il rimbalzo arriva dopo un calo del 13.5% con il momentum vicino a zero, il punteggio delle notizie è quasi neutro (0.082) e il margine sulla media a 10 giorni è inferiore all'1%, quindi il segnale è debole e facilmente invertibile.
+06/12 16:45:59 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è troppo debole: il trend è appena positivo, il sentiment delle notizie è quasi neutro e il rimbalzo segue un forte ribasso con momentum ancora fragile, senza uno stop-loss definito.
