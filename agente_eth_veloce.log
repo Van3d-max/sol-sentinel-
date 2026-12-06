@@ -12390,3 +12390,9 @@
 06/12 09:01:13 INFO       (-0.2 r0.9 claude) Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? - CryptoPotato
 06/12 09:01:13 INFO       (+0.2 r0.5 claude) Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? - Investing.com
 06/12 09:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+06/12 09:15:45 INFO    === eth_veloce (ETH-EUR) ===
+06/12 09:15:45 INFO    Prezzo 1295.11 | medie 1293.90/1290.23 trend SU | notizie -0.13 su 27 (0 nuove, 0 da Claude) | 0.1s
+06/12 09:15:45 INFO       (-1.0 r1.0 claude) Ethereum drops 6.1% to $1,328, a new low for 2026 - 24/7 Wall St.
+06/12 09:15:45 INFO       (-0.2 r0.9 claude) Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent? - CryptoPotato
+06/12 09:15:45 INFO       (+0.2 r0.5 claude) Why could Bitcoin struggle more than Ethereum with quantum-security upgrades? - Investing.com
+06/12 09:15:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
