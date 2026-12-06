@@ -20477,3 +20477,11 @@
 06/12 14:15:52 INFO       rialzista: Il prezzo (56,42) è sopra la media mobile a 30 periodi (55,83) e le notizie hanno un punteggio leggermente positivo (0,17), con possibili catalizzatori come l'interesse dei mercati tradizionali verso Solana.
 06/12 14:15:52 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (56,51), il segnale di trend è debole, le notizie sono solo moderatamente positive e il titolo sul rimbalzo dopo un crollo quasi dell'80% indica una forte fragilità e alta volatilità del asset.
 06/12 14:15:52 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole e contrastato (prezzo tra le medie, notizie solo leggermente positive e titoli che segnalano un crollo recente quasi dell'80%), quindi il rischio di un acquisto spot senza stop-loss definito non è giustificato.
+06/12 14:31:07 INFO    === veloce (SOL-EUR) ===
+06/12 14:31:07 INFO    Prezzo 56.2500 | medie 56.5433/55.8910 trend SU | notizie +0.19 su 19 (0 nuove, 0 da Claude) | 0.3s
+06/12 14:31:07 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 14:31:07 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 14:31:07 INFO       (+0.1 r0.8 claude) Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt - Crypto News
+06/12 14:31:10 INFO       rialzista: Il prezzo sopra la media mobile a 30 giorni (55,89) e il sentiment positivo delle notizie, con l'ingresso istituzionale legato ai memecoin, suggeriscono un possibile recupero di SOL.
+06/12 14:31:10 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (56,54) senza un trend chiaro, il punteggio notizie è debole (0,19) e il rimbalzo viene raccontato dopo un crollo quasi dell'80%, quindi il contesto resta fragile.
+06/12 14:31:10 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti, con prezzo tra le due medie, sentiment modesto e un rimbalzo recente che non basta a giustificare un acquisto spot senza un segnale di trend più solido.
