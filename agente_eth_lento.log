@@ -3189,3 +3189,9 @@
 06/12 22:31:00 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
 06/12 22:31:00 INFO       (+0.0 r0.6 claude) Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines
 06/12 22:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista
+06/12 23:31:03 INFO    === eth_lento (ETH-EUR) ===
+06/12 23:31:03 INFO    Prezzo 1330.61 | medie 1468.20/1626.70 trend GIU | notizie -0.21 su 67 (0 nuove, 0 da Claude) | 0.1s
+06/12 23:31:03 INFO       (-0.4 r1.0 claude) Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap - BigGo Finance
+06/12 23:31:03 INFO       (-0.5 r0.8 claude) Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a "Demand Shortage" - BigGo Finance
+06/12 23:31:03 INFO       (-0.4 r0.9 claude) Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe - Crypto Briefing
+06/12 23:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista
