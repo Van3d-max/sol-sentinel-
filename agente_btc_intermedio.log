@@ -3680,3 +3680,10 @@
 06/12 15:31:06 INFO       (+0.4 r1.0 claude) Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News
 06/12 15:31:06 INFO       (-0.6 r0.9 claude) Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan
 06/12 15:31:06 INFO    -> ATTENDI: trend orario non rialzista
+06/12 16:31:07 INFO    === btc_intermedio (BTC-EUR) ===
+06/12 16:31:07 INFO    Trend superiore (ONE_DAY): GIU
+06/12 16:31:07 INFO    Prezzo 43395.72 | medie 41062.17/41644.00 trend GIU | notizie -0.05 su 37 (1 nuove, 1 da Claude) | 0.5s
+06/12 16:31:07 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000
+06/12 16:31:07 INFO       (-0.4 r0.9 claude) Why Bitcoin Faces Its 'First Real Existential Crisis' - Benzinga
+06/12 16:31:07 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 16:31:07 INFO    -> ATTENDI: trend orario non rialzista

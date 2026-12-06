@@ -3605,3 +3605,10 @@
 06/12 15:31:12 INFO       (-0.2 r1.0 claude) XRP Rebounds to $0.75 After 33% Weekly Rout, but $0.89 Ceiling Keeps $0.50 Risk Alive - BigGo Finance
 06/12 15:31:12 INFO       (+0.2 r0.9 claude) Why Would Banks Choose XRP Over USDT or USDC? - Coinpaper
 06/12 15:31:12 INFO    -> ATTENDI: trend orario non rialzista
+06/12 16:31:11 INFO    === xrp_intermedio (XRP-EUR) ===
+06/12 16:31:12 INFO    Trend superiore (ONE_DAY): GIU
+06/12 16:31:12 INFO    Prezzo 0.7262 | medie 0.693055/0.691266 trend SU | notizie +0.09 su 26 (0 nuove, 0 da Claude) | 0.5s
+06/12 16:31:12 INFO       (+0.3 r0.9 claude) XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa
+06/12 16:31:12 INFO       (+0.1 r0.9 claude) XRP Ledger Lending Network Debuts Broker Marketplace as Native Lending Proposal Stalls - BigGo Finance
+06/12 16:31:12 INFO       (+0.1 r1.0 claude) XRP Rebounds to $0.76 After 13.5% Slide as Momentum Gauge Nears Zero - BigGo Finance
+06/12 16:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

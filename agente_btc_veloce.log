@@ -12628,3 +12628,9 @@
 06/12 16:15:51 INFO       (-0.4 r0.9 claude) Why Bitcoin Faces Its 'First Real Existential Crisis' - Benzinga
 06/12 16:15:51 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
 06/12 16:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+06/12 16:31:06 INFO    === btc_veloce (BTC-EUR) ===
+06/12 16:31:07 INFO    Prezzo 43395.72 | medie 43011.49/42756.26 trend SU | notizie -0.05 su 37 (1 nuove, 1 da Claude) | 0.3s
+06/12 16:31:07 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000
+06/12 16:31:07 INFO       (-0.4 r0.9 claude) Why Bitcoin Faces Its 'First Real Existential Crisis' - Benzinga
+06/12 16:31:07 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+06/12 16:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)

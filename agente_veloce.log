@@ -20541,3 +20541,11 @@
 06/12 16:15:49 INFO       rialzista: Il prezzo (57,68) si trova sopra la media a 10 periodi (56,94) e quella a 30 (56,541), indicando un leggero trend rialzista, e il titolo Coinpaper segnala un rimbalzo recente.
 06/12 16:15:49 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,059), i titoli sono contraddittori e uno di essi cita un prezzo di 61,24 incompatibile con i dati di mercato, mentre il token resta circa l'80% sotto il massimo storico.
 06/12 16:15:49 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il trend è modesto, il sentiment è neutro, le notizie sono in conflitto e i dati non sono coerenti tra loro, quindi non si giustifica un acquisto spot su un asset così volatile.
+06/12 16:30:59 INFO    === veloce (SOL-EUR) ===
+06/12 16:30:59 INFO    Prezzo 58.0700 | medie 57.1133/56.6629 trend SU | notizie +0.06 su 19 (0 nuove, 0 da Claude) | 0.4s
+06/12 16:30:59 INFO       (-0.3 r1.0 claude) Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Pragu
+06/12 16:30:59 INFO       (+0.4 r0.9 claude) Crypto: Memecoins opened Wall Street doors to Solana - Cointribune
+06/12 16:30:59 INFO       (+0.3 r0.9 claude) Why Is Solana Up Today? SOL Rebounds After Crashing Nearly 80% - Coinpaper
+06/12 16:31:02 INFO       rialzista: Il prezzo (58.07) si trova sopra sia la media mobile a 10 periodi (57.11) sia quella a 30 periodi (56.66), con un lieve trend rialzista e un punteggio notizie leggermente positivo (+0.058).
+06/12 16:31:02 INFO       ribassista: I titoli sono contrastanti e il sentiment è quasi neutro, mentre SOL resta circa l'80% sotto il suo massimo storico, con volatilità e rischio di ulteriori ribassi.
+06/12 16:31:02 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il trend è modesto, il sentiment quasi neutro e le notizie contraddittorie, quindi non c'è un vantaggio sufficiente a giustificare l'acquisto spot di un asset ancora molto distante dai massimi.
