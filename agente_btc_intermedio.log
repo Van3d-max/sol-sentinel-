@@ -3743,3 +3743,10 @@
 07/12 00:31:01 INFO       (-0.5 r0.9 claude) Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low - BeInCrypto
 07/12 00:31:01 INFO       (+0.5 r0.9 claude) Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance
 07/12 00:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 01:30:59 INFO    === btc_intermedio (BTC-EUR) ===
+07/12 01:30:59 INFO    Trend superiore (ONE_DAY): GIU
+07/12 01:30:59 INFO    Prezzo 42598.60 | medie 42255.94/41177.32 trend SU | notizie +0.07 su 41 (1 nuove, 1 da Claude) | 0.3s
+07/12 01:30:59 INFO       (+0.6 r1.0 claude) Bitcoin Climbs 8.5% to $46,249 as Bargain Buyers Step In After Quantum-Fear Selloff - BigGo Finance
+07/12 01:30:59 INFO       (-0.4 r0.9 claude) Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes - PYMNTS.com
+07/12 01:30:59 INFO       (+0.4 r0.9 claude) Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase - The Block
+07/12 01:30:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

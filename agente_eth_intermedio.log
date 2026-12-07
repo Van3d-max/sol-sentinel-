@@ -3716,3 +3716,10 @@
 07/12 00:30:58 INFO       (-0.3 r0.8 claude) Ethereum Foundation flags BN254 cryptography security risk - grafa.com
 07/12 00:30:58 INFO       (-0.5 r0.8 claude) Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a "Demand Shortage" - BigGo Finance
 07/12 00:30:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 01:30:57 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 01:30:57 INFO    Trend superiore (ONE_DAY): GIU
+07/12 01:30:57 INFO    Prezzo 1321.50 | medie 1319.07/1282.42 trend SU | notizie -0.21 su 51 (1 nuove, 1 da Claude) | 0.4s
+07/12 01:30:57 INFO       (-0.4 r1.0 claude) Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap - BigGo Finance
+07/12 01:30:57 INFO       (-0.3 r0.8 claude) Ethereum Foundation flags BN254 cryptography security risk - grafa.com
+07/12 01:30:57 INFO       (-0.5 r0.8 claude) Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a "Demand Shortage" - BigGo Finance
+07/12 01:30:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
