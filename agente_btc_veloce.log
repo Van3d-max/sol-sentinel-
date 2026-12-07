@@ -13252,3 +13252,9 @@
 07/12 18:01:21 INFO       rialzista: Il prezzo (43.591) sta sopra la media mobile a 30 periodi (43.365), indicando un trend di fondo ancora positivo, e le notizie sulle iniziative istituzionali a favore di BTC offrono un sostegno moderato.
 07/12 18:01:21 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (43.732), il sentiment complessivo è quasi neutro (0,07) e il titolo sul rimbalzo del 13% durante la chiusura di Nasdaq è poco affidabile come segnale operativo.
 07/12 18:01:21 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti e il sentiment è quasi neutro, quindi non c'è un vantaggio sufficiente a giustificare un acquisto spot con una volatilità giornaliera di circa 391 dollari (circa lo 0,9%).
+07/12 18:15:49 INFO    === btc_veloce (BTC-EUR) ===
+07/12 18:15:49 INFO    Prezzo 44012.37 | medie 43749.11/43403.67 trend SU | notizie -0.06 su 93 (7 nuove, 7 da Claude) | 0.3s
+07/12 18:15:49 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 18:15:49 INFO       (+0.6 r1.0 claude) Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity - Fortune
+07/12 18:15:49 INFO       (-0.5 r1.0 claude) Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen - Yahoo Finance
+07/12 18:15:49 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC

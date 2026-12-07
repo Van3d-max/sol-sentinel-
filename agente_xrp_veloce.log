@@ -12930,3 +12930,9 @@
 07/12 18:01:25 INFO       rialzista: Il prezzo (0,7271) sta sopra la media mobile a 30 periodi (0,7253), quindi il trend di medio termine resta leggermente positivo.
 07/12 18:01:25 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0,7274), non ci sono titoli di notizie e il punteggio è neutro (0,0), quindi non esiste un catalizzatore che giustifichi l'ingresso.
 07/12 18:01:25 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono deboli e contrastanti: il prezzo è piatto sulla media a 10 periodi, non ci sono notizie a supporto e la volatilità giornaliera (ATR 0,0058, circa lo 0,8%) non offre un vantaggio chiaro rispetto al rischio.
+07/12 18:15:51 INFO    === xrp_veloce (XRP-EUR) ===
+07/12 18:15:51 INFO    Prezzo 0.7338 | medie 0.727489/0.725633 trend SU | notizie -0.02 su 31 (4 nuove, 4 da Claude) | 0.3s
+07/12 18:15:51 INFO       (-0.5 r0.9 claude) XRP Down 16% in 1 Week: Why Does It Keep Going Down? - Benzinga
+07/12 18:15:51 INFO       (+0.2 r1.0 claude) Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - Yahoo Finance
+07/12 18:15:51 INFO       (-0.7 r0.4 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
+07/12 18:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
