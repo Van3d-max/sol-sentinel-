@@ -3849,3 +3849,10 @@
 07/12 19:34:05 INFO       (+0.5 r1.0 claude) Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation
 07/12 19:34:05 INFO       (+0.6 r1.0 claude) Bitmine Increases Ethereum Holdings to 6.1 Million ETH - ForkLog
 07/12 19:34:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 20:45:45 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 20:45:45 INFO    Trend superiore (ONE_DAY): GIU
+07/12 20:45:45 INFO    Prezzo 1340.98 | medie 1354.67/1317.10 trend SU | notizie +0.04 su 72 (2 nuove, 2 da Claude) | 0.3s
+07/12 20:45:45 INFO       (+0.6 r0.9 claude) Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking - TradingView
+07/12 20:45:45 INFO       (-0.7 r0.9 claude) Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto
+07/12 20:45:45 INFO       (+0.5 r1.0 claude) Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation
+07/12 20:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

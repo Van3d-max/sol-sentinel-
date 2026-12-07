@@ -3876,3 +3876,10 @@
 07/12 19:34:09 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
 07/12 19:34:09 INFO       (+0.6 r1.0 claude) Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity - Fortune
 07/12 19:34:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 20:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+07/12 20:45:48 INFO    Trend superiore (ONE_DAY): GIU
+07/12 20:45:48 INFO    Prezzo 43846.70 | medie 43701.60/42387.49 trend SU | notizie -0.07 su 101 (3 nuove, 3 da Claude) | 0.3s
+07/12 20:45:48 INFO       (-0.5 r0.9 claude) Bitcoin volatility surpasses FTX collapse turmoil - CNBC
+07/12 20:45:48 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub
+07/12 20:45:48 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 20:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
