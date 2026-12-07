@@ -3821,3 +3821,10 @@
 07/12 15:31:02 INFO       (-0.6 r0.7 claude) Tether overtook Ethereum after ether 19% crash - Startup Fortune
 07/12 15:31:02 INFO       (+0.5 r0.9 claude) Bitmine adds 8,623 ETH as Ethereum holdings close in on 5% of supply - Crypto News
 07/12 15:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 16:31:02 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 16:31:03 INFO    Trend superiore (ONE_DAY): GIU
+07/12 16:31:03 INFO    Prezzo 1340.57 | medie 1353.29/1307.80 trend SU | notizie +0.02 su 72 (4 nuove, 4 da Claude) | 0.3s
+07/12 16:31:03 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+07/12 16:31:03 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash - Decrypt
+07/12 16:31:03 INFO       (+0.5 r1.0 claude) Bitmine acquires 8,623 ETH, boosting holdings to 6.1M - Cryptonews.net
+07/12 16:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -3230,3 +3230,9 @@
 07/12 15:31:06 INFO    Prezzo 0.7264 | medie 0.80384/0.86626 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
 07/12 15:31:06 INFO       (-0.2 r0.9 claude) Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP
 07/12 15:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
+07/12 16:31:06 INFO    === xrp_lento (XRP-EUR) ===
+07/12 16:31:06 INFO    Prezzo 0.7247 | medie 0.80384/0.86626 trend GIU | notizie -0.03 su 46 (0 nuove, 0 da Claude) | 0.1s
+07/12 16:31:06 INFO       (-0.5 r0.9 claude) XRP Down 16% in 1 Week: Why Does It Keep Going Down? - Benzinga
+07/12 16:31:06 INFO       (-0.7 r0.4 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
+07/12 16:31:06 INFO       (-0.2 r1.0 claude) Has XRP finally bottomed or this is a dead cat bounce? - FXStreet
+07/12 16:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista
