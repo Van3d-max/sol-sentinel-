@@ -3788,3 +3788,10 @@
 07/12 18:31:10 INFO       (+0.2 r1.0 claude) Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - Yahoo Finance
 07/12 18:31:10 INFO       (-0.7 r0.4 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
 07/12 18:31:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 19:34:15 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 19:34:15 INFO    Trend superiore (ONE_DAY): GIU
+07/12 19:34:15 INFO    Prezzo 0.7288 | medie 0.726475/0.709026 trend SU | notizie +0.02 su 29 (2 nuove, 2 da Claude) | 0.6s
+07/12 19:34:15 INFO       (-0.5 r0.9 claude) XRP Down 16% in 1 Week: Why Does It Keep Going Down? - Benzinga
+07/12 19:34:15 INFO       (+0.2 r0.9 claude) XRP Price Forecast — XRP-USD ($0.7948) $0.915 Upside Target on 2027 Quantum Pledge - TradingNEWS
+07/12 19:34:15 INFO       (+0.2 r1.0 claude) Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - Yahoo Finance
+07/12 19:34:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

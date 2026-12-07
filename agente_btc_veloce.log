@@ -13276,3 +13276,9 @@
 07/12 19:01:22 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
 07/12 19:01:22 INFO       (+0.6 r1.0 claude) Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity - Fortune
 07/12 19:01:22 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 19:34:08 INFO    === btc_veloce (BTC-EUR) ===
+07/12 19:34:08 INFO    Prezzo 43748.49 | medie 43835.08/43643.13 trend SU | notizie -0.04 su 92 (6 nuove, 6 da Claude) | 0.3s
+07/12 19:34:08 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub
+07/12 19:34:08 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 19:34:08 INFO       (+0.6 r1.0 claude) Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity - Fortune
+07/12 19:34:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)

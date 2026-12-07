@@ -3783,3 +3783,10 @@
 07/12 18:31:01 INFO       (+0.5 r0.9 claude) Solana Perpetual Futures Volume Surges 171% to $7.81 Billion - Kriptofoni
 07/12 18:31:01 INFO       (-0.3 r0.9 claude) Solana Falls 47% as Seven European Markets Edge Past US in Volume — Can SOL Still Hit $2,000? - CCN.com
 07/12 18:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 19:34:01 INFO    === intermedio (SOL-EUR) ===
+07/12 19:34:01 INFO    Trend superiore (ONE_DAY): GIU
+07/12 19:34:01 INFO    Prezzo 54.7300 | medie 56.5805/55.6304 trend SU | notizie +0.03 su 40 (1 nuove, 1 da Claude) | 0.4s
+07/12 19:34:01 INFO       (+0.3 r0.8 claude) DeFi Development Corp. extends Solana buying streak to 13 weeks as DFDV shares slide - Crypto Briefing
+07/12 19:34:01 INFO       (+0.3 r0.8 claude) DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall - The Block
+07/12 19:34:01 INFO       (-0.6 r0.9 claude) Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - Coinpedia
+07/12 19:34:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
