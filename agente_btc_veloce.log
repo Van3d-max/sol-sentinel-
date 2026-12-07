@@ -13212,3 +13212,9 @@
 07/12 16:31:05 INFO       (-0.6 r1.0 claude) Bitcoin slips below $47,000 as quantum computing risk lingers - Yahoo Finance
 07/12 16:31:05 INFO       (-0.6 r0.9 claude) What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move - MarketWatch
 07/12 16:31:05 INFO    -> ATTENDI: notizia shock: Bitcoin Plunged Below $41,000 Over the Weekend. Here's What's Driving the Crypto
+07/12 16:45:55 INFO    === btc_veloce (BTC-EUR) ===
+07/12 16:45:55 INFO    Prezzo 43788.78 | medie 43531.38/43352.57 trend SU | notizie -0.07 su 79 (5 nuove, 5 da Claude) | 0.4s
+07/12 16:45:55 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 16:45:55 INFO       (-0.5 r0.9 claude) Options Action: Bears dig into Bitcoin breakdown - CNBC
+07/12 16:45:55 INFO       (-0.6 r0.9 claude) Bitcoin slips below $47,000 as computing risk lingers - Yahoo Finance
+07/12 16:45:55 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
