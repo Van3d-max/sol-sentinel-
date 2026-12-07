@@ -3799,3 +3799,10 @@
 07/12 08:31:08 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 07/12 08:31:08 INFO       (+0.4 r1.0 claude) Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı
 07/12 08:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 09:31:18 INFO    === btc_intermedio (BTC-EUR) ===
+07/12 09:31:18 INFO    Trend superiore (ONE_DAY): GIU
+07/12 09:31:18 INFO    Prezzo 44618.59 | medie 43325.31/41655.26 trend SU | notizie +0.05 su 48 (3 nuove, 3 da Claude) | 0.4s
+07/12 09:31:18 INFO       (-0.7 r0.9 claude) Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare
+07/12 09:31:18 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Going Up? BTC Rebounds 9% Toward $48K - Bitcoin Foundation
+07/12 09:31:18 INFO       (+0.5 r0.9 claude) Bitcoin Rises as AI Companies Seek to Ease Encryption Fears - WSJ
+07/12 09:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
