@@ -3226,3 +3226,9 @@
 07/12 03:31:02 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
 07/12 03:31:02 INFO       (-0.3 r0.9 claude) Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium
 07/12 03:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista
+07/12 04:31:18 INFO    === btc_lento (BTC-EUR) ===
+07/12 04:31:18 INFO    Prezzo 43763.87 | medie 50141.33/56584.29 trend GIU | notizie -0.01 su 63 (1 nuove, 1 da Claude) | 0.1s
+07/12 04:31:18 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+07/12 04:31:18 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
+07/12 04:31:18 INFO       (+0.6 r1.0 claude) Bitcoin Climbs 8.5% to $46,249 as Bargain Buyers Step In After Quantum-Fear Selloff - BigGo Finance
+07/12 04:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista

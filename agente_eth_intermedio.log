@@ -3737,3 +3737,10 @@
 07/12 03:31:01 INFO       (-0.3 r0.9 claude) Ethereum Foundation Calls BN254 Curve Insecure - Blockhead
 07/12 03:31:01 INFO       (-0.4 r1.0 claude) Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap - BigGo Finance
 07/12 03:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 04:31:16 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 04:31:16 INFO    Trend superiore (ONE_DAY): GIU
+07/12 04:31:16 INFO    Prezzo 1360.18 | medie 1327.89/1286.24 trend SU | notizie -0.19 su 48 (3 nuove, 3 da Claude) | 0.4s
+07/12 04:31:16 INFO       (-0.4 r1.0 claude) Ethereum (ETH) Staking Exit Queue Tops 666,000 ETH and Passes Entry Queue - Cryptonews.net
+07/12 04:31:16 INFO       (-0.3 r0.9 claude) Ethereum Warns BN254 Insecure; Tornado Cash Alert - Briefs Finance
+07/12 04:31:16 INFO       (-0.3 r0.9 claude) Ethereum Foundation Calls BN254 Curve Insecure - Blockhead
+07/12 04:31:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
