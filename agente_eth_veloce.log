@@ -13157,3 +13157,11 @@
 07/12 17:01:15 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
 07/12 17:01:15 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash - Yahoo Finance
 07/12 17:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+07/12 17:15:46 INFO    === eth_veloce (ETH-EUR) ===
+07/12 17:15:47 INFO    Prezzo 1341.35 | medie 1344.84/1344.36 trend SU | notizie +0.10 su 73 (2 nuove, 2 da Claude) | 0.2s
+07/12 17:15:47 INFO       (+0.5 r1.0 claude) Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation
+07/12 17:15:47 INFO       (+0.6 r1.0 claude) Bitmine Increases Ethereum Holdings to 6.1 Million ETH - ForkLog
+07/12 17:15:47 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+07/12 17:15:50 INFO       rialzista: Il prezzo ha tenuto sopra il livello di supporto implicito e le notizie sugli acquisti istituzionali di Bitmine (fino a 6,1 milioni di ETH) indicano domanda strutturale, con Tom Lee che compra il calo.
+07/12 17:15:50 INFO       ribassista: Il prezzo (1341,35) resta sotto entrambe le medie mobili a 10 e 30 periodi (circa 1344,8 e 1344,4), il punteggio notizie è quasi neutro (0,098) e i titoli dipendono da un solo acquirente, quindi il segnale è debole.
+07/12 17:15:50 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto entrambe le medie mobili, il punteggio notizie è quasi neutro e la spinta rialzista deriva quasi interamente da un solo acquirente istituzionale, evidenza insufficiente per un ingresso spot anche senza leva.

@@ -13226,3 +13226,9 @@
 07/12 17:01:20 INFO       rialzista: Il prezzo (43.553) sta sopra la media mobile a 30 periodi (43.338) e i titoli di acquisto da parte di società come Strive e Strategy indicano domanda istituzionale.
 07/12 17:01:20 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (43.615), il punteggio delle notizie è quasi neutro (0,083) e i titoli segnalano acquisti aziendali già noti, quindi potrebbero essere già scontati.
 07/12 17:01:20 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono contrastanti (prezzo sotto la media a 10 e sopra quella a 30), il sentiment è quasi neutro e la volatilità giornaliera di circa l'1% non giustifica un ingresso con un vantaggio chiaro, quindi è meglio attendere una conferma.
+07/12 17:15:52 INFO    === btc_veloce (BTC-EUR) ===
+07/12 17:15:53 INFO    Prezzo 43689.87 | medie 43714.48/43335.53 trend SU | notizie -0.08 su 85 (5 nuove, 5 da Claude) | 0.3s
+07/12 17:15:53 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 17:15:53 INFO       (-0.6 r1.0 claude) Bitcoin reached $40,800 as realized losses reach a record $8.1 billion - CoinDesk
+07/12 17:15:53 INFO       (-0.5 r0.9 claude) Options Action: Bears dig into Bitcoin breakdown - CNBC
+07/12 17:15:53 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
