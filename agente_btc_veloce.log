@@ -12960,3 +12960,9 @@
 07/12 06:01:16 INFO       (-0.7 r0.9 claude) Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - Reuters
 07/12 06:01:16 INFO       (-0.5 r0.9 claude) Bitcoin Is Testing Even Its Most Ardent Backers - Bloomberg
 07/12 06:01:16 INFO    -> ATTENDI: notizia shock: Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - 
+07/12 06:16:14 INFO    === btc_veloce (BTC-EUR) ===
+07/12 06:16:15 INFO    Prezzo 44472.00 | medie 43966.56/43534.62 trend SU | notizie -0.01 su 9 (0 nuove, 0 da Claude) | 0.2s
+07/12 06:16:15 INFO       (+0.2 r0.9 claude) Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade
+07/12 06:16:15 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+07/12 06:16:15 INFO       (-0.3 r0.9 claude) Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium
+07/12 06:16:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
