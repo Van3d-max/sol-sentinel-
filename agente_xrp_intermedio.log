@@ -3756,3 +3756,10 @@
 07/12 13:31:11 INFO       (+0.1 r0.9 claude) XRP Holds Above $0.80 as XRPL Order Cancellations Climb - BigGo Finance
 07/12 13:31:11 INFO       (+0.3 r0.8 claude) Bank of America Patent References XRP Ledger in Three Claims - KuCoin
 07/12 13:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 14:31:11 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 14:31:12 INFO    Trend superiore (ONE_DAY): GIU
+07/12 14:31:12 INFO    Prezzo 0.715 | medie 0.7234/0.703012 trend SU | notizie -0.04 su 28 (0 nuove, 0 da Claude) | 0.6s
+07/12 14:31:12 INFO       (-0.7 r0.4 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
+07/12 14:31:12 INFO       (-0.2 r1.0 claude) Has XRP finally bottomed or this is a dead cat bounce? - FXStreet
+07/12 14:31:12 INFO       (+0.1 r0.9 claude) XRP Holds Above $0.80 as XRPL Order Cancellations Climb - BigGo Finance
+07/12 14:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
