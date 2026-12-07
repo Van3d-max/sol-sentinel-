@@ -3814,3 +3814,10 @@
 07/12 14:31:07 INFO       (-0.7 r0.6 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
 07/12 14:31:07 INFO       (-0.6 r0.9 claude) Key facts: Ethereum funds lose $365M; World Liberty Financial sells ETH - TradingView
 07/12 14:31:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 15:31:02 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 15:31:02 INFO    Trend superiore (ONE_DAY): GIU
+07/12 15:31:02 INFO    Prezzo 1340.09 | medie 1352.53/1304.62 trend SU | notizie +0.01 su 69 (2 nuove, 2 da Claude) | 0.3s
+07/12 15:31:02 INFO       (+0.5 r1.0 claude) Bitmine acquires 8,623 ETH, boosting holdings to 6.1M - Cryptonews.net
+07/12 15:31:02 INFO       (-0.6 r0.7 claude) Tether overtook Ethereum after ether 19% crash - Startup Fortune
+07/12 15:31:02 INFO       (+0.5 r0.9 claude) Bitmine adds 8,623 ETH as Ethereum holdings close in on 5% of supply - Crypto News
+07/12 15:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
