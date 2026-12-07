@@ -12996,3 +12996,9 @@
 07/12 07:31:01 INFO       (+0.4 r1.0 claude) Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı
 07/12 07:31:01 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
 07/12 07:31:01 INFO    -> ATTENDI: obiettivo +2.03% sotto il minimo +2.20% (commissioni)
+07/12 07:45:46 INFO    === btc_veloce (BTC-EUR) ===
+07/12 07:45:47 INFO    Prezzo 44198.54 | medie 44356.48/43955.23 trend SU | notizie -0.01 su 41 (3 nuove, 3 da Claude) | 0.2s
+07/12 07:45:47 INFO       (-0.5 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - BeInCrypto
+07/12 07:45:47 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+07/12 07:45:47 INFO       (+0.4 r1.0 claude) Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı
+07/12 07:45:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
