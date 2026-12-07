@@ -13122,3 +13122,9 @@
 07/12 12:45:54 INFO       (-0.6 r0.9 claude) What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move - MarketWatch
 07/12 12:45:54 INFO       (-0.6 r0.9 claude) The Walls Protecting Bitcoin Are Starting to Crumble - WSJ
 07/12 12:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+07/12 13:01:18 INFO    === btc_veloce (BTC-EUR) ===
+07/12 13:01:18 INFO    Prezzo 43091.69 | medie 43649.76/44084.13 trend GIU | notizie -0.20 su 15 (0 nuove, 0 da Claude) | 0.2s
+07/12 13:01:18 INFO       (-0.7 r0.9 claude) Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare
+07/12 13:01:18 INFO       (-0.4 r0.8 claude) UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan
+07/12 13:01:18 INFO       (-0.2 r0.9 claude) Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M
+07/12 13:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
