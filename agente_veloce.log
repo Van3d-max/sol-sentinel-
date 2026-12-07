@@ -20836,3 +20836,11 @@
 07/12 03:46:04 INFO       rialzista: Il prezzo (56,70) si trova sopra sia la media mobile a 10 periodi (56,68) sia quella a 30 (56,47), e le notizie su BB84 QAddress, Sunrise/Canton e l'aggiornamento di sicurezza quantistica sono moderatamente positive.
 07/12 03:46:04 INFO       ribassista: Il prezzo è praticamente sovrapposto alla media a 10 periodi, lo scarto con la media a 30 è minimo, il punteggio delle notizie è quasi neutro (0,085) e i titoli sono in gran parte annunci di ecosistema senza impatto dimostrato sui flussi.
 07/12 03:46:04 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è quasi fermo sulla media a 10 periodi, la volatilità giornaliera è contenuta (ATR 0,45) e il sentiment è appena positivo, quindi non ci sono evidenze sufficienti a giustificare l'ingresso.
+07/12 04:01:23 INFO    === veloce (SOL-EUR) ===
+07/12 04:01:23 INFO    Prezzo 56.7500 | medie 56.7589/56.5000 trend SU | notizie +0.08 su 13 (0 nuove, 0 da Claude) | 0.2s
+07/12 04:01:23 INFO       (+0.2 r0.8 claude) BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing
+07/12 04:01:23 INFO       (+0.3 r0.6 claude) Sunrise Brings Canton Coin (CC) to Solana Using LayerZero Technology - Cryptonews.net
+07/12 04:01:23 INFO       (+0.1 r1.0 claude) Solana price forecast as network prepares for quantum security upgrade - CoinGape
+07/12 04:01:27 INFO       rialzista: Il prezzo (56,75) sta sopra la media a 30 giorni (56,50) e le notizie sono leggermente positive (punteggio 0,084), con aggiornamenti di sicurezza quantistica su Solana che potrebbero sostenere la fiducia.
+07/12 04:01:27 INFO       ribassista: Il prezzo è praticamente allineato alla media a 10 giorni (56,7589), quindi non c'è un trend chiaro, e le notizie sono deboli e non confermate da volumi o momentum.
+07/12 04:01:27 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono deboli e contrastanti (prezzo in equilibrio sulla media a 10 giorni, notizie con punteggio minimo, volatilità contenuta) e non giustificano un ingresso, anche senza leva.
