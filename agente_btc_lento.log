@@ -3334,3 +3334,9 @@
 07/12 21:45:47 INFO       (+0.6 r1.0 claude) Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity - Fortune
 07/12 21:45:47 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub
 07/12 21:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista
+07/12 22:45:51 INFO    === btc_lento (BTC-EUR) ===
+07/12 22:45:51 INFO    Prezzo 44143.32 | medie 50141.33/56584.29 trend GIU | notizie -0.10 su 114 (2 nuove, 2 da Claude) | 0.1s
+07/12 22:45:51 INFO       (-0.7 r1.0 claude) Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos
+07/12 22:45:51 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 22:45:51 INFO       (-0.7 r0.7 claude) Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff
+07/12 22:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
