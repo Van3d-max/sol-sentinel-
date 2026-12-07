@@ -3771,3 +3771,10 @@
 07/12 04:31:18 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
 07/12 04:31:18 INFO       (-0.5 r0.8 claude) Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t 
 07/12 04:31:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 05:31:02 INFO    === btc_intermedio (BTC-EUR) ===
+07/12 05:31:02 INFO    Trend superiore (ONE_DAY): GIU
+07/12 05:31:02 INFO    Prezzo 44142.80 | medie 42833.33/41391.27 trend SU | notizie -0.04 su 45 (2 nuove, 2 da Claude) | 0.2s
+07/12 05:31:02 INFO       (-0.7 r0.9 claude) Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - Reuters
+07/12 05:31:02 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
+07/12 05:31:02 INFO       (+0.5 r0.9 claude) On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off - Yahoo Finan
+07/12 05:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
