@@ -3800,3 +3800,10 @@
 07/12 12:31:09 INFO       (+0.6 r0.6 claude) Bitcoin, Ethereum rebound after sell-off; BTC jumps over 10% as easing security concerns lift crypto marke - T
 07/12 12:31:09 INFO       (+0.3 r1.0 claude) Ethereum rebounds 20% to near $1,500 after ETF outflows - Crypto Briefing
 07/12 12:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 13:31:06 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 13:31:06 INFO    Trend superiore (ONE_DAY): GIU
+07/12 13:31:06 INFO    Prezzo 1345.95 | medie 1352.31/1300.27 trend SU | notizie -0.13 su 66 (1 nuove, 1 da Claude) | 0.2s
+07/12 13:31:06 INFO       (-0.6 r0.9 claude) Key facts: Ethereum funds lose $365M; World Liberty Financial sells ETH - TradingView
+07/12 13:31:06 INFO       (-0.4 r0.8 claude) Ethereum Foundation Flags BN254 Flaw; Tornado Cash Users Told to Withdraw - Briefs Finance
+07/12 13:31:06 INFO       (+0.5 r1.0 claude) Ethereum rebounds amid broad short-covering from deeply oversold levels. Will the recovery last? - investingLi
+07/12 13:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
