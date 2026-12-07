@@ -3709,3 +3709,10 @@
 06/12 23:31:03 INFO       (-0.5 r0.8 claude) Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a "Demand Shortage" - BigGo Finance
 06/12 23:31:03 INFO       (-0.3 r0.9 claude) Vitalik Buterin Says Ethereum Cryptography No Longer Safe Enough, Speeds Quantum-Resistant Shift - bloomingbit
 06/12 23:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 00:30:58 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 00:30:58 INFO    Trend superiore (ONE_DAY): GIU
+07/12 00:30:58 INFO    Prezzo 1321.55 | medie 1317.48/1282.06 trend SU | notizie -0.21 su 52 (2 nuove, 2 da Claude) | 0.4s
+07/12 00:30:58 INFO       (-0.4 r1.0 claude) Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap - BigGo Finance
+07/12 00:30:58 INFO       (-0.3 r0.8 claude) Ethereum Foundation flags BN254 cryptography security risk - grafa.com
+07/12 00:30:58 INFO       (-0.5 r0.8 claude) Bitcoin Down 66%, Ethereum Down 74%: What the Selloff Reveals About a "Demand Shortage" - BigGo Finance
+07/12 00:30:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
