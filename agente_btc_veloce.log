@@ -13152,3 +13152,9 @@
 07/12 14:01:20 INFO       (-0.6 r0.9 claude) Bitcoin Just Lost 63 Percent of Its Value. This Time, Investors Are Afraid of Something Different - Inc.com
 07/12 14:01:20 INFO       (+0.5 r0.9 claude) Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'
 07/12 14:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+07/12 14:16:00 INFO    === btc_veloce (BTC-EUR) ===
+07/12 14:16:00 INFO    Prezzo 42927.52 | medie 43117.36/43706.23 trend GIU | notizie -0.05 su 71 (7 nuove, 7 da Claude) | 0.2s
+07/12 14:16:00 INFO       (-0.7 r1.0 claude) Bitcoin Plunged Below $41,000 Over the Weekend. Here's What's Driving the Cryptocurrency's Collapse. - 24/7 Wa
+07/12 14:16:00 INFO       (-0.6 r1.0 claude) Bitcoin faces its biggest crisis yet—and is running out of time to solve it - Fortune
+07/12 14:16:00 INFO       (+0.6 r0.9 claude) Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot
+07/12 14:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
