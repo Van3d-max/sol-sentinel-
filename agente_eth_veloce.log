@@ -12822,3 +12822,8 @@
 07/12 03:01:11 INFO       (-0.3 r0.9 claude) Ethereum Foundation Calls BN254 Curve Insecure - Blockhead
 07/12 03:01:11 INFO       (-0.4 r1.0 claude) Buterin Says Ethereum's Cryptography Is No Longer Safe, Overhauls Quantum-Resistance Roadmap - BigGo Finance
 07/12 03:01:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.24)
+07/12 03:15:57 INFO    === eth_veloce (ETH-EUR) ===
+07/12 03:15:57 INFO    Prezzo 1353.21 | medie 1338.81/1330.89 trend SU | notizie -0.09 su 2 (0 nuove, 0 da Claude) | 0.2s
+07/12 03:15:57 INFO       (-0.2 r0.7 claude) Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+07/12 03:15:57 INFO       (-0.3 r0.7 claude) Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw
+07/12 03:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
