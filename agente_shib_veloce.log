@@ -12310,3 +12310,6 @@
 07/12 06:16:29 INFO    === shib_veloce (SHIB-EUR) ===
 07/12 06:16:29 INFO    Prezzo 3.06e-06 | medie 3.00556e-06/2.99e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 07/12 06:16:29 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)
+07/12 06:31:09 INFO    === shib_veloce (SHIB-EUR) ===
+07/12 06:31:10 INFO    Prezzo 3.07e-06 | medie 3.01667e-06/2.99476e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+07/12 06:31:10 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)

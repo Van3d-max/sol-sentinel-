@@ -3231,3 +3231,9 @@
 07/12 05:31:00 INFO       (-0.3 r0.9 claude) Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe - Cryptonew
 07/12 05:31:00 INFO       (-0.3 r0.9 claude) Ethereum Warns BN254 Insecure; Tornado Cash Alert - Briefs Finance
 07/12 05:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista
+07/12 06:31:05 INFO    === eth_lento (ETH-EUR) ===
+07/12 06:31:05 INFO    Prezzo 1380.58 | medie 1446.63/1603.90 trend GIU | notizie -0.12 su 5 (0 nuove, 0 da Claude) | 0.1s
+07/12 06:31:05 INFO       (-0.2 r0.7 claude) Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+07/12 06:31:05 INFO       (-0.1 r0.8 claude) BN254 explained: What Ethereum’s warning means for crypto
+07/12 06:31:05 INFO       (-0.3 r0.7 claude) Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw
+07/12 06:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista

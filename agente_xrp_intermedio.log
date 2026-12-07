@@ -3703,3 +3703,7 @@
 07/12 05:31:03 INFO       (+0.3 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP stage relief rally after brutal sell-off 
 07/12 05:31:03 INFO       (-0.1 r0.9 claude) XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal - Cryptonews.net
 07/12 05:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 06:31:09 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 06:31:09 INFO    Trend superiore (ONE_DAY): GIU
+07/12 06:31:09 INFO    Prezzo 0.7336 | medie 0.71441/0.695476 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+07/12 06:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

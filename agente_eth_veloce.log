@@ -12899,3 +12899,9 @@
 07/12 06:16:09 INFO       (-0.2 r0.7 claude) Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
 07/12 06:16:09 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
 07/12 06:16:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+07/12 06:31:05 INFO    === eth_veloce (ETH-EUR) ===
+07/12 06:31:05 INFO    Prezzo 1380.58 | medie 1370.98/1356.44 trend SU | notizie -0.08 su 5 (0 nuove, 0 da Claude) | 0.3s
+07/12 06:31:05 INFO       (-0.1 r0.8 claude) BN254 explained: What Ethereum’s warning means for crypto
+07/12 06:31:05 INFO       (-0.2 r0.7 claude) Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
+07/12 06:31:05 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
+07/12 06:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
