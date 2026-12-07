@@ -12925,3 +12925,8 @@
 07/12 17:46:04 INFO       rialzista: Il prezzo (0.7292) si colloca sopra sia la media mobile a 10 periodi (0.7284) sia quella a 30 periodi (0.7253), indicando una lieve struttura rialzista di breve e medio periodo.
 07/12 17:46:04 INFO       ribassista: Il vantaggio rispetto alle medie è minimo (circa 0.1% sulla media a 10 periodi) e rientra nella normale oscillazione giornaliera (ATR 0.0059, circa 0.8%), senza notizie di supporto (punteggio 0.0 e nessun titolo).
 07/12 17:46:04 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è troppo debole, con il prezzo appena sopra le medie entro il rumore giornaliero, e le notizie sono neutre o assenti, quindi il rischio non è giustificato dalle prove disponibili.
+07/12 18:01:22 INFO    === xrp_veloce (XRP-EUR) ===
+07/12 18:01:22 INFO    Prezzo 0.7271 | medie 0.727444/0.725267 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+07/12 18:01:25 INFO       rialzista: Il prezzo (0,7271) sta sopra la media mobile a 30 periodi (0,7253), quindi il trend di medio termine resta leggermente positivo.
+07/12 18:01:25 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0,7274), non ci sono titoli di notizie e il punteggio è neutro (0,0), quindi non esiste un catalizzatore che giustifichi l'ingresso.
+07/12 18:01:25 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono deboli e contrastanti: il prezzo è piatto sulla media a 10 periodi, non ci sono notizie a supporto e la volatilità giornaliera (ATR 0,0058, circa lo 0,8%) non offre un vantaggio chiaro rispetto al rischio.

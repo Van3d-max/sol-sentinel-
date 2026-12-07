@@ -13244,3 +13244,11 @@
 07/12 17:46:00 INFO       (-0.5 r0.9 claude) A Bitcoin Treasury Company Just Sold 805 BTC at a Loss. Who Could Be Next? - Yahoo Finance
 07/12 17:46:00 INFO       (-0.5 r0.8 claude) Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse
 07/12 17:46:00 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 18:01:17 INFO    === btc_veloce (BTC-EUR) ===
+07/12 18:01:18 INFO    Prezzo 43591.55 | medie 43732.47/43364.90 trend SU | notizie +0.07 su 24 (2 nuove, 2 da Claude) | 0.4s
+07/12 18:01:18 INFO       (-0.5 r0.8 claude) Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse
+07/12 18:01:18 INFO       (+0.3 r0.9 claude) BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan
+07/12 18:01:18 INFO       (+0.3 r0.9 claude) Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure
+07/12 18:01:21 INFO       rialzista: Il prezzo (43.591) sta sopra la media mobile a 30 periodi (43.365), indicando un trend di fondo ancora positivo, e le notizie sulle iniziative istituzionali a favore di BTC offrono un sostegno moderato.
+07/12 18:01:21 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (43.732), il sentiment complessivo è quasi neutro (0,07) e il titolo sul rimbalzo del 13% durante la chiusura di Nasdaq è poco affidabile come segnale operativo.
+07/12 18:01:21 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti e il sentiment è quasi neutro, quindi non c'è un vantaggio sufficiente a giustificare un acquisto spot con una volatilità giornaliera di circa 391 dollari (circa lo 0,9%).
