@@ -12795,3 +12795,11 @@
 07/12 12:01:19 INFO       (+0.4 r0.5 claude) Crypto Today: Bitcoin, Ethereum, XRP extend relief rally - FXStreet
 07/12 12:01:19 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
 07/12 12:01:19 INFO    -> ATTENDI: obiettivo +2.19% sotto il minimo +2.20% (commissioni)
+07/12 12:15:51 INFO    === xrp_veloce (XRP-EUR) ===
+07/12 12:15:51 INFO    Prezzo 0.7336 | medie 0.739978/0.739571 trend SU | notizie +0.17 su 25 (0 nuove, 0 da Claude) | 0.2s
+07/12 12:15:51 INFO       (+0.5 r0.9 claude) Ripple Price Forecast: XRP targets $0.90 amid rally - www.tmgm.com
+07/12 12:15:51 INFO       (+0.4 r0.5 claude) Crypto Today: Bitcoin, Ethereum, XRP extend relief rally - FXStreet
+07/12 12:15:51 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
+07/12 12:15:54 INFO       rialzista: Il prezzo è vicino ai livelli recenti, il sentiment delle notizie è leggermente positivo e un recupero verso le medie mobili o verso il target di $0.90 resta possibile.
+07/12 12:15:54 INFO       ribassista: Il prezzo è sotto sia la media a 10 giorni sia quella a 30 giorni, il punteggio delle notizie è debole (0.167) e i titoli sono in gran parte promozionali, quindi il momentum è negativo.
+07/12 12:15:54 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo sotto le medie mobili, un sentiment debole basato su titoli promozionali e la mancanza di un segnale tecnico di conferma rendono l'evidenza insufficiente per un acquisto spot.
