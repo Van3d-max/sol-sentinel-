@@ -3757,3 +3757,10 @@
 07/12 02:31:00 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
 07/12 02:31:00 INFO       (-0.6 r0.9 claude) Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Reuters
 07/12 02:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 03:31:01 INFO    === btc_intermedio (BTC-EUR) ===
+07/12 03:31:02 INFO    Trend superiore (ONE_DAY): GIU
+07/12 03:31:02 INFO    Prezzo 43337.63 | medie 42533.29/41256.63 trend SU | notizie -0.02 su 9 (0 nuove, 0 da Claude) | 0.2s
+07/12 03:31:02 INFO       (+0.2 r0.9 claude) Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade
+07/12 03:31:02 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+07/12 03:31:02 INFO       (-0.3 r0.9 claude) Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium
+07/12 03:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

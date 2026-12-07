@@ -3677,3 +3677,10 @@
 07/12 02:30:55 INFO       (+0.1 r1.0 claude) Solana price forecast as network prepares for quantum security upgrade - CoinGape
 07/12 02:30:55 INFO       (-0.3 r1.0 claude) Why Is Solana Down Today? SOL Steadies at $61.24 After Year-Low Slide, About 80% Below Its Peak - Around Pragu
 07/12 02:30:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 03:30:58 INFO    === intermedio (SOL-EUR) ===
+07/12 03:30:58 INFO    Trend superiore (ONE_DAY): GIU
+07/12 03:30:58 INFO    Prezzo 56.6700 | medie 56.4540/54.1522 trend SU | notizie +0.09 su 14 (1 nuove, 1 da Claude) | 0.3s
+07/12 03:30:58 INFO       (+0.2 r0.8 claude) BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing
+07/12 03:30:58 INFO       (+0.3 r0.6 claude) Sunrise Brings Canton Coin (CC) to Solana Using LayerZero Technology - Cryptonews.net
+07/12 03:30:58 INFO       (+0.1 r1.0 claude) Solana price forecast as network prepares for quantum security upgrade - CoinGape
+07/12 03:30:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

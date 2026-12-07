@@ -12894,3 +12894,9 @@
 07/12 03:15:59 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
 07/12 03:15:59 INFO       (+0.4 r0.9 claude) Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead - CNBC
 07/12 03:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+07/12 03:31:01 INFO    === btc_veloce (BTC-EUR) ===
+07/12 03:31:01 INFO    Prezzo 43337.63 | medie 43207.88/42943.89 trend SU | notizie -0.02 su 9 (0 nuove, 0 da Claude) | 0.2s
+07/12 03:31:01 INFO       (+0.2 r0.9 claude) Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade
+07/12 03:31:01 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
+07/12 03:31:01 INFO       (-0.3 r0.9 claude) Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium
+07/12 03:31:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
