@@ -12876,3 +12876,9 @@
 07/12 02:31:00 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
 07/12 02:31:00 INFO       (-0.6 r0.9 claude) Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption - Reuters
 07/12 02:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+07/12 02:45:48 INFO    === btc_veloce (BTC-EUR) ===
+07/12 02:45:48 INFO    Prezzo 43415.74 | medie 42982.71/42885.28 trend SU | notizie -0.01 su 40 (2 nuove, 2 da Claude) | 0.2s
+07/12 02:45:48 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+07/12 02:45:48 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
+07/12 02:45:48 INFO       (+0.5 r0.9 claude) On the Chain: Bitcoin rebounds above US$46,000 as AI encryption fears ease after brutal sell-off - Yahoo Finan
+07/12 02:45:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
