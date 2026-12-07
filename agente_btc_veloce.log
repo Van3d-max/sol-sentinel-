@@ -13020,3 +13020,9 @@
 07/12 08:31:08 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 07/12 08:31:08 INFO       (+0.4 r1.0 claude) Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı
 07/12 08:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+07/12 08:45:48 INFO    === btc_veloce (BTC-EUR) ===
+07/12 08:45:48 INFO    Prezzo 44638.69 | medie 44430.85/44148.52 trend SU | notizie -0.10 su 43 (2 nuove, 2 da Claude) | 0.3s
+07/12 08:45:48 INFO       (-0.7 r0.9 claude) Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare
+07/12 08:45:48 INFO       (-0.5 r1.0 claude) Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - CNBC Africa
+07/12 08:45:48 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+07/12 08:45:48 INFO    -> ATTENDI: notizia shock: Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare
