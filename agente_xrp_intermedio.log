@@ -3742,3 +3742,10 @@
 07/12 11:31:05 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
 07/12 11:31:05 INFO       (+0.3 r0.4 claude) BTC, ETH and XRP Rebound After Steep Crypto Slide - TradingPedia
 07/12 11:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 12:31:14 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 12:31:14 INFO    Trend superiore (ONE_DAY): GIU
+07/12 12:31:14 INFO    Prezzo 0.7316 | medie 0.722985/0.701498 trend SU | notizie +0.04 su 27 (2 nuove, 2 da Claude) | 0.3s
+07/12 12:31:14 INFO       (-0.2 r1.0 claude) Has XRP finally bottomed or this is a dead cat bounce? - FXStreet
+07/12 12:31:14 INFO       (+0.4 r0.5 claude) Crypto Today: Bitcoin, Ethereum, XRP extend relief rally - FXStreet
+07/12 12:31:14 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
+07/12 12:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

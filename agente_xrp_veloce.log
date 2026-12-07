@@ -12803,3 +12803,9 @@
 07/12 12:15:54 INFO       rialzista: Il prezzo è vicino ai livelli recenti, il sentiment delle notizie è leggermente positivo e un recupero verso le medie mobili o verso il target di $0.90 resta possibile.
 07/12 12:15:54 INFO       ribassista: Il prezzo è sotto sia la media a 10 giorni sia quella a 30 giorni, il punteggio delle notizie è debole (0.167) e i titoli sono in gran parte promozionali, quindi il momentum è negativo.
 07/12 12:15:54 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo sotto le medie mobili, un sentiment debole basato su titoli promozionali e la mancanza di un segnale tecnico di conferma rendono l'evidenza insufficiente per un acquisto spot.
+07/12 12:31:13 INFO    === xrp_veloce (XRP-EUR) ===
+07/12 12:31:14 INFO    Prezzo 0.7316 | medie 0.738011/0.739362 trend GIU | notizie +0.04 su 27 (2 nuove, 2 da Claude) | 0.2s
+07/12 12:31:14 INFO       (-0.2 r1.0 claude) Has XRP finally bottomed or this is a dead cat bounce? - FXStreet
+07/12 12:31:14 INFO       (+0.4 r0.5 claude) Crypto Today: Bitcoin, Ethereum, XRP extend relief rally - FXStreet
+07/12 12:31:14 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
+07/12 12:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista

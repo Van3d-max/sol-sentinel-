@@ -3734,3 +3734,10 @@
 07/12 11:30:59 INFO       (+0.4 r0.8 claude) Solana DEXs log $2.04 billion in foreign token trading volume - TradingView
 07/12 11:30:59 INFO       (-0.8 r0.9 claude) Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXStreet
 07/12 11:30:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 12:31:07 INFO    === intermedio (SOL-EUR) ===
+07/12 12:31:08 INFO    Trend superiore (ONE_DAY): GIU
+07/12 12:31:08 INFO    Prezzo 56.7900 | medie 57.0480/54.9898 trend SU | notizie +0.06 su 30 (1 nuove, 1 da Claude) | 0.3s
+07/12 12:31:08 INFO       (+0.4 r1.0 claude) Solana regains ground as oversold conditions fuel rebound. What's needed for a lasting recovery? - investingLi
+07/12 12:31:08 INFO       (+0.3 r0.9 claude) Solana DEXs log $2.04 billion in foreign token trading volume - Cryptonews.net
+07/12 12:31:08 INFO       (-0.8 r0.9 claude) Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXStreet
+07/12 12:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
