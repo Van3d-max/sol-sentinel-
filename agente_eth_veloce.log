@@ -13173,3 +13173,11 @@
 07/12 17:31:05 INFO       rialzista: Le notizie sui grandi acquisti di ETH da parte di Bitmine e la nuova accumulazione sul calo potrebbero sostenere un rimbalzo verso le medie mobili.
 07/12 17:31:05 INFO       ribassista: Il prezzo è sotto sia la media a 10 che quella a 30 periodi, il punteggio delle notizie è quasi neutro (0,1) e la volatilità giornaliera di circa 10,7 USD rende rischioso entrare in una fase di calo.
 07/12 17:31:05 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo resta sotto entrambe le medie mobili e il punteggio complessivo delle notizie è quasi neutro, quindi le prove a favore dell'acquisto sono deboli rispetto al rischio di un ulteriore ribasso.
+07/12 17:45:53 INFO    === eth_veloce (ETH-EUR) ===
+07/12 17:45:53 INFO    Prezzo 1343.62 | medie 1344.42/1343.10 trend SU | notizie +0.08 su 71 (1 nuove, 1 da Claude) | 0.3s
+07/12 17:45:53 INFO       (+0.5 r1.0 claude) Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation
+07/12 17:45:53 INFO       (+0.6 r1.0 claude) Bitmine Increases Ethereum Holdings to 6.1 Million ETH - ForkLog
+07/12 17:45:53 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+07/12 17:45:57 INFO       rialzista: Gli acquisti istituzionali di Bitmine (fino a 6,1 milioni di ETH) e il dip-buying di Tom Lee suggeriscono accumulo di lungo periodo che potrebbe sostenere un rimbalzo.
+07/12 17:45:57 INFO       ribassista: Il prezzo (1343,62) si trova esattamente tra la media a 10 periodi (1344,42) e quella a 30 (1343,10), senza un trend chiaro, mentre il punteggio delle notizie (0,077) è quasi neutro e i titoli ripetono la stessa storia, con un ATR di circa 10,6 che lascia spazio a forti oscillazioni.
+07/12 17:45:57 INFO    -> BLOCCATO DAL DIBATTITO: Non c'è un segnale direzionale sufficiente: il prezzo è in equilibrio sulle medie, il sentiment è quasi neutro nonostante titoli ridondanti, e la volatilità giornaliera è significativa, quindi l'evidenza è troppo debole per giustificare l'acquisto.
