@@ -3776,3 +3776,10 @@
 07/12 17:31:00 INFO       (+0.5 r0.9 claude) Solana Perpetual Futures Volume Surges 171% to $7.81 Billion - Kriptofoni
 07/12 17:31:00 INFO       (-0.3 r0.9 claude) Solana Falls 47% as Seven European Markets Edge Past US in Volume — Can SOL Still Hit $2,000? - CCN.com
 07/12 17:31:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 18:31:00 INFO    === intermedio (SOL-EUR) ===
+07/12 18:31:01 INFO    Trend superiore (ONE_DAY): GIU
+07/12 18:31:01 INFO    Prezzo 55.7800 | medie 56.6335/55.5646 trend SU | notizie +0.01 su 35 (0 nuove, 0 da Claude) | 0.5s
+07/12 18:31:01 INFO       (-0.6 r0.9 claude) Solana Price Analysis: SOL Struggles to Recover After Breaking Below $78 - Coinpedia
+07/12 18:31:01 INFO       (+0.5 r0.9 claude) Solana Perpetual Futures Volume Surges 171% to $7.81 Billion - Kriptofoni
+07/12 18:31:01 INFO       (-0.3 r0.9 claude) Solana Falls 47% as Seven European Markets Edge Past US in Volume — Can SOL Still Hit $2,000? - CCN.com
+07/12 18:31:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
