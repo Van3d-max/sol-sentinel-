@@ -3828,3 +3828,10 @@
 07/12 16:31:03 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash - Decrypt
 07/12 16:31:03 INFO       (+0.5 r1.0 claude) Bitmine acquires 8,623 ETH, boosting holdings to 6.1M - Cryptonews.net
 07/12 16:31:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 17:31:05 INFO    === eth_intermedio (ETH-EUR) ===
+07/12 17:31:06 INFO    Trend superiore (ONE_DAY): GIU
+07/12 17:31:06 INFO    Prezzo 1336.36 | medie 1352.74/1310.17 trend SU | notizie +0.10 su 70 (2 nuove, 2 da Claude) | 0.3s
+07/12 17:31:06 INFO       (+0.5 r1.0 claude) Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation
+07/12 17:31:06 INFO       (+0.6 r1.0 claude) Bitmine Increases Ethereum Holdings to 6.1 Million ETH - ForkLog
+07/12 17:31:06 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+07/12 17:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

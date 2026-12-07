@@ -13165,3 +13165,11 @@
 07/12 17:15:50 INFO       rialzista: Il prezzo ha tenuto sopra il livello di supporto implicito e le notizie sugli acquisti istituzionali di Bitmine (fino a 6,1 milioni di ETH) indicano domanda strutturale, con Tom Lee che compra il calo.
 07/12 17:15:50 INFO       ribassista: Il prezzo (1341,35) resta sotto entrambe le medie mobili a 10 e 30 periodi (circa 1344,8 e 1344,4), il punteggio notizie è quasi neutro (0,098) e i titoli dipendono da un solo acquirente, quindi il segnale è debole.
 07/12 17:15:50 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo è sotto entrambe le medie mobili, il punteggio notizie è quasi neutro e la spinta rialzista deriva quasi interamente da un solo acquirente istituzionale, evidenza insufficiente per un ingresso spot anche senza leva.
+07/12 17:31:02 INFO    === eth_veloce (ETH-EUR) ===
+07/12 17:31:02 INFO    Prezzo 1336.36 | medie 1344.00/1343.41 trend SU | notizie +0.10 su 70 (2 nuove, 2 da Claude) | 0.2s
+07/12 17:31:02 INFO       (+0.5 r1.0 claude) Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation
+07/12 17:31:02 INFO       (+0.6 r1.0 claude) Bitmine Increases Ethereum Holdings to 6.1 Million ETH - ForkLog
+07/12 17:31:02 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+07/12 17:31:05 INFO       rialzista: Le notizie sui grandi acquisti di ETH da parte di Bitmine e la nuova accumulazione sul calo potrebbero sostenere un rimbalzo verso le medie mobili.
+07/12 17:31:05 INFO       ribassista: Il prezzo è sotto sia la media a 10 che quella a 30 periodi, il punteggio delle notizie è quasi neutro (0,1) e la volatilità giornaliera di circa 10,7 USD rende rischioso entrare in una fase di calo.
+07/12 17:31:05 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo resta sotto entrambe le medie mobili e il punteggio complessivo delle notizie è quasi neutro, quindi le prove a favore dell'acquisto sono deboli rispetto al rischio di un ulteriore ribasso.

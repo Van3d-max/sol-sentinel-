@@ -13232,3 +13232,9 @@
 07/12 17:15:53 INFO       (-0.6 r1.0 claude) Bitcoin reached $40,800 as realized losses reach a record $8.1 billion - CoinDesk
 07/12 17:15:53 INFO       (-0.5 r0.9 claude) Options Action: Bears dig into Bitcoin breakdown - CNBC
 07/12 17:15:53 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 17:31:08 INFO    === btc_veloce (BTC-EUR) ===
+07/12 17:31:09 INFO    Prezzo 43504.37 | medie 43717.22/43331.66 trend SU | notizie -0.08 su 85 (4 nuove, 4 da Claude) | 0.2s
+07/12 17:31:09 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 17:31:09 INFO       (-0.6 r1.0 claude) Bitcoin reached $40,800 as realized losses reach a record $8.1 billion - CoinDesk
+07/12 17:31:09 INFO       (-0.5 r0.8 claude) Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse
+07/12 17:31:09 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC

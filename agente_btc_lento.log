@@ -3304,3 +3304,9 @@
 07/12 16:31:05 INFO       (-0.6 r1.0 claude) Bitcoin slips below $47,000 as quantum computing risk lingers - Yahoo Finance
 07/12 16:31:05 INFO       (-0.6 r1.0 claude) Bitcoin faces its biggest crisis yet—and is running out of time to solve it - Fortune
 07/12 16:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista
+07/12 17:31:09 INFO    === btc_lento (BTC-EUR) ===
+07/12 17:31:09 INFO    Prezzo 43504.37 | medie 50141.33/56584.29 trend GIU | notizie -0.08 su 96 (4 nuove, 4 da Claude) | 0.1s
+07/12 17:31:09 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 17:31:09 INFO       (-0.6 r1.0 claude) Bitcoin reached $40,800 as realized losses reach a record $8.1 billion - CoinDesk
+07/12 17:31:09 INFO       (-0.6 r0.9 claude) Bitcoin slips below $47,000 as computing risk lingers - Yahoo Finance
+07/12 17:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista

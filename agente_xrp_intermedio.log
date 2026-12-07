@@ -3774,3 +3774,10 @@
 07/12 16:31:06 INFO       (-0.7 r0.4 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
 07/12 16:31:06 INFO       (-0.2 r1.0 claude) Has XRP finally bottomed or this is a dead cat bounce? - FXStreet
 07/12 16:31:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 17:31:11 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 17:31:12 INFO    Trend superiore (ONE_DAY): GIU
+07/12 17:31:12 INFO    Prezzo 0.7235 | medie 0.724855/0.706582 trend SU | notizie -0.03 su 31 (2 nuove, 2 da Claude) | 0.4s
+07/12 17:31:12 INFO       (-0.5 r0.9 claude) XRP Down 16% in 1 Week: Why Does It Keep Going Down? - Benzinga
+07/12 17:31:12 INFO       (+0.2 r0.9 claude) Ripple CEO Heads to Abu Dhabi as Popular Commentator Eyes $13 XRP - CCN.com
+07/12 17:31:12 INFO       (-0.7 r0.4 claude) Ethereum, XRP, Dogecoin Crash to Historic Lows: Bottom Levels to Watch - Benzinga
+07/12 17:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
