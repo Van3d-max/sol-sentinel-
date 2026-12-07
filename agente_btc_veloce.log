@@ -13294,3 +13294,9 @@
 07/12 20:15:47 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub
 07/12 20:15:47 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
 07/12 20:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+07/12 20:31:06 INFO    === btc_veloce (BTC-EUR) ===
+07/12 20:31:06 INFO    Prezzo 43849.71 | medie 43910.50/43807.75 trend SU | notizie -0.05 su 100 (2 nuove, 2 da Claude) | 0.4s
+07/12 20:31:06 INFO       (-0.5 r0.9 claude) Bitcoin volatility surpasses FTX collapse turmoil - CNBC
+07/12 20:31:06 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Shed $1.8B; Edelman Downplays Security Fears - AdvisorHub
+07/12 20:31:06 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 20:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
