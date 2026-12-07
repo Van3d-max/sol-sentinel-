@@ -13218,3 +13218,11 @@
 07/12 16:45:55 INFO       (-0.5 r0.9 claude) Options Action: Bears dig into Bitcoin breakdown - CNBC
 07/12 16:45:55 INFO       (-0.6 r0.9 claude) Bitcoin slips below $47,000 as computing risk lingers - Yahoo Finance
 07/12 16:45:55 INFO    -> ATTENDI: notizia shock: Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
+07/12 17:01:17 INFO    === btc_veloce (BTC-EUR) ===
+07/12 17:01:17 INFO    Prezzo 43553.14 | medie 43614.74/43337.78 trend SU | notizie +0.08 su 21 (1 nuove, 1 da Claude) | 0.2s
+07/12 17:01:17 INFO       (+0.6 r0.9 claude) Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot
+07/12 17:01:17 INFO       (+0.5 r0.9 claude) Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'
+07/12 17:01:17 INFO       (+0.5 r0.9 claude) Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC
+07/12 17:01:20 INFO       rialzista: Il prezzo (43.553) sta sopra la media mobile a 30 periodi (43.338) e i titoli di acquisto da parte di società come Strive e Strategy indicano domanda istituzionale.
+07/12 17:01:20 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (43.615), il punteggio delle notizie è quasi neutro (0,083) e i titoli segnalano acquisti aziendali già noti, quindi potrebbero essere già scontati.
+07/12 17:01:20 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono contrastanti (prezzo sotto la media a 10 e sopra quella a 30), il sentiment è quasi neutro e la volatilità giornaliera di circa l'1% non giustifica un ingresso con un vantaggio chiaro, quindi è meglio attendere una conferma.
