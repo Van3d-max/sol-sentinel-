@@ -13014,3 +13014,9 @@
 07/12 08:15:48 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 07/12 08:15:48 INFO       (-0.7 r0.9 claude) Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - Reuters
 07/12 08:15:48 INFO    -> ATTENDI: obiettivo +2.04% sotto il minimo +2.20% (commissioni)
+07/12 08:31:08 INFO    === btc_veloce (BTC-EUR) ===
+07/12 08:31:08 INFO    Prezzo 44684.21 | medie 44415.54/44084.84 trend SU | notizie -0.06 su 42 (3 nuove, 3 da Claude) | 0.3s
+07/12 08:31:08 INFO       (-0.5 r1.0 claude) Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - CNBC Africa
+07/12 08:31:08 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+07/12 08:31:08 INFO       (+0.4 r1.0 claude) Bitcoin rebounds 9% to $47,900 as quantum computing fears ease - Anadolu Ajansı
+07/12 08:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)

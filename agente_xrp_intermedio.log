@@ -3714,3 +3714,10 @@
 07/12 07:31:02 INFO       (+0.2 r0.9 claude) Ripple news: XRP Ledger tests quantum-safe security without restarting its network - CoinDesk
 07/12 07:31:02 INFO       (+0.2 r0.8 claude) Bank of America Patent Names XRP Ledger in Three Claims - TradingView
 07/12 07:31:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 08:31:10 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 08:31:11 INFO    Trend superiore (ONE_DAY): GIU
+07/12 08:31:11 INFO    Prezzo 0.7388 | medie 0.718035/0.697538 trend SU | notizie +0.11 su 28 (1 nuove, 1 da Claude) | 0.4s
+07/12 08:31:11 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
+07/12 08:31:11 INFO       (+0.3 r0.4 claude) BTC, ETH and XRP Rebound After Steep Crypto Slide - TradingPedia
+07/12 08:31:11 INFO       (+0.2 r0.8 claude) Bank of America Patent Names XRP Ledger in Three Claims - TradingView
+07/12 08:31:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
