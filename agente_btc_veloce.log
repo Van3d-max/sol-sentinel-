@@ -12900,3 +12900,9 @@
 07/12 03:31:01 INFO       (-0.4 r0.9 claude) Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses
 07/12 03:31:01 INFO       (-0.3 r0.9 claude) Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium
 07/12 03:31:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+07/12 03:46:06 INFO    === btc_veloce (BTC-EUR) ===
+07/12 03:46:06 INFO    Prezzo 43506.46 | medie 43309.42/42983.98 trend SU | notizie -0.09 su 43 (3 nuove, 3 da Claude) | 0.1s
+07/12 03:46:07 INFO       (-0.6 r1.0 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+07/12 03:46:07 INFO       (-0.6 r1.0 claude) Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next? - Yahoo Finance
+07/12 03:46:07 INFO       (-0.5 r0.8 claude) Chamath Palihapitiya Bets Against Crypto As AI Advances — Burry Points To NVDA Jitters And Says Bitcoin Isn’t 
+07/12 03:46:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)

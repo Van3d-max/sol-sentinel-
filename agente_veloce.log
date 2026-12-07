@@ -20828,3 +20828,11 @@
 07/12 03:30:58 INFO       rialzista: Il prezzo (56,67) è sopra sia la media a 10 periodi (56,60) sia quella a 30 (56,47), e le notizie sono leggermente positive, con sviluppi tecnologici come la sicurezza quantistica e l'integrazione di Canton Coin.
 07/12 03:30:58 INFO       ribassista: Il prezzo è appena sopra le medie mobili, con uno scarto dello 0,1%-0,4%, che è dentro il range di oscillazione giornaliero (ATR 0,46), e il punteggio delle notizie (0,086) è troppo debole per giustificare una posizione.
 07/12 03:30:58 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è troppo debole: il prezzo è quasi allineato alle medie mobili, la volatilità giornaliera è di circa lo 0,8% e il sentiment delle notizie è prossimo a zero, quindi il rischio non è giustificato dall'evidenza.
+07/12 03:46:01 INFO    === veloce (SOL-EUR) ===
+07/12 03:46:01 INFO    Prezzo 56.7000 | medie 56.6822/56.4710 trend SU | notizie +0.09 su 13 (0 nuove, 0 da Claude) | 0.1s
+07/12 03:46:01 INFO       (+0.2 r0.8 claude) BB84 launches QAddress, a quantum-resistant address system for Solana - Crypto Briefing
+07/12 03:46:01 INFO       (+0.3 r0.6 claude) Sunrise Brings Canton Coin (CC) to Solana Using LayerZero Technology - Cryptonews.net
+07/12 03:46:01 INFO       (+0.1 r1.0 claude) Solana price forecast as network prepares for quantum security upgrade - CoinGape
+07/12 03:46:04 INFO       rialzista: Il prezzo (56,70) si trova sopra sia la media mobile a 10 periodi (56,68) sia quella a 30 (56,47), e le notizie su BB84 QAddress, Sunrise/Canton e l'aggiornamento di sicurezza quantistica sono moderatamente positive.
+07/12 03:46:04 INFO       ribassista: Il prezzo è praticamente sovrapposto alla media a 10 periodi, lo scarto con la media a 30 è minimo, il punteggio delle notizie è quasi neutro (0,085) e i titoli sono in gran parte annunci di ecosistema senza impatto dimostrato sui flussi.
+07/12 03:46:04 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è quasi fermo sulla media a 10 periodi, la volatilità giornaliera è contenuta (ATR 0,45) e il sentiment è appena positivo, quindi non ci sono evidenze sufficienti a giustificare l'ingresso.
