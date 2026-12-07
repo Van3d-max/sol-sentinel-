@@ -12313,3 +12313,9 @@
 07/12 06:31:09 INFO    === shib_veloce (SHIB-EUR) ===
 07/12 06:31:10 INFO    Prezzo 3.07e-06 | medie 3.01667e-06/2.99476e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 07/12 06:31:10 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)
+07/12 06:45:55 INFO    === shib_veloce (SHIB-EUR) ===
+07/12 06:45:55 INFO    Prezzo 3.08e-06 | medie 3.02667e-06/2.99905e-06 trend SU | notizie -0.02 su 7 (0 nuove, 0 da Claude) | 0.4s
+07/12 06:45:55 INFO       (+0.2 r1.0 claude) Shiba Inu exchange outflows top 1 trillion SHIB as whale accumulation stays quiet - 디지털투데이
+07/12 06:45:55 INFO       (-0.3 r1.0 claude) Shiba Inu wallet count drops by nearly 5,000 in early December - 디지털투데이
+07/12 06:45:55 INFO       (-1.0 r1.0 claude) Shiba Inu Sheds Nearly 5,000 Wallets as SHIB Drops 16% Below $0.000003 - BigGo Finance
+07/12 06:45:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)

@@ -20898,3 +20898,9 @@
 07/12 06:31:03 INFO    === veloce (SOL-EUR) ===
 07/12 06:31:04 INFO    Prezzo 57.2600 | medie 57.0089/56.7862 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 07/12 06:31:04 INFO    -> ATTENDI: obiettivo +2.02% sotto il minimo +2.20% (commissioni)
+07/12 06:45:47 INFO    === veloce (SOL-EUR) ===
+07/12 06:45:48 INFO    Prezzo 57.2700 | medie 57.0689/56.8538 trend SU | notizie -0.25 su 19 (2 nuove, 2 da Claude) | 0.3s
+07/12 06:45:48 INFO       (-0.8 r0.9 claude) Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXStreet
+07/12 06:45:48 INFO       (-0.4 r0.9 claude) Wallets Linked to Kyle Samani Send 811,719 Solana (SOL) to FalconX and Wintermute, Lookonchain Says - Cryptone
+07/12 06:45:48 INFO       (-0.3 r0.9 claude) Solana wallets linked to Kyle Samani move $53.1M in SOL as price rebounds - Crypto News
+07/12 06:45:48 INFO    -> ATTENDI: notizia shock: Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXSt
