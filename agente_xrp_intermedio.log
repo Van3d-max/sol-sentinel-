@@ -3728,3 +3728,10 @@
 07/12 09:31:19 INFO       (+0.4 r0.9 claude) A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim - Yahoo Finance
 07/12 09:31:19 INFO       (+0.3 r0.4 claude) BTC, ETH and XRP Rebound After Steep Crypto Slide - TradingPedia
 07/12 09:31:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 10:31:15 INFO    === xrp_intermedio (XRP-EUR) ===
+07/12 10:31:15 INFO    Trend superiore (ONE_DAY): GIU
+07/12 10:31:15 INFO    Prezzo 0.746 | medie 0.72107/0.699862 trend SU | notizie +0.17 su 28 (1 nuove, 1 da Claude) | 0.4s
+07/12 10:31:15 INFO       (+0.5 r0.5 claude) What's driving Bitcoin, Ethereum and XRP's relief rally? - FXStreet
+07/12 10:31:15 INFO       (+0.3 r0.9 claude) XRP Ledger achieves quantum security milestone without halting its test network - Crypto News
+07/12 10:31:15 INFO       (+0.4 r0.9 claude) A Wall Street Giant Just Wrote the XRP Ledger Into a Formal Patent Claim - Yahoo Finance
+07/12 10:31:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

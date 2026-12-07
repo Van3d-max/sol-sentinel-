@@ -12995,3 +12995,9 @@
 07/12 10:15:50 INFO       (-0.6 r0.7 claude) A Security Breach on Ethereum Invites these Crypto Users to Withdraw their Funds - Cointribune
 07/12 10:15:50 INFO       (-0.5 r0.5 claude) US Bitcoin and Ethereum ETFs Lose $606 Million as BlackRock Dominates Friday Outflows - FinanceFeeds
 07/12 10:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+07/12 10:31:11 INFO    === eth_veloce (ETH-EUR) ===
+07/12 10:31:12 INFO    Prezzo 1375.10 | medie 1385.97/1380.33 trend SU | notizie -0.13 su 61 (3 nuove, 3 da Claude) | 0.3s
+07/12 10:31:12 INFO       (-0.7 r0.9 claude) Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto
+07/12 10:31:12 INFO       (-0.6 r0.7 claude) A Security Breach on Ethereum Invites these Crypto Users to Withdraw their Funds - Cointribune
+07/12 10:31:12 INFO       (-0.5 r0.5 claude) US Bitcoin and Ethereum ETFs Lose $606 Million as BlackRock Dominates Friday Outflows - FinanceFeeds
+07/12 10:31:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)

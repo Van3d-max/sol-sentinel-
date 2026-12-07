@@ -3720,3 +3720,10 @@
 07/12 09:31:14 INFO    Trend superiore (ONE_DAY): GIU
 07/12 09:31:14 INFO    Prezzo 57.9400 | medie 56.9310/54.7292 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 07/12 09:31:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+07/12 10:31:08 INFO    === intermedio (SOL-EUR) ===
+07/12 10:31:09 INFO    Trend superiore (ONE_DAY): GIU
+07/12 10:31:09 INFO    Prezzo 57.4900 | medie 57.0130/54.8174 trend SU | notizie -0.16 su 26 (0 nuove, 0 da Claude) | 0.4s
+07/12 10:31:09 INFO       (-0.6 r0.9 claude) Forward Industries Chairman Kyle Samani Appears to Continue Selling SOL as Linked Wallets Transfer $53.1 Milli
+07/12 10:31:09 INFO       (-0.8 r0.9 claude) Solana Price Forecast: SOL hits three-year low as quantum FUD intensifies - FXStreet
+07/12 10:31:09 INFO       (+0.4 r0.9 claude) Solana technical analysis: Upward momentum dominates despite neutral oscillators - Traders Union
+07/12 10:31:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
