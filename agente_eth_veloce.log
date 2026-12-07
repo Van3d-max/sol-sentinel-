@@ -12911,3 +12911,9 @@
 07/12 06:45:51 INFO       (-0.3 r0.9 claude) Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe - Cryptonew
 07/12 06:45:51 INFO       (-0.3 r0.8 claude) Ethereum Foundation Warns BN254 Insecure, Urges Tornado Cash Users to Withdraw Funds: 14 outlets compared - Ne
 07/12 06:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+07/12 07:01:11 INFO    === eth_veloce (ETH-EUR) ===
+07/12 07:01:11 INFO    Prezzo 1379.73 | medie 1374.85/1361.78 trend SU | notizie -0.18 su 61 (1 nuove, 1 da Claude) | 0.3s
+07/12 07:01:11 INFO       (-0.7 r0.9 claude) Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto
+07/12 07:01:11 INFO       (-0.4 r0.9 claude) Tether passed Ethereum in market value after ether's 19% crash - Startup Fortune
+07/12 07:01:11 INFO       (-0.3 r0.9 claude) Vitalik Buterin Says Ethereum (ETH) Validator Cryptography BLS12-381 Is No Longer Comfortably Safe - Cryptonew
+07/12 07:01:11 INFO    -> ATTENDI: notizia shock: Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto
