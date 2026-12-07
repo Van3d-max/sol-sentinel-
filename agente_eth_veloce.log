@@ -12965,3 +12965,9 @@
 07/12 09:01:12 INFO       (-0.2 r0.7 claude) Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says
 07/12 09:01:12 INFO       (-0.3 r0.5 claude) Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits
 07/12 09:01:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+07/12 09:15:49 INFO    === eth_veloce (ETH-EUR) ===
+07/12 09:15:50 INFO    Prezzo 1393.48 | medie 1381.44/1375.41 trend SU | notizie -0.16 su 64 (3 nuove, 3 da Claude) | 0.1s
+07/12 09:15:50 INFO       (-0.7 r0.9 claude) Ethereum ETFs Outrun Bitcoin in a Record 10-Week Run of Outflows - BeInCrypto
+07/12 09:15:50 INFO       (-0.6 r0.7 claude) A Security Breach on Ethereum Invites these Crypto Users to Withdraw their Funds - Cointribune
+07/12 09:15:50 INFO       (-0.4 r0.9 claude) Tether passed Ethereum in market value after ether's 19% crash - Startup Fortune
+07/12 09:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
