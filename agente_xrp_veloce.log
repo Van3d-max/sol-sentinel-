@@ -12965,3 +12965,9 @@
 07/12 20:01:12 INFO    === xrp_veloce (XRP-EUR) ===
 07/12 20:01:12 INFO    Prezzo 0.7269 | medie 0.730367/0.728571 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 07/12 20:01:12 INFO    -> ATTENDI: obiettivo +2.13% sotto il minimo +2.20% (commissioni)
+07/12 20:15:49 INFO    === xrp_veloce (XRP-EUR) ===
+07/12 20:15:49 INFO    Prezzo 0.7239 | medie 0.730211/0.728805 trend SU | notizie -0.01 su 31 (2 nuove, 2 da Claude) | 0.3s
+07/12 20:15:49 INFO       (-0.3 r1.0 claude) XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire
+07/12 20:15:49 INFO       (-0.5 r0.9 claude) XRP Down 16% in 1 Week: Why Does It Keep Going Down? - Benzinga
+07/12 20:15:49 INFO       (+0.2 r0.9 claude) XRP Price Forecast — XRP-USD ($0.7948) $0.915 Upside Target on 2027 Quantum Pledge - TradingNEWS
+07/12 20:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
