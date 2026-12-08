@@ -4030,3 +4030,10 @@
 08/12 17:46:06 INFO       (-0.4 r0.9 claude) Bitcoin to Crash to $10,000? Coinbase Executive Warns of 'No Bottom' - Benzinga
 08/12 17:46:06 INFO       (-0.4 r1.0 claude) Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History - Decrypt
 08/12 17:46:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 18:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 18:45:48 INFO    Trend superiore (ONE_DAY): GIU
+08/12 18:45:48 INFO    Prezzo 43801.23 | medie 43518.37/43517.79 trend SU | notizie -0.12 su 99 (3 nuove, 3 da Claude) | 0.3s
+08/12 18:45:48 INFO       (-0.6 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada
+08/12 18:45:48 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
+08/12 18:45:48 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
+08/12 18:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -13828,3 +13828,9 @@
 08/12 18:31:11 INFO       (-0.5 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo Finance
 08/12 18:31:11 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
 08/12 18:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 18:45:48 INFO    === btc_veloce (BTC-EUR) ===
+08/12 18:45:48 INFO    Prezzo 43801.23 | medie 43175.02/43221.64 trend GIU | notizie -0.12 su 99 (3 nuove, 3 da Claude) | 0.2s
+08/12 18:45:48 INFO       (-0.6 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada
+08/12 18:45:48 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
+08/12 18:45:48 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
+08/12 18:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
