@@ -13552,3 +13552,9 @@
 08/12 07:01:21 INFO       (-0.5 r0.9 claude) Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC
 08/12 07:01:21 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
 08/12 07:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+08/12 07:16:12 INFO    === btc_veloce (BTC-EUR) ===
+08/12 07:16:12 INFO    Prezzo 43592.14 | medie 43700.11/43479.87 trend SU | notizie -0.05 su 35 (0 nuove, 0 da Claude) | 0.1s
+08/12 07:16:12 INFO       (-0.2 r0.9 claude) Can Bitcoin ETFs meet redemptions during a quantum upgrade?
+08/12 07:16:12 INFO       (+0.1 r0.9 claude) Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure
+08/12 07:16:12 INFO       (-0.7 r0.9 claude) Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash
+08/12 07:16:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)

@@ -13224,3 +13224,8 @@
 08/12 07:01:23 INFO       (+0.4 r0.8 claude) Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - FXStreet
 08/12 07:01:23 INFO       (-0.3 r1.0 claude) XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse
 08/12 07:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+08/12 07:16:19 INFO    === xrp_veloce (XRP-EUR) ===
+08/12 07:16:19 INFO    Prezzo 0.7268 | medie 0.7304/0.727995 trend SU | notizie -0.17 su 2 (0 nuove, 0 da Claude) | 0.2s
+08/12 07:16:19 INFO       (-0.3 r1.0 claude) XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse
+08/12 07:16:19 INFO       (-0.3 r1.0 claude) XRP’s rebound toward $0.80 masks a weakness in spot market demand
+08/12 07:16:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
