@@ -13706,3 +13706,9 @@
 08/12 16:16:03 INFO       (-0.3 r0.9 claude) Bitcoin rises 2% to $47,500, Ethereum slips below $1,500 as crypto recovery remains uneven - The Economic Time
 08/12 16:16:03 INFO       (-0.6 r1.0 claude) Ethereum Price Near $1,450 as Ether ETFs Extend Record 10-Week Outflow Streak Ahead of Fed Decision - FinanceF
 08/12 16:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 16:31:27 INFO    === eth_veloce (ETH-EUR) ===
+08/12 16:31:28 INFO    Prezzo 1298.62 | medie 1308.66/1326.46 trend GIU | notizie -0.04 su 72 (1 nuove, 1 da Claude) | 0.3s
+08/12 16:31:28 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
+08/12 16:31:28 INFO       (-0.3 r0.9 claude) Bitcoin rises 2% to $47,500, Ethereum slips below $1,500 as crypto recovery remains uneven - The Economic Time
+08/12 16:31:28 INFO       (-0.6 r1.0 claude) Ethereum Price Near $1,450 as Ether ETFs Extend Record 10-Week Outflow Streak Ahead of Fed Decision - FinanceF
+08/12 16:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
