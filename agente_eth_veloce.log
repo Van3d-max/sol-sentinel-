@@ -13652,3 +13652,9 @@
 08/12 14:01:18 INFO       (+0.3 r0.6 claude) Qivalis begins euro stablecoin EURqi rollout on Ethereum with select partners - PrimeXBT
 08/12 14:01:18 INFO       (-0.2 r0.9 claude) Bitmine's Tom Lee Makes the Case for Ethereum as a Store of Value. Here's Why He's Wrong. - Yahoo Finance
 08/12 14:01:18 INFO    -> ATTENDI: obiettivo +1.35% sotto il minimo +2.20% (commissioni)
+08/12 14:15:53 INFO    === eth_veloce (ETH-EUR) ===
+08/12 14:15:53 INFO    Prezzo 1333.09 | medie 1337.35/1337.58 trend GIU | notizie +0.01 su 72 (1 nuove, 1 da Claude) | 0.3s
+08/12 14:15:53 INFO       (-0.4 r0.7 claude) Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal - CCN.com
+08/12 14:15:53 INFO       (+0.4 r1.0 claude) BitMine Raises $280 Million to Buy More Ethereum; Unwinding Deal Could Cost $385 Million - TradingView
+08/12 14:15:53 INFO       (-0.3 r0.8 claude) Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's
+08/12 14:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
