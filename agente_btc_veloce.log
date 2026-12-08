@@ -13834,3 +13834,9 @@
 08/12 18:45:48 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
 08/12 18:45:48 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
 08/12 18:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 19:01:24 INFO    === btc_veloce (BTC-EUR) ===
+08/12 19:01:24 INFO    Prezzo 43852.39 | medie 43295.92/43214.79 trend SU | notizie -0.15 su 83 (2 nuove, 2 da Claude) | 0.4s
+08/12 19:01:24 INFO       (-0.5 r1.0 claude) Watch Bitcoin Enters Longest Bear Market on Record, Down About 68% - Bloomberg.com
+08/12 19:01:24 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
+08/12 19:01:24 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
+08/12 19:01:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
