@@ -13072,3 +13072,9 @@
 08/12 15:46:03 INFO    === shib_veloce (SHIB-EUR) ===
 08/12 15:46:03 INFO    Prezzo 3.03e-06 | medie 3.05444e-06/3.05857e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 08/12 15:46:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 16:01:19 INFO    === shib_veloce (SHIB-EUR) ===
+08/12 16:01:19 INFO    Prezzo 3.01e-06 | medie 3.04889e-06/3.0581e-06 trend GIU | notizie -0.06 su 10 (1 nuove, 1 da Claude) | 0.2s
+08/12 16:01:19 INFO       (-0.3 r0.9 claude) Shiba Inu’s rebound faces resistance as fading ... - Pluang
+08/12 16:01:19 INFO       (-0.3 r1.0 claude) Shiba Inu (SHIB) Reaches the Top: 3 Reasons Why This Recovery Might Flop - TradingView
+08/12 16:01:19 INFO       (+0.1 r1.0 claude) Shiba Inu daily burn rate jumps 3,005 percent, raising questions over price rebound - 디지털투데이
+08/12 16:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
