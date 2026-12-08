@@ -13510,3 +13510,9 @@
 08/12 05:15:45 INFO       (-0.4 r1.0 claude) On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Aus
 08/12 05:15:45 INFO       (-0.3 r0.9 claude) Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus - Yahoo Finance
 08/12 05:15:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+08/12 05:31:06 INFO    === btc_veloce (BTC-EUR) ===
+08/12 05:31:07 INFO    Prezzo 43516.80 | medie 43400.12/43304.32 trend SU | notizie -0.17 su 93 (1 nuove, 1 da Claude) | 0.1s
+08/12 05:31:07 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
+08/12 05:31:07 INFO       (-0.6 r0.9 claude) Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom - PYMNTS.com
+08/12 05:31:07 INFO       (-0.4 r1.0 claude) On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Aus
+08/12 05:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
