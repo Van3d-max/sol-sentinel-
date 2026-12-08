@@ -3904,3 +3904,10 @@
 07/12 23:45:47 INFO       (-0.7 r0.9 claude) Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash
 07/12 23:45:47 INFO       (-0.7 r0.7 claude) Peter Tchir: Strategy’s STRC Showing Stress After Quantum Selloff
 07/12 23:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 00:45:45 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 00:45:45 INFO    Trend superiore (ONE_DAY): GIU
+08/12 00:45:45 INFO    Prezzo 43135.13 | medie 43822.71/42676.44 trend SU | notizie -0.15 su 101 (0 nuove, 0 da Claude) | 0.4s
+08/12 00:45:45 INFO       (-0.7 r1.0 claude) Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos
+08/12 00:45:45 INFO       (-0.7 r0.9 claude) Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash
+08/12 00:45:45 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
+08/12 00:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

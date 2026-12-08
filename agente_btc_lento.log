@@ -3346,3 +3346,9 @@
 07/12 23:45:47 INFO       (-0.7 r0.9 claude) Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash
 07/12 23:45:47 INFO       (-0.9 r0.9 claude) Encryption and AI fears send Bitcoin plunging to 3-year low - CNBC
 07/12 23:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista
+08/12 00:45:45 INFO    === btc_lento (BTC-EUR) ===
+08/12 00:45:46 INFO    Prezzo 43135.13 | medie 49031.79/55771.06 trend GIU | notizie -0.13 su 109 (0 nuove, 0 da Claude) | 0.1s
+08/12 00:45:46 INFO       (-0.7 r1.0 claude) Why is bitcoin plunging? Experts explain - ABC News - Breaking News, Latest News and Videos
+08/12 00:45:46 INFO       (-0.7 r0.9 claude) Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash
+08/12 00:45:46 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
+08/12 00:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista
