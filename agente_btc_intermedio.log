@@ -3967,3 +3967,10 @@
 08/12 08:45:49 INFO       (+0.5 r0.8 claude) Fidelity’s $340M haul drags Bitcoin ETFs out of slump
 08/12 08:45:49 INFO       (-0.6 r0.9 claude) Bitcoin Crash Prompted Four Firms to Sell or Hand Over 1,100 BTC to Repay Loans - Moomoo
 08/12 08:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 09:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 09:45:51 INFO    Trend superiore (ONE_DAY): GIU
+08/12 09:45:51 INFO    Prezzo 44083.35 | medie 43574.90/43249.57 trend SU | notizie -0.10 su 90 (3 nuove, 3 da Claude) | 0.3s
+08/12 09:45:51 INFO       (+0.5 r0.8 claude) Fidelity’s $340M haul drags Bitcoin ETFs out of slump
+08/12 09:45:51 INFO       (-0.4 r0.9 claude) Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains - BeInCrypto
+08/12 09:45:51 INFO       (-0.3 r0.9 claude) Bitcoin Traders Remain on Edge After Rout - Bloomberg.com
+08/12 09:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
