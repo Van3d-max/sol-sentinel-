@@ -13101,3 +13101,9 @@
 08/12 01:46:21 INFO    Prezzo 0.7211 | medie 0.723944/0.726724 trend GIU | notizie -0.17 su 1 (0 nuove, 0 da Claude) | 0.2s
 08/12 01:46:21 INFO       (-0.3 r1.0 claude) XRP’s rebound toward $0.80 masks a weakness in spot market demand
 08/12 01:46:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 02:01:16 INFO    === xrp_veloce (XRP-EUR) ===
+08/12 02:01:16 INFO    Prezzo 0.7231 | medie 0.723156/0.726381 trend GIU | notizie -0.03 su 44 (2 nuove, 2 da Claude) | 0.2s
+08/12 02:01:16 INFO       (-0.3 r1.0 claude) XRP’s rebound toward $0.80 masks a weakness in spot market demand
+08/12 02:01:16 INFO       (+0.3 r0.9 claude) Ripple President Long Says Firm Eyes $900M Revenue Run Rate as Banks Embrace Blockchain - BigGo Finance
+08/12 02:01:16 INFO       (-0.4 r1.0 claude) XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - Yahoo Finance
+08/12 02:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
