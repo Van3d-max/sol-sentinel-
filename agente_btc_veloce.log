@@ -13636,3 +13636,9 @@
 08/12 10:31:15 INFO       (-0.3 r0.9 claude) Bitcoin Traders Remain on Edge After Rout - Bloomberg.com
 08/12 10:31:15 INFO       (-0.5 r0.9 claude) Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC
 08/12 10:31:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+08/12 10:45:51 INFO    === btc_veloce (BTC-EUR) ===
+08/12 10:45:51 INFO    Prezzo 43589.98 | medie 43899.30/43809.98 trend SU | notizie -0.16 su 88 (2 nuove, 2 da Claude) | 0.3s
+08/12 10:45:51 INFO       (-0.6 r1.0 claude) Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Re
+08/12 10:45:51 INFO       (-0.5 r1.0 claude) Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying No
+08/12 10:45:51 INFO       (-0.4 r0.9 claude) Encryption fears: Is bitcoin facing an existential threat? - Yahoo Finance UK
+08/12 10:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)

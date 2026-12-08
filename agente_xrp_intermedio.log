@@ -3891,3 +3891,10 @@
 08/12 09:45:52 INFO       (-0.2 r1.0 claude) XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz
 08/12 09:45:52 INFO       (-0.3 r1.0 claude) XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire
 08/12 09:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 10:45:53 INFO    === xrp_intermedio (XRP-EUR) ===
+08/12 10:45:53 INFO    Trend superiore (ONE_DAY): GIU
+08/12 10:45:53 INFO    Prezzo 0.7288 | medie 0.727525/0.721926 trend SU | notizie -0.16 su 40 (0 nuove, 0 da Claude) | 0.5s
+08/12 10:45:53 INFO       (-0.6 r0.9 claude) XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank
+08/12 10:45:53 INFO       (-0.5 r1.0 claude) XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Bitcoin News
+08/12 10:45:53 INFO       (-0.2 r1.0 claude) XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz
+08/12 10:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
