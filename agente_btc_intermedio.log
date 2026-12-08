@@ -3988,3 +3988,10 @@
 08/12 11:45:50 INFO       (-0.6 r1.0 claude) Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Re
 08/12 11:45:50 INFO       (-0.4 r1.0 claude) Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M - Bitcoin Foundation
 08/12 11:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 12:45:59 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 12:45:59 INFO    Trend superiore (ONE_DAY): GIU
+08/12 12:45:59 INFO    Prezzo 44066.97 | medie 43683.29/43428.06 trend SU | notizie -0.13 su 88 (1 nuove, 1 da Claude) | 0.2s
+08/12 12:45:59 INFO       (-0.6 r0.9 claude) Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger - Bloomberg.com
+08/12 12:45:59 INFO       (-0.6 r1.0 claude) Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Re
+08/12 12:45:59 INFO       (-0.4 r1.0 claude) Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M - Bitcoin Foundation
+08/12 12:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

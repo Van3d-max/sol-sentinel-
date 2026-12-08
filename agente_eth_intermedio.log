@@ -3961,3 +3961,10 @@
 08/12 11:45:48 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See $33.6 Million Net Outflow, Marking 12th Straight Trading Day of Capital Flight - Big
 08/12 11:45:48 INFO       (-0.3 r0.5 claude) Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum - CryptoRank
 08/12 11:45:48 INFO    -> ATTENDI: trend orario non rialzista
+08/12 12:45:57 INFO    === eth_intermedio (ETH-EUR) ===
+08/12 12:45:57 INFO    Trend superiore (ONE_DAY): GIU
+08/12 12:45:57 INFO    Prezzo 1340.59 | medie 1331.89/1339.44 trend GIU | notizie -0.03 su 68 (4 nuove, 4 da Claude) | 0.2s
+08/12 12:45:57 INFO       (-0.3 r0.8 claude) Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's
+08/12 12:45:57 INFO       (+0.3 r0.6 claude) Qivalis begins euro stablecoin rollout on Ethereum with select partners
+08/12 12:45:57 INFO       (-0.3 r0.6 claude) OpenAI and Anthropic reportedly uncover serious flaw in cryptography used by Bitcoin, Ethereum - Crypto News
+08/12 12:45:57 INFO    -> ATTENDI: trend orario non rialzista
