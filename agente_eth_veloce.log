@@ -13802,3 +13802,9 @@
 08/12 20:15:47 INFO       (-0.3 r0.8 claude) Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? - 24/7 Wall St.
 08/12 20:15:47 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
 08/12 20:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+08/12 20:31:11 INFO    === eth_veloce (ETH-EUR) ===
+08/12 20:31:11 INFO    Prezzo 1323.07 | medie 1323.08/1312.63 trend SU | notizie -0.05 su 61 (0 nuove, 0 da Claude) | 0.3s
+08/12 20:31:11 INFO       (-0.3 r0.8 claude) BN254 Flaw Raises Risks for Ethereum Privacy Tools - Briefs Finance
+08/12 20:31:11 INFO       (-0.3 r0.8 claude) Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? - 24/7 Wall St.
+08/12 20:31:11 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
+08/12 20:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
