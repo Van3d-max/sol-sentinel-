@@ -13858,3 +13858,9 @@
 08/12 19:46:03 INFO       (-0.6 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada
 08/12 19:46:03 INFO       (-0.5 r0.8 claude) Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC - Forbes
 08/12 19:46:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+08/12 20:01:25 INFO    === btc_veloce (BTC-EUR) ===
+08/12 20:01:25 INFO    Prezzo 43918.13 | medie 43716.56/43229.10 trend SU | notizie -0.13 su 82 (2 nuove, 2 da Claude) | 0.2s
+08/12 20:01:25 INFO       (-0.6 r0.9 claude) Why ‘Heavy Tax-Loss Selling’ Could Drag Bitcoin Down Further in December - Benzinga
+08/12 20:01:25 INFO       (-0.5 r0.8 claude) Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC - Forbes
+08/12 20:01:25 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
+08/12 20:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)

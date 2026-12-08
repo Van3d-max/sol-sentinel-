@@ -13790,3 +13790,9 @@
 08/12 19:46:00 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
 08/12 19:46:00 INFO       (+0.2 r0.9 claude) Vitalik Buterin Proposes Additional Ethereum Hard Fork by June 2027 to Restore Privacy, Add Quantum Resistance
 08/12 19:46:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+08/12 20:01:22 INFO    === eth_veloce (ETH-EUR) ===
+08/12 20:01:23 INFO    Prezzo 1321.24 | medie 1322.01/1311.00 trend SU | notizie +0.03 su 3 (0 nuove, 0 da Claude) | 0.2s
+08/12 20:01:23 INFO       (+0.3 r0.6 claude) Qivalis begins euro stablecoin rollout on Ethereum with select partners
+08/12 20:01:23 INFO       (-0.1 r0.9 claude) BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal
+08/12 20:01:23 INFO       (-0.3 r0.6 claude) Tornado Cash bleeds $44M after Ethereum’s cryptography warning
+08/12 20:01:23 INFO    -> ATTENDI: obiettivo +1.76% sotto il minimo +2.20% (commissioni)
