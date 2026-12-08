@@ -21809,3 +21809,9 @@
 08/12 22:01:11 INFO    === veloce (SOL-EUR) ===
 08/12 22:01:12 INFO    Prezzo 54.9500 | medie 55.2022/55.2900 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 08/12 22:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 22:15:52 INFO    === veloce (SOL-EUR) ===
+08/12 22:15:52 INFO    Prezzo 55.1500 | medie 55.1889/55.3357 trend GIU | notizie -0.04 su 50 (0 nuove, 0 da Claude) | 0.3s
+08/12 22:15:52 INFO       (-0.3 r0.9 claude) Solana’s lending markets relied heavily on three addresses during a $20.4 million liquidation wave - Cryptonew
+08/12 22:15:52 INFO       (-0.2 r1.0 claude) Solana Price Prediction: Can SOL Clear $65 After Its Lowest Level Since 2023? - Cryptonews.net
+08/12 22:15:52 INFO       (+0.3 r1.0 claude) Solana on track to meet post-quantum deadlines early, Anza CEO says - PrimeXBT
+08/12 22:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
