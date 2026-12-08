@@ -3825,3 +3825,7 @@
 08/12 00:45:42 INFO       (-0.6 r0.9 claude) Solana perp markets see $306M in weekly liquidations as lending outflows climb - Cryptonews.net
 08/12 00:45:42 INFO       (-0.4 r1.0 claude) Can Solana clear $62.29 as its daily trend stays bearish? - Cryptonews.net
 08/12 00:45:42 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 01:45:54 INFO    === intermedio (SOL-EUR) ===
+08/12 01:45:54 INFO    Trend superiore (ONE_DAY): GIU
+08/12 01:45:54 INFO    Prezzo 54.4700 | medie 55.9570/55.8918 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+08/12 01:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

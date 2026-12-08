@@ -13355,3 +13355,9 @@
 08/12 01:30:59 INFO       (-0.2 r0.9 claude) Ethereum Co-Founder Buterin Warns BLS Signatures Weakening, Moves Up Post-Quantum Cryptography Migration - Big
 08/12 01:30:59 INFO       (+0.5 r0.9 claude) BitMine's Ethereum Treasury Hits 6.1 Million ETH, Nearly 5% of Supply - BigGo Finance
 08/12 01:30:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 01:46:02 INFO    === eth_veloce (ETH-EUR) ===
+08/12 01:46:02 INFO    Prezzo 1315.45 | medie 1323.79/1332.35 trend GIU | notizie -0.09 su 4 (0 nuove, 0 da Claude) | 0.2s
+08/12 01:46:02 INFO       (-0.3 r0.6 claude) Tornado Cash bleeds $44M after Ethereum’s cryptography warning
+08/12 01:46:02 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+08/12 01:46:02 INFO       (-0.2 r0.5 claude) Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk
+08/12 01:46:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
