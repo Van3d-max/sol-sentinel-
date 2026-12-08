@@ -3953,3 +3953,10 @@
 08/12 06:45:57 INFO       (-0.5 r0.9 claude) Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC
 08/12 06:45:57 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
 08/12 06:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 07:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 07:45:55 INFO    Trend superiore (ONE_DAY): GIU
+08/12 07:45:55 INFO    Prezzo 43765.61 | medie 43529.52/43114.30 trend SU | notizie -0.10 su 84 (0 nuove, 0 da Claude) | 0.2s
+08/12 07:45:55 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
+08/12 07:45:55 INFO       (-0.3 r0.9 claude) Bitcoin Traders Remain on Edge After Rout - Bloomberg.com
+08/12 07:45:55 INFO       (+0.3 r0.9 claude) Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts - The Bl
+08/12 07:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

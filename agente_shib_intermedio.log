@@ -3755,3 +3755,10 @@
 08/12 06:46:00 INFO    Trend superiore (ONE_DAY): GIU
 08/12 06:46:00 INFO    Prezzo 3.04e-06 | medie 3.0375e-06/2.9736e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 08/12 06:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 07:45:57 INFO    === shib_intermedio (SHIB-EUR) ===
+08/12 07:45:57 INFO    Trend superiore (ONE_DAY): GIU
+08/12 07:45:57 INFO    Prezzo 3.04e-06 | medie 3.0355e-06/2.9794e-06 trend SU | notizie -0.06 su 8 (1 nuove, 1 da Claude) | 0.2s
+08/12 07:45:57 INFO       (-0.6 r0.9 claude) Dogecoin, Shiba Inu Must Get 'Wiped Out' for a Bitcoin Bottom, Bloomberg Analyst Says - TradingView
+08/12 07:45:57 INFO       (+0.2 r1.0 claude) Meta AI Predicts Wild Shiba Inu Reversal: SHIB to $0.00002? - Cryptonews
+08/12 07:45:57 INFO       (-0.6 r0.9 claude) Bloomberg's Mike McGlone says Dogecoin and Shiba Inu may need to hit zero before Bitcoin bottoms - Crypto Brie
+08/12 07:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
