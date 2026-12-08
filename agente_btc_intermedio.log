@@ -4009,3 +4009,10 @@
 08/12 14:45:52 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance
 08/12 14:45:52 INFO       (-0.7 r0.9 claude) Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing. - The Motley Fool
 08/12 14:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 15:46:00 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 15:46:00 INFO    Trend superiore (ONE_DAY): GIU
+08/12 15:46:00 INFO    Prezzo 43001.11 | medie 43680.27/43516.10 trend SU | notizie -0.19 su 93 (4 nuove, 4 da Claude) | 0.4s
+08/12 15:46:00 INFO       (-0.6 r0.9 claude) Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount
+08/12 15:46:00 INFO       (-0.5 r0.9 claude) Crypto SWOT: Higher Treasury yields could keep Bitcoin under pressure - Kitco
+08/12 15:46:00 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance
+08/12 15:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

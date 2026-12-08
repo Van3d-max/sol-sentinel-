@@ -3982,3 +3982,10 @@
 08/12 14:45:50 INFO       (+0.3 r0.8 claude) How Bitcoin’s ‘Crisis of Confidence’ Could Become ETH’s ‘Huge Opportunity’ - Benzinga
 08/12 14:45:50 INFO       (+0.4 r1.0 claude) BitMine Raises $280 Million to Buy More Ethereum; Unwinding Deal Could Cost $385 Million - TradingView
 08/12 14:45:50 INFO    -> ATTENDI: trend orario non rialzista
+08/12 15:45:56 INFO    === eth_intermedio (ETH-EUR) ===
+08/12 15:45:56 INFO    Trend superiore (ONE_DAY): GIU
+08/12 15:45:56 INFO    Prezzo 1305.27 | medie 1330.37/1340.15 trend GIU | notizie -0.02 su 74 (3 nuove, 3 da Claude) | 0.4s
+08/12 15:45:56 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
+08/12 15:45:56 INFO       (-0.4 r0.7 claude) Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal - CCN.com
+08/12 15:45:56 INFO       (+0.4 r1.0 claude) BitMine Raises $280 Million to Buy More Ethereum; Unwinding Deal Could Cost $385 Million - TradingView
+08/12 15:45:56 INFO    -> ATTENDI: trend orario non rialzista
