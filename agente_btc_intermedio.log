@@ -4016,3 +4016,10 @@
 08/12 15:46:00 INFO       (-0.5 r0.9 claude) Crypto SWOT: Higher Treasury yields could keep Bitcoin under pressure - Kitco
 08/12 15:46:00 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance
 08/12 15:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 16:46:09 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 16:46:09 INFO    Trend superiore (ONE_DAY): GIU
+08/12 16:46:09 INFO    Prezzo 42703.27 | medie 43619.77/43515.54 trend SU | notizie -0.14 su 86 (3 nuove, 3 da Claude) | 0.4s
+08/12 16:46:09 INFO       (-0.6 r1.0 claude) Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger - Bloomberg
+08/12 16:46:09 INFO       (-0.4 r1.0 claude) Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History - Decrypt
+08/12 16:46:09 INFO       (-0.6 r0.9 claude) Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount
+08/12 16:46:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -13780,3 +13780,9 @@
 08/12 16:31:30 INFO       (-0.6 r0.9 claude) Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount
 08/12 16:31:30 INFO       (+0.5 r0.8 claude) UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs - Yahoo Finance
 08/12 16:31:30 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 16:46:08 INFO    === btc_veloce (BTC-EUR) ===
+08/12 16:46:09 INFO    Prezzo 42703.27 | medie 42921.57/43526.23 trend GIU | notizie -0.14 su 86 (3 nuove, 3 da Claude) | 0.3s
+08/12 16:46:09 INFO       (-0.6 r1.0 claude) Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger - Bloomberg
+08/12 16:46:09 INFO       (-0.4 r1.0 claude) Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History - Decrypt
+08/12 16:46:09 INFO       (-0.6 r0.9 claude) Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount
+08/12 16:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista

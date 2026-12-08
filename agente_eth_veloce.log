@@ -13712,3 +13712,9 @@
 08/12 16:31:28 INFO       (-0.3 r0.9 claude) Bitcoin rises 2% to $47,500, Ethereum slips below $1,500 as crypto recovery remains uneven - The Economic Time
 08/12 16:31:28 INFO       (-0.6 r1.0 claude) Ethereum Price Near $1,450 as Ether ETFs Extend Record 10-Week Outflow Streak Ahead of Fed Decision - FinanceF
 08/12 16:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 16:46:06 INFO    === eth_veloce (ETH-EUR) ===
+08/12 16:46:06 INFO    Prezzo 1300.09 | medie 1305.17/1324.11 trend GIU | notizie -0.01 su 72 (3 nuove, 3 da Claude) | 0.3s
+08/12 16:46:06 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
+08/12 16:46:06 INFO       (+0.2 r0.9 claude) Ethereum Launches an Experimental Crypto Shield Against the Quantum Threat - Cointribune
+08/12 16:46:06 INFO       (-0.4 r0.7 claude) Tether Could Overtake Ethereum by Market Cap in Crypto Risk-Off Signal - CCN.com
+08/12 16:46:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
