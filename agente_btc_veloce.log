@@ -13516,3 +13516,9 @@
 08/12 05:31:07 INFO       (-0.6 r0.9 claude) Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom - PYMNTS.com
 08/12 05:31:07 INFO       (-0.4 r1.0 claude) On the Chain: Bitcoin slips below US$47,000 as Wall Street backs quantum security overhaul - Yahoo Finance Aus
 08/12 05:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+08/12 05:45:57 INFO    === btc_veloce (BTC-EUR) ===
+08/12 05:45:58 INFO    Prezzo 43587.05 | medie 43449.11/43316.61 trend SU | notizie -0.20 su 89 (1 nuove, 1 da Claude) | 0.3s
+08/12 05:45:58 INFO       (-0.6 r0.9 claude) Bitcoin Crash Prompted Four Firms to Sell or Hand Over 1,100 BTC to Repay Loans - Moomoo
+08/12 05:45:58 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
+08/12 05:45:58 INFO       (-0.6 r0.9 claude) Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom - PYMNTS.com
+08/12 05:45:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
