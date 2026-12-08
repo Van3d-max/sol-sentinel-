@@ -13864,3 +13864,9 @@
 08/12 20:01:25 INFO       (-0.5 r0.8 claude) Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC - Forbes
 08/12 20:01:25 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
 08/12 20:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+08/12 20:15:49 INFO    === btc_veloce (BTC-EUR) ===
+08/12 20:15:49 INFO    Prezzo 43957.04 | medie 43800.97/43271.14 trend SU | notizie -0.15 su 93 (4 nuove, 4 da Claude) | 0.3s
+08/12 20:15:49 INFO       (-0.5 r0.9 claude) Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away
+08/12 20:15:49 INFO       (-0.6 r0.9 claude) Why ‘Heavy Tax-Loss Selling’ Could Drag Bitcoin Down Further in December - Benzinga
+08/12 20:15:49 INFO       (-0.5 r0.8 claude) Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC - Forbes
+08/12 20:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
