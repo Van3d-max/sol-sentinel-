@@ -4002,3 +4002,10 @@
 08/12 13:45:55 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance
 08/12 13:45:55 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Nasdaq
 08/12 13:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 14:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 14:45:52 INFO    Trend superiore (ONE_DAY): GIU
+08/12 14:45:52 INFO    Prezzo 43314.23 | medie 43711.74/43516.64 trend SU | notizie -0.20 su 91 (1 nuove, 1 da Claude) | 0.4s
+08/12 14:45:52 INFO       (-0.7 r1.0 claude) Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger - Bloomberg.com
+08/12 14:45:52 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance
+08/12 14:45:52 INFO       (-0.7 r0.9 claude) Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing. - The Motley Fool
+08/12 14:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
