@@ -3940,3 +3940,10 @@
 08/12 16:46:11 INFO       (+0.2 r1.0 claude) Ripple Price Prediction: XRP Flashes Bullish Divergence After Plunging Below $0.70 - CryptoRank
 08/12 16:46:11 INFO       (-0.5 r0.9 claude) XRP (Ripple) Plunged Below $1 in 2026. Here's My Prediction for 2027. - The Motley Fool
 08/12 16:46:11 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 17:46:07 INFO    === xrp_intermedio (XRP-EUR) ===
+08/12 17:46:08 INFO    Trend superiore (ONE_DAY): GIU
+08/12 17:46:08 INFO    Prezzo 0.7298 | medie 0.72891/0.725928 trend SU | notizie +0.02 su 36 (0 nuove, 0 da Claude) | 0.3s
+08/12 17:46:08 INFO       (+0.4 r0.9 claude) XRP Gains on BTC for 4 Straight Weeks as Whales ‘Don’t Appear to Be Panicking’ - Benzinga
+08/12 17:46:08 INFO       (-0.4 r1.0 claude) XRP Sinks 80% From 2025 Peak to $0.79 as Quantum-Security Progress Battles Persistent Selling - BigGo Finance
+08/12 17:46:08 INFO       (+0.3 r1.0 claude) Ripple Price Prediction: XRP Flashes Bullish Divergence After Plunging Below $0.70 - CryptoPotato
+08/12 17:46:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
