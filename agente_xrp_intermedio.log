@@ -3877,3 +3877,10 @@
 08/12 07:45:55 INFO       (+0.4 r0.8 claude) Ripple and Stellar outlook: XRP and XLM rebound as firms accelerate post-quantum security plans - FXStreet
 08/12 07:45:55 INFO       (-0.3 r1.0 claude) XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse
 08/12 07:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 08:45:52 INFO    === xrp_intermedio (XRP-EUR) ===
+08/12 08:45:52 INFO    Trend superiore (ONE_DAY): GIU
+08/12 08:45:52 INFO    Prezzo 0.7283 | medie 0.72686/0.720294 trend SU | notizie -0.13 su 42 (3 nuove, 3 da Claude) | 0.4s
+08/12 08:45:52 INFO       (-0.6 r0.9 claude) XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank
+08/12 08:45:52 INFO       (-0.2 r1.0 claude) XRP price rebounds 22%, but a dangerous signal puts $0.60 back in play - Invezz
+08/12 08:45:52 INFO       (-0.3 r1.0 claude) XRP Price Prediction: XRP Could Revisit Its Weekend Lows If It Breaks $0.75 - FXEmpire
+08/12 08:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

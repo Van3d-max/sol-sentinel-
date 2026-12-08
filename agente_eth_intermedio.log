@@ -3933,3 +3933,10 @@
 08/12 07:45:54 INFO       (+0.4 r0.9 claude) Tom Lee Calls Crypto Dip Overreaction as Bitmine Buys the Ethereum Slump - Briefs Finance
 08/12 07:45:54 INFO       (+0.4 r0.7 claude) Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC - Cryptonews.net
 08/12 07:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 08:45:46 INFO    === eth_intermedio (ETH-EUR) ===
+08/12 08:45:46 INFO    Trend superiore (ONE_DAY): GIU
+08/12 08:45:46 INFO    Prezzo 1325.23 | medie 1333.80/1336.30 trend GIU | notizie +0.00 su 69 (0 nuove, 0 da Claude) | 0.4s
+08/12 08:45:46 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See $33.6 Million Net Outflow, Marking 12th Straight Trading Day of Capital Flight - Big
+08/12 08:45:46 INFO       (+0.4 r0.9 claude) Bitmine Holds 6.1 Million ETH, Near 5% of Ethereum Supply - KuCoin
+08/12 08:45:46 INFO       (-0.2 r0.9 claude) Buterin Seeks Ethereum Privacy Overhaul by June 2027 as BN254 Fears Mount - BigGo Finance
+08/12 08:45:46 INFO    -> ATTENDI: trend orario non rialzista
