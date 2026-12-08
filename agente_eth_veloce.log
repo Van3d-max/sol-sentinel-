@@ -13433,3 +13433,9 @@
 08/12 04:45:56 INFO       (+0.4 r0.7 claude) Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC - Cryptonews.net
 08/12 04:45:56 INFO       (-0.3 r0.9 claude) Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers - Cryptonews.net
 08/12 04:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 05:01:15 INFO    === eth_veloce (ETH-EUR) ===
+08/12 05:01:15 INFO    Prezzo 1332.65 | medie 1323.81/1322.63 trend SU | notizie -0.06 su 3 (0 nuove, 0 da Claude) | 0.3s
+08/12 05:01:15 INFO       (-0.3 r0.6 claude) Tornado Cash bleeds $44M after Ethereum’s cryptography warning
+08/12 05:01:15 INFO       (+0.5 r0.9 claude) 'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash
+08/12 05:01:15 INFO       (-0.1 r0.8 claude) BN254 explained: What Ethereum’s warning means for crypto
+08/12 05:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
