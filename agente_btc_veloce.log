@@ -13816,3 +13816,9 @@
 08/12 18:01:35 INFO       (+0.5 r0.8 claude) SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks
 08/12 18:01:35 INFO       (+0.5 r0.6 claude) Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets
 08/12 18:01:35 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 18:15:57 INFO    === btc_veloce (BTC-EUR) ===
+08/12 18:15:57 INFO    Prezzo 43700.45 | medie 42943.44/43223.51 trend GIU | notizie -0.13 su 87 (3 nuove, 3 da Claude) | 0.2s
+08/12 18:15:57 INFO       (-0.5 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo Finance
+08/12 18:15:57 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
+08/12 18:15:57 INFO       (-0.7 r1.0 claude) Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger - Bloomberg.com
+08/12 18:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
