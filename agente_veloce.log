@@ -21779,3 +21779,9 @@
 08/12 20:31:10 INFO    === veloce (SOL-EUR) ===
 08/12 20:31:10 INFO    Prezzo 55.1800 | medie 55.6144/55.0219 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 08/12 20:31:10 INFO    -> ATTENDI: obiettivo +2.07% sotto il minimo +2.20% (commissioni)
+08/12 20:45:53 INFO    === veloce (SOL-EUR) ===
+08/12 20:45:53 INFO    Prezzo 55.1000 | medie 55.5189/55.0671 trend SU | notizie +0.01 su 46 (1 nuove, 1 da Claude) | 0.2s
+08/12 20:45:53 INFO       (+0.3 r1.0 claude) Solana on track to meet post-quantum deadlines early, Anza CEO says - PrimeXBT
+08/12 20:45:53 INFO       (+0.6 r0.9 claude) Solana stablecoin volume hits record $1.2B in November, up 358% from last year - Crypto Briefing
+08/12 20:45:53 INFO       (-0.6 r0.9 claude) Latitude.sh security incident hits hosts of about 15% of Solana stake - Crypto Briefing
+08/12 20:45:53 INFO    -> ATTENDI: obiettivo +1.98% sotto il minimo +2.20% (commissioni)
