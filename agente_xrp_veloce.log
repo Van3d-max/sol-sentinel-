@@ -13340,3 +13340,9 @@
 08/12 12:01:18 INFO       (-0.3 r1.0 claude) XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse
 08/12 12:01:18 INFO       (-0.3 r1.0 claude) XRP’s rebound toward $0.80 masks a weakness in spot market demand
 08/12 12:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+08/12 12:15:52 INFO    === xrp_veloce (XRP-EUR) ===
+08/12 12:15:53 INFO    Prezzo 0.7396 | medie 0.734267/0.731424 trend SU | notizie +0.01 su 35 (2 nuove, 2 da Claude) | 0.3s
+08/12 12:15:53 INFO       (-0.6 r0.9 claude) XRP Liquidity Index Drops 92% on Binance, Hits 7-Year Low - CryptoRank
+08/12 12:15:53 INFO       (+0.2 r1.0 claude) Is this XRP's final turnaround point? - FXStreet
+08/12 12:15:53 INFO       (+0.2 r0.9 claude) XRP Ledger's quantum-security push reaches third signature system in five days - CoinDesk
+08/12 12:15:53 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
