@@ -13562,3 +13562,9 @@
 08/12 10:15:46 INFO       (-0.4 r0.5 claude) Bitcoin ETFs Pull In $213.88M as Traders Trim Ethereum and XRP Exposure - BigGo Finance
 08/12 10:15:46 INFO       (+0.4 r0.9 claude) Bitmine Holds 6.1 Million ETH, Near 5% of Ethereum Supply - KuCoin
 08/12 10:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 10:31:13 INFO    === eth_veloce (ETH-EUR) ===
+08/12 10:31:13 INFO    Prezzo 1331.20 | medie 1331.69/1331.30 trend SU | notizie -0.02 su 70 (2 nuove, 2 da Claude) | 0.1s
+08/12 10:31:13 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See $33.6 Million Net Outflow, Marking 12th Straight Trading Day of Capital Flight - Big
+08/12 10:31:13 INFO       (-0.4 r0.5 claude) Bitcoin ETFs Pull In $213.88M as Traders Trim Ethereum and XRP Exposure - BigGo Finance
+08/12 10:31:13 INFO       (+0.4 r0.9 claude) Bitmine Holds 6.1 Million ETH, Near 5% of Ethereum Supply - KuCoin
+08/12 10:31:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
