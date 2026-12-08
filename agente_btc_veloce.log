@@ -13528,3 +13528,9 @@
 08/12 06:01:13 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
 08/12 06:01:13 INFO       (+0.3 r0.9 claude) Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts - The Bl
 08/12 06:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+08/12 06:15:48 INFO    === btc_veloce (BTC-EUR) ===
+08/12 06:15:48 INFO    Prezzo 43692.43 | medie 43540.11/43365.57 trend SU | notizie -0.19 su 94 (2 nuove, 2 da Claude) | 0.2s
+08/12 06:15:48 INFO       (-0.6 r0.9 claude) Bitcoin Crash Prompted Four Firms to Sell or Hand Over 1,100 BTC to Repay Loans - Moomoo
+08/12 06:15:48 INFO       (-0.5 r0.9 claude) Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC
+08/12 06:15:48 INFO       (-0.5 r0.9 claude) Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans - CoinDesk
+08/12 06:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.19)
