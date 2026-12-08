@@ -3995,3 +3995,10 @@
 08/12 12:45:59 INFO       (-0.6 r1.0 claude) Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Re
 08/12 12:45:59 INFO       (-0.4 r1.0 claude) Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M - Bitcoin Foundation
 08/12 12:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 13:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 13:45:55 INFO    Trend superiore (ONE_DAY): GIU
+08/12 13:45:55 INFO    Prezzo 44007.19 | medie 43694.58/43472.82 trend SU | notizie -0.22 su 90 (8 nuove, 8 da Claude) | 0.4s
+08/12 13:45:55 INFO       (-0.7 r0.9 claude) ‘Spooky Times’—Bitcoin’s Worst Nightmare Is Coming True As Price Crash Fears Surge - Forbes
+08/12 13:45:55 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Yahoo Finance
+08/12 13:45:55 INFO       (-0.6 r0.9 claude) Why Has the Market Suddenly Turned So Bearish on Bitcoin? - Nasdaq
+08/12 13:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
