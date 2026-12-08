@@ -13852,3 +13852,9 @@
 08/12 19:31:16 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
 08/12 19:31:16 INFO       (-0.5 r0.8 claude) Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale” -
 08/12 19:31:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+08/12 19:46:03 INFO    === btc_veloce (BTC-EUR) ===
+08/12 19:46:03 INFO    Prezzo 43868.36 | medie 43626.41/43204.99 trend SU | notizie -0.15 su 85 (4 nuove, 4 da Claude) | 0.3s
+08/12 19:46:03 INFO       (-0.6 r0.9 claude) Why ‘Heavy Tax-Loss Selling’ Could Drag Bitcoin Down Further in December - Benzinga
+08/12 19:46:03 INFO       (-0.6 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada
+08/12 19:46:03 INFO       (-0.5 r0.8 claude) Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC - Forbes
+08/12 19:46:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)

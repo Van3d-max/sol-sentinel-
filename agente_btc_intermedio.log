@@ -4037,3 +4037,10 @@
 08/12 18:45:48 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
 08/12 18:45:48 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
 08/12 18:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+08/12 19:46:03 INFO    === btc_intermedio (BTC-EUR) ===
+08/12 19:46:03 INFO    Trend superiore (ONE_DAY): GIU
+08/12 19:46:03 INFO    Prezzo 43868.36 | medie 43513.82/43529.08 trend GIU | notizie -0.15 su 85 (4 nuove, 4 da Claude) | 0.5s
+08/12 19:46:03 INFO       (-0.6 r0.9 claude) Why ‘Heavy Tax-Loss Selling’ Could Drag Bitcoin Down Further in December - Benzinga
+08/12 19:46:03 INFO       (-0.6 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada
+08/12 19:46:03 INFO       (-0.5 r0.8 claude) Bitcoin Price Prediction: What The Fed Rate Hike Means For BTC - Forbes
+08/12 19:46:03 INFO    -> ATTENDI: trend orario non rialzista

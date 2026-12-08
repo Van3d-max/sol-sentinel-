@@ -13784,3 +13784,9 @@
 08/12 19:31:14 INFO       (-0.3 r0.8 claude) Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? - 24/7 Wall St.
 08/12 19:31:14 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
 08/12 19:31:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+08/12 19:46:00 INFO    === eth_veloce (ETH-EUR) ===
+08/12 19:46:00 INFO    Prezzo 1323.06 | medie 1320.62/1311.07 trend SU | notizie -0.03 su 62 (1 nuove, 1 da Claude) | 0.3s
+08/12 19:46:00 INFO       (-0.3 r0.8 claude) Could BitMine’s Stock Buybacks Slow Its Ethereum Accumulation? - 24/7 Wall St.
+08/12 19:46:00 INFO       (-0.4 r0.9 claude) Ethereum leads way as most big cryptocurrencies post decreases - MarketWatch
+08/12 19:46:00 INFO       (+0.2 r0.9 claude) Vitalik Buterin Proposes Additional Ethereum Hard Fork by June 2027 to Restore Privacy, Add Quantum Resistance
+08/12 19:46:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
