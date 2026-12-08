@@ -13840,3 +13840,9 @@
 08/12 19:01:24 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
 08/12 19:01:24 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
 08/12 19:01:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+08/12 19:15:49 INFO    === btc_veloce (BTC-EUR) ===
+08/12 19:15:49 INFO    Prezzo 43880.47 | medie 43429.82/43209.01 trend SU | notizie -0.13 su 90 (3 nuove, 3 da Claude) | 0.2s
+08/12 19:15:49 INFO       (-0.6 r0.9 claude) Bitcoin treasury companies sell holdings to repay debt and fund data centers - Yahoo! Finance Canada
+08/12 19:15:49 INFO       (-0.5 r0.9 claude) Glassnode: Bitcoin's 27% Crash Brings Largest Dollar Losses Ever - Bitbo
+08/12 19:15:49 INFO       (+0.5 r0.9 claude) Labor Department Opens 401(k)s to Bitcoin as BTC Slides 25% - Bitbo
+08/12 19:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
