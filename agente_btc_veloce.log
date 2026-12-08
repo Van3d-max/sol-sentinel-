@@ -13798,3 +13798,9 @@
 08/12 17:16:02 INFO       (-0.4 r1.0 claude) Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History - Decrypt
 08/12 17:16:02 INFO       (-0.6 r0.9 claude) Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount
 08/12 17:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+08/12 17:31:10 INFO    === btc_veloce (BTC-EUR) ===
+08/12 17:31:11 INFO    Prezzo 43013.67 | medie 42794.22/43326.45 trend GIU | notizie -0.04 su 34 (1 nuove, 1 da Claude) | 0.4s
+08/12 17:31:11 INFO       (-0.6 r0.9 claude) Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount
+08/12 17:31:11 INFO       (+0.5 r0.8 claude) SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks
+08/12 17:31:11 INFO       (-0.3 r0.9 claude) Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History
+08/12 17:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
