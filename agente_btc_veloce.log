@@ -13660,3 +13660,9 @@
 08/12 11:31:03 INFO       (-0.4 r1.0 claude) Bitcoin's price keeps falling as crypto loses its swagger. Here's how it can find its footing. - Business Insi
 08/12 11:31:03 INFO       (-0.4 r0.9 claude) Strategy is more than $20 billion underwater on bitcoin: Chart of the Day - Yahoo Finance
 08/12 11:31:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+08/12 11:45:50 INFO    === btc_veloce (BTC-EUR) ===
+08/12 11:45:50 INFO    Prezzo 44133.49 | medie 43920.54/43872.44 trend SU | notizie -0.16 su 90 (4 nuove, 4 da Claude) | 0.3s
+08/12 11:45:50 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Again—What History Suggests the Crypto Will Do Next - Barron's
+08/12 11:45:50 INFO       (-0.6 r1.0 claude) Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Re
+08/12 11:45:50 INFO       (-0.4 r1.0 claude) Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M - Bitcoin Foundation
+08/12 11:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)

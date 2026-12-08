@@ -3954,3 +3954,10 @@
 08/12 10:45:49 INFO       (-0.4 r0.5 claude) Bitcoin ETFs Pull In $213.88M as Traders Trim Ethereum and XRP Exposure - BigGo Finance
 08/12 10:45:49 INFO       (+0.4 r0.9 claude) Bitmine Holds 6.1 Million ETH, Near 5% of Ethereum Supply - KuCoin
 08/12 10:45:49 INFO    -> ATTENDI: trend orario non rialzista
+08/12 11:45:48 INFO    === eth_intermedio (ETH-EUR) ===
+08/12 11:45:48 INFO    Trend superiore (ONE_DAY): GIU
+08/12 11:45:48 INFO    Prezzo 1346.68 | medie 1332.48/1338.65 trend GIU | notizie -0.04 su 67 (1 nuove, 1 da Claude) | 0.3s
+08/12 11:45:48 INFO       (-0.3 r0.6 claude) OpenAI and Anthropic reportedly uncover serious flaw in cryptography used by Bitcoin, Ethereum - Crypto News
+08/12 11:45:48 INFO       (-0.6 r0.9 claude) US Spot Ethereum ETFs See $33.6 Million Net Outflow, Marking 12th Straight Trading Day of Capital Flight - Big
+08/12 11:45:48 INFO       (-0.3 r0.5 claude) Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum - CryptoRank
+08/12 11:45:48 INFO    -> ATTENDI: trend orario non rialzista
