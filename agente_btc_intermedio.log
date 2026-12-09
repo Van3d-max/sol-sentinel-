@@ -4072,3 +4072,10 @@
 08/12 23:45:48 INFO       (-0.4 r0.8 claude) GameStop empties Bitcoin holdings less than 18 months after first buy
 08/12 23:45:48 INFO       (-0.4 r0.9 claude) Quantum Fears Are Rattling Bitcoin. Is It a Buying Opportunity or a Warning Sign Heading Into 2027? - Yahoo Fi
 08/12 23:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 00:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 00:45:55 INFO    Trend superiore (ONE_DAY): GIU
+09/12 00:45:55 INFO    Prezzo 43781.03 | medie 43610.99/43592.11 trend SU | notizie -0.09 su 93 (4 nuove, 4 da Claude) | 0.2s
+09/12 00:45:55 INFO       (-0.4 r0.9 claude) GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost
+09/12 00:45:55 INFO       (-0.4 r0.8 claude) GameStop empties Bitcoin holdings less than 18 months after first buy
+09/12 00:45:55 INFO       (+0.3 r0.9 claude) Bitcoin: The Whales Have Arrived
+09/12 00:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
