@@ -3532,3 +3532,9 @@
 09/12 06:45:46 INFO       (-0.5 r0.9 claude) GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo
 09/12 06:45:46 INFO       (+0.4 r1.0 claude) Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance
 09/12 06:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 07:45:54 INFO    === btc_lento (BTC-EUR) ===
+09/12 07:45:54 INFO    Prezzo 44489.07 | medie 47958.21/54986.83 trend GIU | notizie -0.12 su 111 (3 nuove, 3 da Claude) | 0.1s
+09/12 07:45:54 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+09/12 07:45:54 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
+09/12 07:45:54 INFO       (-0.5 r0.9 claude) GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo
+09/12 07:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista

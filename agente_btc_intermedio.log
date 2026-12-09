@@ -4121,3 +4121,10 @@
 09/12 06:45:46 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
 09/12 06:45:46 INFO       (+0.4 r1.0 claude) Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance
 09/12 06:45:46 INFO    -> ATTENDI: trend orario non rialzista
+09/12 07:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 07:45:54 INFO    Trend superiore (ONE_DAY): GIU
+09/12 07:45:54 INFO    Prezzo 44489.07 | medie 43574.72/43669.05 trend GIU | notizie -0.10 su 80 (3 nuove, 3 da Claude) | 0.4s
+09/12 07:45:54 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+09/12 07:45:54 INFO       (-0.4 r0.8 claude) The Smarter Web Company said its belief in bitcoin had "never been stronger". So why has it just sold a quarte
+09/12 07:45:54 INFO       (+0.5 r0.7 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi
+09/12 07:45:54 INFO    -> ATTENDI: trend orario non rialzista

@@ -14071,3 +14071,9 @@
 09/12 07:31:04 INFO       (-0.2 r0.4 claude) One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why
 09/12 07:31:04 INFO       (+0.3 r0.6 claude) Qivalis begins euro stablecoin rollout on Ethereum with select partners
 09/12 07:31:04 INFO    -> ATTENDI: obiettivo +1.64% sotto il minimo +2.20% (commissioni)
+09/12 07:45:51 INFO    === eth_veloce (ETH-EUR) ===
+09/12 07:45:51 INFO    Prezzo 1325.08 | medie 1311.84/1307.50 trend SU | notizie -0.00 su 73 (7 nuove, 7 da Claude) | 0.3s
+09/12 07:45:51 INFO       (+0.4 r0.6 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi
+09/12 07:45:51 INFO       (-0.5 r0.9 claude) Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com
+09/12 07:45:51 INFO       (+0.4 r0.5 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - TradingV
+09/12 07:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
