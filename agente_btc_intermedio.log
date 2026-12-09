@@ -4212,3 +4212,10 @@
 09/12 19:45:51 INFO       (+0.4 r0.9 claude) Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed - Bitcoin Foundation
 09/12 19:45:51 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
 09/12 19:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 20:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 20:45:57 INFO    Trend superiore (ONE_DAY): GIU
+09/12 20:45:57 INFO    Prezzo 46010.75 | medie 44945.67/44138.77 trend SU | notizie -0.01 su 100 (3 nuove, 3 da Claude) | 0.2s
+09/12 20:45:57 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 20:45:57 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
+09/12 20:45:57 INFO       (+0.6 r1.0 claude) Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fina
+09/12 20:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
