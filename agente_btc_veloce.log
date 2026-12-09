@@ -14116,3 +14116,9 @@
 09/12 06:31:03 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
 09/12 06:31:03 INFO       (+0.4 r1.0 claude) Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance
 09/12 06:31:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+09/12 06:45:46 INFO    === btc_veloce (BTC-EUR) ===
+09/12 06:45:46 INFO    Prezzo 43689.30 | medie 43769.23/43619.61 trend SU | notizie -0.13 su 77 (1 nuove, 1 da Claude) | 0.1s
+09/12 06:45:46 INFO       (-0.5 r0.9 claude) GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo
+09/12 06:45:46 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
+09/12 06:45:46 INFO       (+0.4 r1.0 claude) Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance
+09/12 06:45:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
