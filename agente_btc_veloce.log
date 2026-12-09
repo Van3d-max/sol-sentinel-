@@ -14476,3 +14476,9 @@
 09/12 21:31:05 INFO       (-0.5 r0.4 claude) Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027
 09/12 21:31:05 INFO       (+0.5 r1.0 claude) Bitcoin fights its way back to $50,000 as quantum fears begin to fade
 09/12 21:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 21:45:52 INFO    === btc_veloce (BTC-EUR) ===
+09/12 21:45:52 INFO    Prezzo 45897.31 | medie 45957.40/46317.26 trend GIU | notizie -0.02 su 103 (6 nuove, 6 da Claude) | 0.3s
+09/12 21:45:52 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 21:45:52 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
+09/12 21:45:52 INFO       (+0.6 r1.0 claude) Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fina
+09/12 21:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -4219,3 +4219,10 @@
 09/12 20:45:57 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
 09/12 20:45:57 INFO       (+0.6 r1.0 claude) Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fina
 09/12 20:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 21:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 21:45:53 INFO    Trend superiore (ONE_DAY): GIU
+09/12 21:45:53 INFO    Prezzo 45897.31 | medie 45070.30/44186.86 trend SU | notizie -0.02 su 103 (6 nuove, 6 da Claude) | 0.4s
+09/12 21:45:53 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 21:45:53 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
+09/12 21:45:53 INFO       (+0.6 r1.0 claude) Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fina
+09/12 21:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

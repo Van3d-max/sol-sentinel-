@@ -4136,3 +4136,10 @@
 09/12 20:45:58 INFO       (+0.2 r0.9 claude) XRP Whales Stay Calm As Binance Inflows Drop 97% Despite 50% Price Slide - CryptoRank
 09/12 20:45:58 INFO       (-0.2 r1.0 claude) XRP Price Forecast — XRP-USD ($0.82) $0.90 Upside Target on Fed Hike and $31.7M ETF Outflows - TradingNEWS
 09/12 20:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 21:45:55 INFO    === xrp_intermedio (XRP-EUR) ===
+09/12 21:45:55 INFO    Trend superiore (ONE_DAY): GIU
+09/12 21:45:55 INFO    Prezzo 0.7479 | medie 0.737945/0.732586 trend SU | notizie +0.01 su 39 (3 nuove, 3 da Claude) | 0.3s
+09/12 21:45:55 INFO       (-0.4 r0.5 claude) Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding - CryptoPotato
+09/12 21:45:55 INFO       (+0.4 r0.9 claude) XRP Price Prediction as BNY Mellon Expands Ripple Partnership to Money Market Funds - Cryptonews.net
+09/12 21:45:55 INFO       (+0.2 r0.9 claude) XRP Whales Stay Calm As Binance Inflows Drop 97% Despite 50% Price Slide - CryptoRank
+09/12 21:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
