@@ -4149,3 +4149,10 @@
 09/12 10:45:48 INFO       (+0.6 r1.0 claude) Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month - The Block
 09/12 10:45:48 INFO       (-0.5 r0.9 claude) GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M - Yahoo Finance
 09/12 10:45:48 INFO    -> ATTENDI: trend orario non rialzista
+09/12 11:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 11:45:49 INFO    Trend superiore (ONE_DAY): GIU
+09/12 11:45:49 INFO    Prezzo 44674.99 | medie 43729.11/43677.62 trend SU | notizie -0.17 su 81 (4 nuove, 4 da Claude) | 0.4s
+09/12 11:45:49 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
+09/12 11:45:49 INFO       (-0.5 r0.8 claude) GameStop Sells 3,858 BTC for $328.7 Million, Exits Bitcoin Treasury: 17 outlets compared - NewsCord
+09/12 11:45:49 INFO       (+0.6 r1.0 claude) Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month - The Block
+09/12 11:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
