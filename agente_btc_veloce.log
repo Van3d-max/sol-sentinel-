@@ -14278,3 +14278,9 @@
 09/12 13:15:59 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
 09/12 13:15:59 INFO       (-0.4 r0.9 claude) Betting markets see little chance of bitcoin recovery this month - Yahoo Finance UK
 09/12 13:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+09/12 13:31:08 INFO    === btc_veloce (BTC-EUR) ===
+09/12 13:31:08 INFO    Prezzo 45738.93 | medie 45155.20/44807.59 trend SU | notizie -0.17 su 74 (4 nuove, 4 da Claude) | 0.3s
+09/12 13:31:08 INFO       (-0.6 r1.0 claude) Bitcoin Is Knocking on the $50,000 Door Again - www.trendingtopics.eu
+09/12 13:31:08 INFO       (-0.5 r1.0 claude) Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 - CNBC
+09/12 13:31:08 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
+09/12 13:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
