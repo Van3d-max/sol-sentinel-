@@ -14254,3 +14254,9 @@
 09/12 12:15:52 INFO       (-0.5 r0.8 claude) GameStop Sells 3,858 BTC for $328.7 Million, Exits Bitcoin Treasury: 17 outlets compared - NewsCord
 09/12 12:15:52 INFO       (-0.4 r0.9 claude) Betting markets see little chance of bitcoin recovery this month - Yahoo Finance UK
 09/12 12:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+09/12 12:31:07 INFO    === btc_veloce (BTC-EUR) ===
+09/12 12:31:07 INFO    Prezzo 44982.68 | medie 44761.78/44577.31 trend SU | notizie -0.19 su 86 (4 nuove, 4 da Claude) | 0.1s
+09/12 12:31:07 INFO       (-0.4 r1.0 claude) Bitcoin Holders Face First Paper Losses Since 2023: What Are Whales Doing? - Benzinga
+09/12 12:31:07 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
+09/12 12:31:07 INFO       (-0.5 r0.8 claude) GameStop Sells 3,858 BTC for $328.7 Million, Exits Bitcoin Treasury: 17 outlets compared - NewsCord
+09/12 12:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.19)
