@@ -14188,3 +14188,9 @@
 09/12 09:31:11 INFO       (-0.5 r1.0 claude) BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation
 09/12 09:31:11 INFO       (+0.4 r1.0 claude) Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows
 09/12 09:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+09/12 09:45:48 INFO    === btc_veloce (BTC-EUR) ===
+09/12 09:45:48 INFO    Prezzo 44338.80 | medie 44440.47/44120.75 trend SU | notizie -0.08 su 77 (2 nuove, 2 da Claude) | 0.2s
+09/12 09:45:48 INFO       (+0.6 r1.0 claude) Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month - The Block
+09/12 09:45:48 INFO       (-0.5 r1.0 claude) BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation
+09/12 09:45:48 INFO       (-0.6 r0.9 claude) GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors 
+09/12 09:45:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
