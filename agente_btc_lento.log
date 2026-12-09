@@ -3628,3 +3628,9 @@
 09/12 22:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes
 09/12 22:45:51 INFO       (-0.6 r0.9 claude) Google's new quantum research looks very bad for bitcoin. Here's why. - Yahoo! Finance Canada
 09/12 22:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 23:45:55 INFO    === btc_lento (BTC-EUR) ===
+09/12 23:45:55 INFO    Prezzo 46418.55 | medie 47958.21/54986.83 trend GIU | notizie +0.02 su 114 (1 nuove, 1 da Claude) | 0.2s
+09/12 23:45:55 INFO       (+0.6 r0.9 claude) Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes
+09/12 23:45:55 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
+09/12 23:45:55 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
+09/12 23:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista

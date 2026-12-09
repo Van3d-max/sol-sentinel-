@@ -4142,3 +4142,10 @@
 09/12 22:45:43 INFO       (-0.5 r1.0 claude) Solana (SOL): FTX Wallet Sends 258,450 SOL Worth $15.65M to Binance - Cryptonews.net
 09/12 22:45:43 INFO       (+0.3 r0.8 claude) Solana Taps 60 Companies, Including Coinbase and Stripe to Fight Quantum Threats - Yahoo Tech
 09/12 22:45:43 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 23:45:49 INFO    === intermedio (SOL-EUR) ===
+09/12 23:45:49 INFO    Trend superiore (ONE_DAY): GIU
+09/12 23:45:49 INFO    Prezzo 57.3400 | medie 56.3035/55.4586 trend SU | notizie +0.12 su 50 (0 nuove, 0 da Claude) | 0.4s
+09/12 23:45:49 INFO       (-0.5 r1.0 claude) Solana (SOL): FTX Wallet Sends 258,450 SOL Worth $15.65M to Binance - Cryptonews.net
+09/12 23:45:49 INFO       (+0.3 r0.8 claude) Solana Taps 60 Companies, Including Coinbase and Stripe to Fight Quantum Threats - Yahoo Tech
+09/12 23:45:49 INFO       (+0.3 r0.9 claude) Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad
+09/12 23:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

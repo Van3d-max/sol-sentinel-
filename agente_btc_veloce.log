@@ -14524,3 +14524,9 @@
 09/12 23:31:04 INFO       (-0.4 r0.9 claude) Bitcoin is down 45% since Ray Dalio's quantum warning - Yahoo Finance
 09/12 23:31:04 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
 09/12 23:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 23:45:54 INFO    === btc_veloce (BTC-EUR) ===
+09/12 23:45:55 INFO    Prezzo 46418.55 | medie 46127.95/46095.73 trend SU | notizie +0.01 su 92 (1 nuove, 1 da Claude) | 0.3s
+09/12 23:45:55 INFO       (+0.6 r0.9 claude) Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes
+09/12 23:45:55 INFO       (-0.4 r0.9 claude) Bitcoin is down 45% since Ray Dalio's quantum warning - Yahoo Finance
+09/12 23:45:55 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
+09/12 23:45:55 INFO    -> ATTENDI: obiettivo +2.08% sotto il minimo +2.20% (commissioni)

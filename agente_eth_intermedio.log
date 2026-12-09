@@ -4206,3 +4206,10 @@
 09/12 22:45:48 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - FXStreet
 09/12 22:45:48 INFO       (-0.6 r0.7 claude) Bitmine (NASDAQ: BMNR) Investors Nurse 80% Loss From Peak As Ethereum Selloff Deepens And Retail Anger Builds 
 09/12 22:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 23:45:52 INFO    === eth_intermedio (ETH-EUR) ===
+09/12 23:45:52 INFO    Trend superiore (ONE_DAY): GIU
+09/12 23:45:52 INFO    Prezzo 1390.56 | medie 1352.97/1334.96 trend SU | notizie +0.11 su 78 (1 nuove, 1 da Claude) | 0.4s
+09/12 23:45:52 INFO       (+0.4 r1.0 claude) $1,243 May Have Marked ETH Bottom After Buy Signal: Ethereum Price Forecast - www.tmgm.com
+09/12 23:45:52 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - FXStreet
+09/12 23:45:52 INFO       (-0.4 r0.6 claude) Google's New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP? - 24/7 Wall St.
+09/12 23:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
