@@ -14425,3 +14425,11 @@
 09/12 22:15:49 INFO       (+0.2 r0.9 claude) Ethereum Foundation targets early 2027 for post-quantum Hegotá upgrade - Crypto Briefing
 09/12 22:15:49 INFO       (+0.1 r0.9 claude) Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure - Crypto Briefing
 09/12 22:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 22:30:59 INFO    === eth_veloce (ETH-EUR) ===
+09/12 22:30:59 INFO    Prezzo 1382.81 | medie 1379.83/1379.29 trend SU | notizie +0.06 su 78 (1 nuove, 1 da Claude) | 0.1s
+09/12 22:30:59 INFO       (-0.4 r0.6 claude) Google's New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP? - 24/7 Wall St.
+09/12 22:30:59 INFO       (+0.2 r0.9 claude) Ethereum Foundation targets early 2027 for post-quantum Hegotá upgrade - Crypto Briefing
+09/12 22:30:59 INFO       (+0.1 r0.9 claude) Ethereum Foundation introduces Ethereum Kernel to guide funding for core infrastructure - Crypto Briefing
+09/12 22:31:02 INFO       rialzista: Il prezzo di 1382,81 è sopra le medie mobili a 10 e 30 periodi, e le notizie sulla roadmap di Ethereum (upgrade post-quantum Hegotá, Ethereum Kernel) sono costruttive.
+09/12 22:31:02 INFO       ribassista: Il prezzo supera le medie di appena lo 0,2%, lo scarto è inferiore all'ATR giornaliero di circa 11, il sentiment complessivo è quasi neutro (0,063) e il titolo sui rischi quantistici pesa negativamente (-0,4).
+09/12 22:31:02 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è troppo debole rispetto alla volatilità giornaliera e il sentiment è neutro con un rischio negativo esplicito legato al quantum, quindi non ci sono evidenze sufficienti per un acquisto spot.

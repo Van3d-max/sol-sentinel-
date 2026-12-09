@@ -14494,3 +14494,9 @@
 09/12 22:15:52 INFO       (-0.6 r0.9 claude) Google's new quantum research looks very bad for bitcoin. Here's why. - Yahoo! Finance Canada
 09/12 22:15:52 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
 09/12 22:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 22:31:04 INFO    === btc_veloce (BTC-EUR) ===
+09/12 22:31:04 INFO    Prezzo 46072.39 | medie 45996.65/46214.11 trend GIU | notizie -0.03 su 99 (3 nuove, 3 da Claude) | 0.2s
+09/12 22:31:04 INFO       (+0.6 r0.9 claude) Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes
+09/12 22:31:04 INFO       (-0.6 r0.9 claude) Google's new quantum research looks very bad for bitcoin. Here's why. - Yahoo! Finance Canada
+09/12 22:31:04 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 22:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
