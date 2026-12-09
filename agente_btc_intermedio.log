@@ -4170,3 +4170,10 @@
 09/12 13:45:53 INFO       (-0.6 r1.0 claude) Bitcoin Is Knocking on the $50,000 Door Again - www.trendingtopics.eu
 09/12 13:45:53 INFO       (-0.5 r1.0 claude) Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 - CNBC
 09/12 13:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 14:46:07 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 14:46:07 INFO    Trend superiore (ONE_DAY): GIU
+09/12 14:46:07 INFO    Prezzo 46144.49 | medie 44104.91/43756.23 trend SU | notizie +0.09 su 88 (4 nuove, 4 da Claude) | 0.4s
+09/12 14:46:07 INFO       (+0.6 r1.0 claude) Bitcoin’s rebound toward $50,000 is squeezing short sellers
+09/12 14:46:07 INFO       (+0.7 r1.0 claude) Bitcoin ETFs Draw $418 Million, Biggest Inflow Since Oct. 21 - Bitcoin Magazine
+09/12 14:46:07 INFO       (+0.6 r0.9 claude) Institutional Money Starts Returning to Bitcoin ETFs -- Market Talk - Moomoo
+09/12 14:46:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
