@@ -3598,3 +3598,9 @@
 09/12 17:46:02 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
 09/12 17:46:02 INFO       (+0.7 r0.9 claude) Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation
 09/12 17:46:02 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 18:45:55 INFO    === btc_lento (BTC-EUR) ===
+09/12 18:45:55 INFO    Prezzo 46683.08 | medie 47958.21/54986.83 trend GIU | notizie +0.03 su 122 (2 nuove, 2 da Claude) | 0.1s
+09/12 18:45:55 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
+09/12 18:45:55 INFO       (-0.6 r1.0 claude) Bitcoin Price Faces New Test as 81,500 BTC Flows to Binance in 3 Days - Bitcoin News
+09/12 18:45:55 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
+09/12 18:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista

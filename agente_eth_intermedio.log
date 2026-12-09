@@ -4171,3 +4171,10 @@
 09/12 17:46:00 INFO       (-0.5 r0.9 claude) Ethereum Price Prediction: ETH Risks Drop to $1,000 on Upcoming Economic Data - FXEmpire
 09/12 17:46:00 INFO       (+0.2 r0.9 claude) Ethereum could develop its own gas derivatives market as institutional demand grows, ETHGas founder says - Cry
 09/12 17:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 18:45:52 INFO    === eth_intermedio (ETH-EUR) ===
+09/12 18:45:52 INFO    Trend superiore (ONE_DAY): GIU
+09/12 18:45:52 INFO    Prezzo 1386.42 | medie 1335.77/1330.43 trend SU | notizie +0.05 su 71 (4 nuove, 4 da Claude) | 0.3s
+09/12 18:45:52 INFO       (-0.7 r1.0 claude) Why Is Ethereum Down Today? ETH Slips Below $1,500, Off 15.5% in a Week as ETF Outflows Continue - Around Prag
+09/12 18:45:52 INFO       (-0.5 r0.9 claude) Ethereum Price Prediction: ETH Risks Drop to $1,000 on Upcoming Economic Data - FXEmpire
+09/12 18:45:52 INFO       (+0.2 r0.9 claude) Ethereum could develop its own gas derivatives market as institutional demand grows, ETHGas founder says - Cry
+09/12 18:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
