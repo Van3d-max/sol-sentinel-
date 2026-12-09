@@ -14011,3 +14011,9 @@
 09/12 05:01:42 INFO       (+0.3 r0.6 claude) Qivalis begins euro stablecoin rollout on Ethereum with select partners
 09/12 05:01:42 INFO       (+0.0 r0.3 claude) ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt
 09/12 05:01:42 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 05:15:44 INFO    === eth_veloce (ETH-EUR) ===
+09/12 05:15:45 INFO    Prezzo 1307.36 | medie 1304.33/1309.56 trend GIU | notizie -0.06 su 71 (1 nuove, 1 da Claude) | 0.3s
+09/12 05:15:45 INFO       (-0.5 r0.9 claude) Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com
+09/12 05:15:45 INFO       (+0.4 r0.6 claude) STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout - BitKE
+09/12 05:15:45 INFO       (-0.6 r0.9 claude) Ethereum Price Faces Risk Amid 16-Day ETF Outflow Streak - Cryptonews.net
+09/12 05:15:45 INFO    -> ATTENDI: trend 15 minuti non rialzista

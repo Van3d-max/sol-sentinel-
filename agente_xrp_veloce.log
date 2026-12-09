@@ -13730,3 +13730,9 @@
 09/12 05:01:57 INFO    Prezzo 0.7254 | medie 0.723189/0.725033 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 09/12 05:01:57 INFO       (+0.1 r0.9 claude) XRP’s quantum defense could hinge on a wallet feature that already exists
 09/12 05:01:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 05:15:48 INFO    === xrp_veloce (XRP-EUR) ===
+09/12 05:15:48 INFO    Prezzo 0.7237 | medie 0.723511/0.724919 trend GIU | notizie -0.07 su 40 (5 nuove, 5 da Claude) | 0.3s
+09/12 05:15:48 INFO       (-0.4 r0.9 claude) Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 - BeInCrypto
+09/12 05:15:48 INFO       (-0.4 r0.9 claude) XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Cryptonews.net
+09/12 05:15:48 INFO       (-0.1 r0.9 claude) XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Globe and Mail
+09/12 05:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
