@@ -3496,3 +3496,9 @@
 09/12 00:45:55 INFO       (-0.4 r0.9 claude) GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost
 09/12 00:45:55 INFO       (-0.5 r0.9 claude) Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away
 09/12 00:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 01:45:47 INFO    === btc_lento (BTC-EUR) ===
+09/12 01:45:47 INFO    Prezzo 43699.12 | medie 47958.21/54986.83 trend GIU | notizie -0.10 su 116 (0 nuove, 0 da Claude) | 0.2s
+09/12 01:45:47 INFO       (-0.4 r0.9 claude) GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost
+09/12 01:45:47 INFO       (-0.5 r0.8 claude) Watch Crypto Faces Off With AI, Bitcoin’s Dramatic Drop - Bloomberg.com
+09/12 01:45:47 INFO       (-0.7 r1.0 claude) Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger - Bloomberg.com
+09/12 01:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista
