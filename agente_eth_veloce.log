@@ -14059,3 +14059,9 @@
 09/12 07:01:15 INFO       (+0.4 r0.5 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - TradingV
 09/12 07:01:15 INFO       (+0.4 r0.6 claude) STABLECOINS | European Bank Consortium Begins Ethereum-Based Euro Stablecoin Rollout - BitKE
 09/12 07:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+09/12 07:15:47 INFO    === eth_veloce (ETH-EUR) ===
+09/12 07:15:48 INFO    Prezzo 1317.09 | medie 1308.18/1306.35 trend SU | notizie -0.02 su 72 (2 nuove, 2 da Claude) | 0.3s
+09/12 07:15:48 INFO       (+0.4 r0.6 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi
+09/12 07:15:48 INFO       (-0.5 r0.9 claude) Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com
+09/12 07:15:48 INFO       (+0.4 r0.5 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - TradingV
+09/12 07:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
