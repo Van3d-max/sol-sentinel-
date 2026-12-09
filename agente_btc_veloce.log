@@ -14284,3 +14284,9 @@
 09/12 13:31:08 INFO       (-0.5 r1.0 claude) Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 - CNBC
 09/12 13:31:08 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
 09/12 13:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+09/12 13:45:52 INFO    === btc_veloce (BTC-EUR) ===
+09/12 13:45:52 INFO    Prezzo 45622.71 | medie 45246.57/44876.19 trend SU | notizie -0.11 su 78 (5 nuove, 5 da Claude) | 0.3s
+09/12 13:45:52 INFO       (+0.6 r0.9 claude) Bitcoin ETF Buyers Return With $632M as Bitcoin Tests $50K
+09/12 13:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Is Knocking on the $50,000 Door Again - www.trendingtopics.eu
+09/12 13:45:52 INFO       (-0.5 r1.0 claude) Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 - CNBC
+09/12 13:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)

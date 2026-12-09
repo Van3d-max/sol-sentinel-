@@ -4163,3 +4163,10 @@
 09/12 12:45:55 INFO       (-0.5 r0.8 claude) GameStop Sells 3,858 BTC for $328.7 Million, Exits Bitcoin Treasury: 17 outlets compared - NewsCord
 09/12 12:45:55 INFO       (-0.4 r0.9 claude) Betting markets see little chance of bitcoin recovery this month - Yahoo Finance UK
 09/12 12:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 13:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 13:45:53 INFO    Trend superiore (ONE_DAY): GIU
+09/12 13:45:53 INFO    Prezzo 45611.79 | medie 43985.42/43721.18 trend SU | notizie -0.11 su 78 (5 nuove, 5 da Claude) | 0.4s
+09/12 13:45:53 INFO       (+0.6 r0.9 claude) Bitcoin ETF Buyers Return With $632M as Bitcoin Tests $50K
+09/12 13:45:53 INFO       (-0.6 r1.0 claude) Bitcoin Is Knocking on the $50,000 Door Again - www.trendingtopics.eu
+09/12 13:45:53 INFO       (-0.5 r1.0 claude) Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 - CNBC
+09/12 13:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
