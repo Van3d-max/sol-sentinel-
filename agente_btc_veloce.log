@@ -14446,3 +14446,9 @@
 09/12 20:16:00 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
 09/12 20:16:00 INFO       (+0.4 r0.9 claude) Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed - Bitcoin Foundation
 09/12 20:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 20:31:08 INFO    === btc_veloce (BTC-EUR) ===
+09/12 20:31:08 INFO    Prezzo 45795.07 | medie 46149.13/46438.03 trend GIU | notizie -0.01 su 103 (3 nuove, 3 da Claude) | 0.3s
+09/12 20:31:08 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 20:31:08 INFO       (+0.6 r1.0 claude) Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fina
+09/12 20:31:08 INFO       (+0.5 r0.9 claude) Bitcoin Rebounds Past $50,000 as Crypto Giants Team Up Against Quantum Threats - PYMNTS.com
+09/12 20:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
