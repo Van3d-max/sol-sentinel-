@@ -4100,3 +4100,10 @@
 09/12 03:45:48 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
 09/12 03:45:48 INFO       (-0.3 r0.9 claude) GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Benzinga
 09/12 03:45:48 INFO    -> ATTENDI: trend orario non rialzista
+09/12 04:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 04:45:49 INFO    Trend superiore (ONE_DAY): GIU
+09/12 04:45:49 INFO    Prezzo 43694.80 | medie 43591.18/43664.58 trend GIU | notizie -0.11 su 86 (0 nuove, 0 da Claude) | 0.2s
+09/12 04:45:49 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
+09/12 04:45:49 INFO       (+0.4 r1.0 claude) Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance
+09/12 04:45:49 INFO       (-0.5 r0.8 claude) Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins - Yahoo Finance
+09/12 04:45:49 INFO    -> ATTENDI: trend orario non rialzista

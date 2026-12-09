@@ -3514,3 +3514,9 @@
 09/12 03:45:48 INFO       (-0.5 r0.9 claude) Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns - Yahoo Finance
 09/12 03:45:48 INFO       (-0.4 r0.9 claude) GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost
 09/12 03:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 04:45:49 INFO    === btc_lento (BTC-EUR) ===
+09/12 04:45:49 INFO    Prezzo 43694.80 | medie 47958.21/54986.83 trend GIU | notizie -0.12 su 113 (0 nuove, 0 da Claude) | 0.1s
+09/12 04:45:49 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
+09/12 04:45:49 INFO       (+0.4 r1.0 claude) Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000 - Yahoo Finance
+09/12 04:45:49 INFO       (-0.5 r0.8 claude) Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins - Yahoo Finance
+09/12 04:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista

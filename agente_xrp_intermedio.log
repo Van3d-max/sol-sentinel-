@@ -4017,3 +4017,10 @@
 09/12 03:45:48 INFO       (-0.4 r0.9 claude) XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Cryptonews.net
 09/12 03:45:48 INFO       (+0.2 r0.9 claude) XRP Price Prediction: New Quantum-Resistant Signatures Could Push XRP Back to 90 Cents - FXEmpire
 09/12 03:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 04:45:50 INFO    === xrp_intermedio (XRP-EUR) ===
+09/12 04:45:50 INFO    Trend superiore (ONE_DAY): GIU
+09/12 04:45:50 INFO    Prezzo 0.7255 | medie 0.729425/0.728774 trend SU | notizie -0.06 su 37 (0 nuove, 0 da Claude) | 0.2s
+09/12 04:45:50 INFO       (-0.4 r0.9 claude) Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019 - BeInCrypto
+09/12 04:45:50 INFO       (-0.4 r0.9 claude) XRP Price Stalls Under $0.80 as Futures Traders Pull 58M XRP Off the Table - Cryptonews.net
+09/12 04:45:50 INFO       (-0.1 r1.0 claude) XRP Has a Quantum Plan. It Still Needs a Better Track Record. - The Motley Fool
+09/12 04:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
