@@ -4177,3 +4177,10 @@
 09/12 14:46:07 INFO       (+0.7 r1.0 claude) Bitcoin ETFs Draw $418 Million, Biggest Inflow Since Oct. 21 - Bitcoin Magazine
 09/12 14:46:07 INFO       (+0.6 r0.9 claude) Institutional Money Starts Returning to Bitcoin ETFs -- Market Talk - Moomoo
 09/12 14:46:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 15:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 15:45:52 INFO    Trend superiore (ONE_DAY): GIU
+09/12 15:45:52 INFO    Prezzo 46573.77 | medie 44239.44/43823.05 trend SU | notizie +0.10 su 85 (6 nuove, 6 da Claude) | 0.5s
+09/12 15:45:52 INFO       (-0.9 r1.0 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - Advisor Perspectives
+09/12 15:45:52 INFO       (+0.7 r0.9 claude) Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation
+09/12 15:45:52 INFO       (+0.6 r1.0 claude) Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fin
+09/12 15:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
