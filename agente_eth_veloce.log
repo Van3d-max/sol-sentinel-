@@ -14441,3 +14441,9 @@
 09/12 22:45:48 INFO       rialzista: Il prezzo (1385,44) si trova sopra le medie mobili a 10 e 30 periodi, con un leggero trend rialzista e un sentiment di notizie leggermente positivo (0,089).
 09/12 22:45:48 INFO       ribassista: Il vantaggio rispetto alla media a 10 periodi è minimo (circa lo 0,3%), i titoli rialzisti sono poco affidabili e uno dei titoli più pesanti riporta un forte sell-off con perdite dell'80% dal picco.
 09/12 22:45:48 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono deboli: il segnale tecnico è marginale, il sentiment è neutro e contrastato, e i titoli che parlano di fondo sono generici, quindi non giustificano un acquisto spot in un mercato ancora volatile.
+09/12 23:01:16 INFO    === eth_veloce (ETH-EUR) ===
+09/12 23:01:16 INFO    Prezzo 1384.54 | medie 1383.26/1379.77 trend SU | notizie -0.03 su 5 (0 nuove, 0 da Claude) | 0.4s
+09/12 23:01:16 INFO       (-0.1 r0.9 claude) Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade
+09/12 23:01:16 INFO       (+0.1 r0.8 claude) Crypto hacker returns 100 ETH after user pleads for lost life savings
+09/12 23:01:16 INFO       (+0.1 r0.9 claude) Ethereum Foundation declares ‘war mode’ to fast-track quantum security
+09/12 23:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
