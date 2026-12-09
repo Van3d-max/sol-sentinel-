@@ -22219,3 +22219,9 @@
 09/12 16:01:15 INFO    Prezzo 57.7500 | medie 57.4400/56.8543 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 09/12 16:01:15 INFO       (-0.2 r0.1 claude) Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims
 09/12 16:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+09/12 16:15:50 INFO    === veloce (SOL-EUR) ===
+09/12 16:15:51 INFO    Prezzo 57.4000 | medie 57.4856/56.9362 trend SU | notizie +0.05 su 44 (1 nuove, 1 da Claude) | 0.3s
+09/12 16:15:51 INFO       (+0.4 r0.9 claude) Solana rebounds 20% from its low, can it reclaim $65? - Crypto News
+09/12 16:15:51 INFO       (-0.5 r1.0 claude) Solana (SOL) Whale Deposits 958,968 SOL Worth $58M Into Five Exchanges - Cryptonews.net
+09/12 16:15:51 INFO       (+0.5 r0.9 claude) Solana rebounds as quantum-resistant developments accelerate, but the Fed holds the key to further gains - inv
+09/12 16:15:51 INFO    -> ATTENDI: obiettivo +2.03% sotto il minimo +2.20% (commissioni)
