@@ -4128,3 +4128,10 @@
 09/12 07:45:54 INFO       (-0.4 r0.8 claude) The Smarter Web Company said its belief in bitcoin had "never been stronger". So why has it just sold a quarte
 09/12 07:45:54 INFO       (+0.5 r0.7 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi
 09/12 07:45:54 INFO    -> ATTENDI: trend orario non rialzista
+09/12 08:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 08:45:47 INFO    Trend superiore (ONE_DAY): GIU
+09/12 08:45:47 INFO    Prezzo 44518.01 | medie 43588.75/43673.53 trend GIU | notizie -0.16 su 75 (2 nuove, 2 da Claude) | 0.3s
+09/12 08:45:47 INFO       (-0.5 r1.0 claude) BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation
+09/12 08:45:47 INFO       (-0.6 r0.9 claude) GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors 
+09/12 08:45:47 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+09/12 08:45:47 INFO    -> ATTENDI: trend orario non rialzista

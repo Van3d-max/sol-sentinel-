@@ -4037,3 +4037,10 @@
 09/12 07:45:48 INFO    Prezzo 55.6000 | medie 54.9615/55.3502 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 09/12 07:45:48 INFO       (-0.2 r0.1 claude) Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims
 09/12 07:45:48 INFO    -> ATTENDI: trend orario non rialzista
+09/12 08:45:42 INFO    === intermedio (SOL-EUR) ===
+09/12 08:45:42 INFO    Trend superiore (ONE_DAY): GIU
+09/12 08:45:42 INFO    Prezzo 55.6800 | medie 54.9535/55.3254 trend GIU | notizie -0.09 su 50 (0 nuove, 0 da Claude) | 0.3s
+09/12 08:45:42 INFO       (-0.6 r0.9 claude) Solana Price Forecast: ETF outflows resume, leaving SOL under pressure - www.tmgm.com
+09/12 08:45:42 INFO       (-0.3 r1.0 claude) Solana Price Forecast: Is a relief rally possible as SOL ETF outflows reach one-month high? - FXStreet
+09/12 08:45:42 INFO       (+0.2 r1.0 claude) Solana Makes $1B a Year but Nobody Knows — Kyle Samani - CoinMarketCap
+09/12 08:45:42 INFO    -> ATTENDI: trend orario non rialzista

@@ -3538,3 +3538,9 @@
 09/12 07:45:54 INFO       (-0.6 r0.9 claude) GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block
 09/12 07:45:54 INFO       (-0.5 r0.9 claude) GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo
 09/12 07:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 08:45:47 INFO    === btc_lento (BTC-EUR) ===
+09/12 08:45:47 INFO    Prezzo 44518.01 | medie 47958.21/54986.83 trend GIU | notizie -0.15 su 107 (2 nuove, 2 da Claude) | 0.1s
+09/12 08:45:47 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+09/12 08:45:47 INFO       (-0.6 r0.9 claude) GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors 
+09/12 08:45:47 INFO       (-0.5 r1.0 claude) BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation
+09/12 08:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -4101,3 +4101,10 @@
 09/12 07:45:51 INFO       (-0.5 r0.9 claude) Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com
 09/12 07:45:51 INFO       (+0.4 r0.5 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - TradingV
 09/12 07:45:51 INFO    -> ATTENDI: trend orario non rialzista
+09/12 08:45:44 INFO    === eth_intermedio (ETH-EUR) ===
+09/12 08:45:44 INFO    Trend superiore (ONE_DAY): GIU
+09/12 08:45:44 INFO    Prezzo 1329.16 | medie 1314.50/1331.30 trend GIU | notizie -0.04 su 73 (3 nuove, 3 da Claude) | 0.2s
+09/12 08:45:44 INFO       (-0.2 r0.9 claude) Ethereum goes into ‘war mode’ over quantum threat: can ETH price recover? - Invezz
+09/12 08:45:44 INFO       (-0.2 r0.9 claude) Ethereum Foundation Makes Quantum and AI Defense Its No. 1 Priority: Are ETH Wallets at Risk? - TradingView
+09/12 08:45:44 INFO       (+0.4 r0.6 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi
+09/12 08:45:44 INFO    -> ATTENDI: trend orario non rialzista
