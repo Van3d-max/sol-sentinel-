@@ -14065,3 +14065,9 @@
 09/12 07:15:48 INFO       (-0.5 r0.9 claude) Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com
 09/12 07:15:48 INFO       (+0.4 r0.5 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - TradingV
 09/12 07:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+09/12 07:31:04 INFO    === eth_veloce (ETH-EUR) ===
+09/12 07:31:04 INFO    Prezzo 1325.12 | medie 1310.02/1306.87 trend SU | notizie +0.02 su 4 (0 nuove, 0 da Claude) | 0.2s
+09/12 07:31:04 INFO       (+0.1 r0.9 claude) Ethereum’s post-quantum testnet hums along 18 hours after launch
+09/12 07:31:04 INFO       (-0.2 r0.4 claude) One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue why
+09/12 07:31:04 INFO       (+0.3 r0.6 claude) Qivalis begins euro stablecoin rollout on Ethereum with select partners
+09/12 07:31:04 INFO    -> ATTENDI: obiettivo +1.64% sotto il minimo +2.20% (commissioni)
