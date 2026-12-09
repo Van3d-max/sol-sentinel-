@@ -4100,3 +4100,10 @@
 09/12 16:45:47 INFO       (+0.3 r0.9 claude) Meta AI Predicts a Solana (SOL) Reversal: How High? - Cryptonews
 09/12 16:45:47 INFO       (-0.5 r1.0 claude) Solana (SOL) Whale Deposits 958,968 SOL Worth $58M Into Five Exchanges - Cryptonews.net
 09/12 16:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 17:45:56 INFO    === intermedio (SOL-EUR) ===
+09/12 17:45:57 INFO    Trend superiore (ONE_DAY): GIU
+09/12 17:45:57 INFO    Prezzo 56.9600 | medie 55.6880/55.2488 trend SU | notizie +0.14 su 47 (1 nuove, 1 da Claude) | 0.5s
+09/12 17:45:57 INFO       (+0.3 r0.9 claude) Solana taps Mastercard, Stripe and Coinbase to prepare for quantum computing threats - CoinDesk
+09/12 17:45:57 INFO       (+0.4 r0.9 claude) Solana rebounds 20% from its low, can it reclaim $65? - Crypto News
+09/12 17:45:57 INFO       (+0.3 r0.9 claude) Meta AI Predicts a Solana (SOL) Reversal: How High? - Cryptonews
+09/12 17:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

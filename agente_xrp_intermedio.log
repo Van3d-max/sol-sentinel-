@@ -4108,3 +4108,10 @@
 09/12 16:45:55 INFO       (+0.4 r0.4 claude) Bitcoin Tops $50,000 as ETH, XRP Rally Ahead of Expected Fed Rate Hike - Benzinga
 09/12 16:45:55 INFO       (-0.4 r1.0 claude) Why are XRP investors still pulling back? - FXStreet
 09/12 16:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 17:46:03 INFO    === xrp_intermedio (XRP-EUR) ===
+09/12 17:46:03 INFO    Trend superiore (ONE_DAY): GIU
+09/12 17:46:03 INFO    Prezzo 0.7423 | medie 0.7343/0.731184 trend SU | notizie -0.02 su 38 (0 nuove, 0 da Claude) | 0.4s
+09/12 17:46:03 INFO       (-0.3 r0.8 claude) Maple Finance XRP-Backed Loans Shrink 21% to $76M After $20.5M Paydown - BigGo Finance
+09/12 17:46:03 INFO       (-0.6 r1.0 claude) XRP Is on the Verge of Making History for All the Wrong Reasons - CryptoRank
+09/12 17:46:03 INFO       (+0.4 r0.4 claude) Bitcoin Tops $50,000 as ETH, XRP Rally Ahead of Expected Fed Rate Hike - Benzinga
+09/12 17:46:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

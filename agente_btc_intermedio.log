@@ -4191,3 +4191,10 @@
 09/12 16:45:52 INFO       (-0.9 r1.0 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - Advisor Perspectives
 09/12 16:45:52 INFO       (+0.7 r0.9 claude) Why Is Bitcoin Going Up? $632M in ETF Inflows Help - Bitcoin Foundation
 09/12 16:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 17:46:01 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 17:46:02 INFO    Trend superiore (ONE_DAY): GIU
+09/12 17:46:02 INFO    Prezzo 46688.82 | medie 44516.91/43969.87 trend SU | notizie +0.06 su 96 (1 nuove, 1 da Claude) | 0.4s
+09/12 17:46:02 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
+09/12 17:46:02 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
+09/12 17:46:02 INFO       (-0.6 r0.9 claude) Standard Chartered Slashes Bitcoin Target to $60,000, Sees ETH, SOL Outperforming - Benzinga
+09/12 17:46:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
