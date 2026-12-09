@@ -14433,3 +14433,11 @@
 09/12 22:31:02 INFO       rialzista: Il prezzo di 1382,81 è sopra le medie mobili a 10 e 30 periodi, e le notizie sulla roadmap di Ethereum (upgrade post-quantum Hegotá, Ethereum Kernel) sono costruttive.
 09/12 22:31:02 INFO       ribassista: Il prezzo supera le medie di appena lo 0,2%, lo scarto è inferiore all'ATR giornaliero di circa 11, il sentiment complessivo è quasi neutro (0,063) e il titolo sui rischi quantistici pesa negativamente (-0,4).
 09/12 22:31:02 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è troppo debole rispetto alla volatilità giornaliera e il sentiment è neutro con un rischio negativo esplicito legato al quantum, quindi non ci sono evidenze sufficienti per un acquisto spot.
+09/12 22:45:44 INFO    === eth_veloce (ETH-EUR) ===
+09/12 22:45:45 INFO    Prezzo 1385.44 | medie 1381.91/1379.52 trend SU | notizie +0.09 su 76 (2 nuove, 2 da Claude) | 0.1s
+09/12 22:45:45 INFO       (+0.4 r1.0 claude) $1,243 May Have Marked ETH Bottom After Buy Signal: Ethereum Price Forecast - www.tmgm.com
+09/12 22:45:45 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - FXStreet
+09/12 22:45:45 INFO       (-0.6 r0.7 claude) Bitmine (NASDAQ: BMNR) Investors Nurse 80% Loss From Peak As Ethereum Selloff Deepens And Retail Anger Builds 
+09/12 22:45:48 INFO       rialzista: Il prezzo (1385,44) si trova sopra le medie mobili a 10 e 30 periodi, con un leggero trend rialzista e un sentiment di notizie leggermente positivo (0,089).
+09/12 22:45:48 INFO       ribassista: Il vantaggio rispetto alla media a 10 periodi è minimo (circa lo 0,3%), i titoli rialzisti sono poco affidabili e uno dei titoli più pesanti riporta un forte sell-off con perdite dell'80% dal picco.
+09/12 22:45:48 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono deboli: il segnale tecnico è marginale, il sentiment è neutro e contrastato, e i titoli che parlano di fondo sono generici, quindi non giustificano un acquisto spot in un mercato ancora volatile.

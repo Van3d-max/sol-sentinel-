@@ -3622,3 +3622,9 @@
 09/12 21:45:53 INFO       (+0.6 r1.0 claude) Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market - Yahoo Fina
 09/12 21:45:53 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
 09/12 21:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 22:45:51 INFO    === btc_lento (BTC-EUR) ===
+09/12 22:45:51 INFO    Prezzo 46162.36 | medie 47958.21/54986.83 trend GIU | notizie -0.00 su 119 (4 nuove, 4 da Claude) | 0.1s
+09/12 22:45:51 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 22:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Prices Surge As Markets Bounce Back From Cryptography Fears - Forbes
+09/12 22:45:51 INFO       (-0.6 r0.9 claude) Google's new quantum research looks very bad for bitcoin. Here's why. - Yahoo! Finance Canada
+09/12 22:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
