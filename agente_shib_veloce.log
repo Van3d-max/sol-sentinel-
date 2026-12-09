@@ -13465,3 +13465,9 @@
 09/12 09:01:21 INFO    === shib_veloce (SHIB-EUR) ===
 09/12 09:01:21 INFO    Prezzo 3.05e-06 | medie 3.03444e-06/3.02333e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 09/12 09:01:21 INFO    -> ATTENDI: obiettivo +0.85% sotto il minimo +2.20% (commissioni)
+09/12 09:15:53 INFO    === shib_veloce (SHIB-EUR) ===
+09/12 09:15:54 INFO    Prezzo 3.05e-06 | medie 3.03444e-06/3.02333e-06 trend SU | notizie -0.03 su 7 (0 nuove, 0 da Claude) | 0.3s
+09/12 09:15:54 INFO       (-0.1 r1.0 claude) Shiba Inu stages short-term rebound but sustainability in doubt - 디지털투데이
+09/12 09:15:54 INFO       (+0.1 r0.8 claude) Which Meme Coin Could Gain More by 2030? Gemini Neon Compares Pepe and SHIB - 24/7 Wall St.
+09/12 09:15:54 INFO       (+0.0 r0.1 claude) 🐕 This Shiba Inu is furious. His owner still asks for a handshake. When you're mad, but you were raised right.
+09/12 09:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
