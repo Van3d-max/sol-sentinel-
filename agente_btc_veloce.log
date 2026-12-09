@@ -14026,3 +14026,9 @@
 09/12 02:45:47 INFO       (-0.3 r0.9 claude) GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Benzinga
 09/12 02:45:47 INFO       (-0.4 r0.9 claude) GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost
 09/12 02:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+09/12 03:01:14 INFO    === btc_veloce (BTC-EUR) ===
+09/12 03:01:15 INFO    Prezzo 43256.59 | medie 43600.19/43649.21 trend GIU | notizie -0.12 su 85 (1 nuove, 1 da Claude) | 0.2s
+09/12 03:01:15 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
+09/12 03:01:15 INFO       (-0.3 r0.9 claude) GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Benzinga
+09/12 03:01:15 INFO       (-0.3 r0.8 claude) GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Yahoo Finance
+09/12 03:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
