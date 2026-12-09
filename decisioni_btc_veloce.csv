@@ -3573,3 +3573,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-09T06:15:46+01:00;43715.05;43535.89;43584.84;giu;-0.120;81;1;1;0;no;attendi;trend 15 minuti non rialzista;GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block;0.447
 2026-12-09T06:31:01+01:00;43812.54;43585.16;43591.42;giu;-0.120;80;0;0;0;no;attendi;trend 15 minuti non rialzista;GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin - The Block;0.445
 2026-12-09T06:45:46+01:00;43845.03;43667.19;43600.02;su;-0.156;78;1;1;0;no;attendi;notizie sotto la soglia (-0.16);GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo;0.423
+2026-12-09T07:01:12+01:00;43728.97;43710.76;43601.52;su;-0.105;75;3;3;0;no;attendi;notizie sotto la soglia (-0.10);GameStop Dumps 3,858 BTC, Exiting Bitcoin Below Its Buy Price - Bitbo;0.419
