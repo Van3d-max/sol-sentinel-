@@ -14422,3 +14422,9 @@
 09/12 19:15:59 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
 09/12 19:15:59 INFO       (-0.6 r0.9 claude) Standard Chartered Slashes Bitcoin Target to $60,000, Sees ETH, SOL Outperforming - Benzinga
 09/12 19:15:59 INFO    -> ATTENDI: notizia shock: Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Databa
+09/12 19:31:09 INFO    === btc_veloce (BTC-EUR) ===
+09/12 19:31:10 INFO    Prezzo 45787.97 | medie 46541.96/46501.80 trend SU | notizie -0.02 su 103 (3 nuove, 3 da Claude) | 0.3s
+09/12 19:31:10 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rate increases - CoinDesk
+09/12 19:31:10 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
+09/12 19:31:10 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
+09/12 19:31:10 INFO    -> ATTENDI: notizia shock: Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rat
