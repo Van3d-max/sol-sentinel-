@@ -4205,3 +4205,10 @@
 09/12 18:45:55 INFO       (-0.6 r1.0 claude) Bitcoin Price Faces New Test as 81,500 BTC Flows to Binance in 3 Days - Bitcoin News
 09/12 18:45:55 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
 09/12 18:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 19:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 19:45:51 INFO    Trend superiore (ONE_DAY): GIU
+09/12 19:45:51 INFO    Prezzo 45795.55 | medie 44827.46/44092.04 trend SU | notizie +0.00 su 98 (3 nuove, 3 da Claude) | 0.4s
+09/12 19:45:51 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
+09/12 19:45:51 INFO       (+0.4 r0.9 claude) Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed - Bitcoin Foundation
+09/12 19:45:51 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
+09/12 19:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

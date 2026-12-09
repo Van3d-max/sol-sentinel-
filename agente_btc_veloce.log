@@ -14428,3 +14428,9 @@
 09/12 19:31:10 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
 09/12 19:31:10 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
 09/12 19:31:10 INFO    -> ATTENDI: notizia shock: Live updates: Bitcoin slips below $50,000 after Fed hikes, points to further rat
+09/12 19:45:50 INFO    === btc_veloce (BTC-EUR) ===
+09/12 19:45:50 INFO    Prezzo 45795.55 | medie 46455.80/46516.49 trend GIU | notizie +0.00 su 98 (3 nuove, 3 da Claude) | 0.3s
+09/12 19:45:50 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
+09/12 19:45:50 INFO       (+0.4 r0.9 claude) Why Is Bitcoin Going Up? BTC Tops $50K Ahead of Fed - Bitcoin Foundation
+09/12 19:45:50 INFO       (+0.7 r0.9 claude) Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC
+09/12 19:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
