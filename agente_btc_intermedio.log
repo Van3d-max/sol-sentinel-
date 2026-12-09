@@ -4142,3 +4142,10 @@
 09/12 09:45:48 INFO       (-0.5 r1.0 claude) BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation
 09/12 09:45:48 INFO       (-0.6 r0.9 claude) GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors 
 09/12 09:45:48 INFO    -> ATTENDI: trend orario non rialzista
+09/12 10:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 10:45:48 INFO    Trend superiore (ONE_DAY): GIU
+09/12 10:45:48 INFO    Prezzo 44719.42 | medie 43647.17/43679.90 trend GIU | notizie -0.12 su 80 (2 nuove, 2 da Claude) | 0.3s
+09/12 10:45:48 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
+09/12 10:45:48 INFO       (+0.6 r1.0 claude) Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month - The Block
+09/12 10:45:48 INFO       (-0.5 r0.9 claude) GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M - Yahoo Finance
+09/12 10:45:48 INFO    -> ATTENDI: trend orario non rialzista

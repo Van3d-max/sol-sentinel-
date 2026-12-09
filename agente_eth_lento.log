@@ -3543,3 +3543,9 @@
 09/12 09:45:46 INFO       (-0.6 r0.9 claude) Ethereum Price Faces Risk Amid 16-Day ETF Outflow Streak - Cryptonews.net
 09/12 09:45:46 INFO       (+0.4 r0.6 claude) SEC Proposes New Rules That Could Let Brokerages Hold Bitcoin, Ethereum And Crypto Alongside Stocks - Yahoo Fi
 09/12 09:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 10:45:46 INFO    === eth_lento (ETH-EUR) ===
+09/12 10:45:46 INFO    Prezzo 1330.42 | medie 1408.45/1561.45 trend GIU | notizie -0.03 su 89 (3 nuove, 3 da Claude) | 0.1s
+09/12 10:45:46 INFO       (-0.5 r0.9 claude) Ether Price Forecast: ETF Outflows and Quantum Concerns - www.ig.com
+09/12 10:45:46 INFO       (-0.6 r0.9 claude) Ethereum Price Faces Risk Amid 16-Day ETF Outflow Streak - Cryptonews.net
+09/12 10:45:46 INFO       (+0.2 r0.9 claude) Ethereum Post-Quantum Testnet Launches With 65K Validators - Bitcoin Foundation
+09/12 10:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista

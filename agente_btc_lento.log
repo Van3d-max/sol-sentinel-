@@ -3550,3 +3550,9 @@
 09/12 09:45:48 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 09/12 09:45:48 INFO       (-0.6 r0.9 claude) GameStop Dumps Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors 
 09/12 09:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
+09/12 10:45:48 INFO    === btc_lento (BTC-EUR) ===
+09/12 10:45:48 INFO    Prezzo 44719.42 | medie 47958.21/54986.83 trend GIU | notizie -0.12 su 111 (2 nuove, 2 da Claude) | 0.1s
+09/12 10:45:48 INFO       (+0.6 r1.0 claude) Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month - The Block
+09/12 10:45:48 INFO       (-0.6 r0.9 claude) GameStop Dumps All Bitcoin Holdings—Sells $329 Million Worth At Nearly 20% Loss - Forbes
+09/12 10:45:48 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+09/12 10:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
