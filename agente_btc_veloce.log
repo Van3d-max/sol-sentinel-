@@ -14182,3 +14182,9 @@
 09/12 09:15:50 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 09/12 09:15:50 INFO       (+0.4 r1.0 claude) Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows
 09/12 09:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+09/12 09:31:11 INFO    === btc_veloce (BTC-EUR) ===
+09/12 09:31:11 INFO    Prezzo 44463.22 | medie 44441.40/44081.67 trend SU | notizie -0.13 su 78 (3 nuove, 3 da Claude) | 0.1s
+09/12 09:31:11 INFO       (-0.6 r0.9 claude) Bitcoin Treasury Firms Are Turning Into Sellers - www.blockhead.co
+09/12 09:31:11 INFO       (-0.5 r1.0 claude) BTC Price Prediction: Crash Exposes Bitcoin Seller Divide - Bitcoin Foundation
+09/12 09:31:11 INFO       (+0.4 r1.0 claude) Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows
+09/12 09:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
