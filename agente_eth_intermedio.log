@@ -4059,3 +4059,10 @@
 09/12 01:45:45 INFO       (-0.4 r0.8 claude) Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Fun
 09/12 01:45:45 INFO       (+0.2 r0.6 claude) Qivalis begins issuing euro stablecoin on Ethereum - grafa.com
 09/12 01:45:45 INFO    -> ATTENDI: trend orario non rialzista
+09/12 02:45:45 INFO    === eth_intermedio (ETH-EUR) ===
+09/12 02:45:46 INFO    Trend superiore (ONE_DAY): GIU
+09/12 02:45:46 INFO    Prezzo 1302.55 | medie 1322.31/1336.45 trend GIU | notizie -0.02 su 67 (1 nuove, 1 da Claude) | 0.3s
+09/12 02:45:46 INFO       (-0.6 r0.9 claude) Ethereum Price Faces Risk Amid 16-Day ETF Outflow Streak - Cryptonews.net
+09/12 02:45:46 INFO       (-0.4 r0.8 claude) Ethereum Foundation Warns of Critical BN254 Cryptography Weakness, Requests Tornado Cash Users to Withdraw Fun
+09/12 02:45:46 INFO       (+0.1 r0.9 claude) Ethereum Foundation targets early 2027 for quantum security upgrade - The Economic Times
+09/12 02:45:46 INFO    -> ATTENDI: trend orario non rialzista

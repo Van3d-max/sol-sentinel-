@@ -4086,3 +4086,10 @@
 09/12 01:45:47 INFO       (+0.3 r0.9 claude) Bitcoin: The Whales Have Arrived - Bitcoin Magazine
 09/12 01:45:47 INFO       (-0.4 r0.8 claude) GameStop empties Bitcoin holdings less than 18 months after first buy
 09/12 01:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+09/12 02:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+09/12 02:45:48 INFO    Trend superiore (ONE_DAY): GIU
+09/12 02:45:48 INFO    Prezzo 43382.90 | medie 43628.24/43640.24 trend GIU | notizie -0.12 su 88 (1 nuove, 1 da Claude) | 0.4s
+09/12 02:45:48 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
+09/12 02:45:48 INFO       (-0.3 r0.9 claude) GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 - Benzinga
+09/12 02:45:48 INFO       (-0.4 r0.9 claude) GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost
+09/12 02:45:48 INFO    -> ATTENDI: trend orario non rialzista
