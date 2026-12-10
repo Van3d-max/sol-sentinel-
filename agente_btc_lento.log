@@ -3658,3 +3658,9 @@
 10/12 03:45:53 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
 10/12 03:45:53 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
 10/12 03:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
+10/12 04:45:48 INFO    === btc_lento (BTC-EUR) ===
+10/12 04:45:48 INFO    Prezzo 45020.06 | medie 47106.90/54294.39 trend GIU | notizie +0.01 su 115 (0 nuove, 0 da Claude) | 0.1s
+10/12 04:45:48 INFO       (-0.7 r0.9 claude) Bitcoin Falls Back Below $50,000 After Fed Rate Hike - Moomoo
+10/12 04:45:48 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
+10/12 04:45:48 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+10/12 04:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista

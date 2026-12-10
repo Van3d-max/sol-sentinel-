@@ -4177,3 +4177,10 @@
 10/12 03:45:49 INFO       (-0.5 r0.9 claude) Solana Price Forecast — SOL-USD ($62.62) $69.90 Upside Target on FOMC Hike and $12.2M ETF Outflow - TradingNEW
 10/12 03:45:49 INFO       (-0.5 r1.0 claude) Solana (SOL): FTX Wallet Sends 258,450 SOL Worth $15.65M to Binance - Cryptonews.net
 10/12 03:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 04:45:44 INFO    === intermedio (SOL-EUR) ===
+10/12 04:45:44 INFO    Trend superiore (ONE_DAY): GIU
+10/12 04:45:44 INFO    Prezzo 56.2100 | medie 56.6295/55.6422 trend SU | notizie +0.08 su 53 (1 nuove, 1 da Claude) | 0.4s
+10/12 04:45:44 INFO       (+0.4 r0.9 claude) Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security - PYMNTS.com
+10/12 04:45:44 INFO       (-0.5 r1.0 claude) Solana (SOL): FTX Wallet Sends 258,450 SOL Worth $15.65M to Binance - Cryptonews.net
+10/12 04:45:44 INFO       (-0.1 r0.9 claude) Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge - AMBCrypto
+10/12 04:45:44 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
