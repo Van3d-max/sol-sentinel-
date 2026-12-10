@@ -14938,3 +14938,9 @@
 10/12 16:45:55 INFO       (+0.6 r1.0 claude) Bitcoin rises about 6.6% on Wednesday as gold tests its trend band - Kitco
 10/12 16:45:55 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin adds to losses following in line CPI report - CoinDesk
 10/12 16:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 17:01:26 INFO    === btc_veloce (BTC-EUR) ===
+10/12 17:01:26 INFO    Prezzo 44125.53 | medie 44089.64/44316.12 trend GIU | notizie -0.20 su 78 (4 nuove, 4 da Claude) | 0.3s
+10/12 17:01:26 INFO       (-0.7 r1.0 claude) Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets
+10/12 17:01:26 INFO       (-0.6 r1.0 claude) Bitcoin price slips below $48K as selling pressure returns - Crypto News
+10/12 17:01:26 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin adds to losses following in line CPI report - CoinDesk
+10/12 17:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
