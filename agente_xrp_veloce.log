@@ -14360,3 +14360,9 @@
 10/12 08:01:21 INFO    Prezzo 0.7476 | medie 0.748311/0.747038 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 10/12 08:01:21 INFO       (+0.1 r0.3 claude) Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps
 10/12 08:01:21 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+10/12 08:15:50 INFO    === xrp_veloce (XRP-EUR) ===
+10/12 08:15:51 INFO    Prezzo 0.7402 | medie 0.7477/0.746976 trend SU | notizie -0.01 su 35 (0 nuove, 0 da Claude) | 0.2s
+10/12 08:15:51 INFO       (-1.0 r0.6 claude) Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle to rise amid strong headwinds - FXStreet
+10/12 08:15:51 INFO       (+0.3 r0.7 claude) Ripple and Stellar outlook: XRP and XLM sustain rebounds as bearish pressure eases - www.tmgm.com
+10/12 08:15:51 INFO       (+0.3 r0.6 claude) XRP and XLM outlook: Ripple and Stellar hold rebound as bearish momentum fades - FXStreet
+10/12 08:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
