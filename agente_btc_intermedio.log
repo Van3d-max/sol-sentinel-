@@ -4261,3 +4261,10 @@
 10/12 02:45:51 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
 10/12 02:45:51 INFO       (+0.5 r1.0 claude) Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?
 10/12 02:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 03:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 03:45:53 INFO    Trend superiore (ONE_DAY): GIU
+10/12 03:45:53 INFO    Prezzo 45012.00 | medie 45666.43/44419.61 trend SU | notizie +0.07 su 96 (1 nuove, 1 da Claude) | 0.3s
+10/12 03:45:53 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
+10/12 03:45:53 INFO       (+0.5 r0.9 claude) BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be D
+10/12 03:45:53 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
+10/12 03:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

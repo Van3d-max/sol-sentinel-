@@ -3652,3 +3652,9 @@
 10/12 02:45:51 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
 10/12 02:45:51 INFO       (+0.5 r0.9 claude) BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be D
 10/12 02:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
+10/12 03:45:53 INFO    === btc_lento (BTC-EUR) ===
+10/12 03:45:53 INFO    Prezzo 45012.00 | medie 47106.90/54294.39 trend GIU | notizie +0.04 su 118 (1 nuove, 1 da Claude) | 0.1s
+10/12 03:45:53 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
+10/12 03:45:53 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+10/12 03:45:53 INFO       (-0.6 r0.9 claude) Bitcoin Drops on NSA Encryption Warning - WSJ
+10/12 03:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
