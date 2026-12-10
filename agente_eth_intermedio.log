@@ -4255,3 +4255,10 @@
 10/12 05:45:51 INFO       (-0.4 r0.9 claude) Ethereum (ETHUSD) Faces Signals That Could Threaten Its Recent Gains – Analysis –10-12-2026 - Economies.com
 10/12 05:45:51 INFO       (+0.6 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
 10/12 05:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 06:46:00 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 06:46:00 INFO    Trend superiore (ONE_DAY): GIU
+10/12 06:46:00 INFO    Prezzo 1365.94 | medie 1370.76/1340.62 trend SU | notizie +0.12 su 74 (1 nuove, 1 da Claude) | 0.3s
+10/12 06:46:00 INFO       (+0.5 r1.0 claude) Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News
+10/12 06:46:00 INFO       (+0.6 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
+10/12 06:46:00 INFO       (-0.3 r0.4 claude) Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals
+10/12 06:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

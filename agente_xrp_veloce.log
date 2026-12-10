@@ -14328,3 +14328,9 @@
 10/12 06:31:13 INFO    === xrp_veloce (XRP-EUR) ===
 10/12 06:31:13 INFO    Prezzo 0.7474 | medie 0.747867/0.744648 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 10/12 06:31:13 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+10/12 06:46:03 INFO    === xrp_veloce (XRP-EUR) ===
+10/12 06:46:03 INFO    Prezzo 0.7483 | medie 0.747944/0.744914 trend SU | notizie +0.07 su 34 (0 nuove, 0 da Claude) | 0.3s
+10/12 06:46:03 INFO       (+0.3 r0.7 claude) Ripple and Stellar outlook: XRP and XLM sustain rebounds as bearish pressure eases - www.tmgm.com
+10/12 06:46:03 INFO       (+0.3 r0.6 claude) XRP and XLM outlook: Ripple and Stellar hold rebound as bearish momentum fades - FXStreet
+10/12 06:46:03 INFO       (+0.5 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
+10/12 06:46:03 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)

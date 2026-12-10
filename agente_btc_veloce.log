@@ -14692,3 +14692,9 @@
 10/12 06:31:12 INFO       (+0.2 r0.9 claude) Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases
 10/12 06:31:12 INFO       (-0.2 r0.6 claude) How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic
 10/12 06:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 06:46:02 INFO    === btc_veloce (BTC-EUR) ===
+10/12 06:46:02 INFO    Prezzo 44798.84 | medie 44790.73/44913.41 trend GIU | notizie -0.06 su 85 (1 nuove, 1 da Claude) | 0.2s
+10/12 06:46:02 INFO       (-0.7 r0.9 claude) Bitcoin Falls Back Below $50,000 After Fed Rate Hike - Moomoo
+10/12 06:46:02 INFO       (-0.5 r0.9 claude) BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk
+10/12 06:46:02 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
+10/12 06:46:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
