@@ -14957,3 +14957,9 @@
 10/12 20:15:52 INFO       (-0.6 r0.8 claude) BitMine Stock Falls as Crypto Sell-Off Weighs on Ethereum Holdings - Benzinga
 10/12 20:15:52 INFO       (+0.5 r1.0 claude) Tom Lee’s BitMine Nears 5% of Ethereum Supply as Popular Analyst Eyes $2,800 Rebound - CCN.com
 10/12 20:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+10/12 20:31:08 INFO    === eth_veloce (ETH-EUR) ===
+10/12 20:31:08 INFO    Prezzo 1369.11 | medie 1362.56/1360.26 trend SU | notizie -0.07 su 70 (3 nuove, 3 da Claude) | 0.3s
+10/12 20:31:08 INFO       (-0.4 r0.9 claude) Ethereum Will 'Never Generate Enough’ Fees to Justify $200B Valuation: Delphi Digital - Benzinga
+10/12 20:31:08 INFO       (-0.6 r0.8 claude) BitMine Stock Falls as Crypto Sell-Off Weighs on Ethereum Holdings - Benzinga
+10/12 20:31:08 INFO       (-0.3 r0.9 claude) Ethereum Will 'Never Generate Enough’ Fees to Justify $200B Valuation: Delphi Digital - TradingView
+10/12 20:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)

@@ -14645,3 +14645,9 @@
 10/12 20:15:56 INFO       (-0.5 r1.0 claude) XRP Price Prediction: XRP Faces Limited Upside as Weekly Net Outflows Surge to 11-Month High - FXEmpire
 10/12 20:15:56 INFO       (-0.2 r1.0 claude) What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve? - 24/7 Wall St.
 10/12 20:15:56 INFO    -> ATTENDI: obiettivo +1.45% sotto il minimo +2.20% (commissioni)
+10/12 20:31:11 INFO    === xrp_veloce (XRP-EUR) ===
+10/12 20:31:11 INFO    Prezzo 0.738 | medie 0.738656/0.738529 trend SU | notizie -0.04 su 36 (1 nuove, 1 da Claude) | 0.4s
+10/12 20:31:11 INFO       (-0.4 r0.8 claude) Ripple ally SBI down $113M in XRP treasury stock Evernorth - Protos | Informed crypto news
+10/12 20:31:11 INFO       (+0.3 r0.9 claude) Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks? - 24/7 Wall St.
+10/12 20:31:11 INFO       (-0.5 r1.0 claude) XRP Price Prediction: XRP Faces Limited Upside as Weekly Net Outflows Surge to 11-Month High - FXEmpire
+10/12 20:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
