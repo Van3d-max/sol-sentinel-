@@ -14662,3 +14662,9 @@
 10/12 05:15:55 INFO       (-0.5 r0.9 claude) BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk
 10/12 05:15:55 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
 10/12 05:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 05:31:04 INFO    === btc_veloce (BTC-EUR) ===
+10/12 05:31:04 INFO    Prezzo 44669.58 | medie 44925.21/45155.81 trend GIU | notizie -0.09 su 94 (2 nuove, 2 da Claude) | 0.1s
+10/12 05:31:04 INFO       (-0.7 r0.9 claude) Bitcoin Falls Back Below $50,000 After Fed Rate Hike - Moomoo
+10/12 05:31:04 INFO       (-0.5 r0.9 claude) BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk
+10/12 05:31:04 INFO       (-0.2 r1.0 claude) Bitcoin technical outlook after short-lived bounce above $50k - Yahoo Finance
+10/12 05:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
