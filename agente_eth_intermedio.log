@@ -4276,3 +4276,10 @@
 10/12 08:45:47 INFO       (+0.5 r1.0 claude) Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News
 10/12 08:45:47 INFO       (+0.1 r0.9 claude) Vitalik Buterin proposes Ethereum’s last major cryptographic overhaul for 2027–2028 - Crypto News
 10/12 08:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 09:45:44 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 09:45:45 INFO    Trend superiore (ONE_DAY): GIU
+10/12 09:45:45 INFO    Prezzo 1345.95 | medie 1373.61/1341.97 trend SU | notizie +0.11 su 71 (0 nuove, 0 da Claude) | 0.2s
+10/12 09:45:45 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
+10/12 09:45:45 INFO       (+0.5 r1.0 claude) Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News
+10/12 09:45:45 INFO       (+0.3 r0.5 claude) Hong Kong expands tax breaks to Bitcoin and Ethereum investments - Crypto News
+10/12 09:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
