@@ -14638,3 +14638,9 @@
 10/12 04:15:49 INFO       (-0.6 r0.9 claude) Bitcoin falls back below $50k as post-Fed rebound stalls - Yahoo Finance
 10/12 04:15:49 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
 10/12 04:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 04:31:05 INFO    === btc_veloce (BTC-EUR) ===
+10/12 04:31:06 INFO    Prezzo 44896.35 | medie 44988.02/45423.86 trend GIU | notizie +0.04 su 91 (0 nuove, 0 da Claude) | 0.2s
+10/12 04:31:06 INFO       (+0.6 r1.0 claude) As Bitcoin Cracks $50,000 Long Positions Approach Record Highs - BeInCrypto
+10/12 04:31:06 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M - Bitcoin News
+10/12 04:31:06 INFO       (+0.5 r0.9 claude) BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be D
+10/12 04:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
