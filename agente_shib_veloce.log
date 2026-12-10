@@ -14254,3 +14254,9 @@
 10/12 20:31:11 INFO    === shib_veloce (SHIB-EUR) ===
 10/12 20:31:12 INFO    Prezzo 3.04e-06 | medie 3.04e-06/3.03762e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 10/12 20:31:12 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
+10/12 20:45:56 INFO    === shib_veloce (SHIB-EUR) ===
+10/12 20:45:56 INFO    Prezzo 3.03e-06 | medie 3.03778e-06/3.03762e-06 trend SU | notizie -0.14 su 8 (1 nuove, 1 da Claude) | 0.3s
+10/12 20:45:56 INFO       (-0.3 r1.0 claude) Can Shiba Inu Still Reach $0.00001 After Its Latest Crash? - 24/7 Wall St.
+10/12 20:45:56 INFO       (-0.6 r1.0 claude) Shiba Inu Exchange Deposits Jump 500%, Net Inflow Turns Positive as Sell Risk Builds - BigGo Finance
+10/12 20:45:56 INFO       (+0.2 r1.0 claude) Shiba Inu briefly topped a $2 billion market va... - Pluang
+10/12 20:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
