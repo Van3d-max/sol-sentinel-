@@ -3634,3 +3634,9 @@
 09/12 23:45:55 INFO       (-0.8 r0.9 claude) Cryptocurrencies: Bitcoin Plummets to Lowest Level Since Early 2024 - ETF Database
 09/12 23:45:55 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
 09/12 23:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista
+10/12 00:45:51 INFO    === btc_lento (BTC-EUR) ===
+10/12 00:45:51 INFO    Prezzo 45937.92 | medie 47106.90/54294.39 trend GIU | notizie +0.04 su 122 (4 nuove, 4 da Claude) | 0.1s
+10/12 00:45:51 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+10/12 00:45:51 INFO       (+0.5 r1.0 claude) Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?
+10/12 00:45:51 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Gaining Again - Nasdaq
+10/12 00:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista

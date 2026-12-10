@@ -14483,3 +14483,9 @@
 10/12 00:30:59 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - FXStreet
 10/12 00:30:59 INFO       (-0.4 r0.6 claude) Google's New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP? - 24/7 Wall St.
 10/12 00:30:59 INFO    -> ATTENDI: obiettivo +1.90% sotto il minimo +2.20% (commissioni)
+10/12 00:45:47 INFO    === eth_veloce (ETH-EUR) ===
+10/12 00:45:47 INFO    Prezzo 1377.64 | medie 1384.12/1380.33 trend SU | notizie +0.11 su 73 (1 nuove, 1 da Claude) | 0.3s
+10/12 00:45:47 INFO       (+0.4 r1.0 claude) $1,243 May Have Marked ETH Bottom After Buy Signal: Ethereum Price Forecast - www.tmgm.com
+10/12 00:45:47 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast: ETH may have bottomed at $1,243 after triggering buy signal - FXStreet
+10/12 00:45:47 INFO       (-0.4 r0.6 claude) Google's New Quantum Research Raises Concerns About Bitcoin and Ethereum. What About XRP? - 24/7 Wall St.
+10/12 00:45:47 INFO    -> ATTENDI: obiettivo +1.84% sotto il minimo +2.20% (commissioni)
