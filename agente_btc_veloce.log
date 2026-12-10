@@ -14800,3 +14800,9 @@
 10/12 11:01:19 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 10/12 11:01:19 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
 10/12 11:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 11:15:49 INFO    === btc_veloce (BTC-EUR) ===
+10/12 11:15:49 INFO    Prezzo 44286.46 | medie 44028.40/44335.83 trend GIU | notizie -0.11 su 81 (1 nuove, 1 da Claude) | 0.2s
+10/12 11:15:49 INFO       (+0.6 r1.0 claude) Bitcoin rises 7% and trades above 50,000 dollars - Plataforma Media
+10/12 11:15:49 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
+10/12 11:15:49 INFO       (+0.4 r0.9 claude) BTC Price Prediction: $177M Whale Buy Ahead of US CPI - Bitcoin Foundation
+10/12 11:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
