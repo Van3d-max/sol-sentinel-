@@ -14783,3 +14783,9 @@
 10/12 13:01:22 INFO       (+0.3 r1.0 claude) BitGo Reports 36.3% of Ethereum Supply Now Locked in Staking - Cryptonews.net
 10/12 13:01:22 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
 10/12 13:01:22 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+10/12 13:15:49 INFO    === eth_veloce (ETH-EUR) ===
+10/12 13:15:49 INFO    Prezzo 1361.36 | medie 1356.36/1351.29 trend SU | notizie -0.03 su 59 (0 nuove, 0 da Claude) | 0.2s
+10/12 13:15:49 INFO       (-0.5 r1.0 claude) Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning - TradingView
+10/12 13:15:49 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
+10/12 13:15:49 INFO       (-0.3 r0.5 claude) IBC Eureka Bridge Paused After Ethereum Security Warning - The Defiant
+10/12 13:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
