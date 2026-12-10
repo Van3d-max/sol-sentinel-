@@ -4401,3 +4401,10 @@
 10/12 22:45:48 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? BTC Falls 7% as US Stocks Slide - Bitcoin Foundation
 10/12 22:45:48 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg
 10/12 22:45:48 INFO    -> ATTENDI: trend orario non rialzista
+10/12 23:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 23:45:49 INFO    Trend superiore (ONE_DAY): GIU
+10/12 23:45:49 INFO    Prezzo 43648.55 | medie 44253.95/44702.11 trend GIU | notizie -0.16 su 85 (2 nuove, 2 da Claude) | 0.3s
+10/12 23:45:49 INFO       (-0.7 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+10/12 23:45:49 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+10/12 23:45:49 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? BTC Falls 7% as US Stocks Slide - Bitcoin Foundation
+10/12 23:45:49 INFO    -> ATTENDI: trend orario non rialzista
