@@ -14684,3 +14684,9 @@
 10/12 22:01:20 INFO    === xrp_veloce (XRP-EUR) ===
 10/12 22:01:20 INFO    Prezzo 0.7327 | medie 0.734711/0.736967 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 10/12 22:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 22:15:54 INFO    === xrp_veloce (XRP-EUR) ===
+10/12 22:15:54 INFO    Prezzo 0.7319 | medie 0.733967/0.736633 trend GIU | notizie +0.01 su 37 (4 nuove, 4 da Claude) | 0.3s
+10/12 22:15:54 INFO       (-0.4 r0.8 claude) Ripple ally SBI down $113M in XRP treasury stock Evernorth - Protos | Informed crypto news
+10/12 22:15:54 INFO       (+0.3 r0.9 claude) Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks? - 24/7 Wall St.
+10/12 22:15:54 INFO       (+0.4 r0.8 claude) XRP Used as Collateral in First Real-World Canton Network Business Loan - BigGo Finance
+10/12 22:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
