@@ -4311,3 +4311,10 @@
 10/12 21:45:54 INFO       (+0.3 r0.9 claude) Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks? - 24/7 Wall St.
 10/12 21:45:54 INFO       (-0.5 r1.0 claude) XRP Price Prediction: XRP Faces Limited Upside as Weekly Net Outflows Surge to 11-Month High - FXEmpire
 10/12 21:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 22:45:51 INFO    === xrp_intermedio (XRP-EUR) ===
+10/12 22:45:51 INFO    Trend superiore (ONE_DAY): GIU
+10/12 22:45:51 INFO    Prezzo 0.7255 | medie 0.740735/0.738756 trend SU | notizie +0.05 su 38 (3 nuove, 3 da Claude) | 0.4s
+10/12 22:45:51 INFO       (-0.4 r0.8 claude) Ripple ally SBI down $113M in XRP treasury stock Evernorth - Protos | Informed crypto news
+10/12 22:45:51 INFO       (+0.2 r0.9 claude) What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - Yahoo Finance
+10/12 22:45:51 INFO       (+0.2 r0.9 claude) What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.
+10/12 22:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

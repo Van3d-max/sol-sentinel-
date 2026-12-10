@@ -4394,3 +4394,10 @@
 10/12 21:45:53 INFO       (-0.7 r0.9 claude) Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3% - CoinDesk
 10/12 21:45:53 INFO       (-0.7 r0.8 claude) Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero” - Ya
 10/12 21:45:53 INFO    -> ATTENDI: trend orario non rialzista
+10/12 22:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 22:45:48 INFO    Trend superiore (ONE_DAY): GIU
+10/12 22:45:48 INFO    Prezzo 43654.91 | medie 44321.94/44703.41 trend GIU | notizie -0.17 su 87 (1 nuove, 1 da Claude) | 0.4s
+10/12 22:45:48 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+10/12 22:45:48 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? BTC Falls 7% as US Stocks Slide - Bitcoin Foundation
+10/12 22:45:48 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg
+10/12 22:45:48 INFO    -> ATTENDI: trend orario non rialzista

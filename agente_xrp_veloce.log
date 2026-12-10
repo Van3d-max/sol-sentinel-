@@ -14693,3 +14693,9 @@
 10/12 22:31:03 INFO    === xrp_veloce (XRP-EUR) ===
 10/12 22:31:03 INFO    Prezzo 0.7333 | medie 0.733278/0.736457 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 10/12 22:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 22:45:50 INFO    === xrp_veloce (XRP-EUR) ===
+10/12 22:45:51 INFO    Prezzo 0.7255 | medie 0.7319/0.735867 trend GIU | notizie +0.05 su 38 (3 nuove, 3 da Claude) | 0.2s
+10/12 22:45:51 INFO       (-0.4 r0.8 claude) Ripple ally SBI down $113M in XRP treasury stock Evernorth - Protos | Informed crypto news
+10/12 22:45:51 INFO       (+0.2 r0.9 claude) What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - Yahoo Finance
+10/12 22:45:51 INFO       (+0.2 r0.9 claude) What Has Kept XRP Above Its 2022 Low During the Latest Crypto Crash? - 24/7 Wall St.
+10/12 22:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
