@@ -3712,3 +3712,9 @@
 10/12 12:45:59 INFO       (-0.7 r0.9 claude) Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
 10/12 12:45:59 INFO       (-0.7 r1.0 claude) Bitcoin comes under renewed pressure as the macro backdrop remains negative following the FOMC - investingLive
 10/12 12:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista
+10/12 13:45:54 INFO    === btc_lento (BTC-EUR) ===
+10/12 13:45:54 INFO    Prezzo 44354.91 | medie 47106.90/54294.39 trend GIU | notizie -0.22 su 100 (5 nuove, 5 da Claude) | 0.1s
+10/12 13:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Tumbles Over 3% After Fed Rate Hike Spooks Investors -- Update - Moomoo
+10/12 13:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Loses $50K After Fed Hike, Nears Record 10th Red Week - Bitbo
+10/12 13:45:54 INFO       (-0.7 r0.9 claude) Bitcoin falls as Fed signals more rate hikes and Nscale halts construction at Anthropic site - Quartz
+10/12 13:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
