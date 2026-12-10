@@ -4283,3 +4283,10 @@
 10/12 17:45:56 INFO       (+0.4 r0.9 claude) Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart - CCN.com
 10/12 17:45:56 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: Lower leverage ratio leaves XRP under pressure - www.tmgm.com
 10/12 17:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 18:45:54 INFO    === xrp_intermedio (XRP-EUR) ===
+10/12 18:45:54 INFO    Trend superiore (ONE_DAY): GIU
+10/12 18:45:54 INFO    Prezzo 0.7397 | medie 0.74249/0.738278 trend SU | notizie -0.03 su 38 (1 nuove, 1 da Claude) | 0.3s
+10/12 18:45:54 INFO       (-0.5 r1.0 claude) XRP Price Prediction: XRP Faces Limited Upside as Weekly Net Outflows Surge to 11-Month High - FXEmpire
+10/12 18:45:54 INFO       (-0.2 r1.0 claude) What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve? - 24/7 Wall St.
+10/12 18:45:54 INFO       (+0.4 r0.9 claude) Ripple Restores China Payments as Under Fire Commentator Shares Viral $333 XRP Chart - CCN.com
+10/12 18:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

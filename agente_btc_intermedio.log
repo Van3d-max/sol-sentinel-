@@ -4366,3 +4366,10 @@
 10/12 17:45:55 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48,000 Again: Interest Rates Are a Bigger Risk Than A.I. - www.trendingtopics.eu
 10/12 17:45:55 INFO       (-0.8 r0.9 claude) Bitcoin treasury bust hits Nakamoto and Metaplanet as MARA sells $3 billion - CoinDesk
 10/12 17:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 18:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 18:45:52 INFO    Trend superiore (ONE_DAY): GIU
+10/12 18:45:52 INFO    Prezzo 44027.53 | medie 44676.23/44650.85 trend SU | notizie -0.27 su 87 (5 nuove, 5 da Claude) | 0.3s
+10/12 18:45:52 INFO       (-0.8 r1.0 claude) Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally - Barron's
+10/12 18:45:52 INFO       (-0.8 r0.9 claude) Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets - Yahoo Finance
+10/12 18:45:52 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets
+10/12 18:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
