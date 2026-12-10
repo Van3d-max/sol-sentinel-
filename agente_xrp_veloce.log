@@ -14206,3 +14206,9 @@
 10/12 01:01:12 INFO       (-0.3 r1.0 claude) Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - 24/7 Wall St.
 10/12 01:01:12 INFO       (+0.3 r1.0 claude) XRP Is Up 12% Against Bitcoin in a Month. Can It Keep Up By End of December? - 24/7 Wall St.
 10/12 01:01:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+10/12 01:15:50 INFO    === xrp_veloce (XRP-EUR) ===
+10/12 01:15:50 INFO    Prezzo 0.7426 | medie 0.745822/0.7462 trend GIU | notizie -0.03 su 45 (1 nuove, 1 da Claude) | 0.2s
+10/12 01:15:50 INFO       (-0.3 r1.0 claude) Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - Yahoo Finance
+10/12 01:15:50 INFO       (-0.3 r1.0 claude) Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - 24/7 Wall St.
+10/12 01:15:50 INFO       (+0.3 r1.0 claude) XRP Is Up 12% Against Bitcoin in a Month. Can It Keep Up By End of December? - 24/7 Wall St.
+10/12 01:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
