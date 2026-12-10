@@ -15010,3 +15010,9 @@
 10/12 19:45:53 INFO       (-0.8 r1.0 claude) Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally - Barron's
 10/12 19:45:53 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48,000 After 3.7% US Inflation Print - The Defiant
 10/12 19:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 20:01:20 INFO    === btc_veloce (BTC-EUR) ===
+10/12 20:01:20 INFO    Prezzo 44119.02 | medie 44034.71/44065.75 trend GIU | notizie -0.21 su 89 (4 nuove, 4 da Claude) | 0.3s
+10/12 20:01:20 INFO       (-0.7 r1.0 claude) Bitcoin Slides Below $48K as US Inflation Weighs on Crypto - Yahoo Finance
+10/12 20:01:20 INFO       (-0.7 r0.9 claude) Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3% - CoinDesk
+10/12 20:01:20 INFO       (-0.8 r1.0 claude) Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally - Barron's
+10/12 20:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
