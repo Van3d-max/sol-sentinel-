@@ -4359,3 +4359,10 @@
 10/12 16:45:55 INFO       (+0.6 r1.0 claude) Bitcoin rises about 6.6% on Wednesday as gold tests its trend band - Kitco
 10/12 16:45:55 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin adds to losses following in line CPI report - CoinDesk
 10/12 16:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 17:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 17:45:55 INFO    Trend superiore (ONE_DAY): GIU
+10/12 17:45:55 INFO    Prezzo 44175.72 | medie 44771.32/44623.28 trend SU | notizie -0.22 su 80 (2 nuove, 2 da Claude) | 0.4s
+10/12 17:45:55 INFO       (-0.8 r1.0 claude) Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally - Barron's
+10/12 17:45:55 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48,000 Again: Interest Rates Are a Bigger Risk Than A.I. - www.trendingtopics.eu
+10/12 17:45:55 INFO       (-0.8 r0.9 claude) Bitcoin treasury bust hits Nakamoto and Metaplanet as MARA sells $3 billion - CoinDesk
+10/12 17:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
