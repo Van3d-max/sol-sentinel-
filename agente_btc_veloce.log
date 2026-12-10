@@ -14830,3 +14830,9 @@
 10/12 12:15:51 INFO       (-0.8 r1.0 claude) Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause - unchainedcrypto.com
 10/12 12:15:51 INFO       (-0.6 r1.0 claude) BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk
 10/12 12:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 12:31:11 INFO    === btc_veloce (BTC-EUR) ===
+10/12 12:31:11 INFO    Prezzo 44378.34 | medie 44255.31/44239.09 trend SU | notizie -0.21 su 81 (3 nuove, 3 da Claude) | 0.3s
+10/12 12:31:11 INFO       (-0.7 r0.9 claude) Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
+10/12 12:31:11 INFO       (-0.8 r1.0 claude) Bitcoin Drops Under $50,000 Again After Fed Hike and Nscale Data Center Pause - unchainedcrypto.com
+10/12 12:31:11 INFO       (-0.6 r1.0 claude) BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk
+10/12 12:31:11 INFO    -> ATTENDI: notizia shock: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
