@@ -14530,3 +14530,9 @@
 09/12 23:45:55 INFO       (-0.4 r0.9 claude) Bitcoin is down 45% since Ray Dalio's quantum warning - Yahoo Finance
 09/12 23:45:55 INFO       (-0.6 r0.9 claude) Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts - The Block
 09/12 23:45:55 INFO    -> ATTENDI: obiettivo +2.08% sotto il minimo +2.20% (commissioni)
+10/12 00:01:44 INFO    === btc_veloce (BTC-EUR) ===
+10/12 00:01:44 INFO    Prezzo 46267.84 | medie 46165.33/46078.71 trend SU | notizie -0.04 su 29 (1 nuove, 1 da Claude) | 0.3s
+10/12 00:01:44 INFO       (-0.2 r0.6 claude) How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic
+10/12 00:01:44 INFO       (-0.3 r0.7 claude) Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue
+10/12 00:01:44 INFO       (-0.5 r0.4 claude) Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027
+10/12 00:01:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
