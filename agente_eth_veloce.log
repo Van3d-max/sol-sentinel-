@@ -14813,3 +14813,9 @@
 10/12 14:15:51 INFO       (-0.5 r1.0 claude) Why Is Ethereum Dropping Right Now - LiteFinance
 10/12 14:15:51 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
 10/12 14:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+10/12 14:31:06 INFO    === eth_veloce (ETH-EUR) ===
+10/12 14:31:07 INFO    Prezzo 1364.50 | medie 1358.13/1353.51 trend SU | notizie -0.01 su 59 (1 nuove, 1 da Claude) | 0.3s
+10/12 14:31:07 INFO       (-0.5 r1.0 claude) Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning - TradingView
+10/12 14:31:07 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
+10/12 14:31:07 INFO       (-0.3 r0.5 claude) IBC Eureka Bridge Paused After Ethereum Security Warning - The Defiant
+10/12 14:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
