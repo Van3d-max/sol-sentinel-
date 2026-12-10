@@ -14113,3 +14113,9 @@
 10/12 14:31:10 INFO    === shib_veloce (SHIB-EUR) ===
 10/12 14:31:10 INFO    Prezzo 3.05e-06 | medie 3.03222e-06/3.0381e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 10/12 14:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 14:46:01 INFO    === shib_veloce (SHIB-EUR) ===
+10/12 14:46:01 INFO    Prezzo 3.05e-06 | medie 3.03444e-06/3.03952e-06 trend GIU | notizie +0.09 su 7 (1 nuove, 1 da Claude) | 0.3s
+10/12 14:46:01 INFO       (+0.2 r1.0 claude) 500% Surge in Shiba Inu (SHIB): Bears Getting Angry - TradingView
+10/12 14:46:01 INFO       (+0.4 r1.0 claude) Shiba Inu market cap back above $2 billion after slump; will Santa rally continue? - 디지털투데이
+10/12 14:46:01 INFO       (+0.2 r0.8 claude) Shiba Inu pushes to introduce quantum-resistant accounts on Shibarium - 디지털투데이
+10/12 14:46:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
