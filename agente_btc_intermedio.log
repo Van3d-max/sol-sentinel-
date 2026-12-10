@@ -4247,3 +4247,10 @@
 10/12 00:45:51 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Gaining Again - Nasdaq
 10/12 00:45:51 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Gaining Again - The Motley Fool
 10/12 00:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 01:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 01:45:50 INFO    Trend superiore (ONE_DAY): GIU
+10/12 01:45:50 INFO    Prezzo 45056.68 | medie 45553.80/44359.85 trend SU | notizie +0.07 su 97 (1 nuove, 1 da Claude) | 0.3s
+10/12 01:45:50 INFO       (+0.5 r1.0 claude) Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?
+10/12 01:45:50 INFO       (+0.5 r1.0 claude) Why Bitcoin Is Gaining Again - Nasdaq
+10/12 01:45:50 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases - CoinDesk
+10/12 01:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
