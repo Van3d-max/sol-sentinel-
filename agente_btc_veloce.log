@@ -14794,3 +14794,9 @@
 10/12 10:45:53 INFO       (+0.4 r0.9 claude) BTC Price Prediction: $177M Whale Buy Ahead of US CPI - Bitcoin Foundation
 10/12 10:45:53 INFO       (-0.4 r0.8 claude) Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops. - TIKR.com
 10/12 10:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 11:01:18 INFO    === btc_veloce (BTC-EUR) ===
+10/12 11:01:19 INFO    Prezzo 44070.57 | medie 43981.25/44355.37 trend GIU | notizie -0.13 su 85 (2 nuove, 2 da Claude) | 0.2s
+10/12 11:01:19 INFO       (+0.6 r1.0 claude) Bitcoin rises 7% and trades above 50,000 dollars - Plataforma Media
+10/12 11:01:19 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+10/12 11:01:19 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
+10/12 11:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
