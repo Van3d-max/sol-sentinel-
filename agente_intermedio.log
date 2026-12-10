@@ -4163,3 +4163,10 @@
 10/12 01:45:46 INFO       (-0.5 r1.0 claude) Solana (SOL): FTX Wallet Sends 258,450 SOL Worth $15.65M to Binance - Cryptonews.net
 10/12 01:45:46 INFO       (+0.3 r0.5 claude) ZetaChain to Migrate ZETA to Solana, Launch AI Finance Service Zeta Labs - bloomingbit
 10/12 01:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 02:45:45 INFO    === intermedio (SOL-EUR) ===
+10/12 02:45:45 INFO    Trend superiore (ONE_DAY): GIU
+10/12 02:45:45 INFO    Prezzo 56.0100 | medie 56.5420/55.5728 trend SU | notizie +0.15 su 54 (0 nuove, 0 da Claude) | 0.4s
+10/12 02:45:45 INFO       (+0.4 r0.9 claude) Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security - PYMNTS.com
+10/12 02:45:45 INFO       (-0.5 r1.0 claude) Solana (SOL): FTX Wallet Sends 258,450 SOL Worth $15.65M to Binance - Cryptonews.net
+10/12 02:45:45 INFO       (+0.3 r0.5 claude) ZetaChain to Migrate ZETA to Solana, Launch AI Finance Service Zeta Labs - bloomingbit
+10/12 02:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
