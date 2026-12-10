@@ -4262,3 +4262,10 @@
 10/12 06:46:00 INFO       (+0.6 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
 10/12 06:46:00 INFO       (-0.3 r0.4 claude) Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals
 10/12 06:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 07:46:01 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 07:46:02 INFO    Trend superiore (ONE_DAY): GIU
+10/12 07:46:02 INFO    Prezzo 1365.33 | medie 1372.47/1341.31 trend SU | notizie +0.11 su 71 (1 nuove, 1 da Claude) | 0.3s
+10/12 07:46:02 INFO       (+0.5 r1.0 claude) Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News
+10/12 07:46:02 INFO       (+0.1 r0.9 claude) Ethereum Foundation launches Kernel to prioritize funding for critical network infrastructure - Crypto News
+10/12 07:46:02 INFO       (+0.6 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
+10/12 07:46:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
