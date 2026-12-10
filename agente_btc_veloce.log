@@ -14686,3 +14686,9 @@
 10/12 06:15:58 INFO       (-0.5 r0.9 claude) BTC news: Prices drop to $49K ahead of U.S. inflation report - CoinDesk
 10/12 06:15:58 INFO       (-0.7 r1.0 claude) Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M - Bitcoin News
 10/12 06:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 06:31:12 INFO    === btc_veloce (BTC-EUR) ===
+10/12 06:31:12 INFO    Prezzo 44665.19 | medie 44799.81/44947.38 trend GIU | notizie +0.03 su 22 (0 nuove, 0 da Claude) | 0.3s
+10/12 06:31:12 INFO       (+0.5 r1.0 claude) Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?
+10/12 06:31:12 INFO       (+0.2 r0.9 claude) Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases
+10/12 06:31:12 INFO       (-0.2 r0.6 claude) How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic
+10/12 06:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
