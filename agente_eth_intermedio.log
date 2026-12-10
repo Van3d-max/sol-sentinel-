@@ -4283,3 +4283,10 @@
 10/12 09:45:45 INFO       (+0.5 r1.0 claude) Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News
 10/12 09:45:45 INFO       (+0.3 r0.5 claude) Hong Kong expands tax breaks to Bitcoin and Ethereum investments - Crypto News
 10/12 09:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 10:45:50 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 10:45:51 INFO    Trend superiore (ONE_DAY): GIU
+10/12 10:45:51 INFO    Prezzo 1346.57 | medie 1373.10/1342.31 trend SU | notizie +0.05 su 67 (3 nuove, 3 da Claude) | 0.3s
+10/12 10:45:51 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
+10/12 10:45:51 INFO       (-0.5 r0.4 claude) Bitcoin, Ethereum, XRP retreat: Hawkish Fed weighs on crypto today - www.tmgm.com
+10/12 10:45:51 INFO       (-0.5 r0.4 claude) Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com
+10/12 10:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

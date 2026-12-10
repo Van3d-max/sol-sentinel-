@@ -4310,3 +4310,10 @@
 10/12 09:45:48 INFO       (-0.6 r0.7 claude) Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K - TradingView
 10/12 09:45:48 INFO       (-0.5 r0.8 claude) Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency) - Seeking Alp
 10/12 09:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 10:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 10:45:53 INFO    Trend superiore (ONE_DAY): GIU
+10/12 10:45:53 INFO    Prezzo 43968.64 | medie 45559.09/44567.32 trend SU | notizie -0.17 su 85 (2 nuove, 2 da Claude) | 0.3s
+10/12 10:45:53 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
+10/12 10:45:53 INFO       (+0.4 r0.9 claude) BTC Price Prediction: $177M Whale Buy Ahead of US CPI - Bitcoin Foundation
+10/12 10:45:53 INFO       (-0.4 r0.8 claude) Strategy’s Bitcoin Pile Sits on an “Unrealized Loss of $24 Billion,” per Michael Batnick. Oops. - TIKR.com
+10/12 10:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
