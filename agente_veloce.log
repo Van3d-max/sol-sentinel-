@@ -22550,3 +22550,9 @@
 10/12 06:01:14 INFO    Prezzo 56.0300 | medie 55.9356/55.9919 trend GIU | notizie +0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
 10/12 06:01:14 INFO       (+0.3 r0.9 claude) Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad
 10/12 06:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 06:15:55 INFO    === veloce (SOL-EUR) ===
+10/12 06:15:55 INFO    Prezzo 55.9100 | medie 55.9422/55.9671 trend GIU | notizie +0.12 su 56 (4 nuove, 4 da Claude) | 0.1s
+10/12 06:15:55 INFO       (+0.3 r1.0 claude) Solana cuts account storage costs by 63% as third rent reduction goes live - Crypto News
+10/12 06:15:55 INFO       (+0.4 r0.9 claude) Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security - PYMNTS.com
+10/12 06:15:55 INFO       (+0.4 r0.9 claude) Mastercard, Stripe Aid Solana’s Post-Quantum Transition as Crypto Races to Address Threat - Bitcoin News
+10/12 06:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
