@@ -4248,3 +4248,10 @@
 10/12 04:45:47 INFO       (-0.3 r0.4 claude) Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals
 10/12 04:45:47 INFO       (+0.3 r0.9 claude) Why iShares Ethereum Trust ETF Was a Winner on Wednesday - Yahoo Finance
 10/12 04:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 05:45:51 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 05:45:51 INFO    Trend superiore (ONE_DAY): GIU
+10/12 05:45:51 INFO    Prezzo 1356.74 | medie 1368.93/1339.93 trend SU | notizie +0.09 su 74 (3 nuove, 3 da Claude) | 0.2s
+10/12 05:45:51 INFO       (+0.5 r1.0 claude) Why is Ethereum price going up today and can ETH reclaim $1,600? - Crypto News
+10/12 05:45:51 INFO       (-0.4 r0.9 claude) Ethereum (ETHUSD) Faces Signals That Could Threaten Its Recent Gains – Analysis –10-12-2026 - Economies.com
+10/12 05:45:51 INFO       (+0.6 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
+10/12 05:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

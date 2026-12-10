@@ -4192,3 +4192,10 @@
 10/12 04:45:49 INFO       (-0.3 r1.0 claude) Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - Yahoo Finance
 10/12 04:45:49 INFO       (-0.3 r1.0 claude) Can XRP Still Reach $10 After Falling More Than 75% From Its Peak? - 24/7 Wall St.
 10/12 04:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 05:45:54 INFO    === xrp_intermedio (XRP-EUR) ===
+10/12 05:45:55 INFO    Trend superiore (ONE_DAY): GIU
+10/12 05:45:55 INFO    Prezzo 0.7456 | medie 0.745175/0.735738 trend SU | notizie +0.06 su 36 (1 nuove, 1 da Claude) | 0.2s
+10/12 05:45:55 INFO       (+0.3 r0.7 claude) Ripple and Stellar outlook: XRP and XLM sustain rebounds as bearish pressure eases - www.tmgm.com
+10/12 05:45:55 INFO       (+0.3 r0.6 claude) XRP and XLM outlook: Ripple and Stellar hold rebound as bearish momentum fades - FXStreet
+10/12 05:45:55 INFO       (+0.5 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as New Findings Calm Security Worries: Analyst Says This Major Cry - Be
+10/12 05:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
