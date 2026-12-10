@@ -14932,3 +14932,9 @@
 10/12 16:31:09 INFO       (+0.6 r1.0 claude) Bitcoin rises about 6.6% on Wednesday as gold tests its trend band - Kitco
 10/12 16:31:09 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000
 10/12 16:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 16:45:54 INFO    === btc_veloce (BTC-EUR) ===
+10/12 16:45:55 INFO    Prezzo 44036.15 | medie 44149.99/44331.62 trend GIU | notizie -0.16 su 77 (3 nuove, 3 da Claude) | 0.2s
+10/12 16:45:55 INFO       (-0.7 r1.0 claude) Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally - Yahoo Finance Singapore
+10/12 16:45:55 INFO       (+0.6 r1.0 claude) Bitcoin rises about 6.6% on Wednesday as gold tests its trend band - Kitco
+10/12 16:45:55 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin adds to losses following in line CPI report - CoinDesk
+10/12 16:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
