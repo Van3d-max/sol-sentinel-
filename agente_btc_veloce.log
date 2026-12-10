@@ -14746,3 +14746,9 @@
 10/12 08:45:48 INFO       (-0.5 r0.8 claude) Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency) - Seeking Alp
 10/12 08:45:48 INFO       (-0.4 r1.0 claude) Bitcoin Fails To Hold $50,000: Speculative Long Positioning In BTC Futures Near Record High Despite Crypto Dow
 10/12 08:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 09:01:18 INFO    === btc_veloce (BTC-EUR) ===
+10/12 09:01:18 INFO    Prezzo 43890.12 | medie 44497.20/44682.56 trend GIU | notizie -0.21 su 88 (1 nuove, 1 da Claude) | 0.2s
+10/12 09:01:18 INFO       (-1.0 r1.0 claude) Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges - TradingView
+10/12 09:01:18 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
+10/12 09:01:18 INFO       (-0.5 r0.8 claude) Crypto stocks fall as Fed signals further rate hikes; Bitcoin at $48.5K (BTC-USD:Cryptocurrency) - Seeking Alp
+10/12 09:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
