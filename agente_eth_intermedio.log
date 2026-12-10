@@ -4318,3 +4318,10 @@
 10/12 14:45:51 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
 10/12 14:45:51 INFO       (-0.3 r0.5 claude) IBC Eureka Bridge Paused After Ethereum Security Warning - The Defiant
 10/12 14:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 15:45:54 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 15:45:55 INFO    Trend superiore (ONE_DAY): GIU
+10/12 15:45:55 INFO    Prezzo 1356.21 | medie 1363.54/1344.19 trend SU | notizie -0.06 su 59 (1 nuove, 1 da Claude) | 0.3s
+10/12 15:45:55 INFO       (-0.5 r1.0 claude) Ethereum Faces Crucial $1.55K Resistance as Selling Pressure Persists (ETH Price Analysis) - CryptoPotato
+10/12 15:45:55 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction: Why ETH Keeps Falling Despite Bitmine's Accumulation - Coinpaper
+10/12 15:45:55 INFO       (+0.3 r1.0 claude) Ethereum Flashes ‘Bottom Signal’ As Price Declines - Yahoo Finance
+10/12 15:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

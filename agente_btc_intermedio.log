@@ -4345,3 +4345,10 @@
 10/12 14:45:56 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000 - Bitcoin Magazine
 10/12 14:45:56 INFO       (-0.8 r1.0 claude) Bitcoin Tumbles Over 3% After Fed Rate Hike Spooks Investors -- Update - Moomoo
 10/12 14:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 15:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+10/12 15:45:56 INFO    Trend superiore (ONE_DAY): GIU
+10/12 15:45:56 INFO    Prezzo 44220.66 | medie 44979.99/44606.20 trend SU | notizie -0.19 su 83 (0 nuove, 0 da Claude) | 0.3s
+10/12 15:45:56 INFO       (-0.7 r1.0 claude) Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally - Yahoo Finance Singapore
+10/12 15:45:56 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000
+10/12 15:45:56 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000 - Bitcoin Magazine
+10/12 15:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

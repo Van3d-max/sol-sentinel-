@@ -22776,3 +22776,9 @@
 10/12 15:31:07 INFO    Prezzo 54.8000 | medie 55.4600/55.2771 trend SU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 10/12 15:31:07 INFO       (+0.3 r0.9 claude) Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad
 10/12 15:31:07 INFO    -> ATTENDI: obiettivo +2.00% sotto il minimo +2.20% (commissioni)
+10/12 15:45:52 INFO    === veloce (SOL-EUR) ===
+10/12 15:45:52 INFO    Prezzo 55.1200 | medie 55.4000/55.2833 trend SU | notizie +0.02 su 56 (3 nuove, 3 da Claude) | 0.2s
+10/12 15:45:52 INFO       (-0.7 r1.0 claude) Solana price falls 30%: Can SOL hold above $50? - Crypto News
+10/12 15:45:52 INFO       (+0.4 r0.9 claude) Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board - www.thestreet.com
+10/12 15:45:52 INFO       (+0.5 r0.8 claude) Global stablecoin supply rebounds $2.71 billion from Dec. 6 low, Solana adds $1.25 billion - Crypto Briefing
+10/12 15:45:52 INFO    -> ATTENDI: notizia shock: Solana price falls 30%: Can SOL hold above $50? - Crypto News
