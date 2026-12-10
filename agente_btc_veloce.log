@@ -14806,3 +14806,9 @@
 10/12 11:15:49 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
 10/12 11:15:49 INFO       (+0.4 r0.9 claude) BTC Price Prediction: $177M Whale Buy Ahead of US CPI - Bitcoin Foundation
 10/12 11:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 11:31:10 INFO    === btc_veloce (BTC-EUR) ===
+10/12 11:31:10 INFO    Prezzo 44397.94 | medie 44086.17/44318.84 trend GIU | notizie -0.17 su 83 (4 nuove, 4 da Claude) | 0.2s
+10/12 11:31:10 INFO       (-0.6 r1.0 claude) BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk
+10/12 11:31:10 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
+10/12 11:31:10 INFO       (+0.6 r1.0 claude) Bitcoin rises 7% and trades above 50,000 dollars - Plataforma Media
+10/12 11:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
