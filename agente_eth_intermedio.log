@@ -4290,3 +4290,10 @@
 10/12 10:45:51 INFO       (-0.5 r0.4 claude) Bitcoin, Ethereum, XRP retreat: Hawkish Fed weighs on crypto today - www.tmgm.com
 10/12 10:45:51 INFO       (-0.5 r0.4 claude) Crypto Today: Bitcoin, Ethereum, XRP pullback as hawkish Fed weighs - www.tmgm.com
 10/12 10:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+10/12 11:45:56 INFO    === eth_intermedio (ETH-EUR) ===
+10/12 11:45:56 INFO    Trend superiore (ONE_DAY): GIU
+10/12 11:45:56 INFO    Prezzo 1353.07 | medie 1370.62/1342.66 trend SU | notizie +0.04 su 66 (0 nuove, 0 da Claude) | 0.4s
+10/12 11:45:56 INFO       (+0.5 r0.9 claude) Ethereum price flashes its strongest bottom signal since the 2022 crypto crash - Invezz
+10/12 11:45:56 INFO       (-0.5 r0.4 claude) Bitcoin, Ethereum, XRP retreat: Hawkish Fed weighs on crypto today - www.tmgm.com
+10/12 11:45:56 INFO       (-0.3 r0.5 claude) IBC Eureka Bridge Paused After Ethereum Security Warning - The Defiant
+10/12 11:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

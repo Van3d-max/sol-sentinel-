@@ -14812,3 +14812,9 @@
 10/12 11:31:10 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
 10/12 11:31:10 INFO       (+0.6 r1.0 claude) Bitcoin rises 7% and trades above 50,000 dollars - Plataforma Media
 10/12 11:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+10/12 11:45:59 INFO    === btc_veloce (BTC-EUR) ===
+10/12 11:45:59 INFO    Prezzo 44326.44 | medie 44131.96/44297.07 trend GIU | notizie -0.16 su 81 (2 nuove, 2 da Claude) | 0.3s
+10/12 11:45:59 INFO       (-0.7 r0.9 claude) Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures
+10/12 11:45:59 INFO       (-0.6 r1.0 claude) BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk
+10/12 11:45:59 INFO       (-0.6 r1.0 claude) Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes - Bloomberg.com
+10/12 11:45:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
