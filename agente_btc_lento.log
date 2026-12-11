@@ -3826,3 +3826,9 @@
 11/12 07:46:13 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000
 11/12 07:46:13 INFO       (+0.4 r0.9 claude) Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic
 11/12 07:46:13 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 08:45:47 INFO    === btc_lento (BTC-EUR) ===
+11/12 08:45:47 INFO    Prezzo 43166.38 | medie 45995.18/53547.25 trend GIU | notizie -0.24 su 98 (0 nuove, 0 da Claude) | 0.1s
+11/12 08:45:47 INFO       (-0.7 r0.9 claude) Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling - WSJ
+11/12 08:45:47 INFO       (-0.7 r0.9 claude) BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk
+11/12 08:45:47 INFO       (-0.6 r0.9 claude) Bitcoin extends losses as AI financing fears hit Asian stocks
+11/12 08:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista

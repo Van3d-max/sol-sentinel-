@@ -3754,3 +3754,9 @@
 11/12 07:46:23 INFO    Prezzo 0.7192 | medie 0.75135/0.83158 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.1s
 11/12 07:46:23 INFO       (-0.1 r0.7 claude) XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP
 11/12 07:46:23 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 08:45:47 INFO    === xrp_lento (XRP-EUR) ===
+11/12 08:45:48 INFO    Prezzo 0.7201 | medie 0.75135/0.83158 trend GIU | notizie -0.12 su 57 (0 nuove, 0 da Claude) | 0.1s
+11/12 08:45:48 INFO       (-0.7 r0.9 claude) XRP Price Forecast: ETF exodus hits hardest since March as XRP recovery runs out of steam - FXStreet
+11/12 08:45:48 INFO       (-0.6 r0.9 claude) XRP Price Forecast: Heaviest ETF outflows since March as XRP rebound loses momentum - www.tmgm.com
+11/12 08:45:48 INFO       (-0.3 r0.8 claude) Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth - CoinDesk
+11/12 08:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -4437,3 +4437,10 @@
 11/12 07:46:05 INFO       (+0.1 r1.0 claude) Ethereum weighs greater power for large validators to counter quantum threats
 11/12 07:46:05 INFO       (-0.1 r0.1 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
 11/12 07:46:05 INFO    -> ATTENDI: trend orario non rialzista
+11/12 08:45:46 INFO    === eth_intermedio (ETH-EUR) ===
+11/12 08:45:46 INFO    Trend superiore (ONE_DAY): GIU
+11/12 08:45:46 INFO    Prezzo 1336.65 | medie 1351.83/1357.04 trend GIU | notizie -0.18 su 63 (1 nuove, 1 da Claude) | 0.2s
+11/12 08:45:46 INFO       (-0.4 r1.0 claude) Ethereum price prediction: is ETH heading back to its four-year low? - Invezz
+11/12 08:45:46 INFO       (-0.6 r0.9 claude) Ethereum Slips as High Inflation and Quantum Fears Hit - TradingPedia
+11/12 08:45:46 INFO       (-0.5 r0.5 claude) Crypto Today: Further downside risk for Bitcoin, Ethereum and Ripple - www.tmgm.com
+11/12 08:45:46 INFO    -> ATTENDI: trend orario non rialzista

@@ -4464,3 +4464,10 @@
 11/12 07:46:13 INFO       (-0.3 r0.8 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
 11/12 07:46:13 INFO       (+0.4 r0.9 claude) Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic
 11/12 07:46:13 INFO    -> ATTENDI: trend orario non rialzista
+11/12 08:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 08:45:47 INFO    Trend superiore (ONE_DAY): GIU
+11/12 08:45:47 INFO    Prezzo 43166.38 | medie 43777.77/44662.00 trend GIU | notizie -0.27 su 75 (0 nuove, 0 da Claude) | 0.2s
+11/12 08:45:47 INFO       (-0.7 r0.9 claude) Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling - WSJ
+11/12 08:45:47 INFO       (-0.6 r0.9 claude) Bitcoin extends losses as AI financing fears hit Asian stocks
+11/12 08:45:47 INFO       (-0.7 r0.9 claude) BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk
+11/12 08:45:47 INFO    -> ATTENDI: trend orario non rialzista
