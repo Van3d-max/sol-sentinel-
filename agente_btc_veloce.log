@@ -15154,3 +15154,9 @@
 11/12 01:45:47 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
 11/12 01:45:47 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
 11/12 01:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 02:01:13 INFO    === btc_veloce (BTC-EUR) ===
+11/12 02:01:14 INFO    Prezzo 43821.74 | medie 43738.23/43828.27 trend GIU | notizie -0.09 su 24 (0 nuove, 0 da Claude) | 0.3s
+11/12 02:01:14 INFO       (-0.3 r0.8 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+11/12 02:01:14 INFO       (+0.4 r0.9 claude) Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic
+11/12 02:01:14 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets
+11/12 02:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
