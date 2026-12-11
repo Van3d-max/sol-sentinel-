@@ -15280,3 +15280,9 @@
 11/12 07:01:34 INFO       (-0.5 r0.8 claude) Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed - Yahoo Finance
 11/12 07:01:34 INFO       (-0.7 r1.0 claude) Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level - Moomoo
 11/12 07:01:34 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 07:16:01 INFO    === btc_veloce (BTC-EUR) ===
+11/12 07:16:01 INFO    Prezzo 43371.35 | medie 43332.74/43404.92 trend GIU | notizie -0.29 su 74 (0 nuove, 0 da Claude) | 0.3s
+11/12 07:16:01 INFO       (-0.7 r0.9 claude) BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk
+11/12 07:16:01 INFO       (-0.5 r0.8 claude) Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed - Yahoo Finance
+11/12 07:16:01 INFO       (-0.7 r1.0 claude) Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level - Moomoo
+11/12 07:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
