@@ -4236,3 +4236,10 @@
 11/12 04:46:01 INFO    Trend superiore (ONE_DAY): GIU
 11/12 04:46:01 INFO    Prezzo 2.99e-06 | medie 3.022e-06/3.0348e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 11/12 04:46:01 INFO    -> ATTENDI: trend orario non rialzista
+11/12 05:46:02 INFO    === shib_intermedio (SHIB-EUR) ===
+11/12 05:46:02 INFO    Trend superiore (ONE_DAY): GIU
+11/12 05:46:02 INFO    Prezzo 2.99e-06 | medie 3.0205e-06/3.0346e-06 trend GIU | notizie -0.12 su 8 (0 nuove, 0 da Claude) | 0.3s
+11/12 05:46:02 INFO       (-0.5 r1.0 claude) Shiba Inu inflows and outflows surge, raising warning on selling pressure - 디지털투데이
+11/12 05:46:02 INFO       (+0.2 r0.6 claude) Santiment Reveals Trending Cryptocurrencies: Bitcoin, Tether and Shiba Inu Lead as Interest in Three Altcoins 
+11/12 05:46:02 INFO       (-0.3 r1.0 claude) Can Shiba Inu Still Reach $0.00001 After Its Latest Crash? - 24/7 Wall St.
+11/12 05:46:02 INFO    -> ATTENDI: trend orario non rialzista
