@@ -15670,3 +15670,9 @@
 11/12 23:15:45 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
 11/12 23:15:45 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
 11/12 23:15:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+11/12 23:31:05 INFO    === btc_veloce (BTC-EUR) ===
+11/12 23:31:06 INFO    Prezzo 43499.40 | medie 43359.23/43317.21 trend SU | notizie -0.20 su 87 (3 nuove, 3 da Claude) | 0.2s
+11/12 23:31:06 INFO       (-0.7 r0.9 claude) Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR
+11/12 23:31:06 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+11/12 23:31:06 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
+11/12 23:31:06 INFO    -> ATTENDI: notizia shock: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry
