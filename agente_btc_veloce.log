@@ -15622,3 +15622,9 @@
 11/12 21:15:48 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
 11/12 21:15:48 INFO       (-0.3 r1.0 claude) Will Bitcoin Retest $40,000? 2018 Bear Market Echoes Say 'Maybe' - Benzinga
 11/12 21:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 21:31:08 INFO    === btc_veloce (BTC-EUR) ===
+11/12 21:31:09 INFO    Prezzo 43291.78 | medie 43221.41/43328.37 trend GIU | notizie -0.19 su 84 (2 nuove, 2 da Claude) | 0.4s
+11/12 21:31:09 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
+11/12 21:31:09 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
+11/12 21:31:09 INFO       (+0.3 r0.9 claude) Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga
+11/12 21:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
