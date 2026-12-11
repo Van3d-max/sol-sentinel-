@@ -4506,3 +4506,10 @@
 11/12 13:45:55 INFO       (-0.6 r0.9 claude) Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling - TradingView
 11/12 13:45:55 INFO       (-0.5 r1.0 claude) Bitcoin options traders target $45K and $35K puts as downside fears persist: QCP - Crypto News
 11/12 13:45:55 INFO    -> ATTENDI: trend orario non rialzista
+11/12 14:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 14:45:51 INFO    Trend superiore (ONE_DAY): GIU
+11/12 14:45:51 INFO    Prezzo 42529.13 | medie 43478.45/44509.12 trend GIU | notizie -0.36 su 76 (3 nuove, 3 da Claude) | 0.4s
+11/12 14:45:51 INFO       (-0.8 r1.0 claude) Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November
+11/12 14:45:51 INFO       (-0.7 r1.0 claude) Bitcoin Price Slides Below $47,000 After Stock Market Rout - Bitcoin Magazine
+11/12 14:45:51 INFO       (-0.6 r0.9 claude) Bitcoin Heads For Record Losing Streak - Yahoo Finance
+11/12 14:45:51 INFO    -> ATTENDI: trend orario non rialzista

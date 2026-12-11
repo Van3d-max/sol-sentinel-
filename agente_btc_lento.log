@@ -3862,3 +3862,9 @@
 11/12 13:45:55 INFO       (-0.7 r1.0 claude) Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - Yahoo Finan
 11/12 13:45:55 INFO       (-0.6 r0.9 claude) Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling - TradingView
 11/12 13:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 14:45:51 INFO    === btc_lento (BTC-EUR) ===
+11/12 14:45:52 INFO    Prezzo 42529.13 | medie 45995.18/53547.25 trend GIU | notizie -0.32 su 94 (3 nuove, 3 da Claude) | 0.1s
+11/12 14:45:52 INFO       (-0.8 r1.0 claude) Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November
+11/12 14:45:52 INFO       (-0.7 r1.0 claude) Bitcoin Price Slides Below $47,000 After Stock Market Rout - Bitcoin Magazine
+11/12 14:45:52 INFO       (-0.6 r0.9 claude) Bitcoin Heads For Record Losing Streak - Yahoo Finance
+11/12 14:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista
