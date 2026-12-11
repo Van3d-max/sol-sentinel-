@@ -15133,3 +15133,9 @@
 11/12 17:45:54 INFO       (-0.3 r1.0 claude) XRP Posts a -4.17% Move With Turnover at 0.62x Median in CMC Data - CoinMarketCap
 11/12 17:45:54 INFO       (-0.4 r0.7 claude) Ripple Partner SBI Is Down $111 Million on an XRP Stock. What Went Wrong? - 24/7 Wall St.
 11/12 17:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 18:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+11/12 18:01:22 INFO    Prezzo 0.7135 | medie 0.711456/0.711271 trend SU | notizie -0.15 su 38 (1 nuove, 1 da Claude) | 0.3s
+11/12 18:01:22 INFO       (-0.5 r0.6 claude) Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - 24/7 Wall St.
+11/12 18:01:22 INFO       (-0.4 r1.0 claude) XRP Drops 5% as Whale Deposits Decline: What Is Going On? - Benzinga
+11/12 18:01:22 INFO       (-0.3 r1.0 claude) XRP Posts a -4.17% Move With Turnover at 0.62x Median in CMC Data - CoinMarketCap
+11/12 18:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
