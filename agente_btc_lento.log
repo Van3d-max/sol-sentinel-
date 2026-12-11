@@ -3916,3 +3916,9 @@
 11/12 22:45:53 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
 11/12 22:45:53 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
 11/12 22:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 23:45:47 INFO    === btc_lento (BTC-EUR) ===
+11/12 23:45:47 INFO    Prezzo 43529.57 | medie 45995.18/53547.25 trend GIU | notizie -0.24 su 99 (2 nuove, 2 da Claude) | 0.1s
+11/12 23:45:47 INFO       (-0.7 r0.9 claude) Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR
+11/12 23:45:47 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+11/12 23:45:47 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
+11/12 23:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista

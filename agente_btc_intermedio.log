@@ -4569,3 +4569,10 @@
 11/12 22:45:52 INFO       (-0.6 r0.9 claude) Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks - Yahoo Finance
 11/12 22:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
 11/12 22:45:52 INFO    -> ATTENDI: trend orario non rialzista
+11/12 23:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 23:45:47 INFO    Trend superiore (ONE_DAY): GIU
+11/12 23:45:47 INFO    Prezzo 43529.57 | medie 43208.64/43960.94 trend GIU | notizie -0.20 su 82 (2 nuove, 2 da Claude) | 0.3s
+11/12 23:45:47 INFO       (-0.7 r0.9 claude) Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR
+11/12 23:45:47 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+11/12 23:45:47 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
+11/12 23:45:47 INFO    -> ATTENDI: trend orario non rialzista
