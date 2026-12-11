@@ -23151,3 +23151,9 @@
 11/12 07:46:03 INFO    === veloce (SOL-EUR) ===
 11/12 07:46:04 INFO    Prezzo 52.7100 | medie 53.3556/53.6071 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 11/12 07:46:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 08:01:14 INFO    === veloce (SOL-EUR) ===
+11/12 08:01:15 INFO    Prezzo 52.4300 | medie 53.2478/53.5381 trend GIU | notizie -0.04 su 32 (0 nuove, 0 da Claude) | 0.4s
+11/12 08:01:15 INFO       (-0.2 r0.9 claude) Solana (SOL) falls 5.13% over 21-hour window to 11 December 2026 - Global Banking & Finance Review
+11/12 08:01:15 INFO       (+0.4 r0.7 claude) Solana and Ethereum each add nearly $900M in stablecoin market cap in a week, Token Terminal data shows - Cryp
+11/12 08:01:15 INFO       (-0.8 r1.0 claude) Solana falls 30% in a month as ETF outflows, quantum fears and a Fed hike weigh - PrimeXBT
+11/12 08:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
