@@ -15034,3 +15034,9 @@
 11/12 13:31:09 INFO    Prezzo 0.7164 | medie 0.718133/0.718824 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 11/12 13:31:09 INFO       (-0.1 r0.7 claude) XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP
 11/12 13:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 13:45:55 INFO    === xrp_veloce (XRP-EUR) ===
+11/12 13:45:56 INFO    Prezzo 0.7148 | medie 0.717744/0.71871 trend GIU | notizie -0.02 su 37 (0 nuove, 0 da Claude) | 0.3s
+11/12 13:45:56 INFO       (+0.5 r1.0 claude) [Analysis] XRP Whale Transfers to Binance Drop 40.46%, Raising Hopes of Easing Selling Pressure - bloomingbit
+11/12 13:45:56 INFO       (-0.4 r0.9 claude) Ripple Partner SBI Faces $111 Million Loss on Its XRP Treasury Investment - Coinpaper
+11/12 13:45:56 INFO       (+0.5 r0.9 claude) SBI Unit Delivers Real XRP to 68,000 Shareholders in Japan, Drawing Attention to Ripple Ties - BigGo Finance
+11/12 13:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
