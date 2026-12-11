@@ -4211,3 +4211,10 @@
 11/12 00:45:49 INFO       (+0.3 r0.7 claude) Santiment Reveals Trending Cryptocurrencies: Bitcoin, Tether and Shiba Inu Lead as Interest in Three Altcoins 
 11/12 00:45:49 INFO       (-0.6 r1.0 claude) Shiba Inu Exchange Deposits Jump 500%, Net Inflow Turns Positive as Sell Risk Builds - BigGo Finance
 11/12 00:45:49 INFO    -> ATTENDI: trend orario non rialzista
+11/12 01:45:49 INFO    === shib_intermedio (SHIB-EUR) ===
+11/12 01:45:50 INFO    Trend superiore (ONE_DAY): GIU
+11/12 01:45:50 INFO    Prezzo 3.02e-06 | medie 3.0285e-06/3.0368e-06 trend GIU | notizie -0.02 su 10 (0 nuove, 0 da Claude) | 0.2s
+11/12 01:45:50 INFO       (-0.3 r1.0 claude) Can Shiba Inu Still Reach $0.00001 After Its Latest Crash? - 24/7 Wall St.
+11/12 01:45:50 INFO       (+0.3 r0.7 claude) Santiment Reveals Trending Cryptocurrencies: Bitcoin, Tether and Shiba Inu Lead as Interest in Three Altcoins 
+11/12 01:45:50 INFO       (-0.6 r1.0 claude) Shiba Inu Exchange Deposits Jump 500%, Net Inflow Turns Positive as Sell Risk Builds - BigGo Finance
+11/12 01:45:50 INFO    -> ATTENDI: trend orario non rialzista

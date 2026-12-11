@@ -4388,3 +4388,10 @@
 11/12 00:45:44 INFO       (-0.2 r0.9 claude) Can Ethereum Ever Overtake Bitcoin? ETH Is Worth Less Than a Fifth of BTC - 24/7 Wall St.
 11/12 00:45:44 INFO       (-0.3 r0.9 claude) Dormant Ethereum address holding 50,399 ETH moves after 10.9 years - PrimeXBT
 11/12 00:45:44 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+11/12 01:45:45 INFO    === eth_intermedio (ETH-EUR) ===
+11/12 01:45:45 INFO    Trend superiore (ONE_DAY): GIU
+11/12 01:45:45 INFO    Prezzo 1348.16 | medie 1355.76/1352.49 trend SU | notizie -0.07 su 63 (0 nuove, 0 da Claude) | 0.3s
+11/12 01:45:45 INFO       (-0.2 r0.8 claude) Ethereum Price Forecast: ETH stays below $1,500 as CPI holds at 3.7% - FXStreet
+11/12 01:45:45 INFO       (-0.3 r0.5 claude) Google's team has released a hard-core academic paper: it only takes 21 seconds to crack Bitcoin and Ethereum 
+11/12 01:45:45 INFO       (+0.2 r0.9 claude) Ethereum Staking Interest CLIMBING As Crypto Markets Test 3-Year Lows! - Santiment
+11/12 01:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
