@@ -15545,3 +15545,8 @@
 11/12 20:45:49 INFO       (-0.6 r1.0 claude) 317K ETH rise in exchange inflows: Ethereum Price Forecast as dip-buying weakens - www.tmgm.com
 11/12 20:45:49 INFO       (-0.2 r0.9 claude) Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant
 11/12 20:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+11/12 21:01:17 INFO    === eth_veloce (ETH-EUR) ===
+11/12 21:01:18 INFO    Prezzo 1328.81 | medie 1336.14/1336.89 trend GIU | notizie +0.01 su 2 (0 nuove, 0 da Claude) | 0.4s
+11/12 21:01:18 INFO       (+0.1 r0.3 claude) Morning Minute: Crypto’s Race to Post-Quantum Accelerates
+11/12 21:01:18 INFO       (-0.1 r0.1 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+11/12 21:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
