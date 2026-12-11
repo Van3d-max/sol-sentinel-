@@ -4514,3 +4514,10 @@
 11/12 18:45:46 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet
 11/12 18:45:46 INFO       (-0.7 r1.0 claude) Ethereum Longs Wiped Out at 2021 Levels as ETH Tests $1,400 Support - BigGo Finance
 11/12 18:45:46 INFO    -> ATTENDI: trend orario non rialzista
+11/12 19:45:59 INFO    === eth_intermedio (ETH-EUR) ===
+11/12 19:45:59 INFO    Trend superiore (ONE_DAY): GIU
+11/12 19:45:59 INFO    Prezzo 1338.30 | medie 1340.49/1354.38 trend GIU | notizie -0.09 su 67 (0 nuove, 0 da Claude) | 0.5s
+11/12 19:45:59 INFO       (-0.6 r1.0 claude) 317K ETH rise in exchange inflows: Ethereum Price Forecast as dip-buying weakens - www.tmgm.com
+11/12 19:45:59 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: Exchange inflows rise by 317K ETH as dip-buying fades - FXStreet
+11/12 19:45:59 INFO       (+0.3 r0.8 claude) Ethereum holds 48% of stablecoins and 41% of tokenized RWAs - Crypto Briefing
+11/12 19:45:59 INFO    -> ATTENDI: trend orario non rialzista

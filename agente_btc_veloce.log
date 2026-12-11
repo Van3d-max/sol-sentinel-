@@ -15580,3 +15580,9 @@
 11/12 19:31:09 INFO       (+0.6 r1.0 claude) Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges - Crypto News
 11/12 19:31:09 INFO       (-0.8 r1.0 claude) Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto
 11/12 19:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
+11/12 19:46:01 INFO    === btc_veloce (BTC-EUR) ===
+11/12 19:46:01 INFO    Prezzo 43294.80 | medie 43435.69/43199.26 trend SU | notizie -0.21 su 88 (1 nuove, 1 da Claude) | 0.3s
+11/12 19:46:01 INFO       (-0.9 r1.0 claude) Bitcoin drops 7% as Ether holds up better in Thursday’s selloff - Kitco
+11/12 19:46:01 INFO       (+0.6 r1.0 claude) Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges - Crypto News
+11/12 19:46:01 INFO       (-0.3 r0.9 claude) Bill Gates warns Bitcoin's security is at risk - Yahoo Finance
+11/12 19:46:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
