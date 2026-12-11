@@ -3813,3 +3813,9 @@
 11/12 06:45:55 INFO       (-0.4 r1.0 claude) Ethereum Rejected at $1.55K as Sellers Defend Resistance - Cryptonews.net
 11/12 06:45:55 INFO       (-0.6 r0.6 claude) Institutions shed Bitcoin and Ethereum amid market slump and quantum fears - FXStreet
 11/12 06:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 07:46:05 INFO    === eth_lento (ETH-EUR) ===
+11/12 07:46:05 INFO    Prezzo 1331.08 | medie 1377.51/1527.97 trend GIU | notizie -0.02 su 4 (0 nuove, 0 da Claude) | 0.0s
+11/12 07:46:05 INFO       (-0.2 r0.9 claude) Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack
+11/12 07:46:05 INFO       (+0.1 r1.0 claude) Ethereum weighs greater power for large validators to counter quantum threats
+11/12 07:46:05 INFO       (-0.1 r0.1 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+11/12 07:46:05 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -15292,3 +15292,9 @@
 11/12 07:31:16 INFO       (-0.5 r0.8 claude) Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed - Yahoo Finance
 11/12 07:31:16 INFO       (-0.7 r1.0 claude) Top Cryptocurrencies Fall; Bitcoin Drops Below $48,000 Level - Moomoo
 11/12 07:31:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 07:46:12 INFO    === btc_veloce (BTC-EUR) ===
+11/12 07:46:13 INFO    Prezzo 43008.35 | medie 43304.33/43356.34 trend GIU | notizie -0.05 su 20 (1 nuove, 1 da Claude) | 0.2s
+11/12 07:46:13 INFO       (-0.2 r0.9 claude) Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks
+11/12 07:46:13 INFO       (-0.3 r0.8 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+11/12 07:46:13 INFO       (+0.4 r0.9 claude) Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic
+11/12 07:46:13 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -3820,3 +3820,9 @@
 11/12 06:45:57 INFO       (-0.6 r0.9 claude) On the Chain: Bitcoin slides below $47,000 as persistent inflation derails crypto recovery - Proactive financi
 11/12 06:45:57 INFO       (-0.5 r0.8 claude) Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed - Yahoo Finance
 11/12 06:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 07:46:13 INFO    === btc_lento (BTC-EUR) ===
+11/12 07:46:13 INFO    Prezzo 43008.35 | medie 45995.18/53547.25 trend GIU | notizie -0.09 su 21 (1 nuove, 1 da Claude) | 0.1s
+11/12 07:46:13 INFO       (-0.7 r1.0 claude) Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets
+11/12 07:46:13 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000
+11/12 07:46:13 INFO       (+0.4 r0.9 claude) Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic
+11/12 07:46:13 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -4374,3 +4374,8 @@
 11/12 06:45:58 INFO       (-0.3 r0.8 claude) Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth - CoinDesk
 11/12 06:45:58 INFO       (-0.4 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery a
 11/12 06:45:58 INFO    -> ATTENDI: trend orario non rialzista
+11/12 07:46:23 INFO    === xrp_intermedio (XRP-EUR) ===
+11/12 07:46:23 INFO    Trend superiore (ONE_DAY): GIU
+11/12 07:46:23 INFO    Prezzo 0.7192 | medie 0.73257/0.738552 trend GIU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.2s
+11/12 07:46:23 INFO       (-0.1 r0.7 claude) XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP
+11/12 07:46:23 INFO    -> ATTENDI: trend orario non rialzista
