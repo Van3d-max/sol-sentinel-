@@ -4478,3 +4478,10 @@
 11/12 09:45:59 INFO       (-0.7 r0.9 claude) Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling - WSJ
 11/12 09:45:59 INFO       (-0.6 r0.9 claude) Bitcoin extends losses as AI financing fears hit Asian stocks
 11/12 09:45:59 INFO    -> ATTENDI: trend orario non rialzista
+11/12 10:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 10:45:52 INFO    Trend superiore (ONE_DAY): GIU
+11/12 10:45:52 INFO    Prezzo 43148.53 | medie 43642.34/44619.44 trend GIU | notizie -0.39 su 80 (2 nuove, 2 da Claude) | 0.4s
+11/12 10:45:52 INFO       (-0.7 r1.0 claude) Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - Yahoo Finan
+11/12 10:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - The Globe a
+11/12 10:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Fell Below $50,000 for the First Time Since 2024. Here's What History Says Happens Next. - The Motley 
+11/12 10:45:52 INFO    -> ATTENDI: trend orario non rialzista
