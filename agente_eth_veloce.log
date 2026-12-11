@@ -15095,3 +15095,9 @@
 11/12 02:01:13 INFO       (-0.2 r0.8 claude) Ethereum Price Forecast: ETH stays below $1,500 as CPI holds at 3.7% - FXStreet
 11/12 02:01:13 INFO       (-0.3 r0.5 claude) Google's team has released a hard-core academic paper: it only takes 21 seconds to crack Bitcoin and Ethereum 
 11/12 02:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 02:15:50 INFO    === eth_veloce (ETH-EUR) ===
+11/12 02:15:50 INFO    Prezzo 1347.42 | medie 1350.96/1351.96 trend GIU | notizie -0.09 su 66 (2 nuove, 2 da Claude) | 0.4s
+11/12 02:15:50 INFO       (-0.6 r0.5 claude) Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash - Be
+11/12 02:15:50 INFO       (-0.2 r0.8 claude) 3.7% CPI holds steady: Ethereum Price Forecast as ETH trades below $1,500 - www.tmgm.com
+11/12 02:15:50 INFO       (-0.2 r0.8 claude) Ethereum Price Forecast: ETH stays below $1,500 as CPI holds at 3.7% - FXStreet
+11/12 02:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista

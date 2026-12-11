@@ -15160,3 +15160,9 @@
 11/12 02:01:14 INFO       (+0.4 r0.9 claude) Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic
 11/12 02:01:14 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets
 11/12 02:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 02:15:52 INFO    === btc_veloce (BTC-EUR) ===
+11/12 02:15:53 INFO    Prezzo 43677.56 | medie 43742.66/43810.21 trend GIU | notizie -0.15 su 85 (2 nuove, 2 da Claude) | 0.3s
+11/12 02:15:53 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin News
+11/12 02:15:53 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+11/12 02:15:53 INFO       (-0.8 r0.9 claude) Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX
+11/12 02:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
