@@ -15073,3 +15073,9 @@
 11/12 15:16:04 INFO    === xrp_veloce (XRP-EUR) ===
 11/12 15:16:04 INFO    Prezzo 0.7052 | medie 0.711211/0.715776 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 11/12 15:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 15:31:11 INFO    === xrp_veloce (XRP-EUR) ===
+11/12 15:31:12 INFO    Prezzo 0.7073 | medie 0.709978/0.715033 trend GIU | notizie -0.08 su 39 (3 nuove, 3 da Claude) | 0.2s
+11/12 15:31:12 INFO       (-0.4 r1.0 claude) XRP Drops 5% as Whale Deposits Decline: What Is Going On? - Benzinga
+11/12 15:31:12 INFO       (-0.4 r0.9 claude) Ripple Partner SBI Faces $111 Million Loss on Its XRP Treasury Investment - Coinpaper
+11/12 15:31:12 INFO       (+0.5 r0.9 claude) SBI Unit Delivers Real XRP to 68,000 Shareholders in Japan, Drawing Attention to Ripple Ties - BigGo Finance
+11/12 15:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
