@@ -3837,3 +3837,9 @@
 11/12 10:45:50 INFO       (-0.4 r1.0 claude) Ethereum price prediction: is ETH heading back to its four-year low? - Invezz
 11/12 10:45:50 INFO       (-0.4 r1.0 claude) Ethereum Rejected at $1.55K as Sellers Defend Resistance - Cryptonews.net
 11/12 10:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 11:45:53 INFO    === eth_lento (ETH-EUR) ===
+11/12 11:45:53 INFO    Prezzo 1347.51 | medie 1377.51/1527.97 trend GIU | notizie -0.13 su 78 (8 nuove, 8 da Claude) | 0.1s
+11/12 11:45:53 INFO       (-0.5 r1.0 claude) Ethereum’s Staking Exit Queue Tops 1.5 Million ETH - The Defiant
+11/12 11:45:53 INFO       (-0.4 r1.0 claude) Ethereum staking exit queue tops 1.5 million ETH - Crypto Briefing
+11/12 11:45:53 INFO       (-0.6 r0.9 claude) Ethereum Slips as High Inflation and Quantum Fears Hit - TradingPedia
+11/12 11:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
