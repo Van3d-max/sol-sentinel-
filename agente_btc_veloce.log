@@ -15658,3 +15658,9 @@
 11/12 22:45:52 INFO       (-0.6 r0.9 claude) Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks - Yahoo Finance
 11/12 22:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
 11/12 22:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 23:01:21 INFO    === btc_veloce (BTC-EUR) ===
+11/12 23:01:21 INFO    Prezzo 43401.92 | medie 43303.55/43323.32 trend GIU | notizie -0.12 su 25 (0 nuove, 0 da Claude) | 0.3s
+11/12 23:01:21 INFO       (+0.4 r0.6 claude) 90 million Americans could gain a new route to Bitcoin through their retirement savings
+11/12 23:01:21 INFO       (-0.8 r1.0 claude) Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto
+11/12 23:01:21 INFO       (-0.6 r0.9 claude) TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff
+11/12 23:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
