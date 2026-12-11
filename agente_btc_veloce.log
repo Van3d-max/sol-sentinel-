@@ -15430,3 +15430,9 @@
 11/12 13:15:52 INFO       (-0.6 r0.9 claude) Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling - TradingView
 11/12 13:15:52 INFO       (-0.5 r1.0 claude) Bitcoin options traders target $45K and $35K puts as downside fears persist: QCP - Crypto News
 11/12 13:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.30)
+11/12 13:31:08 INFO    === btc_veloce (BTC-EUR) ===
+11/12 13:31:09 INFO    Prezzo 43269.07 | medie 43252.74/43176.24 trend SU | notizie -0.14 su 27 (0 nuove, 0 da Claude) | 0.3s
+11/12 13:31:09 INFO       (-0.6 r0.9 claude) Bitcoin extends losses as AI financing fears hit Asian stocks
+11/12 13:31:09 INFO       (-0.3 r0.6 claude) Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today
+11/12 13:31:09 INFO       (-0.2 r0.5 claude) Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads
+11/12 13:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
