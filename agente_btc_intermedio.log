@@ -4555,3 +4555,10 @@
 11/12 20:45:50 INFO       (-0.9 r1.0 claude) Bitcoin drops 7% as Ether holds up better in Thursday’s selloff - Kitco
 11/12 20:45:50 INFO       (+0.6 r1.0 claude) Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges - Crypto News
 11/12 20:45:50 INFO    -> ATTENDI: trend orario non rialzista
+11/12 21:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 21:45:51 INFO    Trend superiore (ONE_DAY): GIU
+11/12 21:45:51 INFO    Prezzo 43283.20 | medie 43232.58/44066.47 trend GIU | notizie -0.20 su 85 (3 nuove, 3 da Claude) | 0.4s
+11/12 21:45:51 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+11/12 21:45:51 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
+11/12 21:45:51 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
+11/12 21:45:51 INFO    -> ATTENDI: trend orario non rialzista

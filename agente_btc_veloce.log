@@ -15628,3 +15628,9 @@
 11/12 21:31:09 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
 11/12 21:31:09 INFO       (+0.3 r0.9 claude) Coinbase: 100% of Stored Bitcoin to Be Quantum-Resistant by Mid-January - Benzinga
 11/12 21:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 21:45:50 INFO    === btc_veloce (BTC-EUR) ===
+11/12 21:45:51 INFO    Prezzo 43283.20 | medie 43216.45/43326.86 trend GIU | notizie -0.20 su 85 (3 nuove, 3 da Claude) | 0.3s
+11/12 21:45:51 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+11/12 21:45:51 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
+11/12 21:45:51 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
+11/12 21:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
