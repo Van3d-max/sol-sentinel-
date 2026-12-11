@@ -15119,3 +15119,9 @@
 11/12 03:01:18 INFO       (-0.6 r0.6 claude) Institutions shed Bitcoin and Ethereum amid market slump and quantum fears - FXStreet
 11/12 03:01:18 INFO       (-0.6 r0.5 claude) Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash - Be
 11/12 03:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+11/12 03:15:45 INFO    === eth_veloce (ETH-EUR) ===
+11/12 03:15:46 INFO    Prezzo 1338.36 | medie 1349.23/1349.84 trend GIU | notizie -0.14 su 67 (1 nuove, 1 da Claude) | 0.3s
+11/12 03:15:46 INFO       (-0.6 r0.7 claude) Bitcoin and Ethereum face institutional selling amid market slump and quantum fears - www.tmgm.com
+11/12 03:15:46 INFO       (-0.6 r0.6 claude) Institutions shed Bitcoin and Ethereum amid market slump and quantum fears - FXStreet
+11/12 03:15:46 INFO       (-0.6 r0.5 claude) Bitcoin, Ethereum, XRP, Dogecoin Drop Heavily: Top Analyst Maps Out ‘Worst-Case Scenario’ Where BTC Crash - Be
+11/12 03:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
