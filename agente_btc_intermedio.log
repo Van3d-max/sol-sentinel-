@@ -4548,3 +4548,10 @@
 11/12 19:46:02 INFO       (+0.6 r1.0 claude) Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges - Crypto News
 11/12 19:46:02 INFO       (-0.3 r0.9 claude) Bill Gates warns Bitcoin's security is at risk - Yahoo Finance
 11/12 19:46:02 INFO    -> ATTENDI: trend orario non rialzista
+11/12 20:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 20:45:50 INFO    Trend superiore (ONE_DAY): GIU
+11/12 20:45:50 INFO    Prezzo 43194.99 | medie 43273.04/44141.40 trend GIU | notizie -0.21 su 89 (0 nuove, 0 da Claude) | 0.4s
+11/12 20:45:50 INFO       (-0.3 r1.0 claude) Will Bitcoin Retest $40,000? 2018 Bear Market Echoes Say 'Maybe' - Benzinga
+11/12 20:45:50 INFO       (-0.9 r1.0 claude) Bitcoin drops 7% as Ether holds up better in Thursday’s selloff - Kitco
+11/12 20:45:50 INFO       (+0.6 r1.0 claude) Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges - Crypto News
+11/12 20:45:50 INFO    -> ATTENDI: trend orario non rialzista
