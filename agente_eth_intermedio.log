@@ -4381,3 +4381,10 @@
 10/12 23:45:46 INFO       (-0.2 r0.9 claude) Can Ethereum Ever Overtake Bitcoin? ETH Is Worth Less Than a Fifth of BTC - 24/7 Wall St.
 10/12 23:45:46 INFO       (-0.3 r0.9 claude) Dormant Ethereum address holding 50,399 ETH moves after 10.9 years - PrimeXBT
 10/12 23:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+11/12 00:45:44 INFO    === eth_intermedio (ETH-EUR) ===
+11/12 00:45:44 INFO    Trend superiore (ONE_DAY): GIU
+11/12 00:45:44 INFO    Prezzo 1350.45 | medie 1355.85/1351.73 trend SU | notizie -0.04 su 64 (1 nuove, 1 da Claude) | 0.3s
+11/12 00:45:44 INFO       (+0.2 r0.9 claude) Ethereum Staking Interest CLIMBING As Crypto Markets Test 3-Year Lows! - Santiment
+11/12 00:45:44 INFO       (-0.2 r0.9 claude) Can Ethereum Ever Overtake Bitcoin? ETH Is Worth Less Than a Fifth of BTC - 24/7 Wall St.
+11/12 00:45:44 INFO       (-0.3 r0.9 claude) Dormant Ethereum address holding 50,399 ETH moves after 10.9 years - PrimeXBT
+11/12 00:45:44 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

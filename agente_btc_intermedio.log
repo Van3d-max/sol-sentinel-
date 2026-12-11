@@ -4408,3 +4408,10 @@
 10/12 23:45:49 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
 10/12 23:45:49 INFO       (-0.8 r1.0 claude) Why Is Bitcoin Dropping? BTC Falls 7% as US Stocks Slide - Bitcoin Foundation
 10/12 23:45:49 INFO    -> ATTENDI: trend orario non rialzista
+11/12 00:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 00:45:46 INFO    Trend superiore (ONE_DAY): GIU
+11/12 00:45:46 INFO    Prezzo 43694.88 | medie 44187.19/44700.89 trend GIU | notizie -0.21 su 80 (2 nuove, 2 da Claude) | 0.3s
+11/12 00:45:46 INFO       (-0.7 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+11/12 00:45:46 INFO       (-0.7 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+11/12 00:45:46 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears
+11/12 00:45:46 INFO    -> ATTENDI: trend orario non rialzista
