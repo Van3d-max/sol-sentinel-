@@ -15448,3 +15448,9 @@
 11/12 14:01:35 INFO       (-0.6 r1.0 claude) Bitcoin Slips Below $47,000 as Fear Index Drops to 4 - www.trendingtopics.eu
 11/12 14:01:35 INFO       (-0.6 r0.9 claude) Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling - TradingView
 11/12 14:01:35 INFO    -> ATTENDI: notizia shock: Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since
+11/12 14:15:49 INFO    === btc_veloce (BTC-EUR) ===
+11/12 14:15:49 INFO    Prezzo 43036.05 | medie 43171.94/43187.12 trend GIU | notizie -0.33 su 70 (0 nuove, 0 da Claude) | 0.2s
+11/12 14:15:49 INFO       (-0.8 r1.0 claude) Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November
+11/12 14:15:49 INFO       (-0.6 r1.0 claude) Bitcoin Slips Below $47,000 as Fear Index Drops to 4 - www.trendingtopics.eu
+11/12 14:15:49 INFO       (-0.6 r0.9 claude) Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling - TradingView
+11/12 14:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
