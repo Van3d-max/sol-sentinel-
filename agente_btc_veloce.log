@@ -15328,3 +15328,9 @@
 11/12 09:01:36 INFO       (-0.6 r0.9 claude) Bitcoin extends losses as AI financing fears hit Asian stocks
 11/12 09:01:36 INFO       (-0.7 r0.9 claude) BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk
 11/12 09:01:36 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 09:15:50 INFO    === btc_veloce (BTC-EUR) ===
+11/12 09:15:50 INFO    Prezzo 42987.33 | medie 43063.93/43244.15 trend GIU | notizie -0.31 su 81 (1 nuove, 1 da Claude) | 0.3s
+11/12 09:15:50 INFO       (-0.7 r0.9 claude) Bitcoin Sinks Below $47K as Kospi Crashes on AI Funding Fears - Bitbo
+11/12 09:15:50 INFO       (-0.7 r0.9 claude) Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling - WSJ
+11/12 09:15:50 INFO       (-0.6 r0.9 claude) Bitcoin extends losses as AI financing fears hit Asian stocks
+11/12 09:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
