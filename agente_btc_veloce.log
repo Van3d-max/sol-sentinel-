@@ -15586,3 +15586,9 @@
 11/12 19:46:01 INFO       (+0.6 r1.0 claude) Bitcoin retail buying hits four-year high as 28,000 BTC leave exchanges - Crypto News
 11/12 19:46:01 INFO       (-0.3 r0.9 claude) Bill Gates warns Bitcoin's security is at risk - Yahoo Finance
 11/12 19:46:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+11/12 20:01:15 INFO    === btc_veloce (BTC-EUR) ===
+11/12 20:01:15 INFO    Prezzo 43261.72 | medie 43405.29/43233.07 trend SU | notizie -0.18 su 25 (0 nuove, 0 da Claude) | 0.2s
+11/12 20:01:15 INFO       (-0.8 r1.0 claude) Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto
+11/12 20:01:15 INFO       (-0.6 r0.9 claude) TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff
+11/12 20:01:15 INFO       (+0.4 r0.9 claude) Bitcoin eyes $45K as oil tumbles, tech stocks rebound
+11/12 20:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
