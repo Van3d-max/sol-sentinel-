@@ -23493,3 +23493,9 @@
 11/12 22:31:08 INFO    === veloce (SOL-EUR) ===
 11/12 22:31:09 INFO    Prezzo 52.9800 | medie 52.4067/52.4324 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 11/12 22:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 22:45:47 INFO    === veloce (SOL-EUR) ===
+11/12 22:45:48 INFO    Prezzo 52.9200 | medie 52.5200/52.4490 trend SU | notizie -0.03 su 26 (1 nuove, 1 da Claude) | 0.3s
+11/12 22:45:48 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($57.40) $65 Upside Target on ETF Inflows and 63% Rent Cut - TradingNEWS
+11/12 22:45:48 INFO       (-0.3 r1.0 claude) Solana’s rebound faces a $58.96 resistance test as trend stays bearish - Cryptonews.net
+11/12 22:45:48 INFO       (-0.6 r0.9 claude) Spot ETF outflows keep Solana under pressure as institutional demand wanes - Traders Union
+11/12 22:45:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

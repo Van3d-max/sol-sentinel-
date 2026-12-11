@@ -3910,3 +3910,9 @@
 11/12 21:45:51 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
 11/12 21:45:51 INFO       (-0.9 r1.0 claude) Bitcoin drops 7% as Ether holds up better in Thursday’s selloff - Kitco
 11/12 21:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
+11/12 22:45:52 INFO    === btc_lento (BTC-EUR) ===
+11/12 22:45:53 INFO    Prezzo 43378.04 | medie 45995.18/53547.25 trend GIU | notizie -0.25 su 103 (1 nuove, 1 da Claude) | 0.1s
+11/12 22:45:53 INFO       (-0.7 r0.9 claude) Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow - CoinDesk
+11/12 22:45:53 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
+11/12 22:45:53 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+11/12 22:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista

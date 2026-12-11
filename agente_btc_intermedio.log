@@ -4562,3 +4562,10 @@
 11/12 21:45:51 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
 11/12 21:45:51 INFO       (-0.5 r0.9 claude) TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
 11/12 21:45:51 INFO    -> ATTENDI: trend orario non rialzista
+11/12 22:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+11/12 22:45:52 INFO    Trend superiore (ONE_DAY): GIU
+11/12 22:45:52 INFO    Prezzo 43378.04 | medie 43207.96/44014.84 trend GIU | notizie -0.23 su 85 (1 nuove, 1 da Claude) | 0.2s
+11/12 22:45:52 INFO       (-0.7 r0.9 claude) Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow - CoinDesk
+11/12 22:45:52 INFO       (-0.6 r0.9 claude) Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks - Yahoo Finance
+11/12 22:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
+11/12 22:45:52 INFO    -> ATTENDI: trend orario non rialzista
