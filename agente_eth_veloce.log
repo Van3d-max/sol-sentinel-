@@ -15221,3 +15221,9 @@
 11/12 07:16:00 INFO       (-0.5 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery a
 11/12 07:16:00 INFO       (-0.6 r0.7 claude) Bitcoin and Ethereum face institutional selling amid market slump and quantum fears - www.tmgm.com
 11/12 07:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 07:31:15 INFO    === eth_veloce (ETH-EUR) ===
+11/12 07:31:15 INFO    Prezzo 1340.73 | medie 1342.08/1345.65 trend GIU | notizie -0.13 su 69 (3 nuove, 3 da Claude) | 0.2s
+11/12 07:31:15 INFO       (-0.6 r0.9 claude) Ethereum Slips as High Inflation and Quantum Fears Hit - TradingPedia
+11/12 07:31:15 INFO       (-0.5 r0.4 claude) Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness - FXStreet
+11/12 07:31:15 INFO       (-0.2 r1.0 claude) Ethereum (ETH) Price Prediction: Price slips to $1,447 as ETH tests support while traders lean long on Binance
+11/12 07:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
