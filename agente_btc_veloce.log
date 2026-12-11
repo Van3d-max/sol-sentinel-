@@ -15466,3 +15466,9 @@
 11/12 14:45:51 INFO       (-0.7 r1.0 claude) Bitcoin Price Slides Below $47,000 After Stock Market Rout - Bitcoin Magazine
 11/12 14:45:51 INFO       (-0.6 r0.9 claude) Bitcoin Heads For Record Losing Streak - Yahoo Finance
 11/12 14:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 15:01:22 INFO    === btc_veloce (BTC-EUR) ===
+11/12 15:01:23 INFO    Prezzo 42388.56 | medie 42985.71/43136.49 trend GIU | notizie -0.30 su 75 (7 nuove, 7 da Claude) | 0.2s
+11/12 15:01:23 INFO       (-0.8 r1.0 claude) Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November
+11/12 15:01:23 INFO       (-0.6 r1.0 claude) Live updates: Bitcoin remains under pressure as cryptography fears spread - CoinDesk
+11/12 15:01:23 INFO       (-0.7 r1.0 claude) Bitcoin Price Slides Below $47,000 After Stock Market Rout - Bitcoin Magazine
+11/12 15:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
