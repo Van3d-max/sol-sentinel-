@@ -23202,3 +23202,9 @@
 11/12 10:01:26 INFO    === veloce (SOL-EUR) ===
 11/12 10:01:26 INFO    Prezzo 52.8600 | medie 52.6267/53.0862 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 11/12 10:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+11/12 10:15:57 INFO    === veloce (SOL-EUR) ===
+11/12 10:15:57 INFO    Prezzo 53.0500 | medie 52.6978/53.0552 trend GIU | notizie +0.09 su 34 (0 nuove, 0 da Claude) | 0.2s
+11/12 10:15:57 INFO       (+0.3 r0.7 claude) EFG Bank completes pilot trades of tokenised products on Solana blockchain - Crypto Briefing
+11/12 10:15:57 INFO       (-0.2 r0.9 claude) Solana (SOL) falls 5.13% over 21-hour window to 11 December 2026 - Global Banking & Finance Review
+11/12 10:15:57 INFO       (+0.1 r0.7 claude) NBR Fund: The National Bitcoin Reserve Idea, Turned Into a Solana Token - TechBullion
+11/12 10:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
