@@ -16054,3 +16054,9 @@
 12/12 15:15:49 INFO       (-0.6 r1.0 claude) Bitcoin's Collapse Isn't Over (Cryptocurrency:BTC-USD) - Seeking Alpha
 12/12 15:15:49 INFO       (-0.5 r1.0 claude) The Bitcoin Faithful Are Losing Their Religion and Cashing Out - Bloomberg.com
 12/12 15:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+12/12 15:31:00 INFO    === btc_veloce (BTC-EUR) ===
+12/12 15:31:00 INFO    Prezzo 44732.25 | medie 44569.05/44401.45 trend SU | notizie -0.13 su 61 (4 nuove, 4 da Claude) | 0.2s
+12/12 15:31:00 INFO       (-0.6 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha
+12/12 15:31:00 INFO       (+0.6 r0.9 claude) Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa
+12/12 15:31:00 INFO       (-0.6 r1.0 claude) Bitcoin's Collapse Isn't Over (Cryptocurrency:BTC-USD) - Seeking Alpha
+12/12 15:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
