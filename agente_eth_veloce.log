@@ -16106,3 +16106,9 @@
 12/12 20:45:54 INFO    === eth_veloce (ETH-EUR) ===
 12/12 20:45:54 INFO    Prezzo 1358.08 | medie 1356.79/1359.23 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 12/12 20:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+12/12 21:01:15 INFO    === eth_veloce (ETH-EUR) ===
+12/12 21:01:15 INFO    Prezzo 1358.37 | medie 1357.15/1358.80 trend GIU | notizie -0.02 su 20 (1 nuove, 1 da Claude) | 0.3s
+12/12 21:01:15 INFO       (-0.3 r0.7 claude) Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.
+12/12 21:01:15 INFO       (+0.5 r0.9 claude) BlackRock Says Ethereum Captures 51% of Tokenized Real-World Assets - BigGo Finance
+12/12 21:01:15 INFO       (+0.1 r0.9 claude) Ethereum Considers PQ-Orbit Quantum Shield - Briefs Finance
+12/12 21:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
