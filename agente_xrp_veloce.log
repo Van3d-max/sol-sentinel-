@@ -15599,3 +15599,9 @@
 12/12 14:01:15 INFO    Prezzo 0.7286 | medie 0.726822/0.725276 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
 12/12 14:01:15 INFO       (-0.2 r0.9 claude) XRP borrowing costs could rise even if demand for new loans stops growing
 12/12 14:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+12/12 14:15:57 INFO    === xrp_veloce (XRP-EUR) ===
+12/12 14:15:57 INFO    Prezzo 0.7292 | medie 0.7273/0.72559 trend SU | notizie -0.03 su 29 (1 nuove, 1 da Claude) | 0.3s
+12/12 14:15:57 INFO       (-0.3 r0.8 claude) XRP Price Forecast as Japan's SBI Records $110M Unrealized Loss on Ripple Treasury Firm - CoinGape
+12/12 14:15:57 INFO       (-0.4 r1.0 claude) XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65 - FXEmpire
+12/12 14:15:57 INFO       (+0.3 r0.5 claude) Ripple Books Swell 2027 in New York as RLUSD Tops $3B Market Cap - BigGo Finance
+12/12 14:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

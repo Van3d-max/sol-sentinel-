@@ -23859,3 +23859,9 @@
 12/12 14:01:11 INFO    === veloce (SOL-EUR) ===
 12/12 14:01:12 INFO    Prezzo 53.9400 | medie 53.8167/53.7743 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 12/12 14:01:12 INFO    -> ATTENDI: obiettivo +0.98% sotto il minimo +2.20% (commissioni)
+12/12 14:15:51 INFO    === veloce (SOL-EUR) ===
+12/12 14:15:51 INFO    Prezzo 54.0100 | medie 53.8367/53.7952 trend SU | notizie -0.01 su 21 (0 nuove, 0 da Claude) | 0.3s
+12/12 14:15:51 INFO       (-0.6 r0.6 claude) Solana, NEAR and Hyperliquid Test Critical Supports as ETF Outflows and Quantum Fears Weigh on Altcoins - BigG
+12/12 14:15:51 INFO       (-0.3 r0.6 claude) Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit - CoinGape
+12/12 14:15:51 INFO       (+0.1 r1.0 claude) Solana activates SIMD-0433 on mainnet, letting programs resize automatically - Crypto Briefing
+12/12 14:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
