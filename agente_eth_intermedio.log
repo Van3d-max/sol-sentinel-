@@ -4654,3 +4654,10 @@
 12/12 14:45:54 INFO       (-0.4 r0.9 claude) Ethereum stablecoin supply fell $30.2 billion f... - Pluang
 12/12 14:45:54 INFO       (+0.1 r0.6 claude) Bitcoin and Ethereum developers are preparing p... - Pluang
 12/12 14:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 15:45:49 INFO    === eth_intermedio (ETH-EUR) ===
+12/12 15:45:49 INFO    Trend superiore (ONE_DAY): GIU
+12/12 15:45:49 INFO    Prezzo 1366.15 | medie 1351.48/1348.26 trend SU | notizie +0.13 su 33 (0 nuove, 0 da Claude) | 0.3s
+12/12 15:45:49 INFO       (+0.5 r0.9 claude) BlackRock Says Ethereum Captures 51% of Tokenized Real-World Assets - BigGo Finance
+12/12 15:45:49 INFO       (+0.3 r0.5 claude) Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL) - Benzin
+12/12 15:45:49 INFO       (+0.1 r0.9 claude) Ethereum launches PQAI devnet-3 with 65,536 validators - Observatorio Blockchain
+12/12 15:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

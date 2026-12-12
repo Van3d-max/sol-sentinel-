@@ -4681,3 +4681,10 @@
 12/12 14:45:57 INFO       (-0.5 r1.0 claude) The Bitcoin Faithful Are Losing Their Religion and Cashing Out - Bloomberg.com
 12/12 14:45:57 INFO       (-0.6 r0.9 claude) The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market
 12/12 14:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 15:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 15:45:52 INFO    Trend superiore (ONE_DAY): GIU
+12/12 15:45:52 INFO    Prezzo 44631.52 | medie 43946.43/43700.26 trend SU | notizie -0.17 su 57 (2 nuove, 2 da Claude) | 0.3s
+12/12 15:45:52 INFO       (-0.6 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha
+12/12 15:45:52 INFO       (+0.6 r0.9 claude) Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa
+12/12 15:45:52 INFO       (-0.5 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - TradingView
+12/12 15:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
