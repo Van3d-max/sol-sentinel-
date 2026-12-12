@@ -15376,3 +15376,9 @@
 12/12 23:01:18 INFO    === shib_veloce (SHIB-EUR) ===
 12/12 23:01:18 INFO    Prezzo 2.99e-06 | medie 2.99111e-06/2.99714e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 12/12 23:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+12/12 23:15:47 INFO    === shib_veloce (SHIB-EUR) ===
+12/12 23:15:48 INFO    Prezzo 2.97e-06 | medie 2.98889e-06/2.99619e-06 trend GIU | notizie +0.06 su 3 (0 nuove, 0 da Claude) | 0.2s
+12/12 23:15:48 INFO       (+0.3 r1.0 claude) 212 Billion SHIB in 24 Hours: Shiba Inu Netflow Slumps 446% - Cryptonews.net
+12/12 23:15:48 INFO       (-0.6 r0.9 claude) Shiba Inu Sits 96% Under Its Record High as Fed Maps Two More 2027 Hikes - BigGo Finance
+12/12 23:15:48 INFO       (-0.3 r0.4 claude) What Is Driving Pepe Coin’s Rally While Dogecoin and Shiba Inu Struggle? - 24/7 Wall St.
+12/12 23:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
