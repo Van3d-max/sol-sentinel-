@@ -4702,3 +4702,10 @@
 12/12 17:45:49 INFO       (+0.6 r0.9 claude) Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa
 12/12 17:45:49 INFO       (-0.5 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - TradingView
 12/12 17:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 18:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 18:45:50 INFO    Trend superiore (ONE_DAY): GIU
+12/12 18:45:50 INFO    Prezzo 44270.62 | medie 44142.19/43721.60 trend SU | notizie -0.15 su 59 (2 nuove, 2 da Claude) | 0.4s
+12/12 18:45:50 INFO       (-0.6 r0.9 claude) Quantum Fears Hit Bitcoin Amid Fed Rate Pressure - Briefs Finance
+12/12 18:45:50 INFO       (-0.4 r0.9 claude) $30B in Bitcoin Fled Quantum-Exposed Addresses in a Week, Chainalysis Reveals - Bitcoin News
+12/12 18:45:50 INFO       (-0.6 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha
+12/12 18:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
