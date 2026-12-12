@@ -4561,3 +4561,10 @@
 12/12 09:45:09 INFO       (-0.4 r1.0 claude) XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65 - FXEmpire
 12/12 09:45:09 INFO       (-0.2 r0.9 claude) XRP borrowing costs could rise even if demand for new loans stops growing
 12/12 09:45:09 INFO    -> ATTENDI: trend orario non rialzista
+12/12 10:45:49 INFO    === xrp_intermedio (XRP-EUR) ===
+12/12 10:45:50 INFO    Trend superiore (ONE_DAY): GIU
+12/12 10:45:50 INFO    Prezzo 0.7244 | medie 0.71769/0.72473 trend GIU | notizie -0.12 su 31 (0 nuove, 0 da Claude) | 0.4s
+12/12 10:45:50 INFO       (-0.3 r0.8 claude) XRP Price Forecast as Japan's SBI Records $110M Unrealized Loss on Ripple Treasury Firm - CoinGape
+12/12 10:45:50 INFO       (-0.4 r1.0 claude) XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65 - FXEmpire
+12/12 10:45:50 INFO       (-0.2 r0.9 claude) XRP borrowing costs could rise even if demand for new loans stops growing
+12/12 10:45:50 INFO    -> ATTENDI: trend orario non rialzista
