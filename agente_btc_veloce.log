@@ -16216,3 +16216,9 @@
 12/12 22:01:15 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
 12/12 22:01:15 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
 12/12 22:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+12/12 22:15:46 INFO    === btc_veloce (BTC-EUR) ===
+12/12 22:15:46 INFO    Prezzo 44546.68 | medie 44442.57/44383.57 trend SU | notizie -0.13 su 52 (2 nuove, 2 da Claude) | 0.2s
+12/12 22:15:46 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
+12/12 22:15:46 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+12/12 22:15:46 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
+12/12 22:15:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
