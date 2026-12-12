@@ -15573,3 +15573,7 @@
 12/12 12:45:57 INFO       (-0.4 r1.0 claude) XRP Price Prediction: Macroeconomic Woes Could Push Down XRP Back to $0.65 - FXEmpire
 12/12 12:45:57 INFO       (+0.3 r0.5 claude) Ripple Books Swell 2027 in New York as RLUSD Tops $3B Market Cap - BigGo Finance
 12/12 12:45:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+12/12 13:01:14 INFO    === xrp_veloce (XRP-EUR) ===
+12/12 13:01:15 INFO    Prezzo 0.7278 | medie 0.725689/0.724386 trend SU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.2s
+12/12 13:01:15 INFO       (-0.2 r0.9 claude) XRP borrowing costs could rise even if demand for new loans stops growing
+12/12 13:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
