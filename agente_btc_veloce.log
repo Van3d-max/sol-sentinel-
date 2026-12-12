@@ -15952,3 +15952,9 @@
 12/12 11:01:13 INFO       (-0.3 r0.9 claude) Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
 12/12 11:01:13 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
 12/12 11:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.26)
+12/12 11:15:46 INFO    === btc_veloce (BTC-EUR) ===
+12/12 11:15:47 INFO    Prezzo 44367.64 | medie 44250.18/44169.95 trend SU | notizie -0.25 su 64 (1 nuove, 1 da Claude) | 0.2s
+12/12 11:15:47 INFO       (-0.5 r0.9 claude) Scaramucci says Bitcoin may drop into the low-$30,000 range - PrimeXBT
+12/12 11:15:47 INFO       (-0.6 r1.0 claude) Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?
+12/12 11:15:47 INFO       (-0.4 r0.8 claude) Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance
+12/12 11:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.25)
