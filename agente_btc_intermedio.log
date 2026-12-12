@@ -4660,3 +4660,10 @@
 12/12 11:45:48 INFO       (-0.6 r0.9 claude) The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSl
 12/12 11:45:48 INFO       (-0.5 r0.9 claude) Scaramucci says Bitcoin may drop into the low-$30,000 range - PrimeXBT
 12/12 11:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 12:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 12:45:55 INFO    Trend superiore (ONE_DAY): GIU
+12/12 12:45:55 INFO    Prezzo 44231.79 | medie 43795.19/43692.88 trend SU | notizie -0.22 su 58 (4 nuove, 4 da Claude) | 0.2s
+12/12 12:45:55 INFO       (-0.6 r0.9 claude) The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market
+12/12 12:45:55 INFO       (-0.6 r0.9 claude) The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSl
+12/12 12:45:55 INFO       (-0.4 r0.9 claude) Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance
+12/12 12:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

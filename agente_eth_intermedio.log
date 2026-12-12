@@ -4633,3 +4633,10 @@
 12/12 11:45:45 INFO       (-0.2 r0.9 claude) Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant
 12/12 11:45:45 INFO       (-0.2 r0.9 claude) US Spot Ethereum ETFs See $3 Million in Net Outflows - bloomingbit
 12/12 11:45:45 INFO    -> ATTENDI: trend orario non rialzista
+12/12 12:45:52 INFO    === eth_intermedio (ETH-EUR) ===
+12/12 12:45:52 INFO    Trend superiore (ONE_DAY): GIU
+12/12 12:45:52 INFO    Prezzo 1357.89 | medie 1347.88/1347.76 trend SU | notizie -0.02 su 38 (1 nuove, 1 da Claude) | 0.2s
+12/12 12:45:52 INFO       (+0.3 r0.5 claude) Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL) - Benzin
+12/12 12:45:52 INFO       (-0.2 r0.9 claude) Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant
+12/12 12:45:52 INFO       (-0.2 r0.9 claude) US Spot Ethereum ETFs See $3 Million in Net Outflows - bloomingbit
+12/12 12:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
