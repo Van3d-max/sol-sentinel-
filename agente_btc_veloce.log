@@ -16246,3 +16246,9 @@
 12/12 23:15:46 INFO       (-0.5 r0.9 claude) Bitcoin falls about 45% in 2026 while gold slips about 14% - PrimeXBT
 12/12 23:15:46 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
 12/12 23:15:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+12/12 23:31:00 INFO    === btc_veloce (BTC-EUR) ===
+12/12 23:31:00 INFO    Prezzo 44113.63 | medie 44470.18/44384.98 trend SU | notizie -0.09 su 48 (1 nuove, 1 da Claude) | 0.1s
+12/12 23:31:00 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+12/12 23:31:00 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+12/12 23:31:00 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
+12/12 23:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
