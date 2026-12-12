@@ -16180,3 +16180,9 @@
 12/12 20:31:16 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
 12/12 20:31:16 INFO       (-0.4 r0.9 claude) TD Cowen Cuts Bitcoin 2027 Forecast to $104,038 on Quantum Fears - Bitbo
 12/12 20:31:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+12/12 20:45:56 INFO    === btc_veloce (BTC-EUR) ===
+12/12 20:45:57 INFO    Prezzo 44354.16 | medie 44313.41/44432.58 trend GIU | notizie -0.14 su 54 (3 nuove, 3 da Claude) | 0.3s
+12/12 20:45:57 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
+12/12 20:45:57 INFO       (-0.4 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - 24/7 Wall St.
+12/12 20:45:57 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
+12/12 20:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
