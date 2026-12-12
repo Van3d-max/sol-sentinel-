@@ -4597,3 +4597,10 @@
 12/12 02:45:53 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
 12/12 02:45:53 INFO       (-0.5 r0.7 claude) Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coin
 12/12 02:45:53 INFO    -> ATTENDI: trend orario non rialzista
+12/12 03:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 03:45:47 INFO    Trend superiore (ONE_DAY): GIU
+12/12 03:45:47 INFO    Prezzo 44071.94 | medie 43307.79/43782.99 trend GIU | notizie -0.16 su 83 (3 nuove, 3 da Claude) | 0.2s
+12/12 03:45:47 INFO       (-0.4 r0.7 claude) GameStop Sells Entire Bitcoin Stake in Under 18 Months After Initial Purchase - Briefs Finance
+12/12 03:45:47 INFO       (-0.7 r0.9 claude) Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR
+12/12 03:45:47 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
+12/12 03:45:47 INFO    -> ATTENDI: trend orario non rialzista
