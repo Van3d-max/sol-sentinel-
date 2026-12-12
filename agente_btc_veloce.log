@@ -15736,3 +15736,9 @@
 12/12 02:01:13 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
 12/12 02:01:13 INFO       (-0.5 r0.7 claude) Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coin
 12/12 02:01:13 INFO    -> ATTENDI: notizia shock: Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry
+12/12 02:15:47 INFO    === btc_veloce (BTC-EUR) ===
+12/12 02:15:47 INFO    Prezzo 43975.81 | medie 43874.67/43596.69 trend SU | notizie -0.25 su 72 (0 nuove, 0 da Claude) | 0.2s
+12/12 02:15:47 INFO       (-0.7 r0.9 claude) Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR
+12/12 02:15:47 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
+12/12 02:15:47 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
+12/12 02:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.25)
