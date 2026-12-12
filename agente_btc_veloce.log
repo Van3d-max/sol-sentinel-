@@ -15832,3 +15832,9 @@
 12/12 06:01:15 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
 12/12 06:01:15 INFO       (+0.2 r0.9 claude) Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy The
 12/12 06:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+12/12 06:15:56 INFO    === btc_veloce (BTC-EUR) ===
+12/12 06:15:56 INFO    Prezzo 44062.98 | medie 44101.85/44034.76 trend SU | notizie -0.06 su 24 (0 nuove, 0 da Claude) | 0.3s
+12/12 06:15:56 INFO       (-0.4 r0.8 claude) Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
+12/12 06:15:56 INFO       (+0.2 r0.8 claude) The Fed can make Bitcoin trades cheaper to finance without cutting interest rates
+12/12 06:15:56 INFO       (+0.4 r0.6 claude) 90 million Americans could gain a new route to Bitcoin through their retirement savings
+12/12 06:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
