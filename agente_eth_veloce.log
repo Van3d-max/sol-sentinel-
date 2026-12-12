@@ -15621,3 +15621,8 @@
 12/12 00:01:25 INFO       (-0.3 r1.0 claude) Ethereum’s rebound faces key resistance as daily downtrend holds - Cryptonews.net
 12/12 00:01:25 INFO       (-0.2 r0.9 claude) Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant
 12/12 00:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+12/12 00:16:05 INFO    === eth_veloce (ETH-EUR) ===
+12/12 00:16:05 INFO    Prezzo 1345.70 | medie 1341.10/1338.32 trend SU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.2s
+12/12 00:16:05 INFO       (+0.1 r0.3 claude) Morning Minute: Crypto’s Race to Post-Quantum Accelerates
+12/12 00:16:05 INFO       (-0.1 r0.1 claude) Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading
+12/12 00:16:05 INFO    -> ATTENDI: obiettivo +1.11% sotto il minimo +2.20% (commissioni)
