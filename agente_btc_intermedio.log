@@ -4737,3 +4737,10 @@
 12/12 22:45:49 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
 12/12 22:45:49 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
 12/12 22:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 23:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 23:45:52 INFO    Trend superiore (ONE_DAY): GIU
+12/12 23:45:52 INFO    Prezzo 44109.23 | medie 44312.30/43761.10 trend SU | notizie -0.07 su 60 (0 nuove, 0 da Claude) | 0.2s
+12/12 23:45:52 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+12/12 23:45:52 INFO       (-0.5 r0.9 claude) Bitcoin falls about 45% in 2026 while gold slips about 14% - PrimeXBT
+12/12 23:45:52 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
+12/12 23:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

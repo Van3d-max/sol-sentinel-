@@ -4652,3 +4652,7 @@
 12/12 22:45:52 INFO       (+0.5 r0.9 claude) XRP Rises As Ripple, Coinbase, Others Commit To Post-Quantum Security - MarketForces Africa
 12/12 22:45:52 INFO       (+0.1 r1.0 claude) Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.
 12/12 22:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 23:45:53 INFO    === xrp_intermedio (XRP-EUR) ===
+12/12 23:45:53 INFO    Trend superiore (ONE_DAY): GIU
+12/12 23:45:53 INFO    Prezzo 0.7203 | medie 0.725365/0.7217 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+12/12 23:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
