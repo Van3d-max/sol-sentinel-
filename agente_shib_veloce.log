@@ -15247,3 +15247,6 @@
 12/12 17:15:49 INFO    === shib_veloce (SHIB-EUR) ===
 12/12 17:15:49 INFO    Prezzo 3.01e-06 | medie 3.00222e-06/3.00238e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 12/12 17:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+12/12 17:31:16 INFO    === shib_veloce (SHIB-EUR) ===
+12/12 17:31:16 INFO    Prezzo 3e-06 | medie 3.00333e-06/3.0019e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+12/12 17:31:16 INFO    -> ATTENDI: obiettivo +0.49% sotto il minimo +2.20% (commissioni)
