@@ -16096,3 +16096,9 @@
 12/12 17:01:19 INFO       (-0.3 r0.8 claude) How a Bitcoin income ETF lost 23% in November even after paying investors
 12/12 17:01:19 INFO       (-0.6 r1.0 claude) Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?
 12/12 17:01:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+12/12 17:15:47 INFO    === btc_veloce (BTC-EUR) ===
+12/12 17:15:47 INFO    Prezzo 44393.15 | medie 44638.82/44517.34 trend SU | notizie -0.15 su 63 (5 nuove, 5 da Claude) | 0.2s
+12/12 17:15:47 INFO       (-0.6 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha
+12/12 17:15:47 INFO       (+0.6 r0.9 claude) Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa
+12/12 17:15:47 INFO       (-0.5 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - TradingView
+12/12 17:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
