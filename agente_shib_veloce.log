@@ -14953,3 +14953,9 @@
 12/12 04:01:18 INFO    === shib_veloce (SHIB-EUR) ===
 12/12 04:01:19 INFO    Prezzo 3e-06 | medie 3.00111e-06/2.99905e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 12/12 04:01:19 INFO    -> ATTENDI: obiettivo +0.67% sotto il minimo +2.20% (commissioni)
+12/12 04:15:49 INFO    === shib_veloce (SHIB-EUR) ===
+12/12 04:15:49 INFO    Prezzo 3e-06 | medie 3.00111e-06/2.99952e-06 trend SU | notizie -0.18 su 5 (1 nuove, 1 da Claude) | 0.5s
+12/12 04:15:49 INFO       (-0.4 r0.9 claude) +10 Billion Shiba Inu (SHIB) in Last 24 Hours: What Pushes Holders to Sell Again? - TradingView
+12/12 04:15:49 INFO       (+0.2 r0.9 claude) Shiba Inu Developers Prepare Quantum-Safe Accounts as ERC-4337 EntryPoints Run on Shibarium - Cryptonews.net
+12/12 04:15:49 INFO       (-0.2 r0.8 claude) What Would It Take for Shiba Inu and Dogecoin to Recover in 2027? - 24/7 Wall St.
+12/12 04:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
