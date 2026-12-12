@@ -16144,3 +16144,9 @@
 12/12 19:01:15 INFO       (-0.6 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha
 12/12 19:01:15 INFO       (-0.3 r0.9 claude) Goldman Drops Bitcoin Income ETF Filing - Briefs Finance
 12/12 19:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+12/12 19:15:46 INFO    === btc_veloce (BTC-EUR) ===
+12/12 19:15:46 INFO    Prezzo 44273.95 | medie 44345.23/44521.51 trend GIU | notizie -0.13 su 55 (1 nuove, 1 da Claude) | 0.2s
+12/12 19:15:46 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
+12/12 19:15:46 INFO       (-0.6 r0.9 claude) Quantum Fears Hit Bitcoin Amid Fed Rate Pressure - Briefs Finance
+12/12 19:15:46 INFO       (-0.4 r0.9 claude) $30B in Bitcoin Fled Quantum-Exposed Addresses in a Week, Chainalysis Reveals - Bitcoin News
+12/12 19:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
