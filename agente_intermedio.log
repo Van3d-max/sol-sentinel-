@@ -4615,3 +4615,10 @@
 12/12 18:45:47 INFO       (-0.2 r0.4 claude) Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit - Crypto Briefing
 12/12 18:45:47 INFO       (-0.2 r0.4 claude) 'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds - The Block
 12/12 18:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 19:45:43 INFO    === intermedio (SOL-EUR) ===
+12/12 19:45:43 INFO    Trend superiore (ONE_DAY): GIU
+12/12 19:45:43 INFO    Prezzo 53.3800 | medie 53.6130/53.4548 trend SU | notizie -0.03 su 20 (0 nuove, 0 da Claude) | 0.3s
+12/12 19:45:43 INFO       (-0.4 r0.7 claude) Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News
+12/12 19:45:43 INFO       (+0.3 r0.9 claude) Solana Processes Over Four Times Ethereum’s Transactions, BlackRock Report Finds - PrimeXBT
+12/12 19:45:43 INFO       (-0.2 r0.4 claude) Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit - Crypto Briefing
+12/12 19:45:43 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

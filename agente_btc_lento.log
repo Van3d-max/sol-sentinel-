@@ -4036,3 +4036,9 @@
 12/12 18:45:50 INFO       (-0.6 r1.0 claude) Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha
 12/12 18:45:50 INFO       (+0.6 r0.9 claude) Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa
 12/12 18:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
+12/12 19:45:45 INFO    === btc_lento (BTC-EUR) ===
+12/12 19:45:45 INFO    Prezzo 44316.85 | medie 44856.97/52776.26 trend GIU | notizie -0.11 su 88 (2 nuove, 2 da Claude) | 0.1s
+12/12 19:45:45 INFO       (-0.6 r0.9 claude) Quantum Fears Hit Bitcoin Amid Fed Rate Pressure - Briefs Finance
+12/12 19:45:45 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
+12/12 19:45:45 INFO       (+0.6 r1.0 claude) US Spot Bitcoin ETFs See $809 Million Inflow After Six Weeks of Outflows - Briefs Finance
+12/12 19:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista
