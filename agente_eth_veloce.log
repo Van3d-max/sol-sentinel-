@@ -15899,3 +15899,8 @@
 12/12 11:45:45 INFO       (-0.2 r0.9 claude) Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half - The Defiant
 12/12 11:45:45 INFO       (-0.2 r0.9 claude) US Spot Ethereum ETFs See $3 Million in Net Outflows - bloomingbit
 12/12 11:45:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+12/12 12:01:11 INFO    === eth_veloce (ETH-EUR) ===
+12/12 12:01:12 INFO    Prezzo 1358.44 | medie 1358.00/1357.19 trend SU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.2s
+12/12 12:01:12 INFO       (+0.1 r0.3 claude) Morning Minute: Crypto’s Race to Post-Quantum Accelerates
+12/12 12:01:12 INFO       (+0.0 r0.1 claude) XRP borrowing costs could rise even if demand for new loans stops growing
+12/12 12:01:12 INFO    -> ATTENDI: obiettivo +0.67% sotto il minimo +2.20% (commissioni)
