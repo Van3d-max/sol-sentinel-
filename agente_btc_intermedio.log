@@ -4730,3 +4730,10 @@
 12/12 21:45:45 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
 12/12 21:45:45 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
 12/12 21:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 22:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 22:45:49 INFO    Trend superiore (ONE_DAY): GIU
+12/12 22:45:49 INFO    Prezzo 44613.79 | medie 44281.72/43749.53 trend SU | notizie -0.14 su 55 (4 nuove, 4 da Claude) | 0.4s
+12/12 22:45:49 INFO       (-0.4 r1.0 claude) Bitcoin Price Could Drop to $40K as Liquidity Dries Up, Despite Brian Armstrong’s Bold Forecast - Benzinga
+12/12 22:45:49 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
+12/12 22:45:49 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+12/12 22:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
