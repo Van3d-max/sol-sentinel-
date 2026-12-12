@@ -4674,3 +4674,10 @@
 12/12 13:45:50 INFO       (-0.6 r0.9 claude) The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSl
 12/12 13:45:50 INFO       (+0.3 r1.0 claude) Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide - CoinDesk
 12/12 13:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 14:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 14:45:57 INFO    Trend superiore (ONE_DAY): GIU
+12/12 14:45:57 INFO    Prezzo 44618.58 | medie 43887.41/43697.73 trend SU | notizie -0.16 su 58 (2 nuove, 2 da Claude) | 0.3s
+12/12 14:45:57 INFO       (-0.6 r1.0 claude) Bitcoin's Collapse Isn't Over (Cryptocurrency:BTC-USD) - Seeking Alpha
+12/12 14:45:57 INFO       (-0.5 r1.0 claude) The Bitcoin Faithful Are Losing Their Religion and Cashing Out - Bloomberg.com
+12/12 14:45:57 INFO       (-0.6 r0.9 claude) The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market
+12/12 14:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
