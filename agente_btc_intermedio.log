@@ -4576,3 +4576,10 @@
 11/12 23:45:47 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
 11/12 23:45:47 INFO       (-0.6 r0.9 claude) More selling in bitcoin and crypto stocks - CNBC
 11/12 23:45:47 INFO    -> ATTENDI: trend orario non rialzista
+12/12 00:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 00:45:46 INFO    Trend superiore (ONE_DAY): GIU
+12/12 00:45:46 INFO    Prezzo 43809.07 | medie 43221.51/43913.54 trend GIU | notizie -0.20 su 80 (1 nuove, 1 da Claude) | 0.3s
+12/12 00:45:46 INFO       (-0.7 r0.9 claude) Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else” - TIKR
+12/12 00:45:46 INFO       (-0.6 r1.0 claude) Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s - Bloomberg
+12/12 00:45:46 INFO       (-0.3 r0.9 claude) Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com
+12/12 00:45:46 INFO    -> ATTENDI: trend orario non rialzista
