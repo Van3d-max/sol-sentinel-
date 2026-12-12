@@ -4723,3 +4723,10 @@
 12/12 20:45:57 INFO       (-0.4 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - 24/7 Wall St.
 12/12 20:45:57 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
 12/12 20:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+12/12 21:45:45 INFO    === btc_intermedio (BTC-EUR) ===
+12/12 21:45:45 INFO    Trend superiore (ONE_DAY): GIU
+12/12 21:45:45 INFO    Prezzo 44602.26 | medie 44254.50/43740.55 trend SU | notizie -0.14 su 51 (0 nuove, 0 da Claude) | 0.4s
+12/12 21:45:45 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
+12/12 21:45:45 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+12/12 21:45:45 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
+12/12 21:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
