@@ -16671,3 +16671,9 @@
 13/12 21:15:59 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
 13/12 21:15:59 INFO       (-0.5 r0.8 claude) Bitcoin ETFs Finally Break Painful Streak, but Ethereum Funds Keep Bleeding - CryptoPotato
 13/12 21:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+13/12 21:31:02 INFO    === eth_veloce (ETH-EUR) ===
+13/12 21:31:02 INFO    Prezzo 1370.18 | medie 1370.09/1368.87 trend SU | notizie -0.09 su 40 (1 nuove, 1 da Claude) | 0.3s
+13/12 21:31:02 INFO       (-0.4 r1.0 claude) Dormant Ethereum (ETH) Whale Sends 6,000 ETH to Coinbase After 3 Years - Cryptonews.net
+13/12 21:31:02 INFO       (-0.5 r1.0 claude) Ether Sinks 70% From Record as Ethereum's Stablecoin Share Slips Below Half the Market - BigGo Finance
+13/12 21:31:02 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
+13/12 21:31:02 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
