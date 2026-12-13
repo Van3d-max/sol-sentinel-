@@ -16403,3 +16403,7 @@
 13/12 09:45:44 INFO       (+0.3 r0.9 claude) Ethereum price prediction: Upward price move likely to continue if buyers persist - Traders Union
 13/12 09:45:44 INFO       (-0.3 r0.8 claude) Ethereum’s Stablecoin Share Falls Below Half as Tron Adds $16.2 Billion - PrimeXBT
 13/12 09:45:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+13/12 10:01:09 INFO    === eth_veloce (ETH-EUR) ===
+13/12 10:01:10 INFO    Prezzo 1376.30 | medie 1380.69/1380.33 trend SU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.2s
+13/12 10:01:10 INFO       (-0.2 r0.9 claude) Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality
+13/12 10:01:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
