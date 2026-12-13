@@ -4699,3 +4699,10 @@
 13/12 06:45:42 INFO       (-0.4 r0.9 claude) Solana stays below the $57.96 pivot as the daily downtrend holds - Cryptonews.net
 13/12 06:45:42 INFO       (+0.1 r0.9 claude) Solana Foundation Sets March 31 Deadline for Quantum Protections - Briefs Finance
 13/12 06:45:42 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 07:45:41 INFO    === intermedio (SOL-EUR) ===
+13/12 07:45:42 INFO    Trend superiore (ONE_DAY): GIU
+13/12 07:45:42 INFO    Prezzo 54.0400 | medie 53.5615/53.2498 trend SU | notizie -0.02 su 22 (1 nuove, 1 da Claude) | 0.3s
+13/12 07:45:42 INFO       (+0.2 r1.0 claude) Solana technical analysis: Buyers defend $57.77 support despite mixed momentum signals - Traders Union
+13/12 07:45:42 INFO       (-0.2 r0.4 claude) Hylo offers its Solana attacker a 10% bounty after a 9.86M hyUSD pool drain - Startup Fortune
+13/12 07:45:42 INFO       (-0.2 r0.4 claude) Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
+13/12 07:45:42 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

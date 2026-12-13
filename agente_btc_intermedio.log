@@ -4793,3 +4793,10 @@
 13/12 06:45:45 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
 13/12 06:45:45 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
 13/12 06:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 07:45:44 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 07:45:44 INFO    Trend superiore (ONE_DAY): GIU
+13/12 07:45:44 INFO    Prezzo 45109.29 | medie 44477.72/43908.04 trend SU | notizie -0.07 su 57 (1 nuove, 1 da Claude) | 0.2s
+13/12 07:45:44 INFO       (+0.3 r0.9 claude) Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings - Investing.com
+13/12 07:45:44 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
+13/12 07:45:44 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
+13/12 07:45:44 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
