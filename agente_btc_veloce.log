@@ -16654,3 +16654,9 @@
 13/12 16:15:50 INFO       (+0.5 r0.9 claude) Strive CEO Hints at Disclosing Another Bitcoin Purchase Next Week - TradingView
 13/12 16:15:50 INFO       (+0.5 r0.9 claude) Michael Saylor Posts Bitcoin Tracker Again, Potentially Signaling Further BTC Buying - TradingView
 13/12 16:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+13/12 16:31:03 INFO    === btc_veloce (BTC-EUR) ===
+13/12 16:31:03 INFO    Prezzo 44315.73 | medie 44429.68/44369.21 trend SU | notizie +0.01 su 43 (2 nuove, 2 da Claude) | 0.2s
+13/12 16:31:03 INFO       (+0.5 r1.0 claude) Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks - TradingView
+13/12 16:31:03 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
+13/12 16:31:03 INFO       (+0.5 r0.9 claude) Strive CEO Hints at Disclosing Another Bitcoin Purchase Next Week - TradingView
+13/12 16:31:03 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
