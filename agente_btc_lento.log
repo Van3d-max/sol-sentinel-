@@ -4102,3 +4102,9 @@
 13/12 05:45:52 INFO       (-0.4 r0.9 claude) Scaramucci Sees Bitcoin Capitulation Into the Low $30,000s - Bitbo
 13/12 05:45:52 INFO       (-0.4 r1.0 claude) Bitcoin Price Could Drop to $40K as Liquidity Dries Up, Despite Brian Armstrong’s Bold Forecast - Benzinga
 13/12 05:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista
+13/12 06:45:45 INFO    === btc_lento (BTC-EUR) ===
+13/12 06:45:45 INFO    Prezzo 45019.63 | medie 43846.81/52095.53 trend GIU | notizie -0.11 su 84 (0 nuove, 0 da Claude) | 0.1s
+13/12 06:45:45 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
+13/12 06:45:45 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
+13/12 06:45:45 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 06:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista
