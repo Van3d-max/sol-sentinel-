@@ -3687,3 +3687,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-13T16:31:02+01:00;53.3700;53.3522;53.3648;giu;-0.103;24;2;2;0;no;attendi;trend 15 minuti non rialzista;Why Loopscale paused two Solana vaults after the Hylo attack;0.373
 2026-12-13T16:45:44+01:00;53.4900;53.3833;53.3667;su;-0.105;26;1;1;0;no;attendi;notizie sotto la soglia (-0.10);Why Loopscale paused two Solana vaults after the Hylo attack;0.377
 2026-12-13T17:01:12+01:00;53.5000;53.3956;53.3738;su;-0.102;23;0;0;0;no;attendi;notizie sotto la soglia (-0.10);Why Loopscale paused two Solana vaults after the Hylo attack;0.374
+2026-12-13T17:15:46+01:00;53.4200;53.4222;53.3824;su;-0.113;24;3;3;0;no;attendi;notizie sotto la soglia (-0.11);Hylo Offers 10% Bounty After $9.86 Million Solana DeFi Exploit - FinanceFeeds;0.365
