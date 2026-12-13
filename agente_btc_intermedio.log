@@ -4751,3 +4751,10 @@
 13/12 00:45:48 INFO       (-0.5 r0.9 claude) Bitcoin falls about 45% in 2026 while gold slips about 14% - PrimeXBT
 13/12 00:45:48 INFO       (-0.5 r0.9 claude) Is Wall Street Losing Confidence in Bitcoin After the Latest Crash? - The Globe and Mail
 13/12 00:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 01:45:42 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 01:45:42 INFO    Trend superiore (ONE_DAY): GIU
+13/12 01:45:42 INFO    Prezzo 44359.70 | medie 44329.56/43778.40 trend SU | notizie -0.14 su 58 (0 nuove, 0 da Claude) | 0.3s
+13/12 01:45:42 INFO       (-0.6 r0.9 claude) Bitcoin Could Drop to Low $30,000 on Capitulation Selling - 조선일보
+13/12 01:45:42 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 01:45:42 INFO       (-0.4 r0.9 claude) $30B in Bitcoin Fled Quantum-Exposed Addresses in a Week, Chainalysis Reveals - Bitcoin News
+13/12 01:45:42 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
