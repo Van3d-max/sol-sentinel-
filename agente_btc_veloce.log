@@ -16480,3 +16480,9 @@
 13/12 09:01:14 INFO       (-0.1 r0.4 claude) Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price
 13/12 09:01:14 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
 13/12 09:01:14 INFO    -> ATTENDI: obiettivo +0.96% sotto il minimo +2.20% (commissioni)
+13/12 09:15:54 INFO    === btc_veloce (BTC-EUR) ===
+13/12 09:15:54 INFO    Prezzo 44705.06 | medie 44953.56/44874.09 trend SU | notizie -0.12 su 57 (1 nuove, 1 da Claude) | 0.3s
+13/12 09:15:54 INFO       (-0.4 r1.0 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
+13/12 09:15:54 INFO       (-0.3 r0.9 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
+13/12 09:15:54 INFO       (-0.3 r0.9 claude) Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
+13/12 09:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
