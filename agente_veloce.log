@@ -24090,3 +24090,9 @@
 13/12 00:01:23 INFO    === veloce (SOL-EUR) ===
 13/12 00:01:24 INFO    Prezzo 52.9800 | medie 53.2411/53.3367 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 13/12 00:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 00:15:42 INFO    === veloce (SOL-EUR) ===
+13/12 00:15:42 INFO    Prezzo 53.0700 | medie 53.2044/53.3276 trend GIU | notizie +0.01 su 19 (0 nuove, 0 da Claude) | 0.2s
+13/12 00:15:42 INFO       (-0.4 r0.7 claude) Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News
+13/12 00:15:42 INFO       (+0.1 r0.9 claude) Solana Foundation Sets March 31 Deadline for Quantum Protections - Briefs Finance
+13/12 00:15:42 INFO       (+0.3 r0.9 claude) Solana Processes Over Four Times Ethereum’s Transactions, BlackRock Report Finds - PrimeXBT
+13/12 00:15:42 INFO    -> ATTENDI: trend 15 minuti non rialzista
