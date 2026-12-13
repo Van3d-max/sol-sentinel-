@@ -16523,3 +16523,7 @@
 13/12 15:01:14 INFO       (+0.2 r0.9 claude) Vitalik Buterin Says He Won’t Sell ETH and Expects Ethereum to Survive AI Cyberattacks - PrimeXBT
 13/12 15:01:14 INFO       (+0.2 r0.9 claude) Vitalik Buterin says he won’t sell ETH, expects Ethereum to survive AI cyberattacks - Crypto Briefing
 13/12 15:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+13/12 15:16:13 INFO    === eth_veloce (ETH-EUR) ===
+13/12 15:16:13 INFO    Prezzo 1376.00 | medie 1373.20/1370.25 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
+13/12 15:16:13 INFO       (-0.2 r0.9 claude) Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality
+13/12 15:16:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

@@ -16624,3 +16624,9 @@
 13/12 15:01:15 INFO       (-0.4 r0.9 claude) I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha
 13/12 15:01:15 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
 13/12 15:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+13/12 15:16:19 INFO    === btc_veloce (BTC-EUR) ===
+13/12 15:16:19 INFO    Prezzo 44511.56 | medie 44434.28/44350.26 trend SU | notizie +0.00 su 5 (0 nuove, 0 da Claude) | 0.3s
+13/12 15:16:19 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 15:16:19 INFO       (-0.1 r0.4 claude) Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price
+13/12 15:16:19 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
+13/12 15:16:19 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
