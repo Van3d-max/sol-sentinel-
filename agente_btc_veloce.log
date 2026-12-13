@@ -16726,3 +16726,9 @@
 13/12 19:15:46 INFO       (+0.5 r0.9 claude) Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss - Bitcoin News
 13/12 19:15:46 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.
 13/12 19:15:46 INFO    -> ATTENDI: notizia shock: Bitcoin hits two-year low on cryptography warning as Wall Street presses on with
+13/12 19:31:04 INFO    === btc_veloce (BTC-EUR) ===
+13/12 19:31:04 INFO    Prezzo 44494.50 | medie 44485.39/44418.99 trend SU | notizie -0.14 su 47 (4 nuove, 4 da Claude) | 0.2s
+13/12 19:31:04 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - Yahoo Finance
+13/12 19:31:04 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.
+13/12 19:31:04 INFO       (-0.3 r0.8 claude) Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? - Yahoo Finance
+13/12 19:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
