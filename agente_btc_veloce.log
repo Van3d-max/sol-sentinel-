@@ -16816,3 +16816,9 @@
 13/12 23:01:18 INFO       (-0.2 r0.3 claude) Crypto exchanges publish billions in liquidations and leave their own earnings a mystery
 13/12 23:01:18 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
 13/12 23:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 23:15:47 INFO    === btc_veloce (BTC-EUR) ===
+13/12 23:15:47 INFO    Prezzo 44270.51 | medie 44356.26/44437.41 trend GIU | notizie -0.07 su 55 (1 nuove, 1 da Claude) | 0.2s
+13/12 23:15:47 INFO       (-0.5 r1.0 claude) Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley
+13/12 23:15:47 INFO       (+0.5 r1.0 claude) Bitcoin Price Rises To $47.9K As Strategy Inc. Boosts Holdings - MarketForces Africa
+13/12 23:15:47 INFO       (+0.4 r0.9 claude) Saylor Signals More Bitcoin Buying Despite Strategy’s $23.55 Billion Unrealized Loss - bloomingbit
+13/12 23:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
