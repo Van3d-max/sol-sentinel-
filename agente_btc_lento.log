@@ -4138,3 +4138,9 @@
 13/12 11:45:47 INFO       (-0.4 r1.0 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
 13/12 11:45:47 INFO       (-0.3 r0.9 claude) Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
 13/12 11:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista
+13/12 12:45:50 INFO    === btc_lento (BTC-EUR) ===
+13/12 12:45:50 INFO    Prezzo 44314.28 | medie 43846.81/52095.53 trend GIU | notizie -0.06 su 79 (1 nuove, 1 da Claude) | 0.1s
+13/12 12:45:50 INFO       (+0.6 r0.9 claude) Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
+13/12 12:45:50 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
+13/12 12:45:50 INFO       (-0.3 r0.9 claude) Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
+13/12 12:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
