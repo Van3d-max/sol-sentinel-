@@ -16360,3 +16360,9 @@
 13/12 04:01:12 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
 13/12 04:01:12 INFO       (-0.2 r0.9 claude) Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq
 13/12 04:01:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+13/12 04:15:59 INFO    === btc_veloce (BTC-EUR) ===
+13/12 04:15:59 INFO    Prezzo 44501.55 | medie 44493.02/44355.77 trend SU | notizie -0.05 su 52 (0 nuove, 0 da Claude) | 0.2s
+13/12 04:15:59 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 04:15:59 INFO       (-0.2 r0.9 claude) Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Motley Fool
+13/12 04:15:59 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+13/12 04:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
