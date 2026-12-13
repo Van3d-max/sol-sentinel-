@@ -4656,3 +4656,10 @@
 12/12 23:45:53 INFO    Trend superiore (ONE_DAY): GIU
 12/12 23:45:53 INFO    Prezzo 0.7203 | medie 0.725365/0.7217 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 12/12 23:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 00:45:50 INFO    === xrp_intermedio (XRP-EUR) ===
+13/12 00:45:50 INFO    Trend superiore (ONE_DAY): GIU
+13/12 00:45:50 INFO    Prezzo 0.7249 | medie 0.72534/0.721478 trend SU | notizie -0.03 su 27 (2 nuove, 2 da Claude) | 0.4s
+13/12 00:45:50 INFO       (-0.5 r0.9 claude) XRP vs. Bitcoin ETFs: Which Crypto Is Losing Institutional Support Faster? - Coinpaper
+13/12 00:45:50 INFO       (+0.4 r0.7 claude) XRP Gains Access to 47 Robinhood Tokenized Assets, Including Nvidia and Tesla - Coinpaper
+13/12 00:45:50 INFO       (-0.3 r0.9 claude) XRP Price Forecast as Japan’s SBI Records $110M Unrealized Loss on Ripple Treasury Firm - Cryptonews.net
+13/12 00:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

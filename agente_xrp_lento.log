@@ -3991,3 +3991,9 @@
 12/12 23:45:53 INFO    === xrp_lento (XRP-EUR) ===
 12/12 23:45:53 INFO    Prezzo 0.7203 | medie 0.73577/0.82382 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 12/12 23:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
+13/12 00:45:50 INFO    === xrp_lento (XRP-EUR) ===
+13/12 00:45:51 INFO    Prezzo 0.7249 | medie 0.7225/0.816467 trend GIU | notizie -0.04 su 47 (2 nuove, 2 da Claude) | 0.1s
+13/12 00:45:51 INFO       (-0.5 r0.9 claude) XRP vs. Bitcoin ETFs: Which Crypto Is Losing Institutional Support Faster? - Coinpaper
+13/12 00:45:51 INFO       (+0.4 r0.7 claude) XRP Gains Access to 47 Robinhood Tokenized Assets, Including Nvidia and Tesla - Coinpaper
+13/12 00:45:51 INFO       (-0.3 r0.9 claude) XRP Price Forecast as Japan’s SBI Records $110M Unrealized Loss on Ripple Treasury Firm - Cryptonews.net
+13/12 00:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
