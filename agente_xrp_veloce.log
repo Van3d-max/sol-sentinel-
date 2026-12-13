@@ -16253,3 +16253,9 @@
 13/12 18:31:06 INFO    Prezzo 0.733 | medie 0.728422/0.727767 trend SU | notizie -0.05 su 1 (0 nuove, 0 da Claude) | 0.3s
 13/12 18:31:06 INFO       (-0.2 r0.9 claude) XRP Ledger came days away from activating lending software that could double-charge borrowers
 13/12 18:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+13/12 18:45:49 INFO    === xrp_veloce (XRP-EUR) ===
+13/12 18:45:49 INFO    Prezzo 0.733 | medie 0.729244/0.728062 trend SU | notizie -0.01 su 24 (3 nuove, 3 da Claude) | 0.1s
+13/12 18:45:49 INFO       (-0.3 r0.9 claude) XRP Ledger Adds 146,000 Accounts as XRP Price Falls Nearly 58% in 2026 - Coinpaper
+13/12 18:45:49 INFO       (+0.1 r0.7 claude) Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - Yahoo Finance
+13/12 18:45:49 INFO       (+0.1 r0.7 claude) Can You Exchange XRP for Tokenized Nvidia and Tesla Shares? - 24/7 Wall St.
+13/12 18:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
