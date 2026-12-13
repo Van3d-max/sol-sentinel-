@@ -16810,3 +16810,9 @@
 13/12 22:45:46 INFO       (+0.5 r0.9 claude) Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss - Bitcoin News
 13/12 22:45:46 INFO       (+0.5 r1.0 claude) Bitcoin Price Rises To $47.9K As Strategy Inc. Boosts Holdings - MarketForces Africa
 13/12 22:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 23:01:17 INFO    === btc_veloce (BTC-EUR) ===
+13/12 23:01:18 INFO    Prezzo 44271.74 | medie 44374.76/44447.53 trend GIU | notizie +0.01 su 8 (0 nuove, 0 da Claude) | 0.3s
+13/12 23:01:18 INFO       (+0.1 r0.7 claude) LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout
+13/12 23:01:18 INFO       (-0.2 r0.3 claude) Crypto exchanges publish billions in liquidations and leave their own earnings a mystery
+13/12 23:01:18 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 23:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
