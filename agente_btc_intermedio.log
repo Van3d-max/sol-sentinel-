@@ -4905,3 +4905,10 @@
 13/12 22:45:46 INFO       (+0.5 r0.9 claude) Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss - Bitcoin News
 13/12 22:45:46 INFO       (+0.5 r1.0 claude) Bitcoin Price Rises To $47.9K As Strategy Inc. Boosts Holdings - MarketForces Africa
 13/12 22:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 23:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 23:45:48 INFO    Trend superiore (ONE_DAY): GIU
+13/12 23:45:48 INFO    Prezzo 44216.74 | medie 44529.56/44324.70 trend SU | notizie -0.14 su 61 (2 nuove, 2 da Claude) | 0.3s
+13/12 23:45:48 INFO       (-0.6 r0.9 claude) Scaramucci sees Bitcoin sliding into the low $30,000s, but he still won't short it - investingLive
+13/12 23:45:48 INFO       (-0.5 r0.9 claude) BSCN Debrief: Bitcoin's record losing streak is on the line - Howl.Link
+13/12 23:45:48 INFO       (-0.5 r1.0 claude) Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley
+13/12 23:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
