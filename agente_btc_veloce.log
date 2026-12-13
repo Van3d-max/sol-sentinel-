@@ -16432,3 +16432,9 @@
 13/12 07:01:18 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
 13/12 07:01:18 INFO       (+0.3 r0.6 claude) Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - Yaho
 13/12 07:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+13/12 07:15:49 INFO    === btc_veloce (BTC-EUR) ===
+13/12 07:15:50 INFO    Prezzo 44968.87 | medie 44956.20/44700.33 trend SU | notizie -0.06 su 57 (0 nuove, 0 da Claude) | 0.4s
+13/12 07:15:50 INFO       (+0.3 r0.9 claude) Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings - Investing.com
+13/12 07:15:50 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
+13/12 07:15:50 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
+13/12 07:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
