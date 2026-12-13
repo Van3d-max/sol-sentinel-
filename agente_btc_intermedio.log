@@ -4877,3 +4877,10 @@
 13/12 18:45:47 INFO       (-0.3 r0.9 claude) Bitcoin trades below $48k as $30bn wallet migration reshapes crypto holdings - Investing.com
 13/12 18:45:47 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
 13/12 18:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 19:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 19:45:54 INFO    Trend superiore (ONE_DAY): GIU
+13/12 19:45:54 INFO    Prezzo 44490.22 | medie 44513.80/44237.72 trend SU | notizie -0.09 su 49 (2 nuove, 2 da Claude) | 0.4s
+13/12 19:45:54 INFO       (+0.3 r1.0 claude) Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal - TradingView
+13/12 19:45:54 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - Yahoo Finance
+13/12 19:45:54 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.
+13/12 19:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
