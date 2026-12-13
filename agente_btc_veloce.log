@@ -16270,3 +16270,9 @@
 13/12 00:15:46 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
 13/12 00:15:46 INFO       (-0.5 r0.7 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
 13/12 00:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 00:31:02 INFO    === btc_veloce (BTC-EUR) ===
+13/12 00:31:02 INFO    Prezzo 44276.50 | medie 44313.94/44370.16 trend GIU | notizie -0.13 su 57 (1 nuove, 1 da Claude) | 0.2s
+13/12 00:31:02 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 00:31:02 INFO       (-0.4 r0.9 claude) $30B in Bitcoin Fled Quantum-Exposed Addresses in a Week, Chainalysis Reveals - Bitcoin News
+13/12 00:31:02 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+13/12 00:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
