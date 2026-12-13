@@ -4884,3 +4884,10 @@
 13/12 19:45:54 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - Yahoo Finance
 13/12 19:45:54 INFO       (-0.4 r0.8 claude) Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.
 13/12 19:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 20:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 20:45:54 INFO    Trend superiore (ONE_DAY): GIU
+13/12 20:45:54 INFO    Prezzo 44484.18 | medie 44528.75/44255.62 trend SU | notizie -0.07 su 49 (2 nuove, 2 da Claude) | 0.3s
+13/12 20:45:54 INFO       (+0.6 r0.9 claude) Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter - The Block
+13/12 20:45:54 INFO       (+0.3 r1.0 claude) Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal - TradingView
+13/12 20:45:54 INFO       (-0.3 r0.7 claude) Strategy spends $2.02 billion on STRC buybacks versus $378.3 million on bitcoin in Q4 - PrimeXBT
+13/12 20:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
