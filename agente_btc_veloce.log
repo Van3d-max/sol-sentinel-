@@ -16642,3 +16642,9 @@
 13/12 15:45:49 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
 13/12 15:45:49 INFO       (-0.3 r0.8 claude) ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of lever
 13/12 15:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+13/12 16:01:14 INFO    === btc_veloce (BTC-EUR) ===
+13/12 16:01:15 INFO    Prezzo 44381.38 | medie 44449.19/44358.87 trend SU | notizie -0.10 su 48 (2 nuove, 2 da Claude) | 0.2s
+13/12 16:01:15 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
+13/12 16:01:15 INFO       (-0.5 r1.0 claude) Bitcoin Whales Cut Holdings by About 40,000 BTC in a Week, Ali Martinez Says - PrimeXBT
+13/12 16:01:15 INFO       (+0.3 r0.8 claude) Cathie Wood says gold drew no safety bid while Bitcoin held against it - PrimeXBT
+13/12 16:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
