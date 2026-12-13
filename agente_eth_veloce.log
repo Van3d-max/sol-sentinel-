@@ -16345,3 +16345,7 @@
 13/12 07:15:49 INFO       (+0.3 r0.9 claude) Ethereum price prediction: Upward price move likely to continue if buyers persist - Traders Union
 13/12 07:15:49 INFO       (+0.6 r0.9 claude) Ethereum (ETH): BlackRock Ethereum ETF Draws $242.7M in 5 Straight Days - Cryptonews.net
 13/12 07:15:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+13/12 07:30:59 INFO    === eth_veloce (ETH-EUR) ===
+13/12 07:31:00 INFO    Prezzo 1383.48 | medie 1380.89/1372.62 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.2s
+13/12 07:31:00 INFO       (-0.2 r0.9 claude) Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality
+13/12 07:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
