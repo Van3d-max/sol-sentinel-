@@ -4800,3 +4800,10 @@
 13/12 07:45:44 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
 13/12 07:45:44 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
 13/12 07:45:44 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 08:45:45 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 08:45:45 INFO    Trend superiore (ONE_DAY): GIU
+13/12 08:45:45 INFO    Prezzo 44928.11 | medie 44522.53/43946.03 trend SU | notizie -0.18 su 58 (4 nuove, 4 da Claude) | 0.2s
+13/12 08:45:45 INFO       (-0.4 r1.0 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
+13/12 08:45:45 INFO       (-0.5 r0.8 claude) REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE
+13/12 08:45:45 INFO       (-0.3 r0.9 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
+13/12 08:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
