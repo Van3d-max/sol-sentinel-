@@ -16372,3 +16372,9 @@
 13/12 04:31:11 INFO       (-0.2 r0.9 claude) Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq
 13/12 04:31:11 INFO       (-0.2 r0.9 claude) Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Motley Fool
 13/12 04:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+13/12 04:45:45 INFO    === btc_veloce (BTC-EUR) ===
+13/12 04:45:45 INFO    Prezzo 44540.60 | medie 44509.97/44396.43 trend SU | notizie -0.04 su 49 (1 nuove, 1 da Claude) | 0.2s
+13/12 04:45:45 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 04:45:45 INFO       (+0.1 r0.9 claude) Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Yahoo Finance
+13/12 04:45:45 INFO       (-0.2 r0.9 claude) Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq
+13/12 04:45:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)

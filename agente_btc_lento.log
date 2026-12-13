@@ -4090,3 +4090,9 @@
 13/12 03:45:46 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
 13/12 03:45:46 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
 13/12 03:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista
+13/12 04:45:46 INFO    === btc_lento (BTC-EUR) ===
+13/12 04:45:46 INFO    Prezzo 44540.60 | medie 43846.81/52095.53 trend GIU | notizie -0.09 su 78 (1 nuove, 1 da Claude) | 0.1s
+13/12 04:45:46 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 04:45:46 INFO       (+0.5 r0.9 claude) Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block
+13/12 04:45:46 INFO       (-0.5 r0.8 claude) Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
+13/12 04:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista
