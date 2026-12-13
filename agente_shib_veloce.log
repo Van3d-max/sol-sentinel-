@@ -15703,3 +15703,9 @@
 13/12 15:16:38 INFO    === shib_veloce (SHIB-EUR) ===
 13/12 15:16:39 INFO    Prezzo 3.03e-06 | medie 3.02444e-06/3.02381e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 13/12 15:16:39 INFO    -> ATTENDI: obiettivo +0.61% sotto il minimo +2.20% (commissioni)
+13/12 15:31:08 INFO    === shib_veloce (SHIB-EUR) ===
+13/12 15:31:09 INFO    Prezzo 3.03e-06 | medie 3.02444e-06/3.02429e-06 trend SU | notizie +0.22 su 6 (0 nuove, 0 da Claude) | 0.3s
+13/12 15:31:09 INFO       (+0.4 r1.0 claude) Shiba Inu’s 24-hour trading volume hit a 366-da... - Pluang
+13/12 15:31:09 INFO       (+0.3 r1.0 claude) Shiba Inu logged $46,100 in daily net spot infl... - Pluang
+13/12 15:31:09 INFO       (+0.2 r1.0 claude) Shiba Inu (SHIB) Is 96% Below Record as Spot Buyers Return for First Time This Week - TradingView
+13/12 15:31:09 INFO    -> ATTENDI: obiettivo +0.57% sotto il minimo +2.20% (commissioni)

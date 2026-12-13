@@ -16630,3 +16630,9 @@
 13/12 15:16:19 INFO       (-0.1 r0.4 claude) Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price
 13/12 15:16:19 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
 13/12 15:16:19 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
+13/12 15:31:06 INFO    === btc_veloce (BTC-EUR) ===
+13/12 15:31:06 INFO    Prezzo 44460.86 | medie 44447.77/44343.12 trend SU | notizie +0.00 su 6 (1 nuove, 1 da Claude) | 0.3s
+13/12 15:31:06 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 15:31:06 INFO       (-0.1 r0.4 claude) Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price
+13/12 15:31:06 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
+13/12 15:31:06 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)

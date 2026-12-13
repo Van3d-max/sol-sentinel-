@@ -24431,3 +24431,9 @@
 13/12 15:16:04 INFO    Prezzo 53.4900 | medie 53.3456/53.3871 trend GIU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.3s
 13/12 15:16:04 INFO       (-0.2 r0.4 claude) Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
 13/12 15:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 15:31:02 INFO    === veloce (SOL-EUR) ===
+13/12 15:31:02 INFO    Prezzo 53.3700 | medie 53.3522/53.3648 trend GIU | notizie -0.10 su 24 (2 nuove, 2 da Claude) | 0.3s
+13/12 15:31:02 INFO       (-0.3 r0.5 claude) Why Loopscale paused two Solana vaults after the Hylo attack
+13/12 15:31:02 INFO       (-0.3 r0.5 claude) Why Loopscale paused two Solana vaults after the Hylo attack - CryptoSlate
+13/12 15:31:02 INFO       (+0.4 r0.8 claude) Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News
+13/12 15:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
