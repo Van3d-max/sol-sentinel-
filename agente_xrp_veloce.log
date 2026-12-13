@@ -16335,3 +16335,9 @@
 13/12 22:01:15 INFO    Prezzo 0.7323 | medie 0.733011/0.731676 trend SU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
 13/12 22:01:15 INFO       (-0.2 r0.9 claude) XRP Ledger came days away from activating lending software that could double-charge borrowers
 13/12 22:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+13/12 22:15:54 INFO    === xrp_veloce (XRP-EUR) ===
+13/12 22:15:54 INFO    Prezzo 0.7284 | medie 0.732611/0.731805 trend SU | notizie +0.01 su 26 (0 nuove, 0 da Claude) | 0.3s
+13/12 22:15:54 INFO       (-0.3 r0.9 claude) XRP Ledger Adds 146,000 Accounts as XRP Price Falls Nearly 58% in 2026 - Coinpaper
+13/12 22:15:54 INFO       (+0.1 r1.0 claude) Will XRP Become a Privacy Coin After the XRP Ledger’s Next Upgrade? - 24/7 Wall St.
+13/12 22:15:54 INFO       (+0.2 r0.8 claude) XRP Gets Mention in SanDisk’s New Hardware Wallet Patent - TradingView
+13/12 22:15:54 INFO    -> ATTENDI: obiettivo +0.78% sotto il minimo +2.20% (commissioni)

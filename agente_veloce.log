@@ -24590,3 +24590,9 @@
 13/12 22:01:13 INFO       (-0.3 r0.5 claude) Why Loopscale paused two Solana vaults after the Hylo attack
 13/12 22:01:13 INFO       (-0.2 r0.4 claude) Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
 13/12 22:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+13/12 22:15:50 INFO    === veloce (SOL-EUR) ===
+13/12 22:15:50 INFO    Prezzo 53.2000 | medie 53.6222/53.6019 trend SU | notizie -0.18 su 25 (0 nuove, 0 da Claude) | 0.3s
+13/12 22:15:50 INFO       (-0.6 r0.7 claude) eHYUSD value falls 78 percent Solana exploit - Startup Fortune
+13/12 22:15:50 INFO       (-0.2 r0.7 claude) Hylo offers 10% bounty after Solana pool attack - Startup Fortune
+13/12 22:15:50 INFO       (-0.3 r0.6 claude) Federal Reserve actions may deepen risk-driven volatility for Solana - Traders Union
+13/12 22:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
