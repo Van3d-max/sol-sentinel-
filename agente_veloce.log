@@ -24132,3 +24132,9 @@
 13/12 02:01:11 INFO    === veloce (SOL-EUR) ===
 13/12 02:01:11 INFO    Prezzo 53.1900 | medie 53.2033/53.2757 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 13/12 02:01:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 02:15:42 INFO    === veloce (SOL-EUR) ===
+13/12 02:15:43 INFO    Prezzo 53.3400 | medie 53.2411/53.2738 trend GIU | notizie +0.06 su 16 (0 nuove, 0 da Claude) | 0.1s
+13/12 02:15:43 INFO       (+0.1 r0.9 claude) Solana Foundation Sets March 31 Deadline for Quantum Protections - Briefs Finance
+13/12 02:15:43 INFO       (+0.3 r0.9 claude) Solana Processes Over Four Times Ethereum’s Transactions, BlackRock Report Finds - PrimeXBT
+13/12 02:15:43 INFO       (+0.2 r0.6 claude) Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows - Crypto Briefing
+13/12 02:15:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
