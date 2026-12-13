@@ -16570,3 +16570,9 @@
 13/12 12:45:50 INFO       (+0.6 r0.9 claude) Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
 13/12 12:45:50 INFO       (-0.3 r0.9 claude) Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
 13/12 12:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 13:01:14 INFO    === btc_veloce (BTC-EUR) ===
+13/12 13:01:14 INFO    Prezzo 44344.25 | medie 44259.47/44537.49 trend GIU | notizie +0.01 su 6 (0 nuove, 0 da Claude) | 0.2s
+13/12 13:01:14 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+13/12 13:01:14 INFO       (-0.1 r0.4 claude) Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price
+13/12 13:01:14 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
+13/12 13:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
