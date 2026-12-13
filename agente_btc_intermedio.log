@@ -4814,3 +4814,10 @@
 13/12 09:45:46 INFO       (-0.3 r0.9 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
 13/12 09:45:46 INFO       (-0.3 r0.9 claude) Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
 13/12 09:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 10:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 10:45:46 INFO    Trend superiore (ONE_DAY): GIU
+13/12 10:45:46 INFO    Prezzo 44208.97 | medie 44559.97/44010.61 trend SU | notizie +0.05 su 47 (2 nuove, 2 da Claude) | 0.3s
+13/12 10:45:46 INFO       (+0.6 r0.9 claude) Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
+13/12 10:45:46 INFO       (-0.3 r0.9 claude) Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
+13/12 10:45:46 INFO       (+0.3 r0.9 claude) Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings - Investing.com
+13/12 10:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
