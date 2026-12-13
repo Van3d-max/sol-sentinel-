@@ -15640,3 +15640,9 @@
 13/12 12:16:21 INFO    === shib_veloce (SHIB-EUR) ===
 13/12 12:16:21 INFO    Prezzo 3.02e-06 | medie 3.02333e-06/3.0219e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 13/12 12:16:21 INFO    -> ATTENDI: obiettivo +0.75% sotto il minimo +2.20% (commissioni)
+13/12 12:31:06 INFO    === shib_veloce (SHIB-EUR) ===
+13/12 12:31:06 INFO    Prezzo 3.02e-06 | medie 3.02333e-06/3.0219e-06 trend SU | notizie -0.09 su 3 (0 nuove, 0 da Claude) | 0.3s
+13/12 12:31:06 INFO       (-0.2 r0.7 claude) Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe? - TradingView
+13/12 12:31:06 INFO       (-0.6 r0.9 claude) Shiba Inu Sits 96% Under Its Record High as Fed Maps Two More 2027 Hikes - BigGo Finance
+13/12 12:31:06 INFO       (-0.3 r0.4 claude) What Is Driving Pepe Coin’s Rally While Dogecoin and Shiba Inu Struggle? - 24/7 Wall St.
+13/12 12:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)

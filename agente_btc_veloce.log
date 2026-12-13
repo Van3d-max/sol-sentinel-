@@ -16558,3 +16558,9 @@
 13/12 12:16:14 INFO       (-0.1 r0.4 claude) Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price
 13/12 12:16:14 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
 13/12 12:16:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+13/12 12:31:04 INFO    === btc_veloce (BTC-EUR) ===
+13/12 12:31:05 INFO    Prezzo 44226.67 | medie 44253.69/44608.64 trend GIU | notizie -0.05 su 54 (3 nuove, 3 da Claude) | 0.3s
+13/12 12:31:05 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
+13/12 12:31:05 INFO       (+0.6 r0.9 claude) Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
+13/12 12:31:05 INFO       (-0.3 r0.9 claude) Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
+13/12 12:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
