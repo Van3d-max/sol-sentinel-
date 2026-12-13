@@ -4849,3 +4849,10 @@
 13/12 14:45:58 INFO       (-0.4 r0.9 claude) I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha
 13/12 14:45:58 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
 13/12 14:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 15:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 15:45:49 INFO    Trend superiore (ONE_DAY): GIU
+13/12 15:45:49 INFO    Prezzo 44448.50 | medie 44524.74/44126.53 trend SU | notizie -0.08 su 38 (2 nuove, 2 da Claude) | 0.2s
+13/12 15:45:49 INFO       (-0.4 r0.9 claude) I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha
+13/12 15:45:49 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
+13/12 15:45:49 INFO       (-0.3 r0.8 claude) ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of lever
+13/12 15:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
