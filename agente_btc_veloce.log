@@ -16414,3 +16414,9 @@
 13/12 06:16:11 INFO       (-0.2 r0.6 claude) A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet
 13/12 06:16:11 INFO       (-0.3 r0.8 claude) How a Bitcoin income ETF lost 23% in November even after paying investors
 13/12 06:16:11 INFO    -> ATTENDI: obiettivo +0.91% sotto il minimo +2.20% (commissioni)
+13/12 06:31:00 INFO    === btc_veloce (BTC-EUR) ===
+13/12 06:31:00 INFO    Prezzo 45065.72 | medie 44828.86/44621.21 trend SU | notizie -0.06 su 55 (3 nuove, 3 da Claude) | 0.2s
+13/12 06:31:00 INFO       (+0.3 r0.9 claude) Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings - Investing.com
+13/12 06:31:00 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
+13/12 06:31:00 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again - TradingView
+13/12 06:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
