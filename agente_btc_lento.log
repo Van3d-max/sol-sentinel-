@@ -4132,3 +4132,9 @@
 13/12 10:45:47 INFO       (-0.4 r0.9 claude) Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450 - TradingView
 13/12 10:45:47 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
 13/12 10:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista
+13/12 11:45:47 INFO    === btc_lento (BTC-EUR) ===
+13/12 11:45:47 INFO    Prezzo 44188.40 | medie 43846.81/52095.53 trend GIU | notizie -0.07 su 81 (1 nuove, 1 da Claude) | 0.1s
+13/12 11:45:47 INFO       (+0.6 r0.9 claude) Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
+13/12 11:45:47 INFO       (-0.4 r1.0 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
+13/12 11:45:47 INFO       (-0.3 r0.9 claude) Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
+13/12 11:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista

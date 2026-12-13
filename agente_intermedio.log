@@ -4727,3 +4727,10 @@
 13/12 10:45:42 INFO       (+0.3 r0.8 claude) EFG Bank completes live Solana pilot trades in tokenized structured note and money market fund. - Pluang
 13/12 10:45:42 INFO       (+0.4 r0.8 claude) Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News
 13/12 10:45:42 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 11:45:44 INFO    === intermedio (SOL-EUR) ===
+13/12 11:45:44 INFO    Trend superiore (ONE_DAY): GIU
+13/12 11:45:44 INFO    Prezzo 53.4100 | medie 53.5375/53.3134 trend SU | notizie +0.07 su 27 (1 nuove, 1 da Claude) | 0.3s
+13/12 11:45:44 INFO       (+0.3 r0.8 claude) EFG Bank completes live Solana pilot trades in tokenized structured note and money market fund. - Pluang
+13/12 11:45:44 INFO       (+0.4 r0.8 claude) Swiss banking giant EFG completes first live tokenized trades on Solana with SBI and Fireblocks - Crypto News
+13/12 11:45:44 INFO       (-0.3 r0.4 claude) Hylo Offers Attacker 10% Bounty After $9.86 Million Solana Exploit: 9 outlets compared - NewsCord
+13/12 11:45:44 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -4821,3 +4821,10 @@
 13/12 10:45:46 INFO       (-0.3 r0.9 claude) Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
 13/12 10:45:46 INFO       (+0.3 r0.9 claude) Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings - Investing.com
 13/12 10:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 11:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 11:45:47 INFO    Trend superiore (ONE_DAY): GIU
+13/12 11:45:47 INFO    Prezzo 44188.40 | medie 44543.89/44037.20 trend SU | notizie -0.04 su 55 (1 nuove, 1 da Claude) | 0.4s
+13/12 11:45:47 INFO       (+0.6 r0.9 claude) Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
+13/12 11:45:47 INFO       (-0.3 r0.9 claude) Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
+13/12 11:45:47 INFO       (-0.4 r1.0 claude) Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Leve
+13/12 11:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
