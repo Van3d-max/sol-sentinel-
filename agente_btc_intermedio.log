@@ -4863,3 +4863,10 @@
 13/12 16:45:58 INFO       (+0.5 r1.0 claude) Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks - TradingView
 13/12 16:45:58 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
 13/12 16:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 17:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 17:45:48 INFO    Trend superiore (ONE_DAY): GIU
+13/12 17:45:48 INFO    Prezzo 44445.28 | medie 44519.97/44189.45 trend SU | notizie -0.01 su 47 (4 nuove, 4 da Claude) | 0.5s
+13/12 17:45:48 INFO       (+0.5 r0.9 claude) Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss - Bitcoin News
+13/12 17:45:48 INFO       (-0.4 r0.9 claude) Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive - Bitcoin News
+13/12 17:45:48 INFO       (+0.5 r0.9 claude) Strive CEO Hints at Disclosing Another Bitcoin Purchase Next Week - TradingView
+13/12 17:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
