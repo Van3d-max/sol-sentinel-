@@ -16660,3 +16660,9 @@
 13/12 16:31:03 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
 13/12 16:31:03 INFO       (+0.5 r0.9 claude) Strive CEO Hints at Disclosing Another Bitcoin Purchase Next Week - TradingView
 13/12 16:31:03 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+13/12 16:45:57 INFO    === btc_veloce (BTC-EUR) ===
+13/12 16:45:57 INFO    Prezzo 44152.55 | medie 44401.17/44360.87 trend SU | notizie -0.03 su 52 (2 nuove, 2 da Claude) | 0.4s
+13/12 16:45:57 INFO       (-0.6 r1.0 claude) Bitcoin Could Fall Into the Low $30,000s, Warns SkyBridge Founder Scaramucci - Coinpaper
+13/12 16:45:57 INFO       (+0.5 r1.0 claude) Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks - TradingView
+13/12 16:45:57 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
+13/12 16:45:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

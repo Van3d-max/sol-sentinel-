@@ -4856,3 +4856,10 @@
 13/12 15:45:49 INFO       (-0.5 r0.8 claude) BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40% - Yahoo Finance
 13/12 15:45:49 INFO       (-0.3 r0.8 claude) ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of lever
 13/12 15:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+13/12 16:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+13/12 16:45:58 INFO    Trend superiore (ONE_DAY): GIU
+13/12 16:45:58 INFO    Prezzo 44152.55 | medie 44527.99/44152.37 trend SU | notizie -0.03 su 52 (2 nuove, 2 da Claude) | 0.3s
+13/12 16:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Could Fall Into the Low $30,000s, Warns SkyBridge Founder Scaramucci - Coinpaper
+13/12 16:45:58 INFO       (+0.5 r1.0 claude) Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks - TradingView
+13/12 16:45:58 INFO       (-0.6 r0.9 claude) Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
+13/12 16:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
