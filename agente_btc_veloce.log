@@ -16942,3 +16942,9 @@
 14/12 04:15:48 INFO       (-0.3 r0.9 claude) Bitcoin stalls at $47k as rates, security jitters persist - Investing.com
 14/12 04:15:48 INFO       (+0.4 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC extends rebound, ETH and XRP bulls attempt comeback - 
 14/12 04:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 04:31:05 INFO    === btc_veloce (BTC-EUR) ===
+14/12 04:31:06 INFO    Prezzo 43765.99 | medie 44030.22/44097.98 trend GIU | notizie -0.04 su 58 (2 nuove, 2 da Claude) | 0.3s
+14/12 04:31:06 INFO       (-0.6 r0.9 claude) Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView
+14/12 04:31:06 INFO       (+0.4 r1.0 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net
+14/12 04:31:06 INFO       (-0.3 r0.9 claude) Bitcoin stalls at $47k as rates, security jitters persist - Investing.com
+14/12 04:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
