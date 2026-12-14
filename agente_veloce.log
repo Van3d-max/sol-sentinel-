@@ -24751,3 +24751,8 @@
 14/12 04:45:46 INFO       (+0.3 r0.8 claude) EFG Bank Completes First Live Tokenized Trades on Solana - BigGo Finance
 14/12 04:45:46 INFO       (-0.4 r0.7 claude) Hylo exploit drains $9.86 million from Solana protocol - grafa.com
 14/12 04:45:46 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
+14/12 05:01:16 INFO    === veloce (SOL-EUR) ===
+14/12 05:01:16 INFO    Prezzo 53.6600 | medie 53.5067/53.4038 trend SU | notizie -0.01 su 2 (0 nuove, 0 da Claude) | 0.3s
+14/12 05:01:16 INFO       (-0.3 r0.5 claude) Why Loopscale paused two Solana vaults after the Hylo attack
+14/12 05:01:16 INFO       (-0.2 r0.4 claude) Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
+14/12 05:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
