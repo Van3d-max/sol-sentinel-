@@ -16990,3 +16990,9 @@
 14/12 06:15:50 INFO       (-0.4 r0.9 claude) Bhutan’s Bitcoin Holdings Fall to 500 from 13,000 Peak - Cryptonews.net
 14/12 06:15:50 INFO       (-0.6 r0.9 claude) Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView
 14/12 06:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 06:31:05 INFO    === btc_veloce (BTC-EUR) ===
+14/12 06:31:05 INFO    Prezzo 44041.17 | medie 43911.37/43980.62 trend GIU | notizie +0.01 su 10 (0 nuove, 0 da Claude) | 0.2s
+14/12 06:31:05 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
+14/12 06:31:05 INFO       (-0.2 r0.9 claude) Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
+14/12 06:31:05 INFO       (+0.1 r0.7 claude) LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout
+14/12 06:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
