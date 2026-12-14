@@ -17116,3 +17116,9 @@
 14/12 11:31:09 INFO       (-0.6 r0.9 claude) Mapping the Market: Bitcoin on the verge of bigger losses - Reuters
 14/12 11:31:09 INFO       (+0.6 r0.9 claude) Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com
 14/12 11:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 11:45:51 INFO    === btc_veloce (BTC-EUR) ===
+14/12 11:45:51 INFO    Prezzo 43548.98 | medie 43544.63/43710.26 trend GIU | notizie -0.17 su 59 (6 nuove, 6 da Claude) | 0.2s
+14/12 11:45:51 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
+14/12 11:45:51 INFO       (-0.6 r0.9 claude) Mapping the Market: Bitcoin on the verge of bigger losses - Reuters
+14/12 11:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com
+14/12 11:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

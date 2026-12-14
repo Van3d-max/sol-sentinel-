@@ -4989,3 +4989,10 @@
 14/12 10:46:05 INFO       (+0.6 r0.9 claude) Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? - Yahoo Finance
 14/12 10:46:05 INFO       (-0.5 r0.9 claude) Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside - investingLive
 14/12 10:46:05 INFO    -> ATTENDI: trend orario non rialzista
+14/12 11:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 11:45:52 INFO    Trend superiore (ONE_DAY): GIU
+14/12 11:45:52 INFO    Prezzo 43548.98 | medie 44105.14/44330.13 trend GIU | notizie -0.17 su 59 (6 nuove, 6 da Claude) | 0.3s
+14/12 11:45:52 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
+14/12 11:45:52 INFO       (-0.6 r0.9 claude) Mapping the Market: Bitcoin on the verge of bigger losses - Reuters
+14/12 11:45:52 INFO       (+0.6 r0.9 claude) Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com
+14/12 11:45:52 INFO    -> ATTENDI: trend orario non rialzista
