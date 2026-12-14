@@ -17110,3 +17110,9 @@
 14/12 11:15:54 INFO       (+0.6 r0.9 claude) Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com
 14/12 11:15:54 INFO       (+0.6 r0.9 claude) Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? - Yahoo Finance
 14/12 11:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 11:31:08 INFO    === btc_veloce (BTC-EUR) ===
+14/12 11:31:09 INFO    Prezzo 43592.74 | medie 43551.47/43734.39 trend GIU | notizie -0.14 su 66 (1 nuove, 1 da Claude) | 0.3s
+14/12 11:31:09 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
+14/12 11:31:09 INFO       (-0.6 r0.9 claude) Mapping the Market: Bitcoin on the verge of bigger losses - Reuters
+14/12 11:31:09 INFO       (+0.6 r0.9 claude) Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com
+14/12 11:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
