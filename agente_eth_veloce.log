@@ -16880,3 +16880,9 @@
 14/12 06:01:16 INFO       (-0.2 r0.9 claude) ‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Dow - Be
 14/12 06:01:16 INFO       (+0.2 r1.0 claude) Buterin Confirms 2027 as Ethereum's 'Prime Year' as Quantum-Resistant Hegotá Upgrade Takes Shape for Q1 - BigG
 14/12 06:01:16 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+14/12 06:15:48 INFO    === eth_veloce (ETH-EUR) ===
+14/12 06:15:48 INFO    Prezzo 1378.97 | medie 1367.34/1366.24 trend SU | notizie -0.01 su 57 (15 nuove, 15 da Claude) | 0.2s
+14/12 06:15:48 INFO       (-0.3 r0.9 claude) ‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Down His
+14/12 06:15:48 INFO       (-0.2 r0.9 claude) ‘Talk Is Cheap’: Kevin O’Leary Doubts Ethereum Will Become the ‘Standard’ as ‘Shark Tank’ Star Breaks Dow - Be
+14/12 06:15:48 INFO       (+0.2 r1.0 claude) Buterin Confirms 2027 as Ethereum's 'Prime Year' as Quantum-Resistant Hegotá Upgrade Takes Shape for Q1 - BigG
+14/12 06:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
