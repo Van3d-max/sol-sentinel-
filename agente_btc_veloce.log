@@ -17380,3 +17380,9 @@
 14/12 22:31:08 INFO       (+0.5 r1.0 claude) Strategy Inc. Buys Another 500 Bitcoin as Paper Losses Mount - Briefs Finance
 14/12 22:31:08 INFO       (-0.5 r1.0 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg.com
 14/12 22:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 22:45:54 INFO    === btc_veloce (BTC-EUR) ===
+14/12 22:45:55 INFO    Prezzo 42472.15 | medie 43124.48/43306.21 trend GIU | notizie -0.06 su 94 (2 nuove, 2 da Claude) | 0.2s
+14/12 22:45:55 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly - CoinDesk
+14/12 22:45:55 INFO       (-0.5 r1.0 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg.com
+14/12 22:45:55 INFO       (-0.4 r1.0 claude) Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed? - BeInCrypto
+14/12 22:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista

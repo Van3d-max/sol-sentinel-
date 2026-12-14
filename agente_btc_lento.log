@@ -4342,3 +4342,9 @@
 14/12 21:45:58 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly - CoinDesk
 14/12 21:45:58 INFO       (-0.5 r0.9 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg
 14/12 21:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista
+14/12 22:45:55 INFO    === btc_lento (BTC-EUR) ===
+14/12 22:45:55 INFO    Prezzo 42486.38 | medie 43380.24/51500.32 trend GIU | notizie -0.03 su 100 (2 nuove, 2 da Claude) | 0.2s
+14/12 22:45:55 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly - CoinDesk
+14/12 22:45:55 INFO       (-0.5 r1.0 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg.com
+14/12 22:45:55 INFO       (-0.7 r0.9 claude) Bitcoin falls below $47,000 as traders price in more Fed rate hikes - Yahoo Finance
+14/12 22:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista
