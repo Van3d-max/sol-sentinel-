@@ -17272,3 +17272,9 @@
 14/12 18:01:26 INFO       (-0.5 r0.9 claude) Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks
 14/12 18:01:26 INFO       (-0.7 r0.9 claude) Bitcoin falls below $47,000 as traders price in more Fed rate hikes - Yahoo Finance
 14/12 18:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 18:15:53 INFO    === btc_veloce (BTC-EUR) ===
+14/12 18:15:54 INFO    Prezzo 43253.13 | medie 43529.21/43574.65 trend GIU | notizie -0.03 su 90 (2 nuove, 2 da Claude) | 0.3s
+14/12 18:15:54 INFO       (-0.5 r0.9 claude) Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks
+14/12 18:15:54 INFO       (-0.7 r0.9 claude) Bitcoin falls below $47,000 as traders price in more Fed rate hikes - Yahoo Finance
+14/12 18:15:54 INFO       (+0.5 r1.0 claude) Strategy Keeps Up Its Weekly Bitcoin Buying, Adding 500 BTC for a Second Straight Week - unchainedcrypto.com
+14/12 18:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
