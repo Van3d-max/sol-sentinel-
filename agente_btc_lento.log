@@ -4246,3 +4246,9 @@
 14/12 05:45:47 INFO       (-0.4 r0.9 claude) Bhutan’s Bitcoin Holdings Fall to 500 from 13,000 Peak - Cryptonews.net
 14/12 05:45:47 INFO       (+0.4 r1.0 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net
 14/12 05:45:47 INFO    -> ATTENDI: trend giornaliero non rialzista
+14/12 06:45:50 INFO    === btc_lento (BTC-EUR) ===
+14/12 06:45:50 INFO    Prezzo 44060.03 | medie 43380.24/51500.32 trend GIU | notizie +0.04 su 13 (0 nuove, 0 da Claude) | 0.1s
+14/12 06:45:50 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
+14/12 06:45:50 INFO       (-0.2 r0.9 claude) Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
+14/12 06:45:50 INFO       (+0.6 r0.9 claude) US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million
+14/12 06:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista

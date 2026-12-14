@@ -16529,3 +16529,9 @@
 14/12 06:31:06 INFO    Prezzo 0.7301 | medie 0.7284/0.728229 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 14/12 06:31:06 INFO       (-0.2 r0.9 claude) XRP Ledger came days away from activating lending software that could double-charge borrowers
 14/12 06:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+14/12 06:45:50 INFO    === xrp_veloce (XRP-EUR) ===
+14/12 06:45:51 INFO    Prezzo 0.7298 | medie 0.728844/0.728286 trend SU | notizie -0.07 su 36 (0 nuove, 0 da Claude) | 0.2s
+14/12 06:45:51 INFO       (-0.6 r0.9 claude) XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato
+14/12 06:45:51 INFO       (+0.2 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC extends rebound, ETH and XRP bulls attempt comeback - 
+14/12 06:45:51 INFO       (+0.2 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sa - Be
+14/12 06:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
