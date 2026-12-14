@@ -4838,3 +4838,10 @@
 14/12 01:45:52 INFO       (-0.1 r1.0 claude) How Much Would XRP Need to Gain to Recover Its 2026 Losses? - Yahoo Finance
 14/12 01:45:52 INFO       (-0.1 r1.0 claude) How Much Would XRP Need to Gain to Recover Its 2026 Losses? - 24/7 Wall St.
 14/12 01:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 02:45:49 INFO    === xrp_intermedio (XRP-EUR) ===
+14/12 02:45:50 INFO    Trend superiore (ONE_DAY): GIU
+14/12 02:45:50 INFO    Prezzo 0.7342 | medie 0.72942/0.726804 trend SU | notizie +0.00 su 24 (2 nuove, 2 da Claude) | 0.3s
+14/12 02:45:50 INFO       (+0.2 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Edge Up as ‘Extreme Fear’ Persists: Analyst Highlights $2 Billion BTC Sa - Be
+14/12 02:45:50 INFO       (-0.1 r1.0 claude) How Much Would XRP Need to Gain to Recover Its 2026 Losses? - Yahoo Finance
+14/12 02:45:50 INFO       (-0.1 r1.0 claude) How Much Would XRP Need to Gain to Recover Its 2026 Losses? - 24/7 Wall St.
+14/12 02:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

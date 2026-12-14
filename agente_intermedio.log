@@ -4832,3 +4832,10 @@
 14/12 01:45:48 INFO       (-0.4 r0.7 claude) Hylo exploit drains $9.86 million from Solana protocol - grafa.com
 14/12 01:45:48 INFO       (+0.3 r0.9 claude) Solana (SOL) Hosts Swiss EFG Bank's First 2 Tokenized Trades - Cryptonews.net
 14/12 01:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 02:45:44 INFO    === intermedio (SOL-EUR) ===
+14/12 02:45:44 INFO    Trend superiore (ONE_DAY): GIU
+14/12 02:45:44 INFO    Prezzo 53.6300 | medie 53.5035/53.5382 trend GIU | notizie -0.02 su 26 (0 nuove, 0 da Claude) | 0.3s
+14/12 02:45:44 INFO       (+0.3 r0.8 claude) EFG Bank Completes First Live Tokenized Trades on Solana - BigGo Finance
+14/12 02:45:44 INFO       (-0.4 r0.7 claude) Hylo exploit drains $9.86 million from Solana protocol - grafa.com
+14/12 02:45:44 INFO       (+0.3 r0.9 claude) Solana (SOL) Hosts Swiss EFG Bank's First 2 Tokenized Trades - Cryptonews.net
+14/12 02:45:44 INFO    -> ATTENDI: trend orario non rialzista

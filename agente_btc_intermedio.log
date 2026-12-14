@@ -4926,3 +4926,10 @@
 14/12 01:45:51 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - Yahoo Fina
 14/12 01:45:51 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
 14/12 01:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 02:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 02:45:48 INFO    Trend superiore (ONE_DAY): GIU
+14/12 02:45:48 INFO    Prezzo 44347.08 | medie 44432.06/44361.49 trend SU | notizie -0.06 su 54 (3 nuove, 3 da Claude) | 0.2s
+14/12 02:45:48 INFO       (-0.6 r0.9 claude) Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea
+14/12 02:45:48 INFO       (+0.4 r1.0 claude) Bitcoin ends 9-week losing streak with nearly 3% gain - Crypto Briefing
+14/12 02:45:48 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
+14/12 02:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -4896,3 +4896,10 @@
 14/12 01:45:49 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
 14/12 01:45:49 INFO       (+0.2 r0.6 claude) TFOS extends crypto-backed borrowing from bitcoin to Ethereum - Moneyweb
 14/12 01:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 02:45:45 INFO    === eth_intermedio (ETH-EUR) ===
+14/12 02:45:46 INFO    Trend superiore (ONE_DAY): GIU
+14/12 02:45:46 INFO    Prezzo 1375.45 | medie 1370.32/1363.45 trend SU | notizie -0.01 su 41 (2 nuove, 2 da Claude) | 0.2s
+14/12 02:45:46 INFO       (-0.4 r1.0 claude) Dormant Ethereum (ETH) Whale Sends 6,000 ETH to Coinbase After 3 Years - Cryptonews.net
+14/12 02:45:46 INFO       (-0.5 r1.0 claude) Ether Sinks 70% From Record as Ethereum's Stablecoin Share Slips Below Half the Market - BigGo Finance
+14/12 02:45:46 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
+14/12 02:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
