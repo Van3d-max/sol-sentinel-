@@ -17182,3 +17182,9 @@
 14/12 14:15:55 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks
 14/12 14:15:55 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks - Bitcoin Magazine
 14/12 14:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 14:31:19 INFO    === btc_veloce (BTC-EUR) ===
+14/12 14:31:19 INFO    Prezzo 43629.91 | medie 43544.86/43544.25 trend SU | notizie +0.01 su 81 (3 nuove, 3 da Claude) | 0.1s
+14/12 14:31:19 INFO       (+0.5 r1.0 claude) Strategy Bitcoin Purchase Adds 500 BTC for $24M - Bitcoin Foundation
+14/12 14:31:19 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks
+14/12 14:31:19 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks - Bitcoin Magazine
+14/12 14:31:19 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
