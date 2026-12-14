@@ -5059,3 +5059,10 @@
 14/12 20:45:54 INFO       (-0.4 r0.9 claude) Bitcoin to $10,000? Bloomberg's McGlone Says Trump Made Crypto 'Blow Its Top' - Benzinga
 14/12 20:45:54 INFO       (+0.4 r0.9 claude) Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears
 14/12 20:45:54 INFO    -> ATTENDI: trend orario non rialzista
+14/12 21:45:58 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 21:45:58 INFO    Trend superiore (ONE_DAY): GIU
+14/12 21:45:58 INFO    Prezzo 43222.42 | medie 43671.08/44152.45 trend GIU | notizie -0.10 su 88 (4 nuove, 4 da Claude) | 0.3s
+14/12 21:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support - Bitcoin News
+14/12 21:45:58 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly - CoinDesk
+14/12 21:45:58 INFO       (-0.5 r0.9 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg
+14/12 21:45:58 INFO    -> ATTENDI: trend orario non rialzista

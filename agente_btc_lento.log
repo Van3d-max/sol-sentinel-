@@ -4336,3 +4336,9 @@
 14/12 20:45:54 INFO       (-0.7 r0.9 claude) Bitcoin falls below $47,000 as traders price in more Fed rate hikes - Yahoo Finance
 14/12 20:45:54 INFO       (-0.5 r0.9 claude) Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks
 14/12 20:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
+14/12 21:45:58 INFO    === btc_lento (BTC-EUR) ===
+14/12 21:45:58 INFO    Prezzo 43222.42 | medie 43380.24/51500.32 trend GIU | notizie -0.06 su 97 (4 nuove, 4 da Claude) | 0.1s
+14/12 21:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support - Bitcoin News
+14/12 21:45:58 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly - CoinDesk
+14/12 21:45:58 INFO       (-0.5 r0.9 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg
+14/12 21:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista
