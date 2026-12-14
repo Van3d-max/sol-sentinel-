@@ -16888,3 +16888,9 @@
 14/12 02:01:13 INFO       (+0.1 r0.7 claude) LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout
 14/12 02:01:13 INFO       (-0.2 r0.3 claude) Crypto exchanges publish billions in liquidations and leave their own earnings a mystery
 14/12 02:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 02:15:54 INFO    === btc_veloce (BTC-EUR) ===
+14/12 02:15:55 INFO    Prezzo 43953.81 | medie 44128.36/44237.71 trend GIU | notizie -0.07 su 45 (1 nuove, 1 da Claude) | 0.2s
+14/12 02:15:55 INFO       (-0.6 r0.9 claude) Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea
+14/12 02:15:55 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
+14/12 02:15:55 INFO       (-0.6 r0.9 claude) Scaramucci sees Bitcoin sliding into the low $30,000s, but he still won't short it - investingLive
+14/12 02:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
