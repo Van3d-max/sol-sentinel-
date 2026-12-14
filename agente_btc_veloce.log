@@ -17020,3 +17020,9 @@
 14/12 07:31:08 INFO       (+0.5 r0.9 claude) Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 - CoinDesk
 14/12 07:31:08 INFO       (-0.4 r0.8 claude) Chainalysis: $30B in Bitcoin Fled Quantum-Exposed Addresses - Bitbo
 14/12 07:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+14/12 07:46:07 INFO    === btc_veloce (BTC-EUR) ===
+14/12 07:46:07 INFO    Prezzo 43926.03 | medie 44001.23/43969.78 trend SU | notizie -0.10 su 62 (8 nuove, 8 da Claude) | 0.3s
+14/12 07:46:07 INFO       (-0.6 r0.9 claude) Cowen’s Top Bitcoin Price Prediction: Can It Fall To $39K Before A Bounce? - Coinpedia
+14/12 07:46:07 INFO       (+0.6 r0.9 claude) Bitcoin ETFs draw $571M in first weekly inflows in seven weeks
+14/12 07:46:07 INFO       (-0.6 r1.0 claude) Why is Bitcoin price down today, and can BTC reclaim $50K? - Crypto News
+14/12 07:46:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)

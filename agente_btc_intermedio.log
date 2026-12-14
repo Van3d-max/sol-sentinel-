@@ -4961,3 +4961,10 @@
 14/12 06:45:50 INFO       (-0.2 r0.9 claude) Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
 14/12 06:45:50 INFO       (+0.1 r0.7 claude) LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout
 14/12 06:45:50 INFO    -> ATTENDI: trend orario non rialzista
+14/12 07:46:07 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 07:46:07 INFO    Trend superiore (ONE_DAY): GIU
+14/12 07:46:07 INFO    Prezzo 43926.03 | medie 44244.86/44363.60 trend GIU | notizie -0.10 su 62 (8 nuove, 8 da Claude) | 0.3s
+14/12 07:46:07 INFO       (-0.6 r0.9 claude) Cowen’s Top Bitcoin Price Prediction: Can It Fall To $39K Before A Bounce? - Coinpedia
+14/12 07:46:07 INFO       (+0.6 r0.9 claude) Bitcoin ETFs draw $571M in first weekly inflows in seven weeks
+14/12 07:46:07 INFO       (-0.6 r1.0 claude) Why is Bitcoin price down today, and can BTC reclaim $50K? - Crypto News
+14/12 07:46:07 INFO    -> ATTENDI: trend orario non rialzista
