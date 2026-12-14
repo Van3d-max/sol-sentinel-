@@ -4294,3 +4294,9 @@
 14/12 13:45:55 INFO       (-0.6 r1.0 claude) Bitcoin price falls below $47K as analyst warns recovery hinges on reclaiming $58K - Crypto News
 14/12 13:45:55 INFO       (-0.6 r1.0 claude) Bloomberg's McGlone Warns Bitcoin Signals a Massive Bear Market - Bitcoin News
 14/12 13:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista
+14/12 14:45:56 INFO    === btc_lento (BTC-EUR) ===
+14/12 14:45:56 INFO    Prezzo 43486.70 | medie 43380.24/51500.32 trend GIU | notizie -0.02 su 98 (8 nuove, 8 da Claude) | 0.1s
+14/12 14:45:56 INFO       (-0.6 r1.0 claude) Live updates: BTC slips back below $47,000 as U.S. dollar strength continues - CoinDesk
+14/12 14:45:56 INFO       (+0.5 r1.0 claude) Strategy Bitcoin Purchase Adds 500 BTC for $24M - Bitcoin Foundation
+14/12 14:45:56 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks
+14/12 14:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista
