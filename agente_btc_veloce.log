@@ -17344,3 +17344,9 @@
 14/12 21:01:19 INFO       (-0.5 r0.9 claude) Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks
 14/12 21:01:19 INFO       (-0.6 r0.7 claude) Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’
 14/12 21:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 21:15:54 INFO    === btc_veloce (BTC-EUR) ===
+14/12 21:15:55 INFO    Prezzo 43258.87 | medie 43403.41/43465.77 trend GIU | notizie -0.10 su 95 (4 nuove, 4 da Claude) | 0.3s
+14/12 21:15:55 INFO       (-0.6 r1.0 claude) Live updates: Bitcoin slips to $46,000 as quiet session for stocks turns ugly - CoinDesk
+14/12 21:15:55 INFO       (-0.5 r0.9 claude) Bitcoin Fails to Gain Traction as Weak US Demand Persists - Bloomberg
+14/12 21:15:55 INFO       (-0.6 r1.0 claude) Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support - Bitcoin News
+14/12 21:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
