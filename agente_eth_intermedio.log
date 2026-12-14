@@ -4889,3 +4889,10 @@
 14/12 00:45:49 INFO       (-0.5 r1.0 claude) Ether Sinks 70% From Record as Ethereum's Stablecoin Share Slips Below Half the Market - BigGo Finance
 14/12 00:45:49 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
 14/12 00:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 01:45:49 INFO    === eth_intermedio (ETH-EUR) ===
+14/12 01:45:49 INFO    Trend superiore (ONE_DAY): GIU
+14/12 01:45:49 INFO    Prezzo 1363.27 | medie 1371.67/1363.28 trend SU | notizie +0.01 su 37 (1 nuove, 1 da Claude) | 0.3s
+14/12 01:45:49 INFO       (-0.5 r1.0 claude) Ether Sinks 70% From Record as Ethereum's Stablecoin Share Slips Below Half the Market - BigGo Finance
+14/12 01:45:49 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
+14/12 01:45:49 INFO       (+0.2 r0.6 claude) TFOS extends crypto-backed borrowing from bitcoin to Ethereum - Moneyweb
+14/12 01:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
