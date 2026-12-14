@@ -17398,3 +17398,9 @@
 14/12 23:15:50 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly - CoinDesk
 14/12 23:15:50 INFO       (-0.5 r0.8 claude) The Fed Does the Dollar’s Heavy Lifting, Pressing S&P 500 as Bitcoin Melts Below $47K - FXEmpire
 14/12 23:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 23:31:12 INFO    === btc_veloce (BTC-EUR) ===
+14/12 23:31:12 INFO    Prezzo 42447.90 | medie 42795.18/43151.19 trend GIU | notizie -0.13 su 94 (8 nuove, 8 da Claude) | 0.2s
+14/12 23:31:12 INFO       (-0.8 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain - Bitcoin Magazine
+14/12 23:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
+14/12 23:31:12 INFO       (-0.6 r1.0 claude) Bitcoin Price Slides Below $47K as Analyst Identifies $40K as Potential Support - Bitcoin News
+14/12 23:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
