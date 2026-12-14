@@ -16936,3 +16936,9 @@
 14/12 04:01:21 INFO       (+0.4 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC extends rebound, ETH and XRP bulls attempt comeback - 
 14/12 04:01:21 INFO       (-0.6 r0.9 claude) Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea
 14/12 04:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 04:15:48 INFO    === btc_veloce (BTC-EUR) ===
+14/12 04:15:48 INFO    Prezzo 43799.83 | medie 44046.66/44121.38 trend GIU | notizie -0.09 su 62 (6 nuove, 6 da Claude) | 0.2s
+14/12 04:15:48 INFO       (-0.6 r0.9 claude) Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView
+14/12 04:15:48 INFO       (-0.3 r0.9 claude) Bitcoin stalls at $47k as rates, security jitters persist - Investing.com
+14/12 04:15:48 INFO       (+0.4 r0.6 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC extends rebound, ETH and XRP bulls attempt comeback - 
+14/12 04:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
