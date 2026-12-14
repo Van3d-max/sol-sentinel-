@@ -17134,3 +17134,9 @@
 14/12 12:15:55 INFO       (-0.6 r0.9 claude) Mapping the Market: Bitcoin on the verge of bigger losses - Reuters
 14/12 12:15:55 INFO       (+0.6 r0.9 claude) Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M - CCN.com
 14/12 12:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 12:31:15 INFO    === btc_veloce (BTC-EUR) ===
+14/12 12:31:15 INFO    Prezzo 43550.46 | medie 43549.56/43637.15 trend GIU | notizie -0.17 su 81 (10 nuove, 10 da Claude) | 0.2s
+14/12 12:31:15 INFO       (-0.6 r1.0 claude) Bitcoin price falls below $47K as analyst warns recovery hinges on reclaiming $58K - Crypto News
+14/12 12:31:15 INFO       (-0.5 r1.0 claude) Scaramucci Allowed for Bitcoin to Fall to $30,000 - Incrypted
+14/12 12:31:15 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
+14/12 12:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
