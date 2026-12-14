@@ -17164,3 +17164,9 @@
 14/12 13:31:11 INFO       (+0.5 r1.0 claude) Strategy Buys 500 BTC as Bitcoin Snaps Nine-Week Losing Streak - Bitbo
 14/12 13:31:11 INFO       (+0.5 r0.9 claude) Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B
 14/12 13:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 13:45:55 INFO    === btc_veloce (BTC-EUR) ===
+14/12 13:45:55 INFO    Prezzo 43634.75 | medie 43532.51/43556.03 trend GIU | notizie -0.04 su 77 (8 nuove, 8 da Claude) | 0.2s
+14/12 13:45:55 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks
+14/12 13:45:55 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks - Bitcoin Magazine
+14/12 13:45:55 INFO       (+0.5 r1.0 claude) Strategy Buys 500 BTC as Bitcoin Snaps Nine-Week Losing Streak - Bitbo
+14/12 13:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
