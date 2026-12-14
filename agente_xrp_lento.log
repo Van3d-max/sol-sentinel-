@@ -4271,3 +4271,9 @@
 14/12 22:45:56 INFO    Prezzo 0.6933 | medie 0.71682/0.810183 trend GIU | notizie -0.20 su 1 (0 nuove, 0 da Claude) | 0.1s
 14/12 22:45:56 INFO       (-0.4 r0.9 claude) XRP fell 16.6% against the yen. Why would a new loan take 19.9% more tokens?
 14/12 22:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista
+14/12 23:45:48 INFO    === xrp_lento (XRP-EUR) ===
+14/12 23:45:48 INFO    Prezzo 0.695 | medie 0.71682/0.810183 trend GIU | notizie -0.01 su 49 (0 nuove, 0 da Claude) | 0.1s
+14/12 23:45:48 INFO       (-1.0 r1.0 claude) XRP Investors Feel 'Deflated And Defeated' After 22% Monthly Drop - Benzinga
+14/12 23:45:48 INFO       (+0.5 r1.0 claude) Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target - Yahoo Finance
+14/12 23:45:48 INFO       (+0.5 r1.0 claude) Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target - BeInCrypto
+14/12 23:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
