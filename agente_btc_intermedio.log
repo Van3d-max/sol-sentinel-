@@ -4982,3 +4982,10 @@
 14/12 09:46:07 INFO       (+0.6 r0.9 claude) Bitcoin ETFs draw $571M in first weekly inflows in seven weeks
 14/12 09:46:07 INFO       (-0.5 r0.9 claude) Worst December in 13 years? Three things to know in Bitcoin this week
 14/12 09:46:07 INFO    -> ATTENDI: trend orario non rialzista
+14/12 10:46:05 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 10:46:05 INFO    Trend superiore (ONE_DAY): GIU
+14/12 10:46:05 INFO    Prezzo 43610.32 | medie 44152.72/44341.69 trend GIU | notizie -0.13 su 65 (2 nuove, 2 da Claude) | 0.4s
+14/12 10:46:05 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
+14/12 10:46:05 INFO       (+0.6 r0.9 claude) Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? - Yahoo Finance
+14/12 10:46:05 INFO       (-0.5 r0.9 claude) Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside - investingLive
+14/12 10:46:05 INFO    -> ATTENDI: trend orario non rialzista

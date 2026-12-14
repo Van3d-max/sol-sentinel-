@@ -4894,3 +4894,10 @@
 14/12 09:46:08 INFO       (-0.2 r0.6 claude) Ripple's RLUSD Market Cap Hits $3B: Ethereum Holds 72.5% of Supply as XRP Struggles Near $0.78 - Brave New Coi
 14/12 09:46:08 INFO       (+0.2 r0.4 claude) Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC extends rebound, ETH and XRP bulls attempt comeback - 
 14/12 09:46:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 10:46:06 INFO    === xrp_intermedio (XRP-EUR) ===
+14/12 10:46:06 INFO    Trend superiore (ONE_DAY): GIU
+14/12 10:46:06 INFO    Prezzo 0.7221 | medie 0.72836/0.727552 trend SU | notizie +0.01 su 34 (0 nuove, 0 da Claude) | 0.4s
+14/12 10:46:06 INFO       (+0.3 r0.9 claude) AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel - CCN.com
+14/12 10:46:06 INFO       (-0.6 r0.9 claude) XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak - CryptoPotato
+14/12 10:46:06 INFO       (-0.2 r0.6 claude) Ripple's RLUSD Market Cap Hits $3B: Ethereum Holds 72.5% of Supply as XRP Struggles Near $0.78 - Brave New Coi
+14/12 10:46:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
