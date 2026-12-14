@@ -16948,3 +16948,9 @@
 14/12 04:31:06 INFO       (+0.4 r1.0 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net
 14/12 04:31:06 INFO       (-0.3 r0.9 claude) Bitcoin stalls at $47k as rates, security jitters persist - Investing.com
 14/12 04:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 04:45:51 INFO    === btc_veloce (BTC-EUR) ===
+14/12 04:45:51 INFO    Prezzo 43759.51 | medie 43979.63/44072.52 trend GIU | notizie -0.03 su 62 (3 nuove, 3 da Claude) | 0.3s
+14/12 04:45:51 INFO       (+0.6 r0.9 claude) U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit
+14/12 04:45:51 INFO       (-0.6 r0.9 claude) Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView
+14/12 04:45:51 INFO       (+0.4 r1.0 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net
+14/12 04:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

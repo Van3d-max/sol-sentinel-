@@ -4234,3 +4234,9 @@
 14/12 03:45:54 INFO       (-0.6 r0.9 claude) Scaramucci sees Bitcoin sliding into the low $30,000s, but he still won't short it - investingLive
 14/12 03:45:54 INFO       (-0.5 r1.0 claude) Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley
 14/12 03:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
+14/12 04:45:51 INFO    === btc_lento (BTC-EUR) ===
+14/12 04:45:52 INFO    Prezzo 43759.51 | medie 43380.24/51500.32 trend GIU | notizie -0.06 su 78 (3 nuove, 3 da Claude) | 0.2s
+14/12 04:45:52 INFO       (+0.6 r0.9 claude) U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit
+14/12 04:45:52 INFO       (-0.6 r0.9 claude) Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView
+14/12 04:45:52 INFO       (+0.4 r1.0 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net
+14/12 04:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista

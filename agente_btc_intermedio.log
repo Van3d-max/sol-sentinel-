@@ -4940,3 +4940,10 @@
 14/12 03:45:54 INFO       (-0.6 r0.9 claude) Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea
 14/12 03:45:54 INFO       (+0.4 r1.0 claude) Bitcoin ends 9-week losing streak with nearly 3% gain - Crypto Briefing
 14/12 03:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 04:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 04:45:51 INFO    Trend superiore (ONE_DAY): GIU
+14/12 04:45:51 INFO    Prezzo 43759.51 | medie 44338.72/44368.87 trend GIU | notizie -0.03 su 62 (3 nuove, 3 da Claude) | 0.4s
+14/12 04:45:51 INFO       (+0.6 r0.9 claude) U.S. Spot-Bitcoin ETFs End Six-Week Outflow Streak With $571 Million Net Inflow - bloomingbit
+14/12 04:45:51 INFO       (-0.6 r0.9 claude) Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse - TradingView
+14/12 04:45:51 INFO       (+0.4 r1.0 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain - Cryptonews.net
+14/12 04:45:51 INFO    -> ATTENDI: trend orario non rialzista
