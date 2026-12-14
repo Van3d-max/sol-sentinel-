@@ -17152,3 +17152,9 @@
 14/12 13:01:29 INFO       (-0.5 r1.0 claude) Scaramucci Allowed for Bitcoin to Fall to $30,000 - Incrypted
 14/12 13:01:29 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
 14/12 13:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 13:15:54 INFO    === btc_veloce (BTC-EUR) ===
+14/12 13:15:54 INFO    Prezzo 43472.51 | medie 43525.25/43577.80 trend GIU | notizie -0.10 su 69 (5 nuove, 5 da Claude) | 0.2s
+14/12 13:15:54 INFO       (+0.5 r0.9 claude) 'Dots don't panic': Michael Saylor's Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-we
+14/12 13:15:54 INFO       (-0.6 r1.0 claude) Bloomberg's McGlone Warns Bitcoin Signals a Massive Bear Market - Bitcoin News
+14/12 13:15:54 INFO       (-0.8 r1.0 claude) Bitcoin falls below $47,000 as the dollar closes in on 106 - CoinDesk
+14/12 13:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
