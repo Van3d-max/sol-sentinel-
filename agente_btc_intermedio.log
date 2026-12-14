@@ -4933,3 +4933,10 @@
 14/12 02:45:48 INFO       (+0.4 r1.0 claude) Bitcoin ends 9-week losing streak with nearly 3% gain - Crypto Briefing
 14/12 02:45:48 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
 14/12 02:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 03:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+14/12 03:45:54 INFO    Trend superiore (ONE_DAY): GIU
+14/12 03:45:54 INFO    Prezzo 43951.19 | medie 44399.71/44370.46 trend SU | notizie -0.08 su 51 (1 nuove, 1 da Claude) | 0.4s
+14/12 03:45:54 INFO       (-0.3 r0.9 claude) Bitcoin stalls at $47k as rates, security jitters persist - Investing.com
+14/12 03:45:54 INFO       (-0.6 r0.9 claude) Bitcoin Struggles to Reclaim $48,000 as Quantum Fears and Fed Rate Hike Weigh on Sentiment - Businesskorea
+14/12 03:45:54 INFO       (+0.4 r1.0 claude) Bitcoin ends 9-week losing streak with nearly 3% gain - Crypto Briefing
+14/12 03:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
