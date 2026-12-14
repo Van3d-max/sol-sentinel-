@@ -17176,3 +17176,9 @@
 14/12 14:01:24 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks - Bitcoin Magazine
 14/12 14:01:24 INFO       (+0.5 r1.0 claude) Strategy Buys 500 BTC as Bitcoin Snaps Nine-Week Losing Streak - Bitbo
 14/12 14:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 14:15:55 INFO    === btc_veloce (BTC-EUR) ===
+14/12 14:15:55 INFO    Prezzo 43541.05 | medie 43537.21/43549.59 trend GIU | notizie +0.02 su 84 (8 nuove, 8 da Claude) | 0.2s
+14/12 14:15:55 INFO       (+0.5 r1.0 claude) Strategy Bitcoin Purchase Adds 500 BTC for $24M - Bitcoin Foundation
+14/12 14:15:55 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks
+14/12 14:15:55 INFO       (-0.5 r1.0 claude) Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks - Bitcoin Magazine
+14/12 14:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
