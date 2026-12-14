@@ -16658,3 +16658,9 @@
 14/12 12:01:25 INFO    === xrp_veloce (XRP-EUR) ===
 14/12 12:01:26 INFO    Prezzo 0.7203 | medie 0.721133/0.723219 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 14/12 12:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 12:15:57 INFO    === xrp_veloce (XRP-EUR) ===
+14/12 12:15:57 INFO    Prezzo 0.7205 | medie 0.721033/0.7228 trend GIU | notizie -0.12 su 37 (4 nuove, 4 da Claude) | 0.3s
+14/12 12:15:57 INFO       (-0.6 r1.0 claude) $0.80: XRP struggles below this level as demand weakens | Ripple Price Forecast - www.tmgm.com
+14/12 12:15:57 INFO       (-0.3 r1.0 claude) Where is the XRP bottom? - FXStreet
+14/12 12:15:57 INFO       (+0.3 r0.9 claude) AWS Executive Highlights XRP Ledger as Analyst Draws Amazon Parallel - CCN.com
+14/12 12:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
