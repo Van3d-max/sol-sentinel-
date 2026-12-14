@@ -4882,3 +4882,10 @@
 13/12 23:45:46 INFO       (-0.5 r1.0 claude) Ether Sinks 70% From Record as Ethereum's Stablecoin Share Slips Below Half the Market - BigGo Finance
 13/12 23:45:46 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
 13/12 23:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+14/12 00:45:49 INFO    === eth_intermedio (ETH-EUR) ===
+14/12 00:45:49 INFO    Trend superiore (ONE_DAY): GIU
+14/12 00:45:49 INFO    Prezzo 1369.21 | medie 1371.68/1362.73 trend SU | notizie -0.03 su 41 (0 nuove, 0 da Claude) | 0.4s
+14/12 00:45:49 INFO       (-0.4 r1.0 claude) Dormant Ethereum (ETH) Whale Sends 6,000 ETH to Coinbase After 3 Years - Cryptonews.net
+14/12 00:45:49 INFO       (-0.5 r1.0 claude) Ether Sinks 70% From Record as Ethereum's Stablecoin Share Slips Below Half the Market - BigGo Finance
+14/12 00:45:49 INFO       (+0.2 r0.9 claude) Ethereum Price Outlook After Vitalik Buterin Vows Never to Sell ETH - Cryptonews.net
+14/12 00:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
