@@ -15907,3 +15907,9 @@
 14/12 00:16:04 INFO    === shib_veloce (SHIB-EUR) ===
 14/12 00:16:04 INFO    Prezzo 3.02e-06 | medie 3.01667e-06/3.0219e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 14/12 00:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 00:31:09 INFO    === shib_veloce (SHIB-EUR) ===
+14/12 00:31:09 INFO    Prezzo 3.03e-06 | medie 3.01667e-06/3.02238e-06 trend GIU | notizie +0.01 su 7 (0 nuove, 0 da Claude) | 0.2s
+14/12 00:31:09 INFO       (-0.2 r0.8 claude) Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe? - Cryptonews.net
+14/12 00:31:09 INFO       (+0.4 r1.0 claude) Shiba Inu’s 24-hour trading volume hit a 366-da... - Pluang
+14/12 00:31:09 INFO       (+0.3 r1.0 claude) Shiba Inu logged $46,100 in daily net spot infl... - Pluang
+14/12 00:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
