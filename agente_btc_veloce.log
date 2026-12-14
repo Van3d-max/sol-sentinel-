@@ -16882,3 +16882,9 @@
 14/12 01:45:51 INFO       (-0.6 r1.0 claude) Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - Yahoo Fina
 14/12 01:45:51 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
 14/12 01:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 02:01:12 INFO    === btc_veloce (BTC-EUR) ===
+14/12 02:01:13 INFO    Prezzo 43787.12 | medie 44148.71/44261.99 trend GIU | notizie +0.15 su 9 (0 nuove, 0 da Claude) | 0.2s
+14/12 02:01:13 INFO       (+0.4 r0.9 claude) Bitcoin snaps 9-week losing streak with nearly 3% gain
+14/12 02:01:13 INFO       (+0.1 r0.7 claude) LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout
+14/12 02:01:13 INFO       (-0.2 r0.3 claude) Crypto exchanges publish billions in liquidations and leave their own earnings a mystery
+14/12 02:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
