@@ -17002,3 +17002,9 @@
 14/12 06:45:50 INFO       (-0.2 r0.9 claude) Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week
 14/12 06:45:50 INFO       (+0.1 r0.7 claude) LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout
 14/12 06:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+14/12 07:01:25 INFO    === btc_veloce (BTC-EUR) ===
+14/12 07:01:26 INFO    Prezzo 43975.25 | medie 43968.37/43971.86 trend GIU | notizie -0.10 su 57 (5 nuove, 5 da Claude) | 0.3s
+14/12 07:01:26 INFO       (-0.6 r1.0 claude) Why is Bitcoin price down today, and can BTC reclaim $50K? - Crypto News
+14/12 07:01:26 INFO       (+0.5 r0.9 claude) Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 - CoinDesk
+14/12 07:01:26 INFO       (-0.4 r0.9 claude) Bhutan’s Bitcoin Holdings Fall to 500 from 13,000 Peak - Cryptonews.net
+14/12 07:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
