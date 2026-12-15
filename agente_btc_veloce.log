@@ -17776,3 +17776,9 @@
 15/12 15:01:36 INFO       (-0.5 r0.9 claude) Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed
 15/12 15:01:36 INFO       (-0.7 r1.0 claude) Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday - Bitcoin Magazine
 15/12 15:01:36 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $45K as tech sell-off spreads to Asia - Cryptonews.net
+15/12 15:15:56 INFO    === btc_veloce (BTC-EUR) ===
+15/12 15:15:56 INFO    Prezzo 41555.83 | medie 42254.48/42286.63 trend GIU | notizie -0.36 su 22 (0 nuove, 0 da Claude) | 0.4s
+15/12 15:15:56 INFO       (-0.5 r0.9 claude) Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed
+15/12 15:15:56 INFO       (-0.7 r1.0 claude) Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside
+15/12 15:15:56 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday
+15/12 15:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
