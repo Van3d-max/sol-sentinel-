@@ -5057,3 +5057,10 @@
 15/12 00:45:56 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure
 15/12 00:45:56 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure - CryptoSlate
 15/12 00:45:56 INFO    -> ATTENDI: trend orario non rialzista
+15/12 01:45:48 INFO    === eth_intermedio (ETH-EUR) ===
+15/12 01:45:49 INFO    Trend superiore (ONE_DAY): GIU
+15/12 01:45:49 INFO    Prezzo 1294.57 | medie 1343.16/1358.46 trend GIU | notizie -0.04 su 66 (2 nuove, 2 da Claude) | 0.4s
+15/12 01:45:49 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - FXStreet
+15/12 01:45:49 INFO       (-0.6 r1.0 claude) Why Ethereum price could plunge another 15% as selling risks mount - Cryptonews.net
+15/12 01:45:49 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure
+15/12 01:45:49 INFO    -> ATTENDI: trend orario non rialzista
