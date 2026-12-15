@@ -5227,3 +5227,10 @@
 15/12 20:46:05 INFO       (-0.7 r0.9 claude) Bitcoin and Ethereum Prices Fall as U.S. Dollar Surges to 21-Month High - Yahoo Finance
 15/12 20:46:05 INFO       (-0.6 r0.9 claude) Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar
 15/12 20:46:05 INFO    -> ATTENDI: trend orario non rialzista
+15/12 21:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 21:45:52 INFO    Trend superiore (ONE_DAY): GIU
+15/12 21:45:52 INFO    Prezzo 42040.66 | medie 41907.30/42961.89 trend GIU | notizie -0.28 su 101 (0 nuove, 0 da Claude) | 0.3s
+15/12 21:45:52 INFO       (-0.6 r1.0 claude) Live updates: Bitcoin stays under pressure as risk assets continue to sell off - CoinDesk
+15/12 21:45:52 INFO       (-0.5 r1.0 claude) Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem - Yahoo Finance
+15/12 21:45:52 INFO       (-0.5 r1.0 claude) Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem - 24/7 Wall St.
+15/12 21:45:52 INFO    -> ATTENDI: trend orario non rialzista
