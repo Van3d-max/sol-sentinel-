@@ -17011,3 +17011,9 @@
 15/12 04:31:08 INFO    === xrp_veloce (XRP-EUR) ===
 15/12 04:31:08 INFO    Prezzo 0.6881 | medie 0.692956/0.694481 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 15/12 04:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 04:45:58 INFO    === xrp_veloce (XRP-EUR) ===
+15/12 04:45:58 INFO    Prezzo 0.6883 | medie 0.692222/0.694262 trend GIU | notizie -0.15 su 42 (3 nuove, 3 da Claude) | 0.2s
+15/12 04:45:58 INFO       (-0.5 r0.8 claude) XRP and XLM outlook: Ripple and Stellar face pressure as bearish risks loom - www.tmgm.com
+15/12 04:45:58 INFO       (-0.6 r1.0 claude) $93M Binance XRP Exit in 30 Days Defies Price Slide - Coinpedia
+15/12 04:45:58 INFO       (-0.7 r0.3 claude) Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks 
+15/12 04:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

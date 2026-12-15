@@ -5108,3 +5108,10 @@
 15/12 03:45:53 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
 15/12 03:45:53 INFO       (-0.6 r0.7 claude) Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks 
 15/12 03:45:53 INFO    -> ATTENDI: trend orario non rialzista
+15/12 04:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 04:45:56 INFO    Trend superiore (ONE_DAY): GIU
+15/12 04:45:56 INFO    Prezzo 41611.60 | medie 43140.08/43878.43 trend GIU | notizie -0.12 su 86 (3 nuove, 3 da Claude) | 0.2s
+15/12 04:45:56 INFO       (-0.6 r1.0 claude) Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite - Investing.com
+15/12 04:45:56 INFO       (+0.3 r0.9 claude) Bitcoin’s ‘Scarcity’ Could Make It More Valuable in an AI-Driven ‘World of Abundance,’ Says Anthony Pompliano 
+15/12 04:45:56 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
+15/12 04:45:56 INFO    -> ATTENDI: trend orario non rialzista
