@@ -17842,3 +17842,9 @@
 15/12 17:46:01 INFO       (-0.6 r0.7 claude) How bitcoin is being affected as hot PPI lifts Fed hike odds - Yahoo Finance
 15/12 17:46:01 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Lose $293M, Erasing Over Half of Last Week’s Inflows - Bitcoin News
 15/12 17:46:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 18:01:27 INFO    === btc_veloce (BTC-EUR) ===
+15/12 18:01:27 INFO    Prezzo 41898.35 | medie 41774.95/42028.17 trend GIU | notizie -0.27 su 87 (4 nuove, 4 da Claude) | 0.3s
+15/12 18:01:27 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $45,000 as stocks continue to struggle - CoinDesk
+15/12 18:01:27 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
+15/12 18:01:27 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $45,000 as Risk Appetite Falters - Bloomberg.com
+15/12 18:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
