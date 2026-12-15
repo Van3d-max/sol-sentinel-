@@ -4426,3 +4426,9 @@
 15/12 11:45:54 INFO       (-0.7 r0.9 claude) Bitcoin falls below $45K as tech sell-off spreads to Asia
 15/12 11:45:54 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
 15/12 11:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
+15/12 12:45:58 INFO    === btc_lento (BTC-EUR) ===
+15/12 12:45:58 INFO    Prezzo 42674.88 | medie 43430.03/50975.67 trend GIU | notizie -0.30 su 99 (7 nuove, 7 da Claude) | 0.1s
+15/12 12:45:58 INFO       (-0.6 r0.9 claude) Watch Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K - Bloomberg.com
+15/12 12:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 12:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $45,000 as Risk Appetite Falters - Bloomberg.com
+15/12 12:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista

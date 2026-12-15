@@ -17194,3 +17194,9 @@
 15/12 12:31:15 INFO    === xrp_veloce (XRP-EUR) ===
 15/12 12:31:15 INFO    Prezzo 0.7009 | medie 0.697533/0.691695 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 15/12 12:31:15 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+15/12 12:45:58 INFO    === xrp_veloce (XRP-EUR) ===
+15/12 12:45:58 INFO    Prezzo 0.7061 | medie 0.6989/0.692686 trend SU | notizie -0.25 su 35 (0 nuove, 0 da Claude) | 0.2s
+15/12 12:45:58 INFO       (-0.8 r1.0 claude) XRP Plunges to Two-Year Low as Ripple Teaser Fails to Lift Sentiment - BigGo Finance
+15/12 12:45:58 INFO       (-0.4 r1.0 claude) Why is XRP still falling? - FXStreet
+15/12 12:45:58 INFO       (-0.6 r1.0 claude) $93M Binance XRP Exit in 30 Days Defies Price Slide - Coinpedia
+15/12 12:45:58 INFO    -> ATTENDI: notizia shock: XRP Plunges to Two-Year Low as Ripple Teaser Fails to Lift Sentiment - BigGo Fin

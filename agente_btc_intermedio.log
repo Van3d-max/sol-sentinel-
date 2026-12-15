@@ -5164,3 +5164,10 @@
 15/12 11:45:54 INFO       (-0.7 r0.9 claude) Bitcoin falls below $45K as tech sell-off spreads to Asia
 15/12 11:45:54 INFO       (-0.1 r0.9 claude) Bitcoin’s quantum migration has a 1.7 million BTC problem
 15/12 11:45:54 INFO    -> ATTENDI: trend orario non rialzista
+15/12 12:45:58 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 12:45:58 INFO    Trend superiore (ONE_DAY): GIU
+15/12 12:45:58 INFO    Prezzo 42674.88 | medie 42339.22/43368.24 trend GIU | notizie -0.31 su 88 (7 nuove, 7 da Claude) | 0.3s
+15/12 12:45:58 INFO       (-0.6 r0.9 claude) Watch Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K - Bloomberg.com
+15/12 12:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 12:45:58 INFO       (-0.5 r0.8 claude) Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done? - TradingView
+15/12 12:45:58 INFO    -> ATTENDI: trend orario non rialzista
