@@ -25298,3 +25298,9 @@
 15/12 05:01:16 INFO    === veloce (SOL-EUR) ===
 15/12 05:01:16 INFO    Prezzo 51.7400 | medie 51.4544/51.6595 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 15/12 05:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 05:15:46 INFO    === veloce (SOL-EUR) ===
+15/12 05:15:47 INFO    Prezzo 51.6000 | medie 51.4622/51.6410 trend GIU | notizie -0.02 su 38 (3 nuove, 3 da Claude) | 0.3s
+15/12 05:15:47 INFO       (-0.5 r0.6 claude) Top Altcoins Price Forecast: Bearish bias persists as Ripple, Cardano, and Solana struggle - www.tmgm.com
+15/12 05:15:47 INFO       (+0.3 r0.9 claude) Solana Targets Quantum-Resistant Security Rollout on Mainnet by March 31 - bloomingbit
+15/12 05:15:47 INFO       (-0.5 r0.8 claude) Trump Deploys AI to Scan for Vulnerabilities as Solana Protocol Loses $5.2 Million in 12 Seconds, Cybersecurit
+15/12 05:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
