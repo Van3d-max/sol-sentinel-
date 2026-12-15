@@ -4414,3 +4414,9 @@
 15/12 09:45:56 INFO       (-0.7 r1.0 claude) Bitcoin falls to $44K on stronger dollar, outflows, encryption woes - Daily Sabah
 15/12 09:45:56 INFO       (-0.6 r1.0 claude) Bitcoin fell below $44,000 — losses since December have exceeded 20% - Українські Національні Новини (УНН)
 15/12 09:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista
+15/12 10:45:56 INFO    === btc_lento (BTC-EUR) ===
+15/12 10:45:56 INFO    Prezzo 42186.54 | medie 43430.03/50975.67 trend GIU | notizie -0.30 su 95 (4 nuove, 4 da Claude) | 0.1s
+15/12 10:45:56 INFO       (-0.7 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg.com
+15/12 10:45:56 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 10:45:56 INFO       (-0.7 r1.0 claude) Bitcoin falls to $44K on stronger dollar, outflows, encryption woes - Daily Sabah
+15/12 10:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -5150,3 +5150,10 @@
 15/12 09:45:56 INFO       (-0.6 r1.0 claude) Bitcoin fell below $44,000 — losses since December have exceeded 20% - Українські Національні Новини (УНН)
 15/12 09:45:56 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $44,000 as Dollar Rally and China Data Trigger Sell-Off - Coinpedia
 15/12 09:45:56 INFO    -> ATTENDI: trend orario non rialzista
+15/12 10:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 10:45:56 INFO    Trend superiore (ONE_DAY): GIU
+15/12 10:45:56 INFO    Prezzo 42186.54 | medie 42476.62/43470.15 trend GIU | notizie -0.37 su 85 (4 nuove, 4 da Claude) | 0.3s
+15/12 10:45:56 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 10:45:56 INFO       (-0.7 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg.com
+15/12 10:45:56 INFO       (-0.6 r1.0 claude) Bitcoin fell below $44,000 — losses since December have exceeded 20% - Українські Національні Новини (УНН)
+15/12 10:45:56 INFO    -> ATTENDI: trend orario non rialzista

@@ -4407,3 +4407,9 @@
 15/12 09:45:54 INFO       (-0.7 r0.8 claude) Ethereum price prediction: Selloff deepens as crypto liquidations top $700M - Traders Union
 15/12 09:45:54 INFO       (-0.6 r1.0 claude) Why Ethereum is plunging despite BitMine's relentless buying spree - Invezz
 15/12 09:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
+15/12 10:45:53 INFO    === eth_lento (ETH-EUR) ===
+15/12 10:45:53 INFO    Prezzo 1290.22 | medie 1327.93/1471.69 trend GIU | notizie -0.08 su 7 (0 nuove, 0 da Claude) | 0.1s
+15/12 10:45:53 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure
+15/12 10:45:53 INFO       (+0.1 r0.9 claude) ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
+15/12 10:45:53 INFO       (-0.2 r0.9 claude) Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak
+15/12 10:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista

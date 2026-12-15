@@ -17560,3 +17560,9 @@
 15/12 10:31:13 INFO       (-0.6 r1.0 claude) Ethereum Unstaking Queue Swells to 1.51 Million ETH, Up 40-Fold in 11 Days… Withdrawal Wait Reaches 27 Days - 
 15/12 10:31:13 INFO       (-0.4 r1.0 claude) Why is Ethereum price down today, December 15? - Crypto News
 15/12 10:31:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
+15/12 10:45:52 INFO    === eth_veloce (ETH-EUR) ===
+15/12 10:45:52 INFO    Prezzo 1290.22 | medie 1279.57/1275.74 trend SU | notizie -0.01 su 5 (0 nuove, 0 da Claude) | 0.2s
+15/12 10:45:52 INFO       (+0.1 r0.9 claude) ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
+15/12 10:45:52 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure
+15/12 10:45:52 INFO       (-0.2 r0.9 claude) Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak
+15/12 10:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
