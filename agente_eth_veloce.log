@@ -17818,3 +17818,9 @@
 15/12 21:15:50 INFO       (-0.5 r1.0 claude) Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold - CryptoSlat
 15/12 21:15:50 INFO       (-0.4 r1.0 claude) Ethereum Exit Queue Reaches 1.45 Million ETH, With Validator Exit Wait Over 26 Days: 6 outlets compared - News
 15/12 21:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.22)
+15/12 21:31:18 INFO    === eth_veloce (ETH-EUR) ===
+15/12 21:31:18 INFO    Prezzo 1304.38 | medie 1305.49/1299.33 trend SU | notizie -0.26 su 5 (0 nuove, 0 da Claude) | 0.1s
+15/12 21:31:18 INFO       (-0.6 r1.0 claude) Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold
+15/12 21:31:18 INFO       (-0.2 r1.0 claude) Ethereum tests faster staking exits as $2B in ETH awaits withdrawal
+15/12 21:31:18 INFO       (+0.1 r0.9 claude) Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms
+15/12 21:31:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.26)
