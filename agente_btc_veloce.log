@@ -17878,3 +17878,9 @@
 15/12 19:15:55 INFO       (-0.6 r0.9 claude) Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin - The Globe and Mail
 15/12 19:15:55 INFO       (-0.6 r0.9 claude) Robinhood Stock Drops as Bitcoin Falls Below $45,000 - Benzinga
 15/12 19:15:56 INFO    -> ATTENDI: notizia shock: Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout - Yahoo Fina
+15/12 19:31:09 INFO    === btc_veloce (BTC-EUR) ===
+15/12 19:31:09 INFO    Prezzo 42347.85 | medie 42038.54/41909.38 trend SU | notizie -0.29 su 25 (0 nuove, 0 da Claude) | 0.3s
+15/12 19:31:09 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+15/12 19:31:09 INFO       (-0.4 r0.6 claude) A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing
+15/12 19:31:09 INFO       (-0.5 r0.9 claude) Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed
+15/12 19:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.29)
