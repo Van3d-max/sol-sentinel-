@@ -17896,3 +17896,9 @@
 15/12 20:01:23 INFO       (-0.4 r0.6 claude) A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing
 15/12 20:01:23 INFO       (-0.5 r0.9 claude) Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed
 15/12 20:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.29)
+15/12 20:15:53 INFO    === btc_veloce (BTC-EUR) ===
+15/12 20:15:53 INFO    Prezzo 42092.20 | medie 42172.40/41937.32 trend SU | notizie -0.28 su 95 (7 nuove, 7 da Claude) | 0.2s
+15/12 20:15:53 INFO       (-0.6 r0.9 claude) Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar
+15/12 20:15:53 INFO       (-0.6 r1.0 claude) Watch Bitcoin Falls Below $45K, Crypto Security, New Congress - Bloomberg.com
+15/12 20:15:53 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
+15/12 20:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
