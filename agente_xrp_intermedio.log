@@ -5081,3 +5081,10 @@
 15/12 12:45:59 INFO       (-0.4 r1.0 claude) Why is XRP still falling? - FXStreet
 15/12 12:45:59 INFO       (-0.6 r1.0 claude) $93M Binance XRP Exit in 30 Days Defies Price Slide - Coinpedia
 15/12 12:45:59 INFO    -> ATTENDI: trend orario non rialzista
+15/12 13:46:05 INFO    === xrp_intermedio (XRP-EUR) ===
+15/12 13:46:05 INFO    Trend superiore (ONE_DAY): GIU
+15/12 13:46:05 INFO    Prezzo 0.7025 | medie 0.69711/0.714564 trend GIU | notizie -0.26 su 39 (2 nuove, 2 da Claude) | 0.2s
+15/12 13:46:05 INFO       (-0.7 r1.0 claude) XRP Price Falls 6% as Grayscale Sells 6.55 Million XRP - Coinpedia
+15/12 13:46:05 INFO       (-0.8 r1.0 claude) XRP Plunges to Two-Year Low as Ripple Teaser Fails to Lift Sentiment - BigGo Finance
+15/12 13:46:05 INFO       (-0.4 r1.0 claude) Why is XRP still falling? - FXStreet
+15/12 13:46:05 INFO    -> ATTENDI: trend orario non rialzista
