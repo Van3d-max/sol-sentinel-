@@ -17422,3 +17422,9 @@
 15/12 00:15:53 INFO       (+0.7 r1.0 claude) Strategy Buys 500 Bitcoin, Raises Preferred-Stock Buyback Cap to $5 Billion: how 11 outlets framed it - NewsCo
 15/12 00:15:53 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
 15/12 00:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 00:31:03 INFO    === btc_veloce (BTC-EUR) ===
+15/12 00:31:04 INFO    Prezzo 42660.76 | medie 42522.10/42980.12 trend GIU | notizie -0.16 su 26 (1 nuove, 1 da Claude) | 0.2s
+15/12 00:31:04 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
+15/12 00:31:04 INFO       (-0.5 r0.5 claude) Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows
+15/12 00:31:04 INFO       (+0.4 r0.9 claude) Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears
+15/12 00:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
