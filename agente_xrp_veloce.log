@@ -17227,3 +17227,9 @@
 15/12 14:01:28 INFO    === xrp_veloce (XRP-EUR) ===
 15/12 14:01:28 INFO    Prezzo 0.7036 | medie 0.702667/0.697243 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 15/12 14:01:28 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
+15/12 14:16:09 INFO    === xrp_veloce (XRP-EUR) ===
+15/12 14:16:09 INFO    Prezzo 0.7002 | medie 0.702756/0.69781 trend SU | notizie -0.24 su 35 (2 nuove, 2 da Claude) | 0.2s
+15/12 14:16:09 INFO       (-0.7 r1.0 claude) XRP Price Falls 6% as Grayscale Sells 6.55 Million XRP - Coinpedia
+15/12 14:16:09 INFO       (-0.8 r1.0 claude) XRP Plunges to Two-Year Low as Ripple Teaser Fails to Lift Sentiment - BigGo Finance
+15/12 14:16:09 INFO       (-0.4 r1.0 claude) Why is XRP still falling? - FXStreet
+15/12 14:16:09 INFO    -> ATTENDI: notizia shock: XRP Price Falls 6% as Grayscale Sells 6.55 Million XRP - Coinpedia
