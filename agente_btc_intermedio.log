@@ -5220,3 +5220,10 @@
 15/12 19:45:51 INFO       (-0.6 r0.9 claude) Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin - The Globe and Mail
 15/12 19:45:51 INFO       (-0.6 r0.9 claude) Robinhood Stock Drops as Bitcoin Falls Below $45,000 - Benzinga
 15/12 19:45:51 INFO    -> ATTENDI: trend orario non rialzista
+15/12 20:46:04 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 20:46:05 INFO    Trend superiore (ONE_DAY): GIU
+15/12 20:46:05 INFO    Prezzo 42205.29 | medie 41927.38/43009.00 trend GIU | notizie -0.30 su 100 (1 nuove, 1 da Claude) | 0.3s
+15/12 20:46:05 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $45,000 as stocks continue to struggle - CoinDesk
+15/12 20:46:05 INFO       (-0.7 r0.9 claude) Bitcoin and Ethereum Prices Fall as U.S. Dollar Surges to 21-Month High - Yahoo Finance
+15/12 20:46:05 INFO       (-0.6 r0.9 claude) Bitcoin sell-off deepens, wiping out half the value of Texas’ $10 million investment - The American Bazaar
+15/12 20:46:05 INFO    -> ATTENDI: trend orario non rialzista
