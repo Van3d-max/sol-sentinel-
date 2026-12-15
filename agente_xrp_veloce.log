@@ -16960,3 +16960,6 @@
 15/12 02:01:17 INFO    === xrp_veloce (XRP-EUR) ===
 15/12 02:01:17 INFO    Prezzo 0.6968 | medie 0.695611/0.698324 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 15/12 02:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 02:15:56 INFO    === xrp_veloce (XRP-EUR) ===
+15/12 02:15:57 INFO    Prezzo 0.6985 | medie 0.696078/0.6979 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+15/12 02:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
