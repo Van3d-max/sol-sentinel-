@@ -4141,3 +4141,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-15T04:15:47+01:00;1288.55;1292.70;1293.58;giu;-0.064;69;0;0;0;no;attendi;trend 15 minuti non rialzista;Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - FXStreet;0.527
 2026-12-15T04:31:03+01:00;1284.85;1291.61;1291.87;giu;-0.060;69;0;0;0;no;attendi;trend 15 minuti non rialzista;Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - FXStreet;0.511
 2026-12-15T04:45:50+01:00;1285.21;1290.66;1290.21;su;-0.031;64;1;1;0;no;attendi;notizie sotto la soglia (-0.03);Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - FXStreet;0.486
+2026-12-15T05:01:19+01:00;1285.29;1289.71;1289.91;giu;-0.165;4;0;0;0;no;attendi;trend 15 minuti non rialzista;Etherscan confirms server exploitation as Ethereum users await answers on data exposure;0.464
