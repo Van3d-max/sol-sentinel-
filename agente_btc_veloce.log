@@ -17848,3 +17848,9 @@
 15/12 18:01:27 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
 15/12 18:01:27 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $45,000 as Risk Appetite Falters - Bloomberg.com
 15/12 18:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 18:15:50 INFO    === btc_veloce (BTC-EUR) ===
+15/12 18:15:50 INFO    Prezzo 42298.22 | medie 41818.88/42006.85 trend GIU | notizie -0.29 su 89 (2 nuove, 2 da Claude) | 0.2s
+15/12 18:15:50 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips below $45,000 as stocks continue to struggle - CoinDesk
+15/12 18:15:50 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
+15/12 18:15:50 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+15/12 18:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
