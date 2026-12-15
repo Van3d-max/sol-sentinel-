@@ -17830,3 +17830,9 @@
 15/12 17:15:52 INFO       (-0.5 r0.9 claude) Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October - The B
 15/12 17:15:52 INFO       (-0.5 r0.9 claude) Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed
 15/12 17:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 17:31:14 INFO    === btc_veloce (BTC-EUR) ===
+15/12 17:31:15 INFO    Prezzo 41695.18 | medie 41776.77/42104.40 trend GIU | notizie -0.32 su 22 (1 nuove, 1 da Claude) | 0.2s
+15/12 17:31:15 INFO       (-0.5 r0.9 claude) Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed
+15/12 17:31:15 INFO       (-0.4 r0.9 claude) Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next
+15/12 17:31:15 INFO       (-0.7 r1.0 claude) Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside
+15/12 17:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
