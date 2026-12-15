@@ -5094,3 +5094,10 @@
 15/12 01:45:51 INFO       (-0.8 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain - Bitcoin Magazine
 15/12 01:45:51 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
 15/12 01:45:51 INFO    -> ATTENDI: trend orario non rialzista
+15/12 02:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 02:45:56 INFO    Trend superiore (ONE_DAY): GIU
+15/12 02:45:56 INFO    Prezzo 42260.60 | medie 43328.92/43968.94 trend GIU | notizie -0.11 su 86 (2 nuove, 2 da Claude) | 0.4s
+15/12 02:45:56 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
+15/12 02:45:56 INFO       (-0.6 r0.7 claude) Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks 
+15/12 02:45:56 INFO       (-0.8 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain - Bitcoin Magazine
+15/12 02:45:56 INFO    -> ATTENDI: trend orario non rialzista

@@ -5064,3 +5064,10 @@
 15/12 01:45:49 INFO       (-0.6 r1.0 claude) Why Ethereum price could plunge another 15% as selling risks mount - Cryptonews.net
 15/12 01:45:49 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure
 15/12 01:45:49 INFO    -> ATTENDI: trend orario non rialzista
+15/12 02:45:53 INFO    === eth_intermedio (ETH-EUR) ===
+15/12 02:45:54 INFO    Trend superiore (ONE_DAY): GIU
+15/12 02:45:54 INFO    Prezzo 1290.24 | medie 1339.24/1357.26 trend GIU | notizie -0.07 su 61 (0 nuove, 0 da Claude) | 0.5s
+15/12 02:45:54 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - FXStreet
+15/12 02:45:54 INFO       (-0.6 r1.0 claude) Why Ethereum price could plunge another 15% as selling risks mount - Cryptonews.net
+15/12 02:45:54 INFO       (-0.6 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks 
+15/12 02:45:54 INFO    -> ATTENDI: trend orario non rialzista
