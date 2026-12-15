@@ -17980,3 +17980,9 @@
 15/12 23:31:03 INFO       (-0.7 r0.9 claude) Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a St
 15/12 23:31:03 INFO       (-0.6 r0.9 claude) Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a St
 15/12 23:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 23:45:50 INFO    === btc_veloce (BTC-EUR) ===
+15/12 23:45:51 INFO    Prezzo 41197.90 | medie 41734.65/41962.70 trend GIU | notizie -0.28 su 91 (3 nuove, 3 da Claude) | 0.2s
+15/12 23:45:51 INFO       (-0.7 r1.0 claude) Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes
+15/12 23:45:51 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
+15/12 23:45:51 INFO       (-0.7 r0.9 claude) Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a St
+15/12 23:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
