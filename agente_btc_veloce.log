@@ -17572,3 +17572,9 @@
 15/12 06:31:02 INFO       (-0.5 r0.5 claude) Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows
 15/12 06:31:02 INFO       (+0.1 r0.9 claude) Bitcoin home miners could bypass mining pools with a new proposal
 15/12 06:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 06:45:55 INFO    === btc_veloce (BTC-EUR) ===
+15/12 06:45:55 INFO    Prezzo 40819.72 | medie 41383.04/41831.72 trend GIU | notizie -0.19 su 86 (2 nuove, 2 da Claude) | 0.3s
+15/12 06:45:55 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
+15/12 06:45:55 INFO       (-0.6 r0.9 claude) Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone - Yahoo Finance
+15/12 06:45:55 INFO       (-0.6 r0.9 claude) Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone - TradingView
+15/12 06:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
