@@ -17872,3 +17872,9 @@
 15/12 19:01:23 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
 15/12 19:01:23 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
 15/12 19:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
+15/12 19:15:55 INFO    === btc_veloce (BTC-EUR) ===
+15/12 19:15:55 INFO    Prezzo 42182.56 | medie 41971.51/41898.93 trend SU | notizie -0.28 su 92 (5 nuove, 5 da Claude) | 0.3s
+15/12 19:15:55 INFO       (-0.7 r0.9 claude) Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout - Yahoo Finance
+15/12 19:15:55 INFO       (-0.6 r0.9 claude) Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin - The Globe and Mail
+15/12 19:15:55 INFO       (-0.6 r0.9 claude) Robinhood Stock Drops as Bitcoin Falls Below $45,000 - Benzinga
+15/12 19:15:56 INFO    -> ATTENDI: notizia shock: Economist who called 2008 crash says Bitcoin’s ‘sale’ is a closeout - Yahoo Fina

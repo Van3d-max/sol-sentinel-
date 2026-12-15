@@ -16795,3 +16795,9 @@
 15/12 19:01:26 INFO    === shib_veloce (SHIB-EUR) ===
 15/12 19:01:26 INFO    Prezzo 2.91e-06 | medie 2.91556e-06/2.93238e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 15/12 19:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 19:15:59 INFO    === shib_veloce (SHIB-EUR) ===
+15/12 19:15:59 INFO    Prezzo 2.93e-06 | medie 2.91667e-06/2.93238e-06 trend GIU | notizie -0.03 su 7 (1 nuove, 1 da Claude) | 0.2s
+15/12 19:15:59 INFO       (+0.3 r0.9 claude) Shiba Inu (SHIB) Burn Rate Spikes 664% as Market Pressure Slows - U.Today
+15/12 19:15:59 INFO       (-0.6 r0.9 claude) Shiba Inu Completes Death Cross as December Sentiment Goes Awry, $0.000002 Next? - U.Today
+15/12 19:15:59 INFO       (+0.2 r0.9 claude) Shiba Inu Sees a Striking Divergence as Trading Volume Surges 42% - Kriptofoni
+15/12 19:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
