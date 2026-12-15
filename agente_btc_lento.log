@@ -4384,3 +4384,9 @@
 15/12 04:45:56 INFO       (-0.8 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain - Bitcoin Magazine
 15/12 04:45:56 INFO       (+0.7 r1.0 claude) Strategy Buys 500 Bitcoin, Raises Preferred-Stock Buyback Cap to $5 Billion: how 11 outlets framed it - NewsCo
 15/12 04:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista
+15/12 05:45:50 INFO    === btc_lento (BTC-EUR) ===
+15/12 05:45:50 INFO    Prezzo 41361.99 | medie 43430.03/50975.67 trend GIU | notizie -0.15 su 89 (1 nuove, 1 da Claude) | 0.1s
+15/12 05:45:50 INFO       (-0.6 r0.9 claude) Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone - Yahoo Finance
+15/12 05:45:50 INFO       (-0.6 r0.9 claude) Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone - TradingView
+15/12 05:45:50 INFO       (-0.6 r0.9 claude) Bitcoin Falls Below $46,000 as Ether Slips Under $1,400 - The Defiant
+15/12 05:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
