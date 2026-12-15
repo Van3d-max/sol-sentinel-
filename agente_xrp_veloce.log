@@ -17257,3 +17257,9 @@
 15/12 15:31:15 INFO    === xrp_veloce (XRP-EUR) ===
 15/12 15:31:15 INFO    Prezzo 0.6907 | medie 0.698489/0.698924 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 15/12 15:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 15:45:56 INFO    === xrp_veloce (XRP-EUR) ===
+15/12 15:45:56 INFO    Prezzo 0.6921 | medie 0.697156/0.698867 trend GIU | notizie -0.09 su 42 (2 nuove, 2 da Claude) | 0.3s
+15/12 15:45:56 INFO       (-0.7 r1.0 claude) XRP Price Falls 6% as Grayscale Sells 6.55 Million XRP - Coinpedia
+15/12 15:45:56 INFO       (-0.5 r1.0 claude) XRP (XRP) Weekly Forecast: XRP Eyes Drop to $0.60 as Price Structure Turns Bearish - FXEmpire
+15/12 15:45:56 INFO       (+0.4 r0.9 claude) Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP - CryptoPotato
+15/12 15:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
