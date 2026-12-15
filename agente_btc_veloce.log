@@ -17866,3 +17866,9 @@
 15/12 18:45:55 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
 15/12 18:45:55 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
 15/12 18:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 19:01:23 INFO    === btc_veloce (BTC-EUR) ===
+15/12 19:01:23 INFO    Prezzo 42108.97 | medie 41926.08/41920.98 trend SU | notizie -0.28 su 90 (1 nuove, 1 da Claude) | 0.2s
+15/12 19:01:23 INFO       (-0.6 r0.9 claude) Robinhood Stock Drops as Bitcoin Falls Below $45,000 - Benzinga
+15/12 19:01:23 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
+15/12 19:01:23 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+15/12 19:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
