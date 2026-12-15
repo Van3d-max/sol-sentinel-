@@ -17656,3 +17656,9 @@
 15/12 10:01:24 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
 15/12 10:01:24 INFO       (-0.5 r0.5 claude) Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows
 15/12 10:01:24 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $45K as tech sell-off spreads to Asia
+15/12 10:15:54 INFO    === btc_veloce (BTC-EUR) ===
+15/12 10:15:54 INFO    Prezzo 41916.15 | medie 41477.12/41332.05 trend SU | notizie -0.40 su 83 (2 nuove, 2 da Claude) | 0.3s
+15/12 10:15:54 INFO       (-1.0 r1.0 claude) Bitcoin sinks to $44k as AI, rate jitters batter crypto appetite - Investing.com
+15/12 10:15:54 INFO       (-0.6 r1.0 claude) Bitcoin fell below $44,000 — losses since December have exceeded 20% - Українські Національні Новини (УНН)
+15/12 10:15:54 INFO       (-0.6 r0.9 claude) Bitcoin Lands At Bottom Of 3-Month Asset Rankings As Bonds Rally — Fidelity’s Timmer Sees Liquidity Headwinds 
+15/12 10:15:54 INFO    -> ATTENDI: notizia shock: Bitcoin falls to $44K on stronger dollar, outflows, encryption woes - Daily Saba
