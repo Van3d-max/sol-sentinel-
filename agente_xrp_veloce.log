@@ -17344,3 +17344,9 @@
 15/12 19:31:10 INFO    === xrp_veloce (XRP-EUR) ===
 15/12 19:31:10 INFO    Prezzo 0.7019 | medie 0.696567/0.6945 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 15/12 19:31:10 INFO    -> ATTENDI: obiettivo +1.62% sotto il minimo +2.20% (commissioni)
+15/12 19:45:52 INFO    === xrp_veloce (XRP-EUR) ===
+15/12 19:45:52 INFO    Prezzo 0.7002 | medie 0.697589/0.694529 trend SU | notizie -0.03 su 42 (0 nuove, 0 da Claude) | 0.2s
+15/12 19:45:52 INFO       (-0.7 r1.0 claude) XRP Price Falls 6% as Grayscale Sells 6.55 Million XRP - Coinpedia
+15/12 19:45:52 INFO       (-0.5 r1.0 claude) XRP (XRP) Weekly Forecast: XRP Eyes Drop to $0.60 as Price Structure Turns Bearish - FXEmpire
+15/12 19:45:52 INFO       (+0.3 r0.9 claude) 501 Million XRP: Evernorth Keeps Adding After $271 Million Write-Down - TradingView
+15/12 19:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
