@@ -17680,3 +17680,9 @@
 15/12 11:01:23 INFO       (-0.7 r0.9 claude) Bitcoin falls below $45K as tech sell-off spreads to Asia
 15/12 11:01:23 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
 15/12 11:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.38)
+15/12 11:16:03 INFO    === btc_veloce (BTC-EUR) ===
+15/12 11:16:04 INFO    Prezzo 42286.94 | medie 41924.62/41469.26 trend SU | notizie -0.30 su 85 (6 nuove, 6 da Claude) | 0.1s
+15/12 11:16:04 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 11:16:04 INFO       (-0.7 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg.com
+15/12 11:16:04 INFO       (-0.5 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto - Decrypt
+15/12 11:16:04 INFO    -> ATTENDI: notizia shock: Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg.com
