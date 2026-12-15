@@ -17446,3 +17446,9 @@
 15/12 05:45:48 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast: BitMine buys 7.5K ETH as Glamsterdam nears Hoodi testnet - FXStreet
 15/12 05:45:48 INFO       (+0.4 r0.9 claude) Ethereum Price Forecast: What lies ahead as BitMine purchases 7.5K ETH and Glamsterdam approaches Hoodi testne
 15/12 05:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 06:01:15 INFO    === eth_veloce (ETH-EUR) ===
+15/12 06:01:15 INFO    Prezzo 1278.33 | medie 1281.96/1287.54 trend GIU | notizie -0.02 su 5 (0 nuove, 0 da Claude) | 0.2s
+15/12 06:01:15 INFO       (+0.1 r0.9 claude) ‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security
+15/12 06:01:15 INFO       (-0.4 r0.7 claude) Etherscan confirms server exploitation as Ethereum users await answers on data exposure
+15/12 06:01:15 INFO       (-0.2 r0.9 claude) Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak
+15/12 06:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
