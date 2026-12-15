@@ -17560,3 +17560,9 @@
 15/12 06:01:16 INFO       (-0.6 r1.0 claude) Bitcoin Price Forecast: How deep could the current correction go? - FXStreet
 15/12 06:01:16 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
 15/12 06:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 06:15:46 INFO    === btc_veloce (BTC-EUR) ===
+15/12 06:15:46 INFO    Prezzo 41316.28 | medie 41535.74/41972.22 trend GIU | notizie -0.28 su 94 (1 nuove, 1 da Claude) | 0.2s
+15/12 06:15:46 INFO       (-0.8 r1.0 claude) Bitcoin Price Crashes Below $45,000, Wiping Out Most of December’s Gains - TradingView
+15/12 06:15:46 INFO       (-0.6 r1.0 claude) Bitcoin Price Forecast: How deep could the current correction go? - FXStreet
+15/12 06:15:46 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
+15/12 06:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
