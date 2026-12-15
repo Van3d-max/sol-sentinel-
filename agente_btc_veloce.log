@@ -17710,3 +17710,9 @@
 15/12 12:15:54 INFO       (-0.7 r0.9 claude) Bitcoin falls below $45K as tech sell-off spreads to Asia
 15/12 12:15:54 INFO       (-0.1 r0.9 claude) Bitcoin’s quantum migration has a 1.7 million BTC problem
 15/12 12:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.30)
+15/12 12:31:14 INFO    === btc_veloce (BTC-EUR) ===
+15/12 12:31:15 INFO    Prezzo 42414.83 | medie 42271.93/41776.62 trend SU | notizie -0.35 su 93 (7 nuove, 7 da Claude) | 0.1s
+15/12 12:31:15 INFO       (-0.7 r1.0 claude) Bloomberg Analyst’s $10,000 Bitcoin Crash Call Would Leave Saylor’s Strategy $56B Underwater - CCN.com
+15/12 12:31:15 INFO       (-0.5 r1.0 claude) Bitcoin fell below $45,000.Where did Strategy’s $365million go? - Crypto News
+15/12 12:31:15 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 12:31:15 INFO    -> ATTENDI: notizia shock: Bloomberg Analyst’s $10,000 Bitcoin Crash Call Would Leave Saylor’s Strategy $56
