@@ -25385,3 +25385,9 @@
 15/12 09:01:19 INFO    === veloce (SOL-EUR) ===
 15/12 09:01:19 INFO    Prezzo 51.7200 | medie 51.3500/51.3505 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 15/12 09:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 09:16:02 INFO    === veloce (SOL-EUR) ===
+15/12 09:16:02 INFO    Prezzo 51.9700 | medie 51.4422/51.3710 trend SU | notizie +0.04 su 42 (4 nuove, 4 da Claude) | 0.3s
+15/12 09:16:02 INFO       (+0.3 r0.9 claude) Solana’s Post-Quantum Signatures Achieve 18,000 TPS - ForkLog
+15/12 09:16:02 INFO       (-0.5 r0.9 claude) Will Solana face deeper losses amid continued seller dominance? - Traders Union
+15/12 09:16:02 INFO       (+0.3 r0.9 claude) Solana Developers Successfully Test Quantum-Resistant Prototype Capable of Processing 18,000 Transactions Per 
+15/12 09:16:02 INFO    -> ATTENDI: obiettivo +1.63% sotto il minimo +2.20% (commissioni)
