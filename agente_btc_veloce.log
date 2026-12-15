@@ -17638,3 +17638,9 @@
 15/12 09:16:07 INFO       (-0.7 r1.0 claude) Bitcoin falls to $44K on stronger dollar, outflows, encryption woes - Daily Sabah
 15/12 09:16:07 INFO       (-0.6 r1.0 claude) Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting - The Block
 15/12 09:16:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 09:31:09 INFO    === btc_veloce (BTC-EUR) ===
+15/12 09:31:09 INFO    Prezzo 41649.18 | medie 41278.60/41311.40 trend GIU | notizie -0.27 su 24 (0 nuove, 0 da Claude) | 0.2s
+15/12 09:31:09 INFO       (-0.7 r0.9 claude) Bitcoin falls below $45K as tech sell-off spreads to Asia
+15/12 09:31:09 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
+15/12 09:31:09 INFO       (-0.5 r0.5 claude) Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows
+15/12 09:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
