@@ -17566,3 +17566,9 @@
 15/12 06:15:46 INFO       (-0.6 r1.0 claude) Bitcoin Price Forecast: How deep could the current correction go? - FXStreet
 15/12 06:15:46 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
 15/12 06:15:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 06:31:02 INFO    === btc_veloce (BTC-EUR) ===
+15/12 06:31:02 INFO    Prezzo 41098.23 | medie 41467.03/41902.80 trend GIU | notizie -0.07 su 26 (0 nuove, 0 da Claude) | 0.2s
+15/12 06:31:02 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain
+15/12 06:31:02 INFO       (-0.5 r0.5 claude) Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows
+15/12 06:31:02 INFO       (+0.1 r0.9 claude) Bitcoin home miners could bypass mining pools with a new proposal
+15/12 06:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
