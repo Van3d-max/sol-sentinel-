@@ -5157,3 +5157,10 @@
 15/12 10:45:56 INFO       (-0.7 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg.com
 15/12 10:45:56 INFO       (-0.6 r1.0 claude) Bitcoin fell below $44,000 — losses since December have exceeded 20% - Українські Національні Новини (УНН)
 15/12 10:45:56 INFO    -> ATTENDI: trend orario non rialzista
+15/12 11:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+15/12 11:45:54 INFO    Trend superiore (ONE_DAY): GIU
+15/12 11:45:54 INFO    Prezzo 42351.23 | medie 42415.43/43418.41 trend GIU | notizie -0.30 su 23 (1 nuove, 1 da Claude) | 0.4s
+15/12 11:45:54 INFO       (-0.6 r1.0 claude) Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+15/12 11:45:54 INFO       (-0.7 r0.9 claude) Bitcoin falls below $45K as tech sell-off spreads to Asia
+15/12 11:45:54 INFO       (-0.1 r0.9 claude) Bitcoin’s quantum migration has a 1.7 million BTC problem
+15/12 11:45:54 INFO    -> ATTENDI: trend orario non rialzista
