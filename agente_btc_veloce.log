@@ -17500,3 +17500,9 @@
 15/12 03:31:04 INFO       (-0.5 r0.5 claude) Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows
 15/12 03:31:04 INFO       (+0.1 r0.9 claude) Bitcoin home miners could bypass mining pools with a new proposal
 15/12 03:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+15/12 03:45:53 INFO    === btc_veloce (BTC-EUR) ===
+15/12 03:45:53 INFO    Prezzo 42072.72 | medie 42292.99/42396.55 trend GIU | notizie -0.17 su 92 (2 nuove, 2 da Claude) | 0.2s
+15/12 03:45:53 INFO       (-0.6 r1.0 claude) Bitcoin sinks to $45.5k as AI, rate jitters subdue crypto appetite - Investing.com
+15/12 03:45:53 INFO       (-0.6 r0.9 claude) Bitcoin Weakens as Macro Headwinds Compound Security Concerns - Bloomberg
+15/12 03:45:53 INFO       (-0.6 r0.7 claude) Bitcoin, Ethereum, XRP, Dogecoin Plunge as Bearish Bets Increase: Analyst Spotlights Key Signal as Fear Peaks 
+15/12 03:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
