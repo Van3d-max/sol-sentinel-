@@ -5290,3 +5290,10 @@
 16/12 05:45:58 INFO       (-0.3 r0.9 claude) Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough - Yahoo Finance
 16/12 05:45:58 INFO       (-0.4 r0.9 claude) Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post
 16/12 05:45:58 INFO    -> ATTENDI: trend orario non rialzista
+16/12 06:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+16/12 06:45:54 INFO    Trend superiore (ONE_DAY): GIU
+16/12 06:45:54 INFO    Prezzo 41323.91 | medie 41894.40/42492.42 trend GIU | notizie -0.22 su 91 (0 nuove, 0 da Claude) | 0.2s
+16/12 06:45:54 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Yahoo Finance
+16/12 06:45:54 INFO       (-0.4 r0.7 claude) Strategy’s Bitcoin floor price risks and what could trigger forced selling - Investing.com
+16/12 06:45:54 INFO       (-0.4 r0.9 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com
+16/12 06:45:54 INFO    -> ATTENDI: trend orario non rialzista

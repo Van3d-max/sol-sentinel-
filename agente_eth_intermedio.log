@@ -5260,3 +5260,10 @@
 16/12 05:45:57 INFO       (+0.2 r1.0 claude) Ethereum Price Forecast: ETH holds near $1,400 as Glamsterdam launches on Hoodi testnet - FXStreet
 16/12 05:45:57 INFO       (-0.4 r0.9 claude) Ethereum Has Crashed. How Much Is Tom Lee’s BitMine Still Making From Staking ETH? - 24/7 Wall St.
 16/12 05:45:57 INFO    -> ATTENDI: trend orario non rialzista
+16/12 06:45:52 INFO    === eth_intermedio (ETH-EUR) ===
+16/12 06:45:53 INFO    Trend superiore (ONE_DAY): GIU
+16/12 06:45:53 INFO    Prezzo 1295.76 | medie 1297.11/1313.77 trend GIU | notizie -0.02 su 67 (1 nuove, 1 da Claude) | 0.2s
+16/12 06:45:53 INFO       (+0.1 r0.9 claude) Ethereum holds near $1,400 as Glamsterdam goes live on Hoodi testnet - Invezz
+16/12 06:45:53 INFO       (-0.2 r0.9 claude) Ethereum – Why THIS leverage ratio doesn’t rule out ETH’s $1,115 dip - AMBCrypto
+16/12 06:45:53 INFO       (+0.2 r1.0 claude) Ethereum Price Forecast: ETH holds near $1,400 as Glamsterdam launches on Hoodi testnet - FXStreet
+16/12 06:45:53 INFO    -> ATTENDI: trend orario non rialzista
