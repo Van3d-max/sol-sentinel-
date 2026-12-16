@@ -18250,3 +18250,9 @@
 16/12 15:15:48 INFO       (-0.6 r0.8 claude) Ethereum leads way as large cryptocurrencies fall - MarketWatch
 16/12 15:15:48 INFO       (-0.5 r1.0 claude) Ethereum Staking Exit Queue Climbs to 1.52 Million ETH, Highest This Year - bloomingbit
 16/12 15:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 15:31:32 INFO    === eth_veloce (ETH-EUR) ===
+16/12 15:31:32 INFO    Prezzo 1234.24 | medie 1260.34/1272.32 trend GIU | notizie -0.04 su 5 (0 nuove, 0 da Claude) | 0.3s
+16/12 15:31:32 INFO       (-0.2 r0.9 claude) Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments
+16/12 15:31:32 INFO       (+0.1 r1.0 claude) Ethereum staking holds up despite 1.5M ETH exit queue: Figment
+16/12 15:31:32 INFO       (-0.2 r1.0 claude) Ethereum tests faster staking exits as $2B in ETH awaits withdrawal
+16/12 15:31:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
