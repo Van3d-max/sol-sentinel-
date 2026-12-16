@@ -18190,3 +18190,9 @@
 16/12 08:15:55 INFO       (-0.8 r1.0 claude) BTCUSD: Bitcoin Sinks Below $44,000. Crypto Recovery Falters Amid Broad Selling - TradingView
 16/12 08:15:55 INFO       (-0.6 r1.0 claude) Glassnode: Bitcoin Risks New Low as Fed Hikes and Dollar Climbs - Bitbo
 16/12 08:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 08:31:20 INFO    === btc_veloce (BTC-EUR) ===
+16/12 08:31:20 INFO    Prezzo 41441.85 | medie 41322.85/41569.89 trend GIU | notizie -0.10 su 22 (0 nuove, 0 da Claude) | 0.1s
+16/12 08:31:20 INFO       (-0.3 r0.8 claude) Kraken warns liquidation alerts for its new Bitcoin loans may come too late
+16/12 08:31:20 INFO       (-0.3 r0.9 claude) Bitcoin dormant for 15 years moves at record pace: Galaxy
+16/12 08:31:20 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+16/12 08:31:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
