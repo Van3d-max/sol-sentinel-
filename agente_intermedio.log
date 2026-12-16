@@ -5205,3 +5205,10 @@
 16/12 07:45:49 INFO    Trend superiore (ONE_DAY): GIU
 16/12 07:45:49 INFO    Prezzo 51.8200 | medie 51.7220/52.2080 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 16/12 07:45:49 INFO    -> ATTENDI: trend orario non rialzista
+16/12 08:45:48 INFO    === intermedio (SOL-EUR) ===
+16/12 08:45:49 INFO    Trend superiore (ONE_DAY): GIU
+16/12 08:45:49 INFO    Prezzo 51.9100 | medie 51.7210/52.1708 trend GIU | notizie -0.06 su 38 (2 nuove, 2 da Claude) | 0.4s
+16/12 08:45:49 INFO       (-0.5 r0.9 claude) Solana struggles near $55 as derivatives demand weakens - Invezz
+16/12 08:45:49 INFO       (+0.4 r0.9 claude) Solana (SOL) Apps Beat Every Chain With $18.3M in Weekly Revenue - Cryptonews.net
+16/12 08:45:49 INFO       (+0.2 r0.5 claude) WSOP Adds USDC and USDT Prize Withdrawals on Solana - Pokertube.com
+16/12 08:45:49 INFO    -> ATTENDI: trend orario non rialzista

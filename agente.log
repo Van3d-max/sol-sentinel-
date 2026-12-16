@@ -6655,3 +6655,9 @@
 16/12 07:45:49 INFO    === lenta (SOL-EUR) ===
 16/12 07:45:49 INFO    Prezzo 51.8200 | medie 53.9410/60.6290 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 16/12 07:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista
+16/12 08:45:49 INFO    === lenta (SOL-EUR) ===
+16/12 08:45:49 INFO    Prezzo 51.9100 | medie 53.9410/60.6290 trend GIU | notizie -0.03 su 58 (2 nuove, 2 da Claude) | 0.1s
+16/12 08:45:49 INFO       (-0.5 r0.9 claude) Solana struggles near $55 as derivatives demand weakens - Invezz
+16/12 08:45:49 INFO       (+0.4 r0.9 claude) Solana (SOL) Apps Beat Every Chain With $18.3M in Weekly Revenue - Cryptonews.net
+16/12 08:45:49 INFO       (-0.5 r1.0 claude) Why is Solana still falling? - FXStreet
+16/12 08:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista
