@@ -16903,3 +16903,9 @@
 16/12 00:01:25 INFO    === shib_veloce (SHIB-EUR) ===
 16/12 00:01:25 INFO    Prezzo 2.88e-06 | medie 2.91556e-06/2.91905e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 16/12 00:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 00:15:55 INFO    === shib_veloce (SHIB-EUR) ===
+16/12 00:15:55 INFO    Prezzo 2.88e-06 | medie 2.91556e-06/2.91905e-06 trend GIU | notizie -0.03 su 6 (0 nuove, 0 da Claude) | 0.3s
+16/12 00:15:55 INFO       (-0.2 r0.6 claude) Dogecoin, Cardano, Stellar and Shiba Inu Are Down in 2026. Which Has the Most Ground to Recover? - 24/7 Wall S
+16/12 00:15:55 INFO       (+0.1 r0.6 claude) How Much Would Shiba Inu, Pepe Coin and TRUMP Coin Need to Gain to Hit New Highs? - 24/7 Wall St.
+16/12 00:15:55 INFO       (+0.2 r0.9 claude) Shiba Inu Sees a Striking Divergence as Trading Volume Surges 42% - Kriptofoni
+16/12 00:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
