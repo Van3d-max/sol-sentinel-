@@ -18142,3 +18142,9 @@
 16/12 06:15:50 INFO       (-0.4 r0.7 claude) Strategy’s Bitcoin floor price risks and what could trigger forced selling - Investing.com
 16/12 06:15:50 INFO       (-0.4 r0.9 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com
 16/12 06:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
+16/12 06:31:10 INFO    === btc_veloce (BTC-EUR) ===
+16/12 06:31:11 INFO    Prezzo 41376.23 | medie 41745.55/41642.33 trend SU | notizie -0.22 su 90 (1 nuove, 1 da Claude) | 0.3s
+16/12 06:31:11 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Yahoo Finance
+16/12 06:31:11 INFO       (-0.4 r0.7 claude) Strategy’s Bitcoin floor price risks and what could trigger forced selling - Investing.com
+16/12 06:31:11 INFO       (-0.4 r0.9 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com
+16/12 06:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.22)
