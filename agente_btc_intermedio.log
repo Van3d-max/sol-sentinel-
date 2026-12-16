@@ -5332,3 +5332,10 @@
 16/12 11:45:54 INFO       (-0.7 r0.9 claude) Cross-asset liquidation pushes Bitcoin toward $43,800 and Gold down 1.15% - FXStreet
 16/12 11:45:54 INFO       (-0.6 r0.9 claude) Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite - invest
 16/12 11:45:54 INFO    -> ATTENDI: trend orario non rialzista
+16/12 12:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+16/12 12:45:51 INFO    Trend superiore (ONE_DAY): GIU
+16/12 12:45:51 INFO    Prezzo 41255.13 | medie 41552.66/42165.95 trend GIU | notizie -0.30 su 94 (7 nuove, 7 da Claude) | 0.3s
+16/12 12:45:51 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
+16/12 12:45:51 INFO       (-0.7 r0.9 claude) Bitcoin falls back below $44k, hitting crypto-related stocks - MarketWatch
+16/12 12:45:51 INFO       (-0.6 r0.9 claude) Live updates: Bitcoin aims to re-test lows as stocks and dollar surge - CoinDesk
+16/12 12:45:51 INFO    -> ATTENDI: trend orario non rialzista

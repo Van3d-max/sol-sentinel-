@@ -4563,3 +4563,9 @@
 16/12 11:45:52 INFO       (-0.5 r1.0 claude) Ethereum (ETH) Price Prediction: TD Cowen trims 2027 ETH target to $2,579 as spot price slips to $1,389 - Bloc
 16/12 11:45:52 INFO       (-0.5 r1.0 claude) Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - TradingView
 16/12 11:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista
+16/12 12:45:48 INFO    === eth_lento (ETH-EUR) ===
+16/12 12:45:48 INFO    Prezzo 1283.66 | medie 1332.99/1458.92 trend GIU | notizie -0.12 su 79 (2 nuove, 2 da Claude) | 0.1s
+16/12 12:45:48 INFO       (-0.5 r1.0 claude) Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw - Briefs Finance
+16/12 12:45:48 INFO       (-0.4 r0.9 claude) Key facts: Ethereum ETFs saw outflows; Galaxy moved 36,000 Ether; Glamsterdam targets 2027 - TradingView
+16/12 12:45:48 INFO       (-0.5 r1.0 claude) Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - TradingView
+16/12 12:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
