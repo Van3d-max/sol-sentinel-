@@ -18160,3 +18160,9 @@
 16/12 11:31:12 INFO       (-0.4 r0.9 claude) Ethereum Futures Trading Volume on Binance Halved in a Week - Cryptonews.net
 16/12 11:31:12 INFO       (-0.5 r1.0 claude) Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low - TradingView
 16/12 11:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 11:45:51 INFO    === eth_veloce (ETH-EUR) ===
+16/12 11:45:52 INFO    Prezzo 1284.00 | medie 1278.33/1285.70 trend GIU | notizie -0.15 su 56 (0 nuove, 0 da Claude) | 0.2s
+16/12 11:45:52 INFO       (-0.5 r1.0 claude) Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw - Briefs Finance
+16/12 11:45:52 INFO       (-0.5 r1.0 claude) Ethereum (ETH) Price Prediction: TD Cowen trims 2027 ETH target to $2,579 as spot price slips to $1,389 - Bloc
+16/12 11:45:52 INFO       (-0.4 r0.9 claude) Ethereum Futures Trading Volume on Binance Halved in a Week - Cryptonews.net
+16/12 11:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
