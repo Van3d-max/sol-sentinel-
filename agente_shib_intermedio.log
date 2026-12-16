@@ -5104,3 +5104,10 @@
 16/12 13:46:00 INFO    Trend superiore (ONE_DAY): GIU
 16/12 13:46:00 INFO    Prezzo 2.89e-06 | medie 2.9135e-06/2.9422e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 16/12 13:46:00 INFO    -> ATTENDI: trend orario non rialzista
+16/12 14:46:03 INFO    === shib_intermedio (SHIB-EUR) ===
+16/12 14:46:03 INFO    Trend superiore (ONE_DAY): GIU
+16/12 14:46:03 INFO    Prezzo 2.88e-06 | medie 2.912e-06/2.9394e-06 trend GIU | notizie +0.23 su 8 (0 nuove, 0 da Claude) | 0.3s
+16/12 14:46:03 INFO       (+0.3 r0.9 claude) Shiba Inu (SHIB) Joins AI Agent Economy as First x402 Payment Settles on Shibarium - Cryptonews.net
+16/12 14:46:03 INFO       (+0.3 r0.9 claude) Shiba Inu holder addresses on Ethereum rose abo... - Pluang
+16/12 14:46:03 INFO       (+0.3 r1.0 claude) Shiba Inu Onchain Holders Reclaim 1.7 Million Milestone - TradingView
+16/12 14:46:03 INFO    -> ATTENDI: trend orario non rialzista
