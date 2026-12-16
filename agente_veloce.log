@@ -25908,3 +25908,6 @@
 16/12 07:45:48 INFO    === veloce (SOL-EUR) ===
 16/12 07:45:49 INFO    Prezzo 51.8200 | medie 51.6433/51.8062 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 16/12 07:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 08:01:28 INFO    === veloce (SOL-EUR) ===
+16/12 08:01:28 INFO    Prezzo 51.8600 | medie 51.6211/51.8129 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+16/12 08:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista

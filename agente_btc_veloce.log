@@ -18178,3 +18178,9 @@
 16/12 07:45:52 INFO       (-0.6 r1.0 claude) Glassnode: Bitcoin Risks New Low as Fed Hikes and Dollar Climbs - Bitbo
 16/12 07:45:52 INFO       (-0.5 r0.9 claude) Strategy’s Bitcoin floor price risks and what could trigger forced selling - Yahoo Finance
 16/12 07:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 08:01:29 INFO    === btc_veloce (BTC-EUR) ===
+16/12 08:01:29 INFO    Prezzo 41410.90 | medie 41368.75/41597.17 trend GIU | notizie -0.11 su 22 (0 nuove, 0 da Claude) | 0.2s
+16/12 08:01:29 INFO       (-0.3 r0.8 claude) Kraken warns liquidation alerts for its new Bitcoin loans may come too late
+16/12 08:01:29 INFO       (-0.3 r0.9 claude) Bitcoin dormant for 15 years moves at record pace: Galaxy
+16/12 08:01:29 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+16/12 08:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
