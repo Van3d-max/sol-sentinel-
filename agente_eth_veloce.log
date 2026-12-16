@@ -18214,3 +18214,9 @@
 16/12 13:45:53 INFO       (-0.5 r1.0 claude) Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw - Briefs Finance
 16/12 13:45:53 INFO       (-0.4 r0.9 claude) Key facts: Ethereum ETFs saw outflows; Galaxy moved 36,000 Ether; Glamsterdam targets 2027 - TradingView
 16/12 13:45:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+16/12 14:01:21 INFO    === eth_veloce (ETH-EUR) ===
+16/12 14:01:22 INFO    Prezzo 1279.81 | medie 1281.59/1279.98 trend SU | notizie -0.04 su 5 (0 nuove, 0 da Claude) | 0.5s
+16/12 14:01:22 INFO       (-0.2 r0.9 claude) Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments
+16/12 14:01:22 INFO       (+0.1 r1.0 claude) Ethereum staking holds up despite 1.5M ETH exit queue: Figment
+16/12 14:01:22 INFO       (-0.2 r1.0 claude) Ethereum tests faster staking exits as $2B in ETH awaits withdrawal
+16/12 14:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
