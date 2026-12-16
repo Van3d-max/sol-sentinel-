@@ -18100,3 +18100,9 @@
 16/12 04:31:09 INFO       (-0.3 r0.9 claude) Bitcoin dormant for 15 years moves at record pace: Galaxy
 16/12 04:31:09 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
 16/12 04:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+16/12 04:45:52 INFO    === btc_veloce (BTC-EUR) ===
+16/12 04:45:52 INFO    Prezzo 41795.58 | medie 41721.54/41481.54 trend SU | notizie -0.23 su 99 (4 nuove, 4 da Claude) | 0.2s
+16/12 04:45:52 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Yahoo Finance
+16/12 04:45:52 INFO       (-0.4 r0.9 claude) Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post
+16/12 04:45:52 INFO       (-0.6 r0.8 claude) Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Be
+16/12 04:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)

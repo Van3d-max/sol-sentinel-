@@ -4522,3 +4522,9 @@
 16/12 03:45:50 INFO       (-0.7 r1.0 claude) Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes
 16/12 03:45:50 INFO       (-0.6 r0.8 claude) Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Be
 16/12 03:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
+16/12 04:45:52 INFO    === btc_lento (BTC-EUR) ===
+16/12 04:45:52 INFO    Prezzo 41795.58 | medie 43554.79/50370.83 trend GIU | notizie -0.26 su 117 (4 nuove, 4 da Claude) | 0.1s
+16/12 04:45:52 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Yahoo Finance
+16/12 04:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
+16/12 04:45:52 INFO       (-0.7 r1.0 claude) Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes
+16/12 04:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista
