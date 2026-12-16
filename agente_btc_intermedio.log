@@ -5395,3 +5395,10 @@
 16/12 20:45:57 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
 16/12 20:45:57 INFO       (-0.7 r0.9 claude) Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt
 16/12 20:45:57 INFO    -> ATTENDI: trend orario non rialzista
+16/12 21:46:03 INFO    === btc_intermedio (BTC-EUR) ===
+16/12 21:46:04 INFO    Trend superiore (ONE_DAY): GIU
+16/12 21:46:04 INFO    Prezzo 41253.60 | medie 41020.30/41640.01 trend GIU | notizie -0.23 su 23 (0 nuove, 0 da Claude) | 0.7s
+16/12 21:46:04 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
+16/12 21:46:04 INFO       (-0.6 r0.9 claude) Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
+16/12 21:46:04 INFO       (-0.4 r0.7 claude) Gemini seeks $50M debt raise, flags potential Bitcoin sales
+16/12 21:46:04 INFO    -> ATTENDI: trend orario non rialzista
