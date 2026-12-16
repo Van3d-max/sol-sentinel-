@@ -18202,3 +18202,9 @@
 16/12 13:15:56 INFO       (-0.5 r1.0 claude) Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw - Briefs Finance
 16/12 13:15:56 INFO       (-0.4 r0.9 claude) Key facts: Ethereum ETFs saw outflows; Galaxy moved 36,000 Ether; Glamsterdam targets 2027 - TradingView
 16/12 13:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+16/12 13:31:08 INFO    === eth_veloce (ETH-EUR) ===
+16/12 13:31:09 INFO    Prezzo 1280.58 | medie 1283.51/1281.33 trend SU | notizie -0.12 su 59 (2 nuove, 2 da Claude) | 0.2s
+16/12 13:31:09 INFO       (-0.6 r0.9 claude) Ether's slump leaves Tether's USDT as crypto's second-largest token - Cryptonews.net
+16/12 13:31:09 INFO       (-0.5 r1.0 claude) Ethereum Staking Exit Backlog Hits 1.37M ETH, About 26 Days to Withdraw - Briefs Finance
+16/12 13:31:09 INFO       (-0.4 r0.9 claude) Key facts: Ethereum ETFs saw outflows; Galaxy moved 36,000 Ether; Glamsterdam targets 2027 - TradingView
+16/12 13:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
