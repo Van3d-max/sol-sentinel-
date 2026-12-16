@@ -18022,3 +18022,9 @@
 16/12 01:16:17 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
 16/12 01:16:17 INFO       (+0.1 r0.9 claude) Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe
 16/12 01:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 01:31:07 INFO    === btc_veloce (BTC-EUR) ===
+16/12 01:31:07 INFO    Prezzo 41291.35 | medie 41246.06/41658.17 trend GIU | notizie -0.15 su 23 (0 nuove, 0 da Claude) | 0.1s
+16/12 01:31:07 INFO       (-0.3 r0.9 claude) Bitcoin dormant for 15 years moves at record pace: Galaxy
+16/12 01:31:07 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+16/12 01:31:07 INFO       (+0.1 r0.9 claude) Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe
+16/12 01:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista

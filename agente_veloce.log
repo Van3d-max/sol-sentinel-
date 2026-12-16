@@ -25761,3 +25761,9 @@
 16/12 01:16:00 INFO    === veloce (SOL-EUR) ===
 16/12 01:16:01 INFO    Prezzo 51.0500 | medie 51.1633/51.5176 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 16/12 01:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 01:31:05 INFO    === veloce (SOL-EUR) ===
+16/12 01:31:06 INFO    Prezzo 51.0400 | medie 51.1300/51.4752 trend GIU | notizie +0.01 su 46 (1 nuove, 1 da Claude) | 0.2s
+16/12 01:31:06 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.28) $63.26 Upside Target on Issuance Cut and Oversold RSI - TradingNEWS
+16/12 01:31:06 INFO       (+0.3 r0.9 claude) Solana (SOL) Gets nBND Vault Backed by Fidelity's $27.9B Bond ETF - Cryptonews.net
+16/12 01:31:06 INFO       (-0.5 r1.0 claude) Why is Solana still falling? - FXStreet
+16/12 01:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
