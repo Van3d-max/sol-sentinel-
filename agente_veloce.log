@@ -25977,3 +25977,9 @@
 16/12 11:16:05 INFO    === veloce (SOL-EUR) ===
 16/12 11:16:05 INFO    Prezzo 51.6200 | medie 51.5567/51.6252 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 16/12 11:16:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 11:31:10 INFO    === veloce (SOL-EUR) ===
+16/12 11:31:10 INFO    Prezzo 51.7800 | medie 51.5533/51.6248 trend GIU | notizie -0.10 su 34 (0 nuove, 0 da Claude) | 0.3s
+16/12 11:31:10 INFO       (-0.5 r0.9 claude) Solana struggles near $55 as derivatives demand weakens - Invezz
+16/12 11:31:10 INFO       (-0.3 r0.9 claude) Wallet Linked to Early Solana Investor Kyle Samani Unstakes $13.62 Million in SOL - Kriptofoni
+16/12 11:31:10 INFO       (+0.4 r0.9 claude) Solana (SOL) Apps Beat Every Chain With $18.3M in Weekly Revenue - Cryptonews.net
+16/12 11:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista

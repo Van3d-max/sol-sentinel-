@@ -18262,3 +18262,9 @@
 16/12 11:16:21 INFO       (-0.2 r0.7 claude) Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
 16/12 11:16:21 INFO       (-0.1 r0.9 claude) Bitcoin got lower inflation and falling Treasury yields but buyers are still missing
 16/12 11:16:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 11:31:15 INFO    === btc_veloce (BTC-EUR) ===
+16/12 11:31:15 INFO    Prezzo 41139.16 | medie 40871.60/41123.82 trend GIU | notizie -0.23 su 93 (7 nuove, 7 da Claude) | 0.3s
+16/12 11:31:15 INFO       (-0.6 r1.0 claude) Bitcoin continues to fluctuate below $44,000 amid ETF outflows, macro pressure - Anadolu Ajansı
+16/12 11:31:15 INFO       (-0.6 r0.9 claude) Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite - invest
+16/12 11:31:15 INFO       (-0.5 r0.9 claude) Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials - Bloomberg.com
+16/12 11:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
