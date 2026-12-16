@@ -17672,3 +17672,9 @@
 16/12 10:01:22 INFO    Prezzo 0.6865 | medie 0.689989/0.690476 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.2s
 16/12 10:01:22 INFO       (-0.3 r0.9 claude) Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear
 16/12 10:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 10:15:56 INFO    === xrp_veloce (XRP-EUR) ===
+16/12 10:15:56 INFO    Prezzo 0.6904 | medie 0.689689/0.690267 trend GIU | notizie +0.07 su 38 (2 nuove, 2 da Claude) | 0.2s
+16/12 10:15:56 INFO       (+0.3 r0.9 claude) XRP Gets New Way Into DeFi With Latest Uphold Launch - TradingView
+16/12 10:15:56 INFO       (+0.4 r0.9 claude) Korea is where XRP could cross into mainstream finance: Evernorth CBO - The Korea Herald
+16/12 10:15:56 INFO       (+0.5 r0.9 claude) XRP Treasury Company Evernorth Now Holds More Than 500 Million XRP - Coinpaper
+16/12 10:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista

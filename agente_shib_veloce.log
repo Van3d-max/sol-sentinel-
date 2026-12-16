@@ -17113,3 +17113,9 @@
 16/12 10:01:22 INFO    === shib_veloce (SHIB-EUR) ===
 16/12 10:01:22 INFO    Prezzo 2.9e-06 | medie 2.91667e-06/2.91143e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 16/12 10:01:22 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
+16/12 10:15:57 INFO    === shib_veloce (SHIB-EUR) ===
+16/12 10:15:58 INFO    Prezzo 2.91e-06 | medie 2.91333e-06/2.91e-06 trend SU | notizie -0.23 su 10 (2 nuove, 2 da Claude) | 0.3s
+16/12 10:15:58 INFO       (-0.6 r0.9 claude) Shiba Inu (SHIB) Price Prediction: Trading near $0.00000323 as bearish momentum meets a fragile $2 billion mar
+16/12 10:15:58 INFO       (-0.4 r0.3 claude) Shiba Inu (SHIB), Zcash (ZEC) and Dogecoin (DOGE) Price Analysis for December 16: Is This Another Market Crash
+16/12 10:15:58 INFO       (+0.1 r1.0 claude) Could Shiba Inu Still Gain 1,000% After Falling 96% From Its All-Time High? - 24/7 Wall St.
+16/12 10:15:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
