@@ -18448,3 +18448,9 @@
 16/12 19:01:15 INFO       (-0.6 r0.9 claude) Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
 16/12 19:01:15 INFO       (-0.4 r0.7 claude) Gemini seeks $50M debt raise, flags potential Bitcoin sales
 16/12 19:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 19:15:56 INFO    === btc_veloce (BTC-EUR) ===
+16/12 19:15:57 INFO    Prezzo 40818.45 | medie 40270.85/40277.84 trend GIU | notizie -0.30 su 89 (3 nuove, 3 da Claude) | 0.3s
+16/12 19:15:57 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
+16/12 19:15:57 INFO       (-0.7 r0.9 claude) Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt
+16/12 19:15:57 INFO       (-0.7 r1.0 claude) Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - Benzinga
+16/12 19:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
