@@ -18298,3 +18298,9 @@
 16/12 12:45:51 INFO       (-0.7 r0.9 claude) Bitcoin falls back below $44k, hitting crypto-related stocks - MarketWatch
 16/12 12:45:51 INFO       (-0.6 r0.9 claude) Live updates: Bitcoin aims to re-test lows as stocks and dollar surge - CoinDesk
 16/12 12:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 13:01:32 INFO    === btc_veloce (BTC-EUR) ===
+16/12 13:01:32 INFO    Prezzo 41240.20 | medie 41069.90/41088.30 trend GIU | notizie -0.24 su 92 (2 nuove, 2 da Claude) | 0.2s
+16/12 13:01:32 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
+16/12 13:01:32 INFO       (-0.6 r0.9 claude) Live updates: Bitcoin aims to re-test lows as stocks and dollar surge - CoinDesk
+16/12 13:01:32 INFO       (+0.5 r1.0 claude) Bitcoin whales added 45,931 BTC in five days near $44,000, analyst says - TradingView
+16/12 13:01:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
