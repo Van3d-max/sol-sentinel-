@@ -18064,3 +18064,9 @@
 16/12 03:01:19 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
 16/12 03:01:19 INFO       (-0.6 r0.8 claude) Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion - Bitcoin News
 16/12 03:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 03:15:47 INFO    === btc_veloce (BTC-EUR) ===
+16/12 03:15:47 INFO    Prezzo 41677.28 | medie 41480.33/41476.96 trend SU | notizie -0.23 su 89 (0 nuove, 0 da Claude) | 0.4s
+16/12 03:15:47 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
+16/12 03:15:47 INFO       (-0.6 r0.8 claude) Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion - Bitcoin News
+16/12 03:15:47 INFO       (-0.7 r1.0 claude) Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes
+16/12 03:15:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
