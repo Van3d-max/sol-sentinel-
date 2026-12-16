@@ -5388,3 +5388,10 @@
 16/12 19:45:50 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
 16/12 19:45:50 INFO       (-0.7 r0.9 claude) Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt
 16/12 19:45:50 INFO    -> ATTENDI: trend orario non rialzista
+16/12 20:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+16/12 20:45:57 INFO    Trend superiore (ONE_DAY): GIU
+16/12 20:45:57 INFO    Prezzo 41016.37 | medie 41030.44/41688.59 trend GIU | notizie -0.28 su 93 (2 nuove, 2 da Claude) | 0.3s
+16/12 20:45:57 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+16/12 20:45:57 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
+16/12 20:45:57 INFO       (-0.7 r0.9 claude) Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt
+16/12 20:45:57 INFO    -> ATTENDI: trend orario non rialzista

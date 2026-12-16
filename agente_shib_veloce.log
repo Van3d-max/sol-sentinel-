@@ -17326,3 +17326,9 @@
 16/12 20:31:21 INFO    === shib_veloce (SHIB-EUR) ===
 16/12 20:31:21 INFO    Prezzo 2.87e-06 | medie 2.86333e-06/2.87048e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 16/12 20:31:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 20:45:59 INFO    === shib_veloce (SHIB-EUR) ===
+16/12 20:45:59 INFO    Prezzo 2.87e-06 | medie 2.86667e-06/2.86905e-06 trend GIU | notizie -0.12 su 11 (0 nuove, 0 da Claude) | 0.2s
+16/12 20:45:59 INFO       (-0.5 r1.0 claude) 500 Billion Shiba Inu (SHIB): Traders Pull Out - Cryptonews.net
+16/12 20:45:59 INFO       (-0.4 r1.0 claude) Shiba Inu (SHIB) Developer Claims Shytoshi Kusama’s X Account Was Hacked, Points to ‘Scammer Gang’ - Cryptonew
+16/12 20:45:59 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Transactions Top 22,000 in Key Milestone - Cryptonews.net
+16/12 20:45:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
