@@ -18034,3 +18034,9 @@
 16/12 01:45:47 INFO       (-0.7 r1.0 claude) Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks - Forbes
 16/12 01:45:47 INFO       (-0.6 r1.0 claude) Bitcoin Price Battles to Hold $45K as Bulls Suffer $349 Million Liquidation Blow - Bitcoin News
 16/12 01:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 02:01:20 INFO    === btc_veloce (BTC-EUR) ===
+16/12 02:01:20 INFO    Prezzo 41469.91 | medie 41272.16/41582.78 trend GIU | notizie -0.17 su 23 (1 nuove, 1 da Claude) | 0.2s
+16/12 02:01:20 INFO       (-0.3 r0.8 claude) Kraken warns liquidation alerts for its new Bitcoin loans may come too late
+16/12 02:01:20 INFO       (-0.3 r0.9 claude) Bitcoin dormant for 15 years moves at record pace: Galaxy
+16/12 02:01:20 INFO       (-0.6 r0.9 claude) US producer prices fall less than expected as Bitcoin slides to $44K
+16/12 02:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
