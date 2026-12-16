@@ -18388,3 +18388,9 @@
 16/12 16:31:12 INFO       (-0.6 r0.9 claude) Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
 16/12 16:31:12 INFO       (-0.6 r0.9 claude) Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market - Decrypt
 16/12 16:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 16:45:54 INFO    === btc_veloce (BTC-EUR) ===
+16/12 16:45:55 INFO    Prezzo 39996.81 | medie 40217.62/40662.66 trend GIU | notizie -0.29 su 91 (9 nuove, 9 da Claude) | 0.2s
+16/12 16:45:55 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
+16/12 16:45:55 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
+16/12 16:45:55 INFO       (-0.6 r0.9 claude) Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
+16/12 16:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
