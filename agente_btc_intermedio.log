@@ -5297,3 +5297,10 @@
 16/12 06:45:54 INFO       (-0.4 r0.7 claude) Strategy’s Bitcoin floor price risks and what could trigger forced selling - Investing.com
 16/12 06:45:54 INFO       (-0.4 r0.9 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com
 16/12 06:45:54 INFO    -> ATTENDI: trend orario non rialzista
+16/12 07:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+16/12 07:45:53 INFO    Trend superiore (ONE_DAY): GIU
+16/12 07:45:53 INFO    Prezzo 41394.87 | medie 41851.28/42441.90 trend GIU | notizie -0.29 su 93 (0 nuove, 0 da Claude) | 0.4s
+16/12 07:45:53 INFO       (-1.0 r1.0 claude) Why Is Bitcoin Falling? Five Reasons Behind the Crypto Market Crash - Coinpedia
+16/12 07:45:53 INFO       (-0.6 r1.0 claude) Glassnode: Bitcoin Risks New Low as Fed Hikes and Dollar Climbs - Bitbo
+16/12 07:45:53 INFO       (-0.5 r0.9 claude) Strategy’s Bitcoin floor price risks and what could trigger forced selling - Yahoo Finance
+16/12 07:45:53 INFO    -> ATTENDI: trend orario non rialzista
