@@ -18454,3 +18454,9 @@
 16/12 19:15:57 INFO       (-0.7 r0.9 claude) Bitcoin Falls 3.7% to $43,100 as Spot ETFs Log $250 Million in Outflows - Decrypt
 16/12 19:15:57 INFO       (-0.7 r1.0 claude) Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - Benzinga
 16/12 19:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 19:31:06 INFO    === btc_veloce (BTC-EUR) ===
+16/12 19:31:07 INFO    Prezzo 40842.14 | medie 40337.39/40278.97 trend SU | notizie -0.26 su 91 (2 nuove, 2 da Claude) | 0.2s
+16/12 19:31:07 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
+16/12 19:31:07 INFO       (-0.7 r1.0 claude) Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - Benzinga
+16/12 19:31:07 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+16/12 19:31:07 INFO    -> ATTENDI: notizia shock: Bitcoin Slides 5% to $42,500: 9 Factors Behind the Sell-Off - Benzinga
