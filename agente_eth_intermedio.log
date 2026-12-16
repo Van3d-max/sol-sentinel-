@@ -5372,3 +5372,10 @@
 16/12 21:46:01 INFO       (-0.7 r0.8 claude) Why are Bitcoin, Ethereum and Altcoins crashing today? BTC USD nears $42,000 and ETH USD falls to $1,300 a - T
 16/12 21:46:01 INFO       (-0.6 r0.9 claude) Ethereum Whale's $300M Forced Sale Leaves $115M Debt and a Thin $20M Buffer - BigGo Finance
 16/12 21:46:01 INFO    -> ATTENDI: trend orario non rialzista
+16/12 22:45:45 INFO    === eth_intermedio (ETH-EUR) ===
+16/12 22:45:45 INFO    Trend superiore (ONE_DAY): GIU
+16/12 22:45:45 INFO    Prezzo 1271.20 | medie 1274.89/1285.12 trend GIU | notizie -0.17 su 60 (0 nuove, 0 da Claude) | 0.3s
+16/12 22:45:45 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH nears $1,300 as validator exit queue tops 1.5M - FXStreet
+16/12 22:45:45 INFO       (-0.3 r1.0 claude) Ethereum (ETH) Market Cap Drops to $165B, Behind Tether (USDT) - Cryptonews.net
+16/12 22:45:45 INFO       (+0.5 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,375) $1,510 Upside Target on ETHA Inflows and BitMine's 6.1M ETH - Tradi
+16/12 22:45:45 INFO    -> ATTENDI: trend orario non rialzista
