@@ -5223,3 +5223,8 @@
 16/12 09:45:55 INFO    Prezzo 0.6859 | medie 0.693715/0.700508 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
 16/12 09:45:55 INFO       (-0.3 r0.9 claude) Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear
 16/12 09:45:55 INFO    -> ATTENDI: trend orario non rialzista
+16/12 10:45:56 INFO    === xrp_intermedio (XRP-EUR) ===
+16/12 10:45:57 INFO    Trend superiore (ONE_DAY): GIU
+16/12 10:45:57 INFO    Prezzo 0.6876 | medie 0.69281/0.6997 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
+16/12 10:45:57 INFO       (-0.3 r0.9 claude) Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear
+16/12 10:45:57 INFO    -> ATTENDI: trend orario non rialzista
