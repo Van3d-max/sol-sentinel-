@@ -18280,3 +18280,9 @@
 16/12 12:01:22 INFO       (-0.2 r0.7 claude) Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
 16/12 12:01:22 INFO       (-0.1 r0.9 claude) Bitcoin got lower inflation and falling Treasury yields but buyers are still missing
 16/12 12:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 12:15:52 INFO    === btc_veloce (BTC-EUR) ===
+16/12 12:15:52 INFO    Prezzo 41121.46 | medie 40948.01/41082.18 trend GIU | notizie -0.24 su 90 (4 nuove, 4 da Claude) | 0.2s
+16/12 12:15:52 INFO       (-0.6 r0.9 claude) Bitcoin Price Drops as AI and Quantum Security Fears Spark High-Profile Exits - Coinpedia
+16/12 12:15:52 INFO       (+0.6 r0.9 claude) $2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year - TradingView
+16/12 12:15:52 INFO       (+0.5 r0.9 claude) Bitcoin Christmas Rally: $43,800, Hayes and BitMine - shattered.io
+16/12 12:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
