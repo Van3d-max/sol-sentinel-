@@ -17827,3 +17827,9 @@
 16/12 17:01:21 INFO    === xrp_veloce (XRP-EUR) ===
 16/12 17:01:21 INFO    Prezzo 0.6773 | medie 0.676367/0.680924 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 16/12 17:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 17:15:53 INFO    === xrp_veloce (XRP-EUR) ===
+16/12 17:15:53 INFO    Prezzo 0.6745 | medie 0.675833/0.68031 trend GIU | notizie -0.04 su 37 (3 nuove, 3 da Claude) | 0.2s
+16/12 17:15:53 INFO       (-0.6 r1.0 claude) XRP Price Prediction: XRP Aims for New Low as Selling Pressure Ramps Up at $0.76 - FXEmpire
+16/12 17:15:53 INFO       (-0.3 r0.9 claude) Why Did Ripple Give $5M to Trump’s Ballroom? US Senator Demands Answers From Brad Garlinghouse - CCN.com
+16/12 17:15:53 INFO       (+0.3 r0.9 claude) Evernorth Wants Its 500M XRP to Earn, Not Just Sit - Benzinga
+16/12 17:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
