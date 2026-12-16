@@ -5269,3 +5269,10 @@
 16/12 02:45:50 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
 16/12 02:45:50 INFO       (-0.6 r0.8 claude) Strategy Executive Admits STRC Overissuance as Bitcoin Losses Hit $26 Billion - Bitcoin News
 16/12 02:45:50 INFO    -> ATTENDI: trend orario non rialzista
+16/12 03:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+16/12 03:45:50 INFO    Trend superiore (ONE_DAY): GIU
+16/12 03:45:50 INFO    Prezzo 41698.13 | medie 41854.03/42625.75 trend GIU | notizie -0.25 su 90 (1 nuove, 1 da Claude) | 0.3s
+16/12 03:45:50 INFO       (-0.4 r0.9 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com
+16/12 03:45:50 INFO       (-0.6 r0.8 claude) Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Be
+16/12 03:45:50 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
+16/12 03:45:50 INFO    -> ATTENDI: trend orario non rialzista

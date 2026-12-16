@@ -18076,3 +18076,9 @@
 16/12 03:31:04 INFO       (-0.4 r0.9 claude) Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post
 16/12 03:31:04 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
 16/12 03:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.25)
+16/12 03:45:49 INFO    === btc_veloce (BTC-EUR) ===
+16/12 03:45:50 INFO    Prezzo 41698.13 | medie 41543.79/41438.97 trend SU | notizie -0.25 su 90 (1 nuove, 1 da Claude) | 0.2s
+16/12 03:45:50 INFO       (-0.4 r0.9 claude) Bitcoin pinned below $45k amid little relief from rate hike jitters - Investing.com
+16/12 03:45:50 INFO       (-0.6 r0.8 claude) Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could - Be
+16/12 03:45:50 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Crypto Market Sentiment Hits Extreme Fear - Businesskorea
+16/12 03:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.25)
