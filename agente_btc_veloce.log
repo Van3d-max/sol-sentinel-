@@ -18430,3 +18430,9 @@
 16/12 18:16:03 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
 16/12 18:16:03 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
 16/12 18:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 18:31:12 INFO    === btc_veloce (BTC-EUR) ===
+16/12 18:31:12 INFO    Prezzo 40020.99 | medie 40077.09/40320.40 trend GIU | notizie -0.26 su 95 (6 nuove, 6 da Claude) | 0.3s
+16/12 18:31:12 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+16/12 18:31:12 INFO       (-0.6 r1.0 claude) Why Bitcoin Is Down Again - Nasdaq
+16/12 18:31:12 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
+16/12 18:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
