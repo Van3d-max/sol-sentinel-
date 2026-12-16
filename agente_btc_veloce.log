@@ -18328,3 +18328,9 @@
 16/12 14:01:24 INFO       (-0.7 r0.9 claude) Bitcoin falls back below $44k, hitting crypto-related stocks - MarketWatch
 16/12 14:01:24 INFO       (+0.4 r1.0 claude) Bitcoin Whales Accumulate 46,000 BTC Worth $2 Billion: Is a Major Rebound Coming? - Coinpedia
 16/12 14:01:24 INFO    -> ATTENDI: notizia shock: Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin Ne
+16/12 14:15:52 INFO    === btc_veloce (BTC-EUR) ===
+16/12 14:15:52 INFO    Prezzo 40808.50 | medie 41042.52/40975.66 trend SU | notizie -0.22 su 86 (7 nuove, 7 da Claude) | 0.2s
+16/12 14:15:52 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Near $43,000 as ETF Outflows Continue
+16/12 14:15:52 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
+16/12 14:15:52 INFO       (+0.6 r1.0 claude) Bitcoin whales added 45,931 BTC in five days near $44,000, analyst says - Cryptonews.net
+16/12 14:15:52 INFO    -> ATTENDI: notizia shock: Bitcoin Price Falls Near $43,000 as ETF Outflows Continue
