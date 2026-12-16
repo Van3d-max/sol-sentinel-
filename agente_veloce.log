@@ -26223,3 +26223,9 @@
 16/12 22:16:07 INFO    === veloce (SOL-EUR) ===
 16/12 22:16:08 INFO    Prezzo 50.8300 | medie 50.5622/50.3533 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 16/12 22:16:08 INFO    -> ATTENDI: obiettivo +1.61% sotto il minimo +2.20% (commissioni)
+16/12 22:31:01 INFO    === veloce (SOL-EUR) ===
+16/12 22:31:01 INFO    Prezzo 50.9000 | medie 50.5967/50.3776 trend SU | notizie +0.02 su 26 (1 nuove, 1 da Claude) | 0.3s
+16/12 22:31:01 INFO       (+0.2 r0.9 claude) Elon Musk’s Grok AI Predicts a Monster $410 Solana (SOL) Rally: Could This Happen? - Cryptonews
+16/12 22:31:01 INFO       (-0.5 r0.9 claude) Report: Solana treasury companies’ SOL holdings value drops 72.8% to $882M - Crypto Briefing
+16/12 22:31:01 INFO       (-0.2 r1.0 claude) Solana Price Forecast — SOL-USD ($55.18) $63 Upside Target on Lowest Close in 249 Sessions and ETF Bleed - Tra
+16/12 22:31:01 INFO    -> ATTENDI: obiettivo +1.55% sotto il minimo +2.20% (commissioni)
