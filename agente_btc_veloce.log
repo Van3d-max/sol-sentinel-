@@ -18376,3 +18376,9 @@
 16/12 16:01:23 INFO       (-0.6 r1.0 claude) Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom - CryptoSlate
 16/12 16:01:23 INFO       (-0.6 r0.9 claude) Live updates: Bitcoin aims to re-test lows as stocks and dollar surge - CoinDesk
 16/12 16:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+16/12 16:15:54 INFO    === btc_veloce (BTC-EUR) ===
+16/12 16:15:54 INFO    Prezzo 39944.54 | medie 40366.75/40756.90 trend GIU | notizie -0.26 su 88 (4 nuove, 4 da Claude) | 0.4s
+16/12 16:15:54 INFO       (-0.7 r0.9 claude) Bitcoin ETFs Lose $782M in 4 Days as Bitcoin Price Slips Below $44K - Bitcoin News
+16/12 16:15:54 INFO       (-0.7 r0.9 claude) Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand - The Block
+16/12 16:15:54 INFO       (-0.6 r1.0 claude) Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom - CryptoSlate
+16/12 16:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
