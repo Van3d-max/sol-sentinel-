@@ -18805,3 +18805,9 @@
 17/12 14:31:38 INFO       (-0.4 r0.5 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
 17/12 14:31:38 INFO       (-0.1 r0.6 claude) Justin Drake urges Tornado Cash users to exit ‘over the coming days’
 17/12 14:31:38 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+17/12 14:45:52 INFO    === eth_veloce (ETH-EUR) ===
+17/12 14:45:52 INFO    Prezzo 1349.90 | medie 1346.34/1337.34 trend SU | notizie -0.04 su 55 (3 nuove, 3 da Claude) | 0.2s
+17/12 14:45:52 INFO       (-0.7 r1.0 claude) Ethereum Foundation finds unpublished cryptographic attack reportedly severe - Crypto Briefing
+17/12 14:45:52 INFO       (+0.4 r0.9 claude) Ethereum Institutional Partners With Two Korean Groups to Boost Institutional Adoption - Cryptonews.net
+17/12 14:45:52 INFO       (+0.3 r0.9 claude) S&P Global Ratings reportedly gave Ethereum its top blockchain risk score - Crypto Briefing
+17/12 14:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)

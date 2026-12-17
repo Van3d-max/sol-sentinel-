@@ -18301,3 +18301,9 @@
 17/12 14:31:54 INFO    === xrp_veloce (XRP-EUR) ===
 17/12 14:31:55 INFO    Prezzo 0.7066 | medie 0.713289/0.712114 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 17/12 14:31:55 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)
+17/12 14:46:00 INFO    === xrp_veloce (XRP-EUR) ===
+17/12 14:46:00 INFO    Prezzo 0.7099 | medie 0.712533/0.712205 trend SU | notizie +0.09 su 40 (4 nuove, 4 da Claude) | 0.3s
+17/12 14:46:00 INFO       (+0.5 r1.0 claude) Why is XRP rising? - FXStreet
+17/12 14:46:00 INFO       (+0.4 r0.9 claude) Evernorth Now Holds Over 500 Million XRP. How Much XRP Is Behind Each XRPN Share? - 24/7 Wall St.
+17/12 14:46:00 INFO       (+0.5 r0.9 claude) XRP Jumps 4% as Binance Metrics Hit Lowest Since 2018 - Benzinga
+17/12 14:46:00 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
