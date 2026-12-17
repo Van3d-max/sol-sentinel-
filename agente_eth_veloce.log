@@ -18638,3 +18638,9 @@
 17/12 07:31:05 INFO       (-0.4 r0.9 claude) U.S. Spot Ethereum ETFs Flip to $12 Million Net Outflow in a Single Day - BigGo Finance
 17/12 07:31:05 INFO       (+0.3 r0.8 claude) Ethereum Institutional Signs First South Korea Partnership Ahead of Next Year's Token Securities Launch, Backi
 17/12 07:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+17/12 07:45:59 INFO    === eth_veloce (ETH-EUR) ===
+17/12 07:45:59 INFO    Prezzo 1318.59 | medie 1315.03/1310.07 trend SU | notizie -0.04 su 4 (0 nuove, 0 da Claude) | 0.2s
+17/12 07:45:59 INFO       (-0.1 r0.6 claude) Justin Drake urges Tornado Cash users to exit ‘over the coming days’
+17/12 07:45:59 INFO       (-0.1 r0.5 claude) Tether overtakes Ethereum even as USDT shrinks
+17/12 07:45:59 INFO       (+0.1 r1.0 claude) Ethereum staking holds up despite 1.5M ETH exit queue: Figment
+17/12 07:45:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
