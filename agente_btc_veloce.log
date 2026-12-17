@@ -18586,3 +18586,9 @@
 17/12 00:45:51 INFO       (+0.4 r0.9 claude) Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - 24/7 Wall St.
 17/12 00:45:51 INFO       (-0.5 r0.9 claude) Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
 17/12 00:45:51 INFO    -> ATTENDI: notizia shock: Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitc
+17/12 01:01:11 INFO    === btc_veloce (BTC-EUR) ===
+17/12 01:01:11 INFO    Prezzo 41646.97 | medie 41295.40/41203.95 trend SU | notizie -0.15 su 97 (1 nuove, 1 da Claude) | 0.2s
+17/12 01:01:11 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+17/12 01:01:11 INFO       (+0.4 r0.9 claude) Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - 24/7 Wall St.
+17/12 01:01:11 INFO       (-0.5 r0.9 claude) Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
+17/12 01:01:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
