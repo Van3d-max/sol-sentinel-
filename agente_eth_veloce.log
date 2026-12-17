@@ -18710,3 +18710,9 @@
 17/12 10:31:04 INFO       (-0.6 r1.0 claude) REALITY CHECK | Ethereum Foundation Discovers More Severe Cryptographic Weakness Not Yet Made Public - BitKE
 17/12 10:31:04 INFO       (-0.5 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - Coinpaper
 17/12 10:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+17/12 10:45:50 INFO    === eth_veloce (ETH-EUR) ===
+17/12 10:45:50 INFO    Prezzo 1326.58 | medie 1316.74/1315.86 trend SU | notizie -0.14 su 59 (2 nuove, 2 da Claude) | 0.1s
+17/12 10:45:50 INFO       (-0.4 r0.9 claude) Ethereum Foundation’s Justin Drake warns of unpublished elliptic curve attack - Crypto Briefing
+17/12 10:45:50 INFO       (-0.5 r0.9 claude) Bearish macro winds continue to weigh on Ethereum, while developers target 2027 quantum-resistant rollout - in
+17/12 10:45:50 INFO       (-0.6 r1.0 claude) REALITY CHECK | Ethereum Foundation Discovers More Severe Cryptographic Weakness Not Yet Made Public - BitKE
+17/12 10:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
