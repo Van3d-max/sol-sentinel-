@@ -18620,3 +18620,9 @@
 17/12 06:46:07 INFO       (-0.4 r0.9 claude) U.S. Spot Ethereum ETFs Flip to $12 Million Net Outflow in a Single Day - BigGo Finance
 17/12 06:46:07 INFO       (-0.5 r1.0 claude) Ethereum Turns Lower from $1,500 Resistance - Action Forex
 17/12 06:46:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+17/12 07:01:17 INFO    === eth_veloce (ETH-EUR) ===
+17/12 07:01:17 INFO    Prezzo 1314.94 | medie 1312.10/1307.61 trend SU | notizie -0.04 su 4 (0 nuove, 0 da Claude) | 0.2s
+17/12 07:01:17 INFO       (-0.1 r0.6 claude) Justin Drake urges Tornado Cash users to exit ‘over the coming days’
+17/12 07:01:17 INFO       (-0.1 r0.5 claude) Tether overtakes Ethereum even as USDT shrinks
+17/12 07:01:17 INFO       (+0.1 r1.0 claude) Ethereum staking holds up despite 1.5M ETH exit queue: Figment
+17/12 07:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
