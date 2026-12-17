@@ -5498,3 +5498,10 @@
 17/12 15:45:52 INFO       (-0.5 r0.9 claude) Ethereum price risks another 19% plunge if this crucial support breaks - Cryptonews.net
 17/12 15:45:52 INFO       (-0.5 r0.9 claude) Ethereum faces $1,443.68 resistance as daily trend stays bearish - Cryptonews.net
 17/12 15:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 16:46:19 INFO    === eth_intermedio (ETH-EUR) ===
+17/12 16:46:20 INFO    Trend superiore (ONE_DAY): GIU
+17/12 16:46:20 INFO    Prezzo 1372.22 | medie 1312.87/1295.01 trend SU | notizie +0.02 su 67 (5 nuove, 5 da Claude) | 0.4s
+17/12 16:46:20 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+17/12 16:46:20 INFO       (-0.5 r1.0 claude) Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist - BigGo Finance
+17/12 16:46:20 INFO       (+0.4 r1.0 claude) Is this the final recovery sign for ETH ahead of the New Year? - FXStreet
+17/12 16:46:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
