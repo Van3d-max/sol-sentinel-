@@ -5433,3 +5433,10 @@
 17/12 16:46:16 INFO       (-0.6 r0.9 claude) Nasdaq-Listed Sol Strategy Sells 60,900 Solana, Signals More Sales Possible - bloomingbit
 17/12 16:46:16 INFO       (-0.4 r0.9 claude) Solana’s rebound faces the $57.19 resistance as daily trend stays bearish - Cryptonews.net
 17/12 16:46:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 17:45:54 INFO    === intermedio (SOL-EUR) ===
+17/12 17:45:55 INFO    Trend superiore (ONE_DAY): GIU
+17/12 17:45:55 INFO    Prezzo 54.3300 | medie 52.3140/51.7160 trend SU | notizie +0.05 su 51 (1 nuove, 1 da Claude) | 0.3s
+17/12 17:45:55 INFO       (-0.6 r0.9 claude) Solana Price Prediction: SOL’s Recovery Won’t Last as DEX Volumes Drop to Two-Year Low - FXEmpire
+17/12 17:45:55 INFO       (+0.3 r0.9 claude) Solana Weekly Price Prediction: Is a Bullish RSI Divergence Setting SOL Up for $61? - Cryptonews.net
+17/12 17:45:55 INFO       (-0.6 r0.9 claude) Nasdaq-Listed Sol Strategy Sells 60,900 Solana, Signals More Sales Possible - bloomingbit
+17/12 17:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

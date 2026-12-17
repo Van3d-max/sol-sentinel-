@@ -5535,3 +5535,10 @@
 17/12 16:46:23 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Going Up? Short Squeeze Lifts BTC 8% Off Low - CoinMarketCap
 17/12 16:46:23 INFO       (+0.4 r1.0 claude) Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million - The Block
 17/12 16:46:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 17:46:03 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 17:46:03 INFO    Trend superiore (ONE_DAY): GIU
+17/12 17:46:03 INFO    Prezzo 43078.99 | medie 42119.31/41615.21 trend SU | notizie -0.01 su 89 (6 nuove, 6 da Claude) | 0.3s
+17/12 17:46:03 INFO       (+0.6 r0.9 claude) Why Bitcoin Is Up Today - The Motley Fool
+17/12 17:46:03 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
+17/12 17:46:03 INFO       (-0.4 r0.9 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+17/12 17:46:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
