@@ -5521,3 +5521,10 @@
 17/12 14:45:57 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally - CoinDesk
 17/12 14:45:57 INFO       (-0.5 r0.9 claude) Bitcoin to $20K or $200K? Anthony Scaramucci Admits He Was Wrong as Investors Pull $1B - CCN.com
 17/12 14:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 15:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 15:45:56 INFO    Trend superiore (ONE_DAY): GIU
+17/12 15:45:56 INFO    Prezzo 42505.22 | medie 41961.78/41601.44 trend SU | notizie +0.04 su 89 (7 nuove, 7 da Claude) | 0.3s
+17/12 15:45:56 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
+17/12 15:45:56 INFO       (-0.6 r0.8 claude) MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto
+17/12 15:45:56 INFO       (+0.6 r1.0 claude) Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally - Bitcoin Magazine
+17/12 15:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
