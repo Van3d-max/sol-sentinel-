@@ -19069,3 +19069,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:31:05 INFO       (+0.8 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 17/12 23:31:05 INFO       (+0.7 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 17/12 23:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+17/12 23:45:46 INFO    === eth_veloce (ETH-EUR) ===
+17/12 23:45:46 INFO    Prezzo 1339.95 | medie 1370.59/1380.37 trend GIU | notizie +0.26 su 78 (0 nuove, 0 da Claude) | 0.2s
+17/12 23:45:46 INFO       (+0.8 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+17/12 23:45:46 INFO       (+0.8 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+17/12 23:45:46 INFO       (+0.7 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+17/12 23:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista

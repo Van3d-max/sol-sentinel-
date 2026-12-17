@@ -19168,3 +19168,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:31:06 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
 17/12 23:31:06 INFO       (+0.3 r0.8 claude) Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva
 17/12 23:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+17/12 23:45:48 INFO    === btc_veloce (BTC-EUR) ===
+17/12 23:45:49 INFO    Prezzo 41733.00 | medie 42457.78/42707.16 trend GIU | notizie +0.08 su 95 (4 nuove, 4 da Claude) | 0.2s
+17/12 23:45:49 INFO       (+0.6 r1.0 claude) Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo
+17/12 23:45:49 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+17/12 23:45:49 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
+17/12 23:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista

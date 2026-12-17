@@ -26822,3 +26822,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:31:04 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 17/12 23:31:04 INFO       (+0.0 r0.8 claude) Solana co-founder eyes quantum-resistant block finality in Q1 2027
 17/12 23:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+17/12 23:45:45 INFO    === veloce (SOL-EUR) ===
+17/12 23:45:45 INFO    Prezzo 52.1700 | medie 53.2911/53.6762 trend GIU | notizie +0.00 su 57 (2 nuove, 2 da Claude) | 0.2s
+17/12 23:45:45 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+17/12 23:45:45 INFO       (+0.4 r0.8 claude) USDC Treasury mints 250 million USDC on Solana - Crypto Briefing
+17/12 23:45:45 INFO       (+0.4 r0.7 claude) FWDI Posts Q4 Revenue of $8.42M, Expands Solana Treasury - GuruFocus
+17/12 23:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista

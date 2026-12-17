@@ -18544,3 +18544,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:31:06 INFO    Prezzo 0.7141 | medie 0.722678/0.726086 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.2s
 17/12 23:31:06 INFO       (-0.1 r1.0 claude) Ripple released 3.6 billion XRP during one of the token’s toughest years
 17/12 23:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+17/12 23:45:51 INFO    === xrp_veloce (XRP-EUR) ===
+17/12 23:45:51 INFO    Prezzo 0.7098 | medie 0.720433/0.725233 trend GIU | notizie -0.00 su 54 (1 nuove, 1 da Claude) | 0.2s
+17/12 23:45:51 INFO       (-0.4 r1.0 claude) XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy? - BeInCrypto
+17/12 23:45:51 INFO       (+0.5 r0.9 claude) BIS, World Bank and DTCC Papers Put XRP at the Center of Payments and Settlement Infrastructure - BigGo Financ
+17/12 23:45:51 INFO       (-0.5 r1.0 claude) XRP Just Hit Its Lowest Close in 2 Months. Which Price Levels Could Determine Its Next Move? - 24/7 Wall St.
+17/12 23:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

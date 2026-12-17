@@ -17950,3 +17950,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:31:07 INFO    === shib_veloce (SHIB-EUR) ===
 17/12 23:31:07 INFO    Prezzo 3e-06 | medie 3.03778e-06/3.01619e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 17/12 23:31:07 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
+17/12 23:45:52 INFO    === shib_veloce (SHIB-EUR) ===
+17/12 23:45:52 INFO    Prezzo 3e-06 | medie 3.03778e-06/3.01619e-06 trend SU | notizie +0.03 su 9 (0 nuove, 0 da Claude) | 0.2s
+17/12 23:45:52 INFO       (+0.7 r1.0 claude) Shiba Inu rallies while buyers dominate and short-term momentum remains strong - Traders Union
+17/12 23:45:52 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
+17/12 23:45:52 INFO       (-0.3 r0.5 claude) Pepe Is Up in December While Dogecoin and Shiba Inu Are Down. Here's Why Pepe Is Defying the Meme Coin Sell-Of
+17/12 23:45:52 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
