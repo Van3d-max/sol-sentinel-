@@ -5588,3 +5588,10 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://api.coinbase.com/api/v3/brokerage/market/products/ETH-EUR/candles?start=1797116400&end=1797548400&granularity=ONE_HOUR&limit=120
+17/12 23:15:52 INFO    === eth_intermedio (ETH-EUR) ===
+17/12 23:15:53 INFO    Trend superiore (ONE_DAY): GIU
+17/12 23:15:53 INFO    Prezzo 1362.52 | medie 1349.46/1307.61 trend SU | notizie +0.20 su 79 (2 nuove, 2 da Claude) | 0.3s
+17/12 23:15:53 INFO       (+0.7 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+17/12 23:15:53 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+17/12 23:15:53 INFO       (+0.7 r0.9 claude) Bitcoin climbs back above $46,000 as Ethereum surges over 10% - Anadolu Ajansı
+17/12 23:15:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
