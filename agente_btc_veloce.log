@@ -18982,3 +18982,9 @@
 17/12 17:16:03 INFO       (+0.4 r1.0 claude) Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million - The Block
 17/12 17:16:03 INFO       (-0.4 r0.9 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
 17/12 17:16:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+17/12 17:31:14 INFO    === btc_veloce (BTC-EUR) ===
+17/12 17:31:15 INFO    Prezzo 43150.67 | medie 42642.13/42593.50 trend SU | notizie +0.03 su 89 (3 nuove, 3 da Claude) | 0.3s
+17/12 17:31:15 INFO       (+0.6 r0.9 claude) Why Bitcoin Is Up Today - The Motley Fool
+17/12 17:31:15 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
+17/12 17:31:15 INFO       (+0.4 r1.0 claude) Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million - The Block
+17/12 17:31:15 INFO    -> ATTENDI: obiettivo +1.94% sotto il minimo +2.20% (commissioni)

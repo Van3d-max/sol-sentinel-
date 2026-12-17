@@ -18879,3 +18879,11 @@
 17/12 17:16:00 INFO       rialzista: Il prezzo a 1396,82 si trova sopra le medie mobili a 10 e 30 giorni, e i titoli recenti parlano di un rimbalzo di circa il 10% con forza di mercato.
 17/12 17:16:00 INFO       ribassista: Il rimbalzo del 10% si scontra con la resistenza a 1.500 dollari, circa il 7% più in alto, mentre i deflussi dagli ETF persistono e il punteggio delle notizie è sostanzialmente neutro (0,016).
 17/12 17:16:00 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale rialzista si basa su un movimento già avvenuto e su notizie contrastanti con punteggio neutro, mentre la resistenza a 1.500 e i deflussi dagli ETF rendono debole l'evidenza per un acquisto spot a questo livello.
+17/12 17:31:09 INFO    === eth_veloce (ETH-EUR) ===
+17/12 17:31:09 INFO    Prezzo 1397.74 | medie 1376.22/1362.35 trend SU | notizie +0.01 su 71 (2 nuove, 2 da Claude) | 0.3s
+17/12 17:31:09 INFO       (+0.5 r1.0 claude) Ethereum Price Jumps 11%, Retakes No. 2 Spot From USDT - CoinMarketCap
+17/12 17:31:09 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+17/12 17:31:09 INFO       (-0.5 r1.0 claude) Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist - BigGo Finance
+17/12 17:31:12 INFO       rialzista: Il prezzo (1397,74) è sopra la media mobile a 10 giorni (1376,22) e a 30 giorni (1362,35), con un rimbalzo di circa il 10% e l'ETH che ha riconquistato il secondo posto per capitalizzazione.
+17/12 17:31:12 INFO       ribassista: Il punteggio delle notizie è praticamente neutro (0,015), il rimbalzo si scontra con una resistenza a 1.500 dollari e i deflussi dagli ETF continuano, quindi il movimento potrebbe esaurirsi.
+17/12 17:31:12 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale di trend è favorevole ma le notizie sono neutre e contrastanti, la resistenza a 1.500 dollari è vicina e i deflussi dagli ETF pesano, quindi le prove sono troppo deboli per giustificare l'acquisto.
