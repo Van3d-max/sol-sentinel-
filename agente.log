@@ -6796,3 +6796,9 @@
 17/12 07:45:53 INFO    === lenta (SOL-EUR) ===
 17/12 07:45:53 INFO    Prezzo 52.6300 | medie 53.3610/60.1520 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 17/12 07:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
+17/12 08:45:48 INFO    === lenta (SOL-EUR) ===
+17/12 08:45:48 INFO    Prezzo 52.6700 | medie 53.3610/60.1520 trend GIU | notizie +0.05 su 56 (0 nuove, 0 da Claude) | 0.1s
+17/12 08:45:48 INFO       (-0.5 r0.9 claude) Five Solana Treasury Firms' SOL Holdings Value Falls 72.8% to $881.6 Million - TradingView
+17/12 08:45:48 INFO       (+0.3 r0.9 claude) Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' - The Block
+17/12 08:45:48 INFO       (+0.2 r0.9 claude) Solana co-founder says quantum-resistant finality is achievable by March 2027 - Crypto News
+17/12 08:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
