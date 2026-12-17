@@ -18049,3 +18049,6 @@
 17/12 03:01:15 INFO    === xrp_veloce (XRP-EUR) ===
 17/12 03:01:15 INFO    Prezzo 0.6929 | medie 0.691844/0.688605 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 17/12 03:01:15 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
+17/12 03:16:32 INFO    === xrp_veloce (XRP-EUR) ===
+17/12 03:16:32 INFO    Prezzo 0.6945 | medie 0.692667/0.6892 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+17/12 03:16:32 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)

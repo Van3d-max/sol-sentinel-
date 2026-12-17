@@ -18640,3 +18640,9 @@
 17/12 03:01:14 INFO       (+0.4 r0.9 claude) Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst - Be
 17/12 03:01:14 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
 17/12 03:01:14 INFO    -> ATTENDI: notizia shock: $485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Pote
+17/12 03:16:24 INFO    === btc_veloce (BTC-EUR) ===
+17/12 03:16:24 INFO    Prezzo 42016.92 | medie 41978.19/41586.11 trend SU | notizie -0.06 su 19 (0 nuove, 0 da Claude) | 0.3s
+17/12 03:16:24 INFO       (+0.3 r0.9 claude) Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade
+17/12 03:16:24 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
+17/12 03:16:24 INFO       (-0.6 r0.9 claude) Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market
+17/12 03:16:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
