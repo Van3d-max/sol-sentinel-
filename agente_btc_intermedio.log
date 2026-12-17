@@ -5507,3 +5507,10 @@
 17/12 12:45:52 INFO       (+0.5 r0.9 claude) Live updates: bitcoin rebounds as dollar strength fades ahead of central bank decisions - CoinDesk
 17/12 12:45:52 INFO       (-0.6 r0.8 claude) MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto
 17/12 12:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 13:46:05 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 13:46:05 INFO    Trend superiore (ONE_DAY): GIU
+17/12 13:46:05 INFO    Prezzo 42474.48 | medie 41719.89/41589.93 trend SU | notizie -0.06 su 86 (8 nuove, 8 da Claude) | 0.2s
+17/12 13:46:05 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally - CoinDesk
+17/12 13:46:05 INFO       (-0.6 r0.8 claude) 'Massive Breakthrough'—Shock Leak Reveals A ‘Devastating’ Attack About To Hit Crypto As ‘Extreme Fear’ Fuels B
+17/12 13:46:05 INFO       (-0.5 r1.0 claude) CryptoQuant: Bitcoin May Bottom at $40K or $30K - Briefs Finance
+17/12 13:46:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
