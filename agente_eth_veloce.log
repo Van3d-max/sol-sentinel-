@@ -18847,3 +18847,9 @@
 17/12 16:01:30 INFO       rialzista: Il prezzo (1368,17) resta sopra la media mobile a 10 periodi (1361,87) e a 30 periodi (1349,88), e il titolo rialzista su un rialzo del 10% suggerisce slancio di breve termine.
 17/12 16:01:30 INFO       ribassista: Le notizie indicano un trend giornaliero ancora ribassista con resistenza a 1443,68 e un possibile calo del 19% se cede un supporto chiave, mentre il punteggio aggregato delle notizie è praticamente neutro.
 17/12 16:01:31 INFO    -> BLOCCATO DAL DIBATTITO: Segnali contrastanti, notizie neutre (punteggio 0,01) e un prezzo appena sopra la media a 10 periodi senza un vantaggio chiaro, quindi il rischio non è giustificato per un acquisto spot.
+17/12 16:15:50 INFO    === eth_veloce (ETH-EUR) ===
+17/12 16:15:50 INFO    Prezzo 1372.15 | medie 1364.11/1351.89 trend SU | notizie -0.02 su 59 (2 nuove, 2 da Claude) | 0.3s
+17/12 16:15:50 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+17/12 16:15:50 INFO       (-0.5 r1.0 claude) Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist - BigGo Finance
+17/12 16:15:50 INFO       (-0.5 r0.9 claude) Ethereum price risks another 19% plunge if this crucial support breaks - Cryptonews.net
+17/12 16:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
