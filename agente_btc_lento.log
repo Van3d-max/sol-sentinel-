@@ -4648,3 +4648,9 @@
 17/12 00:45:51 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
 17/12 00:45:51 INFO       (-0.6 r0.9 claude) BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound
 17/12 00:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
+17/12 01:45:55 INFO    === btc_lento (BTC-EUR) ===
+17/12 01:45:55 INFO    Prezzo 42288.31 | medie 43388.01/49780.05 trend GIU | notizie -0.20 su 117 (4 nuove, 4 da Claude) | 0.1s
+17/12 01:45:55 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+17/12 01:45:55 INFO       (-0.5 r1.0 claude) Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea
+17/12 01:45:55 INFO       (-0.8 r1.0 claude) Bitcoin plunges over 6% to $42,660, hits lowest level since January 2024 - Anadolu Ajansı
+17/12 01:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -5423,3 +5423,10 @@
 17/12 00:45:51 INFO       (+0.4 r0.9 claude) Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - 24/7 Wall St.
 17/12 00:45:51 INFO       (-0.5 r0.9 claude) Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
 17/12 00:45:51 INFO    -> ATTENDI: trend orario non rialzista
+17/12 01:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 01:45:55 INFO    Trend superiore (ONE_DAY): GIU
+17/12 01:45:55 INFO    Prezzo 42288.31 | medie 40940.37/41497.81 trend GIU | notizie -0.18 su 94 (4 nuove, 4 da Claude) | 0.4s
+17/12 01:45:55 INFO       (-0.5 r1.0 claude) Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea
+17/12 01:45:55 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+17/12 01:45:55 INFO       (+0.4 r1.0 claude) Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - The Globe and Mail
+17/12 01:45:55 INFO    -> ATTENDI: trend orario non rialzista
