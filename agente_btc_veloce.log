@@ -18910,3 +18910,9 @@
 17/12 14:15:59 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally - CoinDesk
 17/12 14:15:59 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally
 17/12 14:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+17/12 14:31:48 INFO    === btc_veloce (BTC-EUR) ===
+17/12 14:31:48 INFO    Prezzo 42337.62 | medie 42518.13/42448.97 trend SU | notizie +0.05 su 23 (2 nuove, 2 da Claude) | 0.2s
+17/12 14:31:48 INFO       (+0.4 r1.0 claude) Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally
+17/12 14:31:48 INFO       (-0.3 r0.7 claude) CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers
+17/12 14:31:48 INFO       (-0.4 r0.6 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
+17/12 14:31:48 INFO    -> ATTENDI: obiettivo +1.23% sotto il minimo +2.20% (commissioni)
