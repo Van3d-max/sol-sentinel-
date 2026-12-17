@@ -4762,3 +4762,9 @@
 17/12 19:45:59 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% - Bitcoin Magazine
 17/12 19:45:59 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
 17/12 19:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista
+17/12 20:45:54 INFO    === btc_lento (BTC-EUR) ===
+17/12 20:45:54 INFO    Prezzo 42951.99 | medie 43388.01/49780.05 trend GIU | notizie +0.04 su 111 (1 nuove, 1 da Claude) | 0.1s
+17/12 20:45:54 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+17/12 20:45:54 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% - Bitcoin Magazine
+17/12 20:45:54 INFO       (-0.6 r0.9 claude) JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears - The Block
+17/12 20:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista

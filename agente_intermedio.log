@@ -5454,3 +5454,10 @@
 17/12 19:45:55 INFO       (+0.4 r0.7 claude) Payward launches xPO on Solana, targeting $1 billion in private company token sales - www.thestreet.com
 17/12 19:45:55 INFO       (-0.6 r0.9 claude) Solana Price Prediction: SOL’s Recovery Won’t Last as DEX Volumes Drop to Two-Year Low - FXEmpire
 17/12 19:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 20:45:49 INFO    === intermedio (SOL-EUR) ===
+17/12 20:45:49 INFO    Trend superiore (ONE_DAY): GIU
+17/12 20:45:49 INFO    Prezzo 54.0000 | medie 52.8100/51.8748 trend SU | notizie -0.05 su 49 (3 nuove, 3 da Claude) | 0.5s
+17/12 20:45:49 INFO       (-0.5 r0.8 claude) Federal Reserve tightening keeps Solana facing risk from declining ETF demand - Traders Union
+17/12 20:45:49 INFO       (-0.6 r1.0 claude) Solana’s worst year yet? SOL faces historic losses despite growing institutional interest - AMBCrypto
+17/12 20:45:49 INFO       (+0.4 r0.7 claude) Payward launches xPO on Solana, targeting $1 billion in private company token sales - www.thestreet.com
+17/12 20:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
