@@ -18871,3 +18871,11 @@
 17/12 17:01:24 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
 17/12 17:01:24 INFO       (-0.5 r1.0 claude) Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist - BigGo Finance
 17/12 17:01:24 INFO    -> ATTENDI: obiettivo +2.17% sotto il minimo +2.20% (commissioni)
+17/12 17:15:56 INFO    === eth_veloce (ETH-EUR) ===
+17/12 17:15:57 INFO    Prezzo 1396.82 | medie 1374.17/1359.76 trend SU | notizie +0.02 su 68 (4 nuove, 4 da Claude) | 0.3s
+17/12 17:15:57 INFO       (+0.5 r1.0 claude) Ethereum Price Jumps 11%, Retakes No. 2 Spot From USDT - CoinMarketCap
+17/12 17:15:57 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+17/12 17:15:57 INFO       (-0.5 r1.0 claude) Ethereum's 10% Bounce Runs Into $1,500 Wall as ETF Outflows Persist - BigGo Finance
+17/12 17:16:00 INFO       rialzista: Il prezzo a 1396,82 si trova sopra le medie mobili a 10 e 30 giorni, e i titoli recenti parlano di un rimbalzo di circa il 10% con forza di mercato.
+17/12 17:16:00 INFO       ribassista: Il rimbalzo del 10% si scontra con la resistenza a 1.500 dollari, circa il 7% più in alto, mentre i deflussi dagli ETF persistono e il punteggio delle notizie è sostanzialmente neutro (0,016).
+17/12 17:16:00 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale rialzista si basa su un movimento già avvenuto e su notizie contrastanti con punteggio neutro, mentre la resistenza a 1.500 e i deflussi dagli ETF rendono debole l'evidenza per un acquisto spot a questo livello.
