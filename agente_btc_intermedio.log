@@ -5500,3 +5500,10 @@
 17/12 11:45:54 INFO       (+0.5 r0.9 claude) Live updates: bitcoin rebounds as dollar strength fades ahead of central bank decisions - CoinDesk
 17/12 11:45:54 INFO       (-0.4 r1.0 claude) Bitcoin Price Forecast: Why could BTC's recovery be short-lived? - FXStreet
 17/12 11:45:54 INFO    -> ATTENDI: trend orario non rialzista
+17/12 12:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 12:45:52 INFO    Trend superiore (ONE_DAY): GIU
+17/12 12:45:52 INFO    Prezzo 42638.49 | medie 41600.07/41583.23 trend SU | notizie -0.09 su 87 (2 nuove, 2 da Claude) | 0.3s
+17/12 12:45:52 INFO       (-0.5 r1.0 claude) CryptoQuant: Bitcoin May Bottom at $40K or $30K - Briefs Finance
+17/12 12:45:52 INFO       (+0.5 r0.9 claude) Live updates: bitcoin rebounds as dollar strength fades ahead of central bank decisions - CoinDesk
+17/12 12:45:52 INFO       (-0.6 r0.8 claude) MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto
+17/12 12:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
