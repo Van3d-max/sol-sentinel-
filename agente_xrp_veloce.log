@@ -18052,3 +18052,9 @@
 17/12 03:16:32 INFO    === xrp_veloce (XRP-EUR) ===
 17/12 03:16:32 INFO    Prezzo 0.6945 | medie 0.692667/0.6892 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 17/12 03:16:32 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
+17/12 03:31:06 INFO    === xrp_veloce (XRP-EUR) ===
+17/12 03:31:06 INFO    Prezzo 0.6938 | medie 0.693178/0.689524 trend SU | notizie -0.10 su 43 (2 nuove, 2 da Claude) | 0.2s
+17/12 03:31:06 INFO       (-0.6 r0.9 claude) XRP Price Dips As Senate Digs Into Ripple’s Donation To Trump - MarketForces Africa
+17/12 03:31:06 INFO       (-0.3 r0.5 claude) Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.
+17/12 03:31:06 INFO       (-0.2 r0.7 claude) Dogecoin Creates New Coins While XRP Releases Existing Ones. How Much More Demand Would XRP and Dogecoin Need 
+17/12 03:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
