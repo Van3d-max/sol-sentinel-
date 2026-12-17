@@ -5458,3 +5458,10 @@
 17/12 05:46:00 INFO       (+0.3 r0.9 claude) Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade
 17/12 05:46:00 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
 17/12 05:46:00 INFO    -> ATTENDI: trend orario non rialzista
+17/12 06:46:08 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 06:46:08 INFO    Trend superiore (ONE_DAY): GIU
+17/12 06:46:08 INFO    Prezzo 42288.82 | medie 41142.70/41474.03 trend GIU | notizie -0.09 su 24 (0 nuove, 0 da Claude) | 0.2s
+17/12 06:46:08 INFO       (-0.6 r0.9 claude) BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound
+17/12 06:46:08 INFO       (+0.3 r0.9 claude) Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade
+17/12 06:46:08 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
+17/12 06:46:08 INFO    -> ATTENDI: trend orario non rialzista
