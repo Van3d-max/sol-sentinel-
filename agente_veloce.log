@@ -26346,3 +26346,9 @@
 17/12 04:01:12 INFO    === veloce (SOL-EUR) ===
 17/12 04:01:13 INFO    Prezzo 51.9200 | medie 51.7433/51.2976 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 17/12 04:01:13 INFO    -> ATTENDI: obiettivo +1.43% sotto il minimo +2.20% (commissioni)
+17/12 04:15:58 INFO    === veloce (SOL-EUR) ===
+17/12 04:15:58 INFO    Prezzo 51.8200 | medie 51.7689/51.3386 trend SU | notizie +0.10 su 30 (2 nuove, 2 da Claude) | 0.2s
+17/12 04:15:58 INFO       (+0.2 r0.8 claude) Solana developers use AI proofs to strengthen DeFi security - grafa.com
+17/12 04:15:58 INFO       (+0.3 r0.9 claude) Solana accelerates post-quantum roadmap, targets Q1 2027 for consensus safety - Crypto Briefing
+17/12 04:15:58 INFO       (+0.3 r0.6 claude) Solana's Raydium Hits $10 Billion in Tokenized Stock Trading: What's Next for RAY? - Coinpaper
+17/12 04:15:58 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
