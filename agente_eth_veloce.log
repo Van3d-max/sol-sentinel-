@@ -18460,3 +18460,9 @@
 17/12 00:01:24 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH nears $1,300 as validator exit queue tops 1.5M - FXStreet
 17/12 00:01:24 INFO       (-0.3 r1.0 claude) Ethereum (ETH) Market Cap Drops to $165B, Behind Tether (USDT) - Cryptonews.net
 17/12 00:01:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.25)
+17/12 00:15:52 INFO    === eth_veloce (ETH-EUR) ===
+17/12 00:15:52 INFO    Prezzo 1271.70 | medie 1270.02/1267.16 trend SU | notizie -0.21 su 55 (1 nuove, 1 da Claude) | 0.2s
+17/12 00:15:52 INFO       (-0.5 r1.0 claude) Ethereum Price Forecast: ETH Nears $1,300 As Validator Exit Queue Tops 1.5M - TalkMarkets - Howl.Link
+17/12 00:15:52 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH nears $1,300 as validator exit queue tops 1.5M - FXStreet
+17/12 00:15:52 INFO       (-0.3 r1.0 claude) Ethereum (ETH) Market Cap Drops to $165B, Behind Tether (USDT) - Cryptonews.net
+17/12 00:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
