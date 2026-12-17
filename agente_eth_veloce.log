@@ -18817,3 +18817,11 @@
 17/12 15:01:36 INFO       (-0.4 r0.8 claude) Ethereum’s Justin Drake Warns of ‘Much More Devastating’ Cryptographic Attack - Bitcoin News
 17/12 15:01:36 INFO       (-0.7 r1.0 claude) Ethereum Foundation finds unpublished cryptographic attack reportedly severe - Crypto Briefing
 17/12 15:01:36 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+17/12 15:15:54 INFO    === eth_veloce (ETH-EUR) ===
+17/12 15:15:55 INFO    Prezzo 1377.96 | medie 1354.49/1343.45 trend SU | notizie +0.00 su 58 (7 nuove, 7 da Claude) | 0.3s
+17/12 15:15:55 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+17/12 15:15:55 INFO       (-0.5 r0.9 claude) Ethereum faces $1,443.68 resistance as daily trend stays bearish - Cryptonews.net
+17/12 15:15:55 INFO       (-0.4 r0.8 claude) Ethereum’s Justin Drake Warns of ‘Much More Devastating’ Cryptographic Attack - Bitcoin News
+17/12 15:15:58 INFO       rialzista: Il prezzo (1377,96) si trova sopra le medie mobili a 10 e 30 periodi, e il titolo "Ethereum Climbs 10%" suggerisce slancio di breve periodo.
+17/12 15:15:58 INFO       ribassista: Il punteggio delle notizie è sostanzialmente neutro (0,002), la resistenza a 1443,68 è circa il 4,7% più in alto e un titolo segnala un trend giornaliero ancora ribassista, con un rischio di attacco crittografico evidenziato da Justin Drake.
+17/12 15:15:58 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti e le notizie quasi neutre: il vantaggio tecnico di breve periodo non è sufficiente a giustificare l'ingresso, anche in spot senza leva, con una resistenza vicina e un trend giornaliero dichiarato ribassista.
