@@ -19162,3 +19162,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:15:57 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
 17/12 23:15:57 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
 17/12 23:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+17/12 23:31:06 INFO    === btc_veloce (BTC-EUR) ===
+17/12 23:31:06 INFO    Prezzo 41990.83 | medie 42586.36/42773.51 trend GIU | notizie +0.09 su 25 (0 nuove, 0 da Claude) | 0.2s
+17/12 23:31:06 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+17/12 23:31:06 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
+17/12 23:31:06 INFO       (+0.3 r0.8 claude) Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva
+17/12 23:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
