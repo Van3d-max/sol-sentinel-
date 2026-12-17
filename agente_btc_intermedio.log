@@ -5416,3 +5416,10 @@
 16/12 23:46:01 INFO       (-0.5 r0.9 claude) Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
 16/12 23:46:01 INFO       (-0.6 r0.9 claude) BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound
 16/12 23:46:01 INFO    -> ATTENDI: trend orario non rialzista
+17/12 00:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 00:45:51 INFO    Trend superiore (ONE_DAY): GIU
+17/12 00:45:51 INFO    Prezzo 41640.33 | medie 40958.53/41510.64 trend GIU | notizie -0.16 su 92 (2 nuove, 2 da Claude) | 0.4s
+17/12 00:45:51 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
+17/12 00:45:51 INFO       (+0.4 r0.9 claude) Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - 24/7 Wall St.
+17/12 00:45:51 INFO       (-0.5 r0.9 claude) Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
+17/12 00:45:51 INFO    -> ATTENDI: trend orario non rialzista
