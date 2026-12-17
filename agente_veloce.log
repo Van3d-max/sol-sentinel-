@@ -26433,3 +26433,9 @@
 17/12 08:01:25 INFO    === veloce (SOL-EUR) ===
 17/12 08:01:26 INFO    Prezzo 52.4800 | medie 52.3211/52.0895 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 17/12 08:01:26 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
+17/12 08:15:47 INFO    === veloce (SOL-EUR) ===
+17/12 08:15:47 INFO    Prezzo 52.7200 | medie 52.3744/52.1333 trend SU | notizie +0.12 su 38 (3 nuove, 3 da Claude) | 0.3s
+17/12 08:15:47 INFO       (+0.3 r0.9 claude) Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy' - The Block
+17/12 08:15:47 INFO       (+0.2 r0.9 claude) Solana co-founder says quantum-resistant finality is achievable by March 2027 - Crypto News
+17/12 08:15:47 INFO       (+0.2 r0.9 claude) Solana Co-Founder Says Quantum-Resistant Block Production Feature to Launch in First Quarter - bloomingbit
+17/12 08:15:47 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
