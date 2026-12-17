@@ -17452,3 +17452,9 @@
 17/12 02:01:20 INFO    === shib_veloce (SHIB-EUR) ===
 17/12 02:01:20 INFO    Prezzo 2.91e-06 | medie 2.88111e-06/2.8719e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 17/12 02:01:20 INFO    -> ATTENDI: obiettivo +0.81% sotto il minimo +2.20% (commissioni)
+17/12 02:16:21 INFO    === shib_veloce (SHIB-EUR) ===
+17/12 02:16:21 INFO    Prezzo 2.91e-06 | medie 2.88111e-06/2.8719e-06 trend SU | notizie -0.06 su 7 (0 nuove, 0 da Claude) | 0.3s
+17/12 02:16:21 INFO       (-0.5 r1.0 claude) 500 Billion Shiba Inu (SHIB): Traders Pull Out - Cryptonews.net
+17/12 02:16:21 INFO       (-0.2 r0.5 claude) Gemini Predicts XRP, Dogecoin and Shiba Inu Prices if Bitcoin Falls to Its 2022 Low - 24/7 Wall St.
+17/12 02:16:21 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Transactions Top 22,000 in Key Milestone - Cryptonews.net
+17/12 02:16:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
