@@ -4672,3 +4672,9 @@
 17/12 04:45:50 INFO       (-0.6 r0.8 claude) Strategy stock hits lowest since February 2024 as Bitcoin losses mount - FXStreet
 17/12 04:45:50 INFO       (-0.8 r0.9 claude) Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
 17/12 04:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
+17/12 05:46:00 INFO    === btc_lento (BTC-EUR) ===
+17/12 05:46:01 INFO    Prezzo 42130.20 | medie 43388.01/49780.05 trend GIU | notizie -0.19 su 32 (0 nuove, 0 da Claude) | 0.2s
+17/12 05:46:01 INFO       (-0.6 r0.9 claude) BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound
+17/12 05:46:01 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
+17/12 05:46:01 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Near $43,000 as ETF Outflows Continue
+17/12 05:46:01 INFO    -> ATTENDI: trend giornaliero non rialzista

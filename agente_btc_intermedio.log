@@ -5451,3 +5451,10 @@
 17/12 04:45:50 INFO       (-0.6 r0.8 claude) MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto
 17/12 04:45:50 INFO       (-0.7 r1.0 claude) $485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Potential Test of $40,000 by Year-
 17/12 04:45:50 INFO    -> ATTENDI: trend orario non rialzista
+17/12 05:46:00 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 05:46:00 INFO    Trend superiore (ONE_DAY): GIU
+17/12 05:46:00 INFO    Prezzo 42130.20 | medie 41074.85/41471.39 trend GIU | notizie -0.11 su 24 (0 nuove, 0 da Claude) | 0.4s
+17/12 05:46:00 INFO       (-0.6 r0.9 claude) BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound
+17/12 05:46:00 INFO       (+0.3 r0.9 claude) Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade
+17/12 05:46:00 INFO       (-0.8 r1.0 claude) Bitcoin sinks below $43K as investors pull $780M from ETFs
+17/12 05:46:00 INFO    -> ATTENDI: trend orario non rialzista
