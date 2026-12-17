@@ -18895,3 +18895,9 @@
 17/12 17:45:59 INFO       rialzista: Il prezzo (1391,11) è sopra la media mobile a 10 periodi (1379,29) e quella a 30 (1364,46), e il rimbalzo del 10-11% mostra forza di acquisto recente.
 17/12 17:45:59 INFO       ribassista: Il rimbalzo si scontra con la resistenza psicologica di 1.500 dollari (circa +8%), i deflussi dagli ETF persistono e il punteggio delle notizie è sostanzialmente neutro (0,015).
 17/12 17:45:59 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono contrastanti e deboli: il trend di breve periodo è positivo, ma la notizia è neutra, la resistenza a 1.500 e i deflussi ETF pesano, e senza un livello di stop e obiettivo definiti il rischio di ritracciamento non è adeguatamente controllato.
+17/12 18:01:20 INFO    === eth_veloce (ETH-EUR) ===
+17/12 18:01:20 INFO    Prezzo 1392.74 | medie 1382.06/1366.75 trend SU | notizie -0.04 su 3 (0 nuove, 0 da Claude) | 0.3s
+17/12 18:01:20 INFO       (-0.4 r0.5 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
+17/12 18:01:20 INFO       (+0.1 r0.4 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+17/12 18:01:20 INFO       (-0.1 r0.6 claude) Justin Drake urges Tornado Cash users to exit ‘over the coming days’
+17/12 18:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)

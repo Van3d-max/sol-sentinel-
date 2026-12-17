@@ -18994,3 +18994,9 @@
 17/12 17:46:03 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
 17/12 17:46:03 INFO       (-0.4 r0.9 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
 17/12 17:46:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+17/12 18:01:21 INFO    === btc_veloce (BTC-EUR) ===
+17/12 18:01:22 INFO    Prezzo 43164.49 | medie 42796.48/42634.62 trend SU | notizie -0.03 su 23 (1 nuove, 1 da Claude) | 0.3s
+17/12 18:01:22 INFO       (-0.4 r0.9 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+17/12 18:01:22 INFO       (+0.4 r0.8 claude) US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000
+17/12 18:01:22 INFO       (-0.4 r0.6 claude) European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin
+17/12 18:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
