@@ -5549,3 +5549,10 @@
 17/12 18:45:57 INFO       (-0.6 r0.8 claude) MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto
 17/12 18:45:57 INFO       (+0.4 r1.0 claude) Why Bitcoin Is Up Today - The Globe and Mail
 17/12 18:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 19:45:59 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 19:45:59 INFO    Trend superiore (ONE_DAY): GIU
+17/12 19:45:59 INFO    Prezzo 42817.85 | medie 42315.48/41667.00 trend SU | notizie +0.13 su 87 (0 nuove, 0 da Claude) | 0.4s
+17/12 19:45:59 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+17/12 19:45:59 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% - Bitcoin Magazine
+17/12 19:45:59 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
+17/12 19:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
