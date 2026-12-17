@@ -19000,3 +19000,9 @@
 17/12 18:01:22 INFO       (+0.4 r0.8 claude) US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000
 17/12 18:01:22 INFO       (-0.4 r0.6 claude) European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin
 17/12 18:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+17/12 18:15:53 INFO    === btc_veloce (BTC-EUR) ===
+17/12 18:15:54 INFO    Prezzo 43322.45 | medie 42888.07/42674.22 trend SU | notizie +0.01 su 90 (3 nuove, 3 da Claude) | 0.2s
+17/12 18:15:54 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday - CoinDesk
+17/12 18:15:54 INFO       (+0.6 r0.9 claude) Why Bitcoin Is Up Today - The Motley Fool
+17/12 18:15:54 INFO       (-0.4 r0.9 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+17/12 18:15:54 INFO    -> ATTENDI: obiettivo +1.78% sotto il minimo +2.20% (commissioni)
