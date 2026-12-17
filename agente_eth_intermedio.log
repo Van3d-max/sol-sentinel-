@@ -5533,3 +5533,10 @@
 17/12 20:45:52 INFO       (+0.5 r0.9 claude) Ethereum Crowd Optimism is SURGING to Highest Level Since July - Sanbase
 17/12 20:45:52 INFO       (-0.4 r1.0 claude) One-Third of Ethereum Supply Faces Potential Quantum Threat; 13 Million ETH Held on Exchanges - bloomingbit
 17/12 20:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+17/12 21:45:54 INFO    === eth_intermedio (ETH-EUR) ===
+17/12 21:45:54 INFO    Trend superiore (ONE_DAY): GIU
+17/12 21:45:54 INFO    Prezzo 1388.29 | medie 1341.60/1304.56 trend SU | notizie +0.17 su 5 (0 nuove, 0 da Claude) | 0.5s
+17/12 21:45:54 INFO       (+0.4 r0.9 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+17/12 21:45:54 INFO       (-0.4 r0.5 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
+17/12 21:45:54 INFO       (+0.1 r0.4 claude) Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+17/12 21:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
