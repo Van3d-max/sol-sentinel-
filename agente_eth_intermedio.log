@@ -5449,3 +5449,10 @@
 17/12 08:45:50 INFO       (-0.4 r1.0 claude) Ethereum price risks another 19% plunge if this crucial support breaks - Invezz
 17/12 08:45:50 INFO       (-0.4 r0.9 claude) U.S. Spot Ethereum ETFs Flip to $12 Million Net Outflow in a Single Day - BigGo Finance
 17/12 08:45:50 INFO    -> ATTENDI: trend orario non rialzista
+17/12 09:45:52 INFO    === eth_intermedio (ETH-EUR) ===
+17/12 09:45:52 INFO    Trend superiore (ONE_DAY): GIU
+17/12 09:45:52 INFO    Prezzo 1316.26 | medie 1278.53/1286.72 trend GIU | notizie -0.12 su 59 (5 nuove, 5 da Claude) | 0.3s
+17/12 09:45:52 INFO       (-0.6 r1.0 claude) REALITY CHECK | Ethereum Foundation Discovers More Severe Cryptographic Weakness Not Yet Made Public - BitKE
+17/12 09:45:52 INFO       (-0.5 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - Coinpaper
+17/12 09:45:52 INFO       (-0.3 r0.7 claude) Ethereum Researcher Justin Drake Urges Tornado Cash Users to Withdraw Funds Immediately - ForkLog
+17/12 09:45:52 INFO    -> ATTENDI: trend orario non rialzista
