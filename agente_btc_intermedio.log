@@ -5493,3 +5493,10 @@
 17/12 10:45:52 INFO       (-0.6 r0.8 claude) MicroStrategy Moves $1.18B in Bitcoin as Its Loss Grows Bigger Than the Company. Is It Selling? - BeInCrypto
 17/12 10:45:52 INFO       (-0.6 r0.9 claude) This Bitcoin Capitulation Has an Inflation Problem 2018 Did Not, Says Cowen - Yahoo Finance
 17/12 10:45:52 INFO    -> ATTENDI: trend orario non rialzista
+17/12 11:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+17/12 11:45:54 INFO    Trend superiore (ONE_DAY): GIU
+17/12 11:45:54 INFO    Prezzo 42663.04 | medie 41467.85/41564.83 trend GIU | notizie -0.11 su 83 (4 nuove, 4 da Claude) | 0.4s
+17/12 11:45:54 INFO       (-0.5 r1.0 claude) CryptoQuant: Bitcoin May Bottom at $40K or $30K - Briefs Finance
+17/12 11:45:54 INFO       (+0.5 r0.9 claude) Live updates: bitcoin rebounds as dollar strength fades ahead of central bank decisions - CoinDesk
+17/12 11:45:54 INFO       (-0.4 r1.0 claude) Bitcoin Price Forecast: Why could BTC's recovery be short-lived? - FXStreet
+17/12 11:45:54 INFO    -> ATTENDI: trend orario non rialzista
