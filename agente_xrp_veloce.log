@@ -19091,3 +19091,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 23:16:19 INFO    Prezzo 0.721 | medie 0.722333/0.72139 trend SU | notizie +0.06 su 1 (0 nuove, 0 da Claude) | 0.3s
 18/12 23:16:19 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
 18/12 23:16:19 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)
+18/12 23:31:13 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 23:31:13 INFO    Prezzo 0.7217 | medie 0.722833/0.7217 trend SU | notizie +0.02 su 39 (2 nuove, 2 da Claude) | 0.3s
+18/12 23:31:13 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop - FXEmpire
+18/12 23:31:13 INFO       (+0.3 r0.9 claude) XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - Coinpaper
+18/12 23:31:13 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - Cryptonews.net
+18/12 23:31:13 INFO    -> ATTENDI: obiettivo +1.47% sotto il minimo +2.20% (commissioni)
