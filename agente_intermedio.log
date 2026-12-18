@@ -5558,3 +5558,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 04:15:57 INFO       (+0.2 r0.9 claude) Solana Price Prediction as SOL Fast-Tracks Its Post-Quantum Upgrade - CryptoRank
 18/12 04:15:57 INFO       (+0.3 r0.6 claude) USDC Treasury mints 250 million USDC on Solana - Cryptonews.net
 18/12 04:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 05:15:46 INFO    === intermedio (SOL-EUR) ===
+18/12 05:15:46 INFO    Trend superiore (ONE_DAY): GIU
+18/12 05:15:46 INFO    Prezzo 51.6800 | medie 53.1075/52.0648 trend SU | notizie +0.01 su 60 (1 nuove, 1 da Claude) | 0.3s
+18/12 05:15:46 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years - Cryptonews.net
+18/12 05:15:46 INFO       (+0.2 r0.9 claude) Solana Price Prediction as SOL Fast-Tracks Its Post-Quantum Upgrade - CryptoRank
+18/12 05:15:46 INFO       (+0.3 r0.6 claude) USDC Treasury mints 250 million USDC on Solana - Cryptonews.net
+18/12 05:15:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

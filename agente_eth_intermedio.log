@@ -5630,3 +5630,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 04:15:59 INFO       (-0.4 r0.5 claude) Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - CryptoRank
 18/12 04:15:59 INFO       (+0.7 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 18/12 04:15:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 05:15:48 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 05:15:48 INFO    Trend superiore (ONE_DAY): GIU
+18/12 05:15:48 INFO    Prezzo 1327.52 | medie 1357.18/1312.74 trend SU | notizie +0.09 su 80 (4 nuove, 4 da Claude) | 0.3s
+18/12 05:15:48 INFO       (+0.4 r0.8 claude) S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains - Cryptonews.net
+18/12 05:15:48 INFO       (+0.8 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+18/12 05:15:48 INFO       (-0.4 r0.5 claude) Bitcoin and Ethereum ETF Outflows Hit $294 Million: Will Crypto Prices Recover? - CryptoRank
+18/12 05:15:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
