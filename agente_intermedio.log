@@ -5593,3 +5593,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 09:15:54 INFO       (+0.2 r0.9 claude) Is Solana Quantum Resistant? Inside Its 18,000 TPS Post-Quantum Test - WEEX
 18/12 09:15:54 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years - Cryptonews.net
 18/12 09:15:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 10:15:57 INFO    === intermedio (SOL-EUR) ===
+18/12 10:15:57 INFO    Trend superiore (ONE_DAY): GIU
+18/12 10:15:57 INFO    Prezzo 51.2200 | medie 52.7705/52.0488 trend SU | notizie +0.00 su 60 (2 nuove, 2 da Claude) | 0.3s
+18/12 10:15:57 INFO       (-0.3 r0.8 claude) Ethereum Beats Solana in Crypto Security Matters - Cointribune
+18/12 10:15:57 INFO       (+0.2 r0.9 claude) Is Solana Quantum Resistant? Inside Its 18,000 TPS Post-Quantum Test - WEEX
+18/12 10:15:57 INFO       (+0.1 r0.4 claude) Key facts: BlackRock crypto value falls; XRP, Solana ETFs possible; KBW cuts target - TradingView
+18/12 10:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

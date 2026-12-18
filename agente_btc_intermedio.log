@@ -5695,3 +5695,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 09:15:59 INFO       (-0.5 r0.8 claude) Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk
 18/12 09:15:59 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 09:15:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 10:16:01 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 10:16:01 INFO    Trend superiore (ONE_DAY): GIU
+18/12 10:16:01 INFO    Prezzo 41267.96 | medie 42218.06/41758.09 trend SU | notizie -0.07 su 92 (3 nuove, 3 da Claude) | 0.4s
+18/12 10:16:01 INFO       (-0.5 r0.9 claude) Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? - BeInCrypto
+18/12 10:16:01 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 10:16:01 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 10:16:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

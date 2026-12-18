@@ -5665,3 +5665,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 09:15:57 INFO       (+0.3 r0.9 claude) Ethereum Briefly Reclaims $1,500 as Spot Ether ETFs Attract $49 Million - FinanceFeeds
 18/12 09:15:57 INFO       (-0.4 r0.9 claude) Ethereum Foundation Researchers Discover ‘Much More Devastating Attack’ on Elliptic Curve Cryptography - Finan
 18/12 09:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 10:15:58 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 10:15:58 INFO    Trend superiore (ONE_DAY): GIU
+18/12 10:15:58 INFO    Prezzo 1329.05 | medie 1356.56/1315.66 trend SU | notizie +0.06 su 8 (0 nuove, 0 da Claude) | 0.4s
+18/12 10:15:58 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 10:15:58 INFO       (-0.1 r0.8 claude) Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards
+18/12 10:15:58 INFO       (+0.4 r0.9 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 10:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

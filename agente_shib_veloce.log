@@ -18160,3 +18160,6 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 10:01:19 INFO    === shib_veloce (SHIB-EUR) ===
 18/12 10:01:19 INFO    Prezzo 2.95e-06 | medie 2.96222e-06/2.97286e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 18/12 10:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 10:16:03 INFO    === shib_veloce (SHIB-EUR) ===
+18/12 10:16:03 INFO    Prezzo 2.93e-06 | medie 2.95889e-06/2.96714e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+18/12 10:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
