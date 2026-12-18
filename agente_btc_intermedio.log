@@ -5751,3 +5751,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:16:13 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 17:16:13 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
 18/12 17:16:13 INFO    -> ATTENDI: trend orario non rialzista
+18/12 18:15:58 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 18:15:58 INFO    Trend superiore (ONE_DAY): GIU
+18/12 18:15:58 INFO    Prezzo 42869.13 | medie 41834.82/41933.10 trend GIU | notizie -0.22 su 98 (4 nuove, 4 da Claude) | 0.4s
+18/12 18:15:58 INFO       (-0.4 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
+18/12 18:15:58 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 18:15:58 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 18:15:58 INFO    -> ATTENDI: trend orario non rialzista

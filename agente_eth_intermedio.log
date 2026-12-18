@@ -5721,3 +5721,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:16:10 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 18/12 17:16:10 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 18/12 17:16:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 18:15:55 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 18:15:55 INFO    Trend superiore (ONE_DAY): GIU
+18/12 18:15:55 INFO    Prezzo 1405.23 | medie 1349.15/1330.95 trend SU | notizie +0.14 su 79 (2 nuove, 2 da Claude) | 0.3s
+18/12 18:15:55 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
+18/12 18:15:55 INFO       (+0.4 r0.9 claude) Ethereum gets a perfect score from S&P Global - TheStreet
+18/12 18:15:55 INFO       (+0.3 r1.0 claude) Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga
+18/12 18:15:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
