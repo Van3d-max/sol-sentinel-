@@ -19672,3 +19672,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 20:31:26 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 18/12 20:31:26 INFO       (-0.4 r1.0 claude) Bitcoin likely to remain sluggish next year after a painful 2026 - Reuters
 18/12 20:31:26 INFO    -> ATTENDI: notizia shock: JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Ben
+18/12 20:45:54 INFO    === btc_veloce (BTC-EUR) ===
+18/12 20:45:55 INFO    Prezzo 42612.24 | medie 42773.42/42647.75 trend SU | notizie -0.22 su 97 (2 nuove, 2 da Claude) | 0.3s
+18/12 20:45:55 INFO       (-0.7 r0.9 claude) JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Benzinga
+18/12 20:45:55 INFO       (-0.4 r1.0 claude) Bitcoin falls back to $45k: Here's what you need to know - CNBC
+18/12 20:45:55 INFO       (-0.4 r1.0 claude) Bitcoin likely to remain sluggish next year after a painful 2026 - Reuters
+18/12 20:45:55 INFO    -> ATTENDI: notizia shock: JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Ben
