@@ -19216,3 +19216,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 01:31:11 INFO       (+0.6 r1.0 claude) Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo
 18/12 01:31:11 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 18/12 01:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 01:45:57 INFO    === btc_veloce (BTC-EUR) ===
+18/12 01:45:57 INFO    Prezzo 42178.13 | medie 42055.61/42405.20 trend GIU | notizie +0.07 su 94 (1 nuove, 1 da Claude) | 0.3s
+18/12 01:45:57 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 01:45:57 INFO       (+0.6 r1.0 claude) Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo
+18/12 01:45:57 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+18/12 01:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista

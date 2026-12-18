@@ -19117,3 +19117,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 01:31:10 INFO       (+0.1 r0.3 claude) Base forms quantum security group with Coinbase, Ledger and Uniswap
 18/12 01:31:10 INFO       (-0.4 r0.5 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
 18/12 01:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 01:45:56 INFO    === eth_veloce (ETH-EUR) ===
+18/12 01:45:56 INFO    Prezzo 1351.98 | medie 1348.12/1366.03 trend GIU | notizie +0.15 su 78 (4 nuove, 4 da Claude) | 0.4s
+18/12 01:45:56 INFO       (+0.8 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+18/12 01:45:56 INFO       (+0.7 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+18/12 01:45:56 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+18/12 01:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
