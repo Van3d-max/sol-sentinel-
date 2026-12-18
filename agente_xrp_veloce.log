@@ -19005,3 +19005,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 19:31:17 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
 18/12 19:31:17 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
 18/12 19:31:17 INFO    -> ATTENDI: obiettivo +1.55% sotto il minimo +2.20% (commissioni)
+18/12 19:45:54 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 19:45:54 INFO    Prezzo 0.722 | medie 0.719678/0.717048 trend SU | notizie +0.06 su 41 (0 nuove, 0 da Claude) | 0.2s
+18/12 19:45:54 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7622) $0.85 Upside Target on Short Squeeze and Shrinking ETF Outflows - Tradi
+18/12 19:45:54 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
+18/12 19:45:54 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 19:45:54 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)
