@@ -19504,3 +19504,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:31:11 INFO       (-0.1 r1.0 claude) Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
 18/12 13:31:11 INFO       (-0.2 r0.6 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 18/12 13:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 13:46:03 INFO    === btc_veloce (BTC-EUR) ===
+18/12 13:46:03 INFO    Prezzo 41081.51 | medie 41361.57/41449.17 trend GIU | notizie -0.16 su 93 (7 nuove, 7 da Claude) | 0.3s
+18/12 13:46:03 INFO       (-0.6 r1.0 claude) Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
+18/12 13:46:03 INFO       (-0.5 r0.8 claude) Why is iShares Bitcoin Trust sliding today? - Investing.com
+18/12 13:46:03 INFO       (-0.6 r1.0 claude) Bitcoin drops to $44.2k, set for weekly losses as crypto appetite remains dull - Yahoo Finance
+18/12 13:46:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
