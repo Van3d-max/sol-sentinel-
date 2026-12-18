@@ -5749,3 +5749,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 21:15:56 INFO       (+0.4 r0.7 claude) $89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows - Cryptonews.net
 18/12 21:15:56 INFO       (+0.3 r0.8 claude) Ethereum (ETH) Receives Strongest Score in S&P Global Ratings Blockchain Risk Assessment for Onchain Lending V
 18/12 21:15:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 22:15:57 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 22:15:58 INFO    Trend superiore (ONE_DAY): GIU
+18/12 22:15:58 INFO    Prezzo 1429.76 | medie 1360.72/1344.09 trend SU | notizie +0.08 su 5 (0 nuove, 0 da Claude) | 0.4s
+18/12 22:15:58 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 22:15:58 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
+18/12 22:15:58 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 22:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

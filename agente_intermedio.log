@@ -5676,3 +5676,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 21:15:54 INFO       (-0.6 r0.9 claude) Most big cryptocurrencies decline as Solana declines - MarketWatch
 18/12 21:15:54 INFO       (-0.4 r0.8 claude) Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure - BeInCrypto
 18/12 21:15:54 INFO    -> ATTENDI: trend orario non rialzista
+18/12 22:15:57 INFO    === intermedio (SOL-EUR) ===
+18/12 22:15:57 INFO    Trend superiore (ONE_DAY): GIU
+18/12 22:15:57 INFO    Prezzo 54.5500 | medie 52.3635/52.4976 trend GIU | notizie -0.10 su 33 (0 nuove, 0 da Claude) | 0.3s
+18/12 22:15:57 INFO       (-0.5 r0.9 claude) Solana Treasury Company Faces $548 Million Loss: Is the SOL Accumulation Strategy Failing? - Coinpaper
+18/12 22:15:57 INFO       (-0.5 r0.8 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
+18/12 22:15:57 INFO       (+0.3 r1.0 claude) Solana Price Forecast — SOL-USD ($55.33) $62 Upside Target on 30% Faster Disinflation and a $52 Floor - Tradin
+18/12 22:15:57 INFO    -> ATTENDI: trend orario non rialzista

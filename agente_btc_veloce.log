@@ -19708,3 +19708,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 22:01:23 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
 18/12 22:01:23 INFO       (-0.7 r0.9 claude) JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Benzinga
 18/12 22:01:23 INFO    -> ATTENDI: notizia shock: Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
+18/12 22:16:00 INFO    === btc_veloce (BTC-EUR) ===
+18/12 22:16:00 INFO    Prezzo 43049.68 | medie 42799.41/42763.68 trend SU | notizie -0.21 su 95 (1 nuove, 1 da Claude) | 0.2s
+18/12 22:16:00 INFO       (-0.7 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
+18/12 22:16:00 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+18/12 22:16:00 INFO       (-0.7 r0.9 claude) JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Benzinga
+18/12 22:16:00 INFO    -> ATTENDI: notizia shock: Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com

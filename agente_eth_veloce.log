@@ -19615,3 +19615,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 22:01:21 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
 18/12 22:01:21 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 18/12 22:01:21 INFO    -> TIENI: trend su, notizie +0.08, stop 1380.46
+18/12 22:15:57 INFO    === eth_veloce (ETH-EUR) ===
+18/12 22:15:57 INFO    Prezzo 1429.76 | medie 1409.09/1404.67 trend SU | notizie +0.08 su 5 (0 nuove, 0 da Claude) | 0.2s
+18/12 22:15:57 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 22:15:57 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
+18/12 22:15:57 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 22:15:57 INFO    -> TIENI: trend su, notizie +0.08, stop 1380.46
