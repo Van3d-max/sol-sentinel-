@@ -18977,3 +18977,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 18:16:00 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
 18/12 18:16:00 INFO       (-0.1 r0.9 claude) BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus - CCN.com
 18/12 18:16:00 INFO    -> ATTENDI: obiettivo +1.70% sotto il minimo +2.20% (commissioni)
+18/12 18:31:19 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 18:31:19 INFO    Prezzo 0.7214 | medie 0.7174/0.712333 trend SU | notizie +0.08 su 40 (1 nuove, 1 da Claude) | 0.2s
+18/12 18:31:19 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7622) $0.85 Upside Target on Short Squeeze and Shrinking ETF Outflows - Tradi
+18/12 18:31:19 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
+18/12 18:31:19 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 18:31:19 INFO    -> ATTENDI: obiettivo +1.70% sotto il minimo +2.20% (commissioni)

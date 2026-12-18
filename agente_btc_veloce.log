@@ -19618,3 +19618,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 18:15:58 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
 18/12 18:15:58 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 18:15:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.22)
+18/12 18:31:16 INFO    === btc_veloce (BTC-EUR) ===
+18/12 18:31:16 INFO    Prezzo 42961.48 | medie 42653.46/42131.76 trend SU | notizie -0.23 su 98 (2 nuove, 2 da Claude) | 0.2s
+18/12 18:31:16 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 18:31:16 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+18/12 18:31:16 INFO       (-0.4 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
+18/12 18:31:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
