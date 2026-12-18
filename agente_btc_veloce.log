@@ -19492,3 +19492,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:01:26 INFO       (-0.4 r1.0 claude) Bitcoin Weekly Forecast: Can BTC avoid another crash? - FXStreet
 18/12 13:01:26 INFO       (-0.3 r1.0 claude) 2011 Bitcoin Whale Wakes With $22.9M as Vaneck Flags $1M BTC Shuffle - Bitcoin News
 18/12 13:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 13:15:56 INFO    === btc_veloce (BTC-EUR) ===
+18/12 13:15:56 INFO    Prezzo 41096.66 | medie 41470.29/41507.66 trend GIU | notizie -0.16 su 91 (4 nuove, 4 da Claude) | 0.3s
+18/12 13:15:56 INFO       (-0.6 r1.0 claude) Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
+18/12 13:15:56 INFO       (-0.4 r1.0 claude) Bitcoin likely to remain subdued next year after a painful 2026 - Zawya
+18/12 13:15:56 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 13:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista

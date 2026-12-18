@@ -5614,3 +5614,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 12:15:55 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
 18/12 12:15:55 INFO       (-0.3 r0.6 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
 18/12 12:15:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 13:15:52 INFO    === intermedio (SOL-EUR) ===
+18/12 13:15:52 INFO    Trend superiore (ONE_DAY): GIU
+18/12 13:15:52 INFO    Prezzo 51.3100 | medie 52.4520/52.0498 trend SU | notizie -0.07 su 56 (0 nuove, 0 da Claude) | 0.6s
+18/12 13:15:52 INFO       (-0.2 r0.9 claude) Key facts: Solana Sol Strategy sold tokens; quantum move to Feb 2027; S&P rated Solana 2 - TradingView
+18/12 13:15:52 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
+18/12 13:15:52 INFO       (-0.3 r0.6 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
+18/12 13:15:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
