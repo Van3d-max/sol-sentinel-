@@ -19111,3 +19111,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 01:16:00 INFO       (+0.1 r0.3 claude) Base forms quantum security group with Coinbase, Ledger and Uniswap
 18/12 01:16:00 INFO       (-0.4 r0.5 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
 18/12 01:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 01:31:10 INFO    === eth_veloce (ETH-EUR) ===
+18/12 01:31:10 INFO    Prezzo 1351.75 | medie 1348.29/1367.73 trend GIU | notizie +0.11 su 6 (0 nuove, 0 da Claude) | 0.3s
+18/12 01:31:10 INFO       (+0.4 r0.9 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 01:31:10 INFO       (+0.1 r0.3 claude) Base forms quantum security group with Coinbase, Ledger and Uniswap
+18/12 01:31:10 INFO       (-0.4 r0.5 claude) Crypto ETFs face uncertain 2027 recovery after billions in US outflows
+18/12 01:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
