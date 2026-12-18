@@ -5758,3 +5758,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 18:15:58 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
 18/12 18:15:58 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 18:15:58 INFO    -> ATTENDI: trend orario non rialzista
+18/12 19:15:58 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 19:15:58 INFO    Trend superiore (ONE_DAY): GIU
+18/12 19:15:58 INFO    Prezzo 42873.43 | medie 41847.14/41987.70 trend GIU | notizie -0.23 su 97 (2 nuove, 2 da Claude) | 0.4s
+18/12 19:15:58 INFO       (-0.7 r0.9 claude) JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Benzinga
+18/12 19:15:58 INFO       (-0.6 r1.0 claude) Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
+18/12 19:15:58 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
+18/12 19:15:58 INFO    -> ATTENDI: trend orario non rialzista

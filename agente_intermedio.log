@@ -5655,3 +5655,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 18:15:52 INFO       (+0.4 r0.9 claude) Solana’s tokenized spot equity volume hits record $5.91 billion in November 2026 - Crypto Briefing
 18/12 18:15:52 INFO       (-0.5 r0.9 claude) Solana struggles below resistance with sellers in control: weekly outlook - Traders Union
 18/12 18:15:52 INFO    -> ATTENDI: trend orario non rialzista
+18/12 19:15:54 INFO    === intermedio (SOL-EUR) ===
+18/12 19:15:55 INFO    Trend superiore (ONE_DAY): GIU
+18/12 19:15:55 INFO    Prezzo 54.2200 | medie 52.1135/52.2702 trend GIU | notizie -0.04 su 38 (0 nuove, 0 da Claude) | 0.4s
+18/12 19:15:55 INFO       (-0.6 r0.9 claude) Most big cryptocurrencies decline as Solana declines - MarketWatch
+18/12 19:15:55 INFO       (+0.4 r0.9 claude) Solana’s tokenized spot equity volume hits record $5.91 billion in November 2026 - Crypto Briefing
+18/12 19:15:55 INFO       (-0.5 r0.9 claude) Solana struggles below resistance with sellers in control: weekly outlook - Traders Union
+18/12 19:15:55 INFO    -> ATTENDI: trend orario non rialzista
