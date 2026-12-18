@@ -19186,3 +19186,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 00:16:12 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 18/12 00:16:12 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
 18/12 00:16:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 00:31:46 INFO    === btc_veloce (BTC-EUR) ===
+18/12 00:31:46 INFO    Prezzo 42284.35 | medie 42222.46/42566.53 trend GIU | notizie +0.06 su 95 (2 nuove, 2 da Claude) | 0.3s
+18/12 00:31:46 INFO       (+0.6 r1.0 claude) Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo
+18/12 00:31:46 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+18/12 00:31:46 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
+18/12 00:31:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
