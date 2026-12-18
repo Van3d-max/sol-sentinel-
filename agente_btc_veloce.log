@@ -19312,3 +19312,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 05:31:11 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull - Investing.com
 18/12 05:31:11 INFO       (-0.5 r0.9 claude) Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says - investingLive
 18/12 05:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 05:45:53 INFO    === btc_veloce (BTC-EUR) ===
+18/12 05:45:53 INFO    Prezzo 41670.05 | medie 41597.67/41723.25 trend GIU | notizie -0.02 su 90 (5 nuove, 5 da Claude) | 0.2s
+18/12 05:45:53 INFO       (-0.6 r0.9 claude) On the Chain: Bitcoin rally fades as ETF outflows top US$1 billion and Ethereum outperforms - Yahoo Finance Au
+18/12 05:45:53 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 05:45:53 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull - Investing.com
+18/12 05:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
