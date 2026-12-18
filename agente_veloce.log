@@ -27212,3 +27212,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:45:54 INFO       (+0.3 r0.9 claude) Solana leads blockchain app revenue for 28 of 30 months since June 2024 - Crypto Briefing
 18/12 15:45:54 INFO       (-0.4 r0.8 claude) Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure - BeInCrypto
 18/12 15:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+18/12 16:01:25 INFO    === veloce (SOL-EUR) ===
+18/12 16:01:25 INFO    Prezzo 52.5900 | medie 51.9822/51.7257 trend SU | notizie +0.03 su 3 (0 nuove, 0 da Claude) | 0.3s
+18/12 16:01:25 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
+18/12 16:01:25 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 16:01:25 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 16:01:25 INFO    -> ATTENDI: obiettivo +1.75% sotto il minimo +2.20% (commissioni)

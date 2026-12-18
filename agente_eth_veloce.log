@@ -19459,3 +19459,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:45:57 INFO       (-0.7 r0.9 claude) Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Africa
 18/12 15:45:57 INFO       (+0.5 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - BigGo Finance
 18/12 15:45:57 INFO    -> ATTENDI: obiettivo +2.11% sotto il minimo +2.20% (commissioni)
+18/12 16:01:27 INFO    === eth_veloce (ETH-EUR) ===
+18/12 16:01:27 INFO    Prezzo 1398.19 | medie 1365.58/1351.10 trend SU | notizie +0.15 su 79 (2 nuove, 2 da Claude) | 0.3s
+18/12 16:01:27 INFO       (+0.4 r1.0 claude) Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News
+18/12 16:01:27 INFO       (+0.3 r0.9 claude) Ethereum Fast-Tracks Quantum Readiness, Bitcoin Lags - Briefs Finance
+18/12 16:01:27 INFO       (-0.7 r0.9 claude) Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Africa
+18/12 16:01:31 INFO       rialzista: Il prezzo (1398,19) è sopra le medie mobili a 10 e 30 giorni, con un sentiment delle notizie leggermente positivo (0,148) e un rimbalzo recente dal minimo settimanale.
+18/12 16:01:31 INFO       ribassista: I titoli sono contrastanti, con un allarme sulla sicurezza a -0,7 che ha già spinto ETH a 1.425, e la volatilità giornaliera contenuta non offre un chiaro punto di ingresso.
+18/12 16:01:31 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti: il trend è favorevole ma il sentiment è poco significativo e con un forte segnale negativo sulla sicurezza, e la proposta non definisce uno stop-loss né un obiettivo.

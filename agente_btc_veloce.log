@@ -19558,3 +19558,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:46:00 INFO       (-0.6 r1.0 claude) Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000 - Yahoo Finance
 18/12 15:46:00 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
 18/12 15:46:00 INFO    -> ATTENDI: notizia shock: Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 16:01:33 INFO    === btc_veloce (BTC-EUR) ===
+18/12 16:01:34 INFO    Prezzo 42398.65 | medie 41836.75/41594.71 trend SU | notizie -0.25 su 93 (3 nuove, 3 da Claude) | 0.3s
+18/12 16:01:34 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 16:01:34 INFO       (-0.6 r1.0 claude) Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000 - Yahoo Finance
+18/12 16:01:34 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 16:01:34 INFO    -> ATTENDI: notizia shock: Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
