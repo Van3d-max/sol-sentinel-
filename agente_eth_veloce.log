@@ -19411,3 +19411,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:46:00 INFO       (+0.5 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - BigGo Finance
 18/12 13:46:00 INFO       (+0.3 r0.9 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
 18/12 13:46:00 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
+18/12 14:01:50 INFO    === eth_veloce (ETH-EUR) ===
+18/12 14:01:50 INFO    Prezzo 1333.08 | medie 1337.92/1337.05 trend SU | notizie +0.10 su 86 (2 nuove, 2 da Claude) | 0.1s
+18/12 14:01:50 INFO       (-0.7 r0.9 claude) Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Africa
+18/12 14:01:50 INFO       (+0.5 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - BigGo Finance
+18/12 14:01:50 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 14:01:50 INFO    -> ATTENDI: obiettivo +1.29% sotto il minimo +2.20% (commissioni)

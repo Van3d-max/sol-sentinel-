@@ -19510,3 +19510,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:46:03 INFO       (-0.5 r0.8 claude) Why is iShares Bitcoin Trust sliding today? - Investing.com
 18/12 13:46:03 INFO       (-0.6 r1.0 claude) Bitcoin drops to $44.2k, set for weekly losses as crypto appetite remains dull - Yahoo Finance
 18/12 13:46:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 14:01:52 INFO    === btc_veloce (BTC-EUR) ===
+18/12 14:01:52 INFO    Prezzo 41206.85 | medie 41332.39/41432.51 trend GIU | notizie -0.20 su 93 (6 nuove, 6 da Claude) | 0.1s
+18/12 14:01:52 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 14:01:52 INFO       (-0.6 r1.0 claude) Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
+18/12 14:01:52 INFO       (-0.5 r0.9 claude) JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target - Bitcoin Magazine
+18/12 14:01:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
