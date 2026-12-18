@@ -18259,3 +18259,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 14:31:15 INFO    === shib_veloce (SHIB-EUR) ===
 18/12 14:31:15 INFO    Prezzo 2.94e-06 | medie 2.93667e-06/2.9481e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 18/12 14:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 14:46:06 INFO    === shib_veloce (SHIB-EUR) ===
+18/12 14:46:06 INFO    Prezzo 2.95e-06 | medie 2.93778e-06/2.94762e-06 trend GIU | notizie -0.38 su 8 (0 nuove, 0 da Claude) | 0.3s
+18/12 14:46:06 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
+18/12 14:46:06 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
+18/12 14:46:06 INFO       (-0.3 r0.5 claude) Pepe Is Up in December While Dogecoin and Shiba Inu Are Down. Here's Why Pepe Is Defying the Meme Coin Sell-Of
+18/12 14:46:06 INFO    -> ATTENDI: trend 15 minuti non rialzista

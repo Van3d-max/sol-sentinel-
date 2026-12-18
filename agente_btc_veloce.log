@@ -19528,3 +19528,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 14:31:13 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
 18/12 14:31:13 INFO       (-0.5 r0.9 claude) JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target
 18/12 14:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 14:46:04 INFO    === btc_veloce (BTC-EUR) ===
+18/12 14:46:04 INFO    Prezzo 42244.13 | medie 41327.23/41418.03 trend GIU | notizie -0.27 su 96 (7 nuove, 7 da Claude) | 0.3s
+18/12 14:46:04 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 14:46:04 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: Setting Sail to $40K as ETF Outflows Near $1 Billion - FXEmpire
+18/12 14:46:04 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops To $43,774, Lowest Since Wednesday - Bitcoin Magazine
+18/12 14:46:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
