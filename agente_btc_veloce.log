@@ -19624,3 +19624,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 18:31:16 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 18/12 18:31:16 INFO       (-0.4 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
 18/12 18:31:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
+18/12 18:45:58 INFO    === btc_veloce (BTC-EUR) ===
+18/12 18:45:59 INFO    Prezzo 42926.24 | medie 42683.81/42221.61 trend SU | notizie -0.23 su 100 (4 nuove, 4 da Claude) | 0.2s
+18/12 18:45:59 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
+18/12 18:45:59 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 18:45:59 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+18/12 18:45:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
