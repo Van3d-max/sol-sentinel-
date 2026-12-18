@@ -5622,3 +5622,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:15:59 INFO       (-0.5 r0.6 claude) Crypto Today: Bitcoin, Ethereum and XRP recovery stalls amid sticky risk-off sentiment - FXStreet
 18/12 13:15:59 INFO       (+0.2 r0.9 claude) Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27 - CCN.com
 18/12 13:15:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 14:15:59 INFO    === xrp_intermedio (XRP-EUR) ===
+18/12 14:15:59 INFO    Trend superiore (ONE_DAY): GIU
+18/12 14:15:59 INFO    Prezzo 0.6999 | medie 0.714215/0.703934 trend SU | notizie -0.02 su 48 (1 nuove, 1 da Claude) | 0.4s
+18/12 14:15:59 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 14:15:59 INFO       (-0.5 r0.6 claude) Crypto Today: Bitcoin, Ethereum and XRP recovery stalls amid sticky risk-off sentiment - FXStreet
+18/12 14:15:59 INFO       (+0.2 r0.9 claude) Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27 - CCN.com
+18/12 14:15:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

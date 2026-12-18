@@ -5693,3 +5693,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:15:54 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 18/12 13:15:54 INFO       (-0.1 r0.8 claude) Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards
 18/12 13:15:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 14:15:53 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 14:15:53 INFO    Trend superiore (ONE_DAY): GIU
+18/12 14:15:53 INFO    Prezzo 1334.79 | medie 1348.17/1320.40 trend SU | notizie +0.10 su 83 (0 nuove, 0 da Claude) | 0.4s
+18/12 14:15:53 INFO       (-0.7 r0.9 claude) Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Africa
+18/12 14:15:53 INFO       (+0.5 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - BigGo Finance
+18/12 14:15:53 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 14:15:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

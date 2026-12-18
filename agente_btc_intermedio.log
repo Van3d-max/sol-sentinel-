@@ -5723,3 +5723,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:15:57 INFO       (-0.4 r1.0 claude) Bitcoin likely to remain subdued next year after a painful 2026 - Zawya
 18/12 13:15:57 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 13:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 14:15:57 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 14:15:57 INFO    Trend superiore (ONE_DAY): GIU
+18/12 14:15:57 INFO    Prezzo 41180.00 | medie 41936.47/41794.45 trend SU | notizie -0.24 su 94 (8 nuove, 8 da Claude) | 0.4s
+18/12 14:15:57 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 14:15:57 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops To $43,774, Lowest Since Wednesday - Bitcoin Magazine
+18/12 14:15:57 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 14:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
