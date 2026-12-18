@@ -18959,3 +18959,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:31:14 INFO    Prezzo 0.7128 | medie 0.715811/0.71059 trend SU | notizie +0.13 su 1 (1 nuove, 1 da Claude) | 0.3s
 18/12 17:31:14 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
 18/12 17:31:14 INFO    -> ATTENDI: obiettivo +1.83% sotto il minimo +2.20% (commissioni)
+18/12 17:45:58 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 17:45:58 INFO    Prezzo 0.7172 | medie 0.716078/0.710819 trend SU | notizie +0.02 su 42 (1 nuove, 1 da Claude) | 0.3s
+18/12 17:45:58 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
+18/12 17:45:58 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 17:45:58 INFO       (-0.1 r0.9 claude) BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus - CCN.com
+18/12 17:45:58 INFO    -> ATTENDI: obiettivo +1.86% sotto il minimo +2.20% (commissioni)

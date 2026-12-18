@@ -19600,3 +19600,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:31:12 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 17:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
 18/12 17:31:12 INFO    -> ATTENDI: notizia shock: Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 17:45:55 INFO    === btc_veloce (BTC-EUR) ===
+18/12 17:45:56 INFO    Prezzo 42735.73 | medie 42474.41/41922.69 trend SU | notizie -0.24 su 93 (3 nuove, 3 da Claude) | 0.2s
+18/12 17:45:56 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 17:45:56 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 17:45:56 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 17:45:56 INFO    -> ATTENDI: notizia shock: Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance

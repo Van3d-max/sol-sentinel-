@@ -27251,3 +27251,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:31:09 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
 18/12 17:31:09 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 18/12 17:31:09 INFO    -> ATTENDI: obiettivo +1.99% sotto il minimo +2.20% (commissioni)
+18/12 17:45:50 INFO    === veloce (SOL-EUR) ===
+18/12 17:45:50 INFO    Prezzo 53.6800 | medie 53.0433/52.2471 trend SU | notizie -0.04 su 43 (1 nuove, 1 da Claude) | 0.3s
+18/12 17:45:50 INFO       (-0.6 r0.9 claude) Most big cryptocurrencies decline as Solana declines - MarketWatch
+18/12 17:45:50 INFO       (+0.4 r0.9 claude) Solana’s tokenized spot equity volume hits record $5.91 billion in November 2026 - Crypto Briefing
+18/12 17:45:50 INFO       (-0.5 r0.9 claude) Solana struggles below resistance with sellers in control: weekly outlook - Traders Union
+18/12 17:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
