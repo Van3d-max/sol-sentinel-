@@ -19246,3 +19246,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 02:45:55 INFO       (-0.5 r0.9 claude) Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says - investingLive
 18/12 02:45:55 INFO       (+0.4 r0.6 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
 18/12 02:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 03:01:17 INFO    === btc_veloce (BTC-EUR) ===
+18/12 03:01:18 INFO    Prezzo 41537.27 | medie 41876.90/42118.61 trend GIU | notizie +0.08 su 24 (0 nuove, 0 da Claude) | 0.3s
+18/12 03:01:18 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+18/12 03:01:18 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
+18/12 03:01:18 INFO       (+0.3 r0.8 claude) Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva
+18/12 03:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
