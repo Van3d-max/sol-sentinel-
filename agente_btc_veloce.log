@@ -19576,3 +19576,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:31:26 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
 18/12 16:31:26 INFO       (-0.3 r1.0 claude) I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?
 18/12 16:31:26 INFO    -> ATTENDI: notizia shock: Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 16:46:02 INFO    === btc_veloce (BTC-EUR) ===
+18/12 16:46:02 INFO    Prezzo 42811.70 | medie 42278.17/41738.84 trend SU | notizie -0.25 su 94 (5 nuove, 5 da Claude) | 0.4s
+18/12 16:46:02 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 16:46:02 INFO       (-0.6 r1.0 claude) Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000 - Yahoo Finance
+18/12 16:46:02 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 16:46:02 INFO    -> ATTENDI: notizia shock: Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance

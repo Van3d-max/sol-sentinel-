@@ -18939,3 +18939,7 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:31:26 INFO    Prezzo 0.7209 | medie 0.713089/0.709138 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 18/12 16:31:26 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
 18/12 16:31:26 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+18/12 16:46:03 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 16:46:03 INFO    Prezzo 0.7213 | medie 0.715111/0.709767 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
+18/12 16:46:03 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 16:46:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
