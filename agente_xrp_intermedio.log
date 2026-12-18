@@ -5601,3 +5601,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 10:16:03 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
 18/12 10:16:03 INFO       (-0.5 r0.9 claude) XRP Bulls Get Flushed: Binance Leverage Hits Lowest Level in 2 Years - Bitcoin News
 18/12 10:16:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 11:16:01 INFO    === xrp_intermedio (XRP-EUR) ===
+18/12 11:16:02 INFO    Trend superiore (ONE_DAY): GIU
+18/12 11:16:02 INFO    Prezzo 0.7103 | medie 0.71646/0.702802 trend SU | notizie +0.04 su 52 (2 nuove, 2 da Claude) | 0.4s
+18/12 11:16:02 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - TradingView
+18/12 11:16:02 INFO       (+0.2 r1.0 claude) XRP faces 2027 amid RLUSD growth and post-quantum upgrades: Will the token finally benefit from it? - FXStreet
+18/12 11:16:02 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
+18/12 11:16:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

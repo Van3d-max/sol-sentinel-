@@ -19444,3 +19444,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:01:27 INFO       (-0.5 r0.9 claude) Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? - BeInCrypto
 18/12 11:01:27 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 11:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 11:15:59 INFO    === btc_veloce (BTC-EUR) ===
+18/12 11:15:59 INFO    Prezzo 41571.39 | medie 41490.46/41624.25 trend GIU | notizie -0.12 su 88 (4 nuove, 4 da Claude) | 0.3s
+18/12 11:15:59 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+18/12 11:15:59 INFO       (-0.5 r0.9 claude) Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? - BeInCrypto
+18/12 11:15:59 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 11:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
