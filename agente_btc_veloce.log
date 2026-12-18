@@ -19360,3 +19360,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:31:44 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
 18/12 07:31:44 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
 18/12 07:31:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+18/12 07:46:04 INFO    === btc_veloce (BTC-EUR) ===
+18/12 07:46:05 INFO    Prezzo 41788.30 | medie 41749.21/41620.56 trend SU | notizie -0.10 su 93 (2 nuove, 2 da Claude) | 0.3s
+18/12 07:46:05 INFO       (-0.7 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
+18/12 07:46:05 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 07:46:05 INFO       (-0.5 r0.9 claude) Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks - Yahoo Finance
+18/12 07:46:05 INFO    -> ATTENDI: notizia shock: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top

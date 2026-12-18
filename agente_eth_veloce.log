@@ -19261,3 +19261,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:31:36 INFO       (-0.1 r0.8 claude) Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards
 18/12 07:31:36 INFO       (+0.4 r0.9 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 18/12 07:31:36 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
+18/12 07:46:02 INFO    === eth_veloce (ETH-EUR) ===
+18/12 07:46:02 INFO    Prezzo 1331.91 | medie 1331.83/1328.85 trend SU | notizie +0.08 su 85 (2 nuove, 2 da Claude) | 0.3s
+18/12 07:46:02 INFO       (+0.3 r0.9 claude) Ethereum Briefly Reclaims $1,500 as Spot Ether ETFs Attract $49 Million - FinanceFeeds
+18/12 07:46:02 INFO       (-0.4 r0.9 claude) Ethereum Foundation Researchers Discover ‘Much More Devastating Attack’ on Elliptic Curve Cryptography - Finan
+18/12 07:46:02 INFO       (-0.5 r0.9 claude) Ethereum (ETHUSD) Brings Downside Pressure Back to the Forefront – Analysis –18-12-2026 - Economies.com
+18/12 07:46:02 INFO    -> ATTENDI: obiettivo +1.28% sotto il minimo +2.20% (commissioni)

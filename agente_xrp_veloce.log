@@ -18731,3 +18731,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:31:53 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
 18/12 07:31:53 INFO       (-0.1 r1.0 claude) Ripple released 3.6 billion XRP during one of the token’s toughest years
 18/12 07:31:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 07:46:07 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 07:46:07 INFO    Prezzo 0.7095 | medie 0.709344/0.709938 trend GIU | notizie +0.00 su 51 (2 nuove, 2 da Claude) | 0.3s
+18/12 07:46:07 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
+18/12 07:46:07 INFO       (+0.4 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
+18/12 07:46:07 INFO       (-0.2 r1.0 claude) Ripple Releases 3.6 Billion XRP from Escrow in 2026 - KuCoin
+18/12 07:46:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
