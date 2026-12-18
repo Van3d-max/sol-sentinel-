@@ -19522,3 +19522,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 14:15:57 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops To $43,774, Lowest Since Wednesday - Bitcoin Magazine
 18/12 14:15:57 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
 18/12 14:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 14:31:13 INFO    === btc_veloce (BTC-EUR) ===
+18/12 14:31:13 INFO    Prezzo 41438.97 | medie 41270.51/41396.64 trend GIU | notizie -0.33 su 25 (0 nuove, 0 da Claude) | 0.3s
+18/12 14:31:13 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 14:31:13 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 14:31:13 INFO       (-0.5 r0.9 claude) JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target
+18/12 14:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
