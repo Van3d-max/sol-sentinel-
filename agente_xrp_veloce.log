@@ -18637,3 +18637,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 03:31:31 INFO       (+0.4 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
 18/12 03:31:31 INFO       (-0.4 r1.0 claude) XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy? - BeInCrypto
 18/12 03:31:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 03:46:16 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 03:46:16 INFO    Prezzo 0.7137 | medie 0.712689/0.715343 trend GIU | notizie +0.02 su 49 (6 nuove, 6 da Claude) | 0.4s
+18/12 03:46:16 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
+18/12 03:46:16 INFO       (-0.5 r0.9 claude) XRP Bulls Get Flushed: Binance Leverage Hits Lowest Level in 2 Years - Bitcoin News
+18/12 03:46:16 INFO       (+0.4 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
+18/12 03:46:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
