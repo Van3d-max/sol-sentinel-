@@ -19408,3 +19408,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 09:31:20 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
 18/12 09:31:20 INFO       (-0.5 r0.8 claude) Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk
 18/12 09:31:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+18/12 09:45:58 INFO    === btc_veloce (BTC-EUR) ===
+18/12 09:45:58 INFO    Prezzo 41516.92 | medie 41657.90/41667.46 trend GIU | notizie -0.08 su 90 (2 nuove, 2 da Claude) | 0.2s
+18/12 09:45:58 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 09:45:58 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 09:45:58 INFO       (-0.5 r0.8 claude) Global tightening cycle, led by BOJ and Fed, poses risk to bitcoin (BTC) and gold - CoinDesk
+18/12 09:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
