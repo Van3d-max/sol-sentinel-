@@ -27218,3 +27218,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:01:25 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
 18/12 16:01:25 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 18/12 16:01:25 INFO    -> ATTENDI: obiettivo +1.75% sotto il minimo +2.20% (commissioni)
+18/12 16:15:54 INFO    === veloce (SOL-EUR) ===
+18/12 16:15:54 INFO    Prezzo 52.5500 | medie 52.1189/51.7652 trend SU | notizie -0.03 su 44 (1 nuove, 1 da Claude) | 0.3s
+18/12 16:15:54 INFO       (-0.6 r0.9 claude) Most big cryptocurrencies decline as Solana declines - MarketWatch
+18/12 16:15:54 INFO       (+0.4 r0.9 claude) Solana’s tokenized spot equity volume hits record $5.91 billion in November 2026 - Crypto Briefing
+18/12 16:15:54 INFO       (+0.3 r0.9 claude) Solana leads blockchain app revenue for 28 of 30 months since June 2024 - Crypto Briefing
+18/12 16:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

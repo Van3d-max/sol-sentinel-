@@ -19467,3 +19467,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:01:31 INFO       rialzista: Il prezzo (1398,19) è sopra le medie mobili a 10 e 30 giorni, con un sentiment delle notizie leggermente positivo (0,148) e un rimbalzo recente dal minimo settimanale.
 18/12 16:01:31 INFO       ribassista: I titoli sono contrastanti, con un allarme sulla sicurezza a -0,7 che ha già spinto ETH a 1.425, e la volatilità giornaliera contenuta non offre un chiaro punto di ingresso.
 18/12 16:01:31 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli e contrastanti: il trend è favorevole ma il sentiment è poco significativo e con un forte segnale negativo sulla sicurezza, e la proposta non definisce uno stop-loss né un obiettivo.
+18/12 16:15:56 INFO    === eth_veloce (ETH-EUR) ===
+18/12 16:15:56 INFO    Prezzo 1392.04 | medie 1372.18/1353.44 trend SU | notizie +0.16 su 80 (2 nuove, 2 da Claude) | 0.3s
+18/12 16:15:56 INFO       (+0.4 r0.9 claude) Ethereum gets a perfect score from S&P Global - TheStreet
+18/12 16:15:56 INFO       (+0.4 r1.0 claude) Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News
+18/12 16:15:56 INFO       (+0.3 r0.9 claude) Ethereum Fast-Tracks Quantum Readiness, Bitcoin Lags - Briefs Finance
+18/12 16:16:00 INFO       rialzista: Il prezzo (1392,04) è sopra la media mobile a 10 giorni (1372,18) e a 30 giorni (1353,44), e il sentiment delle notizie è leggermente positivo (0,156).
+18/12 16:16:00 INFO       ribassista: Le notizie sono in gran parte promozionali e il punteggio è debole, mentre il prezzo è già rimbalzato del 12% dal minimo settimanale e l'ATR giornaliero è basso (10,87), quindi non c'è un chiaro catalizzatore né un livello di stop definito.
+18/12 16:16:00 INFO    -> BLOCCATO DAL DIBATTITO: La tendenza è favorevole, ma l'evidenza è debole: il sentiment è modesto, i titoli sono per lo più promozionali e la proposta non definisce stop-loss né obiettivi, quindi il rischio non è adeguatamente controllato.
