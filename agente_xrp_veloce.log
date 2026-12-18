@@ -18943,3 +18943,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:46:03 INFO    Prezzo 0.7213 | medie 0.715111/0.709767 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
 18/12 16:46:03 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
 18/12 16:46:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+18/12 17:01:51 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 17:01:51 INFO    Prezzo 0.717 | medie 0.715611/0.710186 trend SU | notizie -0.01 su 44 (3 nuove, 3 da Claude) | 0.4s
+18/12 17:01:51 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 17:01:51 INFO       (+0.1 r1.0 claude) XRP Ledger's fixCleanup3_5_0 Clears Validator Hurdle, Mainnet Activation Set for Dec. 31 - finance.biggo.com
+18/12 17:01:51 INFO       (-0.1 r0.9 claude) BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus - CCN.com
+18/12 17:01:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
