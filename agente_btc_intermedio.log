@@ -5625,3 +5625,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:15:57 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
 17/12 23:15:57 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
 17/12 23:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 00:16:12 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 00:16:13 INFO    Trend superiore (ONE_DAY): GIU
+18/12 00:16:13 INFO    Prezzo 42177.95 | medie 42508.63/41720.98 trend SU | notizie +0.07 su 88 (1 nuove, 1 da Claude) | 0.5s
+18/12 00:16:13 INFO       (+0.6 r1.0 claude) Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo
+18/12 00:16:13 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
+18/12 00:16:13 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
+18/12 00:16:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

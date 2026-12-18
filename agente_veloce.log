@@ -26834,3 +26834,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 00:01:51 INFO       (+0.4 r0.8 claude) USDC Treasury mints 250 million USDC on Solana - Crypto Briefing
 18/12 00:01:51 INFO       (+0.4 r0.7 claude) FWDI Posts Q4 Revenue of $8.42M, Expands Solana Treasury - GuruFocus
 18/12 00:01:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 00:16:06 INFO    === veloce (SOL-EUR) ===
+18/12 00:16:06 INFO    Prezzo 52.7800 | medie 52.9744/53.5305 trend GIU | notizie -0.01 su 56 (1 nuove, 1 da Claude) | 0.3s
+18/12 00:16:06 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 00:16:06 INFO       (+0.4 r0.8 claude) USDC Treasury mints 250 million USDC on Solana - Crypto Briefing
+18/12 00:16:06 INFO       (+0.4 r0.7 claude) FWDI Posts Q4 Revenue of $8.42M, Expands Solana Treasury - GuruFocus
+18/12 00:16:06 INFO    -> ATTENDI: trend 15 minuti non rialzista

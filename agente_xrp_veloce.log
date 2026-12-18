@@ -18555,3 +18555,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 00:01:55 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
 18/12 00:01:55 INFO       (-0.1 r1.0 claude) Ripple released 3.6 billion XRP during one of the token’s toughest years
 18/12 00:01:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 00:16:15 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 00:16:15 INFO    Prezzo 0.7185 | medie 0.7177/0.72429 trend GIU | notizie +0.00 su 51 (4 nuove, 4 da Claude) | 0.3s
+18/12 00:16:15 INFO       (-0.4 r1.0 claude) XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy? - BeInCrypto
+18/12 00:16:15 INFO       (+0.5 r0.9 claude) BIS, World Bank and DTCC Papers Put XRP at the Center of Payments and Settlement Infrastructure - BigGo Financ
+18/12 00:16:15 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 00:16:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
