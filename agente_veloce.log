@@ -27092,3 +27092,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 10:45:56 INFO       (-0.1 r0.9 claude) Who has to move your SOL when Solana rolls out quantum protection? - Crypto News
 18/12 10:45:56 INFO       (+0.2 r0.9 claude) Is Solana Quantum Resistant? Inside Its 18,000 TPS Post-Quantum Test - WEEX
 18/12 10:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 11:01:25 INFO    === veloce (SOL-EUR) ===
+18/12 11:01:25 INFO    Prezzo 51.6900 | medie 51.4633/51.6519 trend GIU | notizie -0.07 su 59 (1 nuove, 1 da Claude) | 0.3s
+18/12 11:01:25 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
+18/12 11:01:25 INFO       (-0.3 r0.8 claude) Ethereum Beats Solana in Crypto Security Matters - Cointribune
+18/12 11:01:25 INFO       (-0.1 r0.9 claude) Who has to move your SOL when Solana rolls out quantum protection? - Crypto News
+18/12 11:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -18807,3 +18807,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 10:46:04 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
 18/12 10:46:04 INFO       (-0.1 r0.3 claude) Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance
 18/12 10:46:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 11:01:30 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 11:01:30 INFO    Prezzo 0.7105 | medie 0.706167/0.707624 trend GIU | notizie +0.02 su 52 (3 nuove, 3 da Claude) | 0.3s
+18/12 11:01:30 INFO       (+0.2 r1.0 claude) XRP faces 2027 amid RLUSD growth and post-quantum upgrades: Will the token finally benefit from it? - FXStreet
+18/12 11:01:30 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
+18/12 11:01:30 INFO       (-0.1 r0.3 claude) Chainlink Surges 7.5% to $7.40, Outpacing XRP and Dogecoin in Fragile Crypto Rebound - BigGo Finance
+18/12 11:01:30 INFO    -> ATTENDI: trend 15 minuti non rialzista
