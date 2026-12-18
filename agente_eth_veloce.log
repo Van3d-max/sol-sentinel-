@@ -19501,3 +19501,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:16:10 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 18/12 17:16:10 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 18/12 17:16:10 INFO    -> TIENI: trend su, notizie +0.13, stop 1380.46
+18/12 17:31:10 INFO    === eth_veloce (ETH-EUR) ===
+18/12 17:31:10 INFO    Prezzo 1390.74 | medie 1394.61/1366.69 trend SU | notizie +0.13 su 81 (2 nuove, 2 da Claude) | 0.2s
+18/12 17:31:10 INFO       (+0.4 r0.9 claude) Ethereum gets a perfect score from S&P Global - TheStreet
+18/12 17:31:10 INFO       (+0.4 r1.0 claude) Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News
+18/12 17:31:10 INFO       (+0.3 r1.0 claude) Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows - Benzinga
+18/12 17:31:10 INFO    -> TIENI: trend su, notizie +0.13, stop 1380.46
