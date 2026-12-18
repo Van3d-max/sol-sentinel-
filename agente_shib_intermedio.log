@@ -5481,3 +5481,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:16:07 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
 18/12 16:16:07 INFO       (-0.3 r0.5 claude) Pepe Is Up in December While Dogecoin and Shiba Inu Are Down. Here's Why Pepe Is Defying the Meme Coin Sell-Of
 18/12 16:16:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 17:16:17 INFO    === shib_intermedio (SHIB-EUR) ===
+18/12 17:16:17 INFO    Trend superiore (ONE_DAY): GIU
+18/12 17:16:17 INFO    Prezzo 3e-06 | medie 2.975e-06/2.9418e-06 trend SU | notizie +0.03 su 7 (1 nuove, 1 da Claude) | 0.4s
+18/12 17:16:17 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+18/12 17:16:17 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
+18/12 17:16:17 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
+18/12 17:16:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

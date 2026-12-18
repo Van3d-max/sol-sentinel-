@@ -27241,3 +27241,8 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:01:43 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
 18/12 17:01:43 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 18/12 17:01:43 INFO    -> ATTENDI: obiettivo +2.02% sotto il minimo +2.20% (commissioni)
+18/12 17:16:08 INFO    === veloce (SOL-EUR) ===
+18/12 17:16:09 INFO    Prezzo 53.1300 | medie 52.7756/52.0743 trend SU | notizie +0.03 su 2 (0 nuove, 0 da Claude) | 0.3s
+18/12 17:16:09 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
+18/12 17:16:09 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 17:16:09 INFO    -> ATTENDI: obiettivo +2.04% sotto il minimo +2.20% (commissioni)

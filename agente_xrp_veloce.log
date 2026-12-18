@@ -18949,3 +18949,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 17:01:51 INFO       (+0.1 r1.0 claude) XRP Ledger's fixCleanup3_5_0 Clears Validator Hurdle, Mainnet Activation Set for Dec. 31 - finance.biggo.com
 18/12 17:01:51 INFO       (-0.1 r0.9 claude) BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus - CCN.com
 18/12 17:01:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+18/12 17:16:14 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 17:16:15 INFO    Prezzo 0.7154 | medie 0.715911/0.710481 trend SU | notizie -0.01 su 44 (1 nuove, 1 da Claude) | 0.3s
+18/12 17:16:15 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 17:16:15 INFO       (+0.1 r1.0 claude) XRP Ledger's fixCleanup3_5_0 Clears Validator Hurdle, Mainnet Activation Set for Dec. 31 - finance.biggo.com
+18/12 17:16:15 INFO       (-0.1 r0.9 claude) BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus - CCN.com
+18/12 17:16:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
