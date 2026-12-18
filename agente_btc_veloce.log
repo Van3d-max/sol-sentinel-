@@ -19204,3 +19204,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 01:01:21 INFO       (+0.6 r0.7 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 18/12 01:01:21 INFO       (+0.6 r1.0 claude) Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk
 18/12 01:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 01:16:01 INFO    === btc_veloce (BTC-EUR) ===
+18/12 01:16:01 INFO    Prezzo 42113.44 | medie 42061.76/42465.37 trend GIU | notizie +0.08 su 24 (0 nuove, 0 da Claude) | 0.3s
+18/12 01:16:01 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+18/12 01:16:01 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
+18/12 01:16:01 INFO       (+0.3 r0.8 claude) Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva
+18/12 01:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
