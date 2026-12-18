@@ -27068,3 +27068,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 09:45:53 INFO       (+0.2 r0.9 claude) Is Solana Quantum Resistant? Inside Its 18,000 TPS Post-Quantum Test - WEEX
 18/12 09:45:53 INFO       (+0.1 r0.9 claude) Solana Targets February 2027 for Quantum-Safe Assets and Consensus on Mainnet - FinanceFeeds
 18/12 09:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 10:01:15 INFO    === veloce (SOL-EUR) ===
+18/12 10:01:15 INFO    Prezzo 51.2200 | medie 51.5889/51.7024 trend GIU | notizie -0.04 su 3 (0 nuove, 0 da Claude) | 0.2s
+18/12 10:01:15 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 10:01:15 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 10:01:15 INFO       (+0.0 r0.8 claude) Solana co-founder eyes quantum-resistant block finality in Q1 2027
+18/12 10:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista

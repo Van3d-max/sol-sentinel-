@@ -19315,3 +19315,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 09:45:55 INFO       (-0.3 r0.8 claude) Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire - Blockhead
 18/12 09:45:55 INFO       (+0.3 r0.9 claude) Ethereum Briefly Reclaims $1,500 as Spot Ether ETFs Attract $49 Million - FinanceFeeds
 18/12 09:45:55 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
+18/12 10:01:15 INFO    === eth_veloce (ETH-EUR) ===
+18/12 10:01:15 INFO    Prezzo 1327.67 | medie 1333.37/1331.80 trend SU | notizie +0.06 su 8 (0 nuove, 0 da Claude) | 0.2s
+18/12 10:01:15 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 10:01:15 INFO       (-0.1 r0.8 claude) Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards
+18/12 10:01:15 INFO       (+0.4 r0.9 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 10:01:15 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
