@@ -5667,3 +5667,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 05:15:50 INFO       (-0.5 r0.9 claude) Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says - investingLive
 18/12 05:15:50 INFO       (+0.4 r0.9 claude) MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive 
 18/12 05:15:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 06:16:15 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 06:16:15 INFO    Trend superiore (ONE_DAY): GIU
+18/12 06:16:15 INFO    Prezzo 41828.65 | medie 42398.72/41752.76 trend SU | notizie -0.02 su 91 (0 nuove, 0 da Claude) | 0.5s
+18/12 06:16:15 INFO       (-0.6 r0.9 claude) On the Chain: Bitcoin rally fades as ETF outflows top US$1 billion and Ethereum outperforms - Yahoo Finance Au
+18/12 06:16:15 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 06:16:15 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull - Investing.com
+18/12 06:16:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
