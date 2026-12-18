@@ -5646,3 +5646,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 02:15:56 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
 18/12 02:15:56 INFO       (+0.3 r0.8 claude) Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva
 18/12 02:15:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 03:15:54 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 03:15:54 INFO    Trend superiore (ONE_DAY): GIU
+18/12 03:15:54 INFO    Prezzo 41402.80 | medie 42463.50/41749.57 trend SU | notizie +0.09 su 90 (1 nuove, 1 da Claude) | 0.4s
+18/12 03:15:54 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 03:15:54 INFO       (+0.4 r0.9 claude) MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive 
+18/12 03:15:54 INFO       (+0.4 r0.6 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
+18/12 03:15:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
