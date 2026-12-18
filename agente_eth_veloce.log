@@ -19627,3 +19627,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 22:31:12 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
 18/12 22:31:12 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 18/12 22:31:12 INFO    -> TIENI: trend su, notizie +0.07, stop 1380.46
+18/12 22:46:00 INFO    === eth_veloce (ETH-EUR) ===
+18/12 22:46:00 INFO    Prezzo 1427.99 | medie 1414.03/1407.68 trend SU | notizie +0.04 su 71 (2 nuove, 2 da Claude) | 0.1s
+18/12 22:46:00 INFO       (-0.3 r0.6 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
+18/12 22:46:00 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
+18/12 22:46:00 INFO       (+0.4 r0.7 claude) $89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows - Cryptonews.net
+18/12 22:46:00 INFO    -> TIENI: trend su, notizie +0.04, stop 1380.46
