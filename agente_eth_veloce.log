@@ -19279,3 +19279,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 08:15:48 INFO       (-0.4 r0.9 claude) Ethereum Foundation Researchers Discover ‘Much More Devastating Attack’ on Elliptic Curve Cryptography - Finan
 18/12 08:15:48 INFO       (+0.3 r1.0 claude) U.S. Spot Ethereum ETFs See $49.29 Million Net Inflow in a Day; BlackRock's ETHA Takes 98% - BigGo Finance
 18/12 08:15:48 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
+18/12 08:31:16 INFO    === eth_veloce (ETH-EUR) ===
+18/12 08:31:16 INFO    Prezzo 1334.32 | medie 1331.80/1330.53 trend SU | notizie +0.07 su 85 (2 nuove, 2 da Claude) | 0.2s
+18/12 08:31:16 INFO       (+0.3 r0.9 claude) Ethereum Briefly Reclaims $1,500 as Spot Ether ETFs Attract $49 Million - FinanceFeeds
+18/12 08:31:16 INFO       (-0.4 r0.9 claude) Ethereum Foundation Researchers Discover ‘Much More Devastating Attack’ on Elliptic Curve Cryptography - Finan
+18/12 08:31:16 INFO       (-0.5 r0.9 claude) Ethereum (ETHUSD) Brings Downside Pressure Back to the Forefront – Analysis –18-12-2026 - Economies.com
+18/12 08:31:16 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
