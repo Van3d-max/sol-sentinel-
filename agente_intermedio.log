@@ -5628,3 +5628,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 14:15:52 INFO       (-0.2 r0.9 claude) Key facts: Solana Sol Strategy sold tokens; quantum move to Feb 2027; S&P rated Solana 2 - TradingView
 18/12 14:15:52 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
 18/12 14:15:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 15:15:59 INFO    === intermedio (SOL-EUR) ===
+18/12 15:16:00 INFO    Trend superiore (ONE_DAY): GIU
+18/12 15:16:00 INFO    Prezzo 52.0500 | medie 52.1930/52.0510 trend SU | notizie +0.03 su 3 (0 nuove, 0 da Claude) | 0.5s
+18/12 15:16:00 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
+18/12 15:16:00 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 15:16:00 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 15:16:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

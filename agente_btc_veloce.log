@@ -19540,3 +19540,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:01:32 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: Setting Sail to $40K as ETF Outflows Near $1 Billion - FXEmpire
 18/12 15:01:32 INFO       (-0.6 r1.0 claude) Bitcoin Price Drops To $43,774, Lowest Since Wednesday - Bitcoin Magazine
 18/12 15:01:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 15:16:06 INFO    === btc_veloce (BTC-EUR) ===
+18/12 15:16:06 INFO    Prezzo 42002.39 | medie 41444.14/41465.44 trend GIU | notizie -0.26 su 98 (5 nuove, 5 da Claude) | 0.3s
+18/12 15:16:06 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 15:16:06 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 15:16:06 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: Setting Sail to $40K as ETF Outflows Near $1 Billion - FXEmpire
+18/12 15:16:06 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -18905,3 +18905,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:01:33 INFO    Prezzo 0.7134 | medie 0.705022/0.706938 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 18/12 15:01:33 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
 18/12 15:01:33 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 15:16:08 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 15:16:09 INFO    Prezzo 0.7133 | medie 0.705767/0.707386 trend GIU | notizie -0.02 su 45 (3 nuove, 3 da Claude) | 0.3s
+18/12 15:16:09 INFO       (-0.3 r1.0 claude) Why is the XRP recovery losing steam? - FXStreet
+18/12 15:16:09 INFO       (-0.5 r0.6 claude) Crypto Today: Bitcoin, Ethereum and XRP recovery stalls amid sticky risk-off sentiment - FXStreet
+18/12 15:16:09 INFO       (+0.2 r0.9 claude) Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27 - CCN.com
+18/12 15:16:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
