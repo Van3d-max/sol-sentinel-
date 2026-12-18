@@ -18550,3 +18550,8 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 17/12 23:45:51 INFO       (+0.5 r0.9 claude) BIS, World Bank and DTCC Papers Put XRP at the Center of Payments and Settlement Infrastructure - BigGo Financ
 17/12 23:45:51 INFO       (-0.5 r1.0 claude) XRP Just Hit Its Lowest Close in 2 Months. Which Price Levels Could Determine Its Next Move? - 24/7 Wall St.
 17/12 23:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 00:01:55 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 00:01:55 INFO    Prezzo 0.7104 | medie 0.718656/0.724567 trend GIU | notizie -0.12 su 2 (1 nuove, 1 da Claude) | 0.2s
+18/12 00:01:55 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 00:01:55 INFO       (-0.1 r1.0 claude) Ripple released 3.6 billion XRP during one of the token’s toughest years
+18/12 00:01:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
