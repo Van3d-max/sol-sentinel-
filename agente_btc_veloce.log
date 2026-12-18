@@ -19744,3 +19744,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 23:31:12 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
 18/12 23:31:12 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
 18/12 23:31:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+18/12 23:46:06 INFO    === btc_veloce (BTC-EUR) ===
+18/12 23:46:06 INFO    Prezzo 42905.59 | medie 42925.89/42829.60 trend SU | notizie -0.20 su 96 (4 nuove, 4 da Claude) | 0.1s
+18/12 23:46:06 INFO       (-0.7 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
+18/12 23:46:06 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+18/12 23:46:06 INFO       (-0.4 r0.7 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg.com
+18/12 23:46:06 INFO    -> ATTENDI: notizia shock: Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
