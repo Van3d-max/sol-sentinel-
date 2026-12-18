@@ -19366,3 +19366,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:46:05 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 07:46:05 INFO       (-0.5 r0.9 claude) Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks - Yahoo Finance
 18/12 07:46:05 INFO    -> ATTENDI: notizia shock: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top
+18/12 08:01:27 INFO    === btc_veloce (BTC-EUR) ===
+18/12 08:01:27 INFO    Prezzo 41767.61 | medie 41759.51/41642.90 trend SU | notizie -0.02 su 24 (0 nuove, 0 da Claude) | 0.3s
+18/12 08:01:27 INFO       (-0.2 r0.6 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 08:01:27 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+18/12 08:01:27 INFO       (+0.2 r0.8 claude) Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin
+18/12 08:01:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
