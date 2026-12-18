@@ -18643,3 +18643,8 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 03:46:16 INFO       (-0.5 r0.9 claude) XRP Bulls Get Flushed: Binance Leverage Hits Lowest Level in 2 Years - Bitcoin News
 18/12 03:46:16 INFO       (+0.4 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
 18/12 03:46:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 04:01:44 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 04:01:45 INFO    Prezzo 0.7136 | medie 0.712044/0.715038 trend GIU | notizie -0.08 su 2 (0 nuove, 0 da Claude) | 0.2s
+18/12 04:01:45 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 04:01:45 INFO       (-0.1 r1.0 claude) Ripple released 3.6 billion XRP during one of the token’s toughest years
+18/12 04:01:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
