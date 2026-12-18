@@ -5644,3 +5644,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 06:16:14 INFO       (+0.4 r0.8 claude) S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains - Cryptonews.net
 18/12 06:16:14 INFO       (+0.8 r0.9 claude) Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development -
 18/12 06:16:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 07:16:00 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 07:16:01 INFO    Trend superiore (ONE_DAY): GIU
+18/12 07:16:01 INFO    Prezzo 1332.58 | medie 1358.19/1313.70 trend SU | notizie +0.06 su 84 (1 nuove, 1 da Claude) | 0.4s
+18/12 07:16:01 INFO       (+0.3 r0.9 claude) Ethereum Briefly Reclaims $1,500 as Spot Ether ETFs Attract $49 Million - FinanceFeeds
+18/12 07:16:01 INFO       (-0.4 r0.9 claude) Ethereum Foundation Researchers Discover ‘Much More Devastating Attack’ on Elliptic Curve Cryptography - Finan
+18/12 07:16:01 INFO       (-0.5 r0.9 claude) Ethereum (ETHUSD) Brings Downside Pressure Back to the Forefront – Analysis –18-12-2026 - Economies.com
+18/12 07:16:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

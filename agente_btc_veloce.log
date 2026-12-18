@@ -19348,3 +19348,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:01:12 INFO       (-0.5 r0.9 claude) Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks - Yahoo Finance
 18/12 07:01:12 INFO       (-0.5 r0.9 claude) Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks - BeInCrypto
 18/12 07:01:12 INFO    -> ATTENDI: notizia shock: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top
+18/12 07:16:02 INFO    === btc_veloce (BTC-EUR) ===
+18/12 07:16:02 INFO    Prezzo 41783.89 | medie 41687.20/41621.18 trend SU | notizie -0.07 su 94 (1 nuove, 1 da Claude) | 0.3s
+18/12 07:16:02 INFO       (-0.7 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
+18/12 07:16:02 INFO       (-0.5 r0.9 claude) Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks - Yahoo Finance
+18/12 07:16:02 INFO       (-0.5 r0.9 claude) Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks - BeInCrypto
+18/12 07:16:02 INFO    -> ATTENDI: notizia shock: Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top

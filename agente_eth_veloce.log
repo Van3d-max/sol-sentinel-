@@ -19249,3 +19249,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:01:11 INFO       (+0.4 r0.9 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 18/12 07:01:11 INFO       (+0.1 r0.3 claude) Base forms quantum security group with Coinbase, Ledger and Uniswap
 18/12 07:01:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 07:16:00 INFO    === eth_veloce (ETH-EUR) ===
+18/12 07:16:00 INFO    Prezzo 1332.58 | medie 1330.70/1329.52 trend SU | notizie +0.06 su 84 (1 nuove, 1 da Claude) | 0.3s
+18/12 07:16:00 INFO       (+0.3 r0.9 claude) Ethereum Briefly Reclaims $1,500 as Spot Ether ETFs Attract $49 Million - FinanceFeeds
+18/12 07:16:00 INFO       (-0.4 r0.9 claude) Ethereum Foundation Researchers Discover ‘Much More Devastating Attack’ on Elliptic Curve Cryptography - Finan
+18/12 07:16:00 INFO       (-0.5 r0.9 claude) Ethereum (ETHUSD) Brings Downside Pressure Back to the Forefront – Analysis –18-12-2026 - Economies.com
+18/12 07:16:00 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)

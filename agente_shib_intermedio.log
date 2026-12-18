@@ -5417,3 +5417,7 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 06:16:18 INFO    Trend superiore (ONE_DAY): GIU
 18/12 06:16:18 INFO    Prezzo 2.96e-06 | medie 2.993e-06/2.9346e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 18/12 06:16:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 07:16:04 INFO    === shib_intermedio (SHIB-EUR) ===
+18/12 07:16:05 INFO    Trend superiore (ONE_DAY): GIU
+18/12 07:16:05 INFO    Prezzo 2.96e-06 | medie 2.9935e-06/2.935e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+18/12 07:16:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
