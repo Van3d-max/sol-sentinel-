@@ -19480,3 +19480,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 12:31:09 INFO       (-0.4 r1.0 claude) Bitcoin Weekly Forecast: Can BTC avoid another crash? - FXStreet
 18/12 12:31:09 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 18/12 12:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 12:45:54 INFO    === btc_veloce (BTC-EUR) ===
+18/12 12:45:54 INFO    Prezzo 41486.89 | medie 41538.36/41557.83 trend GIU | notizie -0.13 su 93 (3 nuove, 3 da Claude) | 0.2s
+18/12 12:45:54 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
+18/12 12:45:54 INFO       (-0.4 r1.0 claude) Bitcoin Weekly Forecast: Can BTC avoid another crash? - FXStreet
+18/12 12:45:54 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+18/12 12:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
