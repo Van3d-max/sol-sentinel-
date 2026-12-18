@@ -18409,3 +18409,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 21:31:19 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
 18/12 21:31:19 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
 18/12 21:31:19 INFO    -> ATTENDI: obiettivo +0.89% sotto il minimo +2.20% (commissioni)
+18/12 21:46:01 INFO    === shib_veloce (SHIB-EUR) ===
+18/12 21:46:01 INFO    Prezzo 3e-06 | medie 3.01333e-06/2.97762e-06 trend SU | notizie +0.02 su 4 (0 nuove, 0 da Claude) | 0.2s
+18/12 21:46:01 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+18/12 21:46:01 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
+18/12 21:46:01 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
+18/12 21:46:01 INFO    -> ATTENDI: obiettivo +0.89% sotto il minimo +2.20% (commissioni)
