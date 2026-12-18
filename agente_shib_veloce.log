@@ -18274,3 +18274,6 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:16:11 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
 18/12 15:16:11 INFO       (-0.3 r0.5 claude) Pepe Is Up in December While Dogecoin and Shiba Inu Are Down. Here's Why Pepe Is Defying the Meme Coin Sell-Of
 18/12 15:16:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 15:31:27 INFO    === shib_veloce (SHIB-EUR) ===
+18/12 15:31:28 INFO    Prezzo 2.96e-06 | medie 2.94e-06/2.94714e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+18/12 15:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista

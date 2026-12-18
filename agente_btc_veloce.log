@@ -19546,3 +19546,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 15:16:06 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
 18/12 15:16:06 INFO       (-0.6 r1.0 claude) Bitcoin Price Prediction: Setting Sail to $40K as ETF Outflows Near $1 Billion - FXEmpire
 18/12 15:16:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 15:31:25 INFO    === btc_veloce (BTC-EUR) ===
+18/12 15:31:25 INFO    Prezzo 42203.27 | medie 41569.45/41510.60 trend SU | notizie -0.25 su 96 (5 nuove, 5 da Claude) | 0.2s
+18/12 15:31:25 INFO       (-0.7 r0.9 claude) Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
+18/12 15:31:25 INFO       (-0.6 r1.0 claude) Circle Falls 0.0%, Strategy Down 4% as Bitcoin Slides Below $44,000 - Yahoo Finance
+18/12 15:31:25 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 15:31:25 INFO    -> ATTENDI: notizia shock: Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance
