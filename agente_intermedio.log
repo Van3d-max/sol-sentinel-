@@ -5607,3 +5607,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:15:54 INFO       (-0.3 r0.8 claude) Ethereum Beats Solana in Crypto Security Matters - Cointribune
 18/12 11:15:54 INFO       (-0.1 r0.9 claude) Who has to move your SOL when Solana rolls out quantum protection? - Crypto News
 18/12 11:15:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 12:15:54 INFO    === intermedio (SOL-EUR) ===
+18/12 12:15:55 INFO    Trend superiore (ONE_DAY): GIU
+18/12 12:15:55 INFO    Prezzo 51.6400 | medie 52.5620/52.0512 trend SU | notizie -0.08 su 59 (1 nuove, 1 da Claude) | 0.3s
+18/12 12:15:55 INFO       (-0.2 r0.9 claude) Key facts: Solana Sol Strategy sold tokens; quantum move to Feb 2027; S&P rated Solana 2 - TradingView
+18/12 12:15:55 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
+18/12 12:15:55 INFO       (-0.3 r0.6 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
+18/12 12:15:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

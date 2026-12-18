@@ -5679,3 +5679,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:15:57 INFO       (+0.4 r0.9 claude) Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz
 18/12 11:15:57 INFO       (+0.3 r0.9 claude) Ethereum Rose to $1,500 Amid Investor Optimism About Quantum Security — Santiment - Incrypted
 18/12 11:15:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 12:15:58 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 12:15:58 INFO    Trend superiore (ONE_DAY): GIU
+18/12 12:15:58 INFO    Prezzo 1344.98 | medie 1353.32/1318.21 trend SU | notizie +0.09 su 88 (5 nuove, 5 da Claude) | 0.3s
+18/12 12:15:58 INFO       (-0.7 r0.9 claude) Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Africa
+18/12 12:15:58 INFO       (+0.5 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - BigGo Finance
+18/12 12:15:58 INFO       (+0.3 r0.9 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
+18/12 12:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -27122,3 +27122,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 12:01:23 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
 18/12 12:01:23 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 18/12 12:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 12:15:54 INFO    === veloce (SOL-EUR) ===
+18/12 12:15:54 INFO    Prezzo 51.6400 | medie 51.5344/51.6043 trend GIU | notizie -0.08 su 59 (1 nuove, 1 da Claude) | 0.3s
+18/12 12:15:54 INFO       (-0.2 r0.9 claude) Key facts: Solana Sol Strategy sold tokens; quantum move to Feb 2027; S&P rated Solana 2 - TradingView
+18/12 12:15:54 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
+18/12 12:15:54 INFO       (-0.3 r0.6 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
+18/12 12:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

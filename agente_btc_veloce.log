@@ -19468,3 +19468,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 12:01:28 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 18/12 12:01:28 INFO       (-0.4 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
 18/12 12:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 12:15:58 INFO    === btc_veloce (BTC-EUR) ===
+18/12 12:15:58 INFO    Prezzo 41543.78 | medie 41482.11/41579.34 trend GIU | notizie -0.04 su 24 (0 nuove, 0 da Claude) | 0.2s
+18/12 12:15:58 INFO       (-0.1 r1.0 claude) Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
+18/12 12:15:58 INFO       (-0.2 r0.6 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 12:15:58 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+18/12 12:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

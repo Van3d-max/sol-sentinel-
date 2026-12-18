@@ -5709,3 +5709,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:16:00 INFO       (-0.5 r0.9 claude) Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next? - BeInCrypto
 18/12 11:16:00 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 11:16:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 12:15:58 INFO    === btc_intermedio (BTC-EUR) ===
+18/12 12:15:59 INFO    Trend superiore (ONE_DAY): GIU
+18/12 12:15:59 INFO    Prezzo 41543.78 | medie 42099.82/41779.30 trend SU | notizie -0.04 su 24 (0 nuove, 0 da Claude) | 0.3s
+18/12 12:15:59 INFO       (-0.1 r1.0 claude) Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
+18/12 12:15:59 INFO       (-0.2 r0.6 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 12:15:59 INFO       (+0.8 r1.0 claude) Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%
+18/12 12:15:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
