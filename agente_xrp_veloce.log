@@ -18855,3 +18855,7 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 12:45:55 INFO       (+0.2 r0.9 claude) Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27 - CCN.com
 18/12 12:45:55 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - TradingView
 18/12 12:45:55 INFO    -> ATTENDI: obiettivo +0.91% sotto il minimo +2.20% (commissioni)
+18/12 13:01:27 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 13:01:27 INFO    Prezzo 0.706 | medie 0.709467/0.707581 trend SU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.2s
+18/12 13:01:27 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 13:01:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
