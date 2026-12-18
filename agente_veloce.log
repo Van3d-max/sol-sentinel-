@@ -27327,3 +27327,7 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 20:45:51 INFO       (-0.4 r0.8 claude) Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure - BeInCrypto
 18/12 20:45:51 INFO       (+0.4 r0.9 claude) Solana’s tokenized spot equity volume hits record $5.91 billion in November 2026 - Crypto Briefing
 18/12 20:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+18/12 21:01:21 INFO    === veloce (SOL-EUR) ===
+18/12 21:01:21 INFO    Prezzo 53.7000 | medie 53.9356/53.6176 trend SU | notizie +0.02 su 1 (0 nuove, 0 da Claude) | 0.3s
+18/12 21:01:21 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
+18/12 21:01:21 INFO    -> ATTENDI: obiettivo +1.66% sotto il minimo +2.20% (commissioni)
