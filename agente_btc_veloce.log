@@ -19630,3 +19630,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 18:45:59 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop - Bloomberg
 18/12 18:45:59 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 18/12 18:45:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.23)
+18/12 19:01:21 INFO    === btc_veloce (BTC-EUR) ===
+18/12 19:01:21 INFO    Prezzo 42870.15 | medie 42686.42/42306.63 trend SU | notizie -0.20 su 26 (0 nuove, 0 da Claude) | 0.3s
+18/12 19:01:21 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
+18/12 19:01:21 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+18/12 19:01:21 INFO       (-0.6 r1.0 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 19:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
