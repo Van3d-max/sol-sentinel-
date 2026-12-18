@@ -19435,3 +19435,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 14:46:01 INFO       (+0.5 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - BigGo Finance
 18/12 14:46:01 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
 18/12 14:46:01 INFO    -> ATTENDI: obiettivo +1.70% sotto il minimo +2.20% (commissioni)
+18/12 15:01:29 INFO    === eth_veloce (ETH-EUR) ===
+18/12 15:01:30 INFO    Prezzo 1371.20 | medie 1343.48/1341.05 trend SU | notizie +0.16 su 9 (0 nuove, 0 da Claude) | 0.3s
+18/12 15:01:30 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+18/12 15:01:30 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 15:01:30 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
+18/12 15:01:30 INFO    -> ATTENDI: obiettivo +2.05% sotto il minimo +2.20% (commissioni)
