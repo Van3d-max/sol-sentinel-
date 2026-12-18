@@ -27008,3 +27008,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 07:15:58 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years - Cryptonews.net
 18/12 07:15:58 INFO       (+0.2 r0.9 claude) Solana Price Prediction as SOL Fast-Tracks Its Post-Quantum Upgrade - CryptoRank
 18/12 07:15:58 INFO    -> ATTENDI: obiettivo +1.35% sotto il minimo +2.20% (commissioni)
+18/12 07:31:27 INFO    === veloce (SOL-EUR) ===
+18/12 07:31:27 INFO    Prezzo 51.7800 | medie 51.8011/51.7100 trend SU | notizie -0.07 su 3 (0 nuove, 0 da Claude) | 0.3s
+18/12 07:31:27 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 07:31:27 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 07:31:27 INFO       (+0.0 r0.8 claude) Solana co-founder eyes quantum-resistant block finality in Q1 2027
+18/12 07:31:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
