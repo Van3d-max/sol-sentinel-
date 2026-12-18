@@ -5671,3 +5671,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 20:16:03 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7622) $0.85 Upside Target on Short Squeeze and Shrinking ETF Outflows - Tradi
 18/12 20:16:03 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
 18/12 20:16:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 21:16:00 INFO    === xrp_intermedio (XRP-EUR) ===
+18/12 21:16:00 INFO    Trend superiore (ONE_DAY): GIU
+18/12 21:16:00 INFO    Prezzo 0.718 | medie 0.7123/0.709394 trend SU | notizie -0.04 su 39 (1 nuove, 1 da Claude) | 0.3s
+18/12 21:16:00 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop - FXEmpire
+18/12 21:16:00 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7622) $0.85 Upside Target on Short Squeeze and Shrinking ETF Outflows - Tradi
+18/12 21:16:00 INFO       (-0.2 r0.9 claude) XRP Price Prediction 2027: Why Ripple's Success May Not Be Enough - Coinpaper
+18/12 21:16:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -5742,3 +5742,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 20:15:58 INFO       (+0.4 r0.7 claude) $89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows - Cryptonews.net
 18/12 20:15:58 INFO       (+0.3 r0.8 claude) Ethereum (ETH) Receives Strongest Score in S&P Global Ratings Blockchain Risk Assessment for Onchain Lending V
 18/12 20:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 21:15:56 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 21:15:56 INFO    Trend superiore (ONE_DAY): GIU
+18/12 21:15:56 INFO    Prezzo 1399.34 | medie 1356.55/1340.78 trend SU | notizie +0.11 su 75 (1 nuove, 1 da Claude) | 0.2s
+18/12 21:15:56 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
+18/12 21:15:56 INFO       (+0.4 r0.7 claude) $89.4 Million Exits Bitcoin ETFs, While Ethereum Funds See Inflows - Cryptonews.net
+18/12 21:15:56 INFO       (+0.3 r0.8 claude) Ethereum (ETH) Receives Strongest Score in S&P Global Ratings Blockchain Risk Assessment for Onchain Lending V
+18/12 21:15:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
