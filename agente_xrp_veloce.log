@@ -18702,3 +18702,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 06:16:17 INFO       (-0.5 r0.9 claude) XRP Bulls Get Flushed: Binance Leverage Hits Lowest Level in 2 Years - Bitcoin News
 18/12 06:16:17 INFO       (+0.4 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
 18/12 06:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 06:31:12 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 06:31:12 INFO    Prezzo 0.7089 | medie 0.709322/0.711619 trend GIU | notizie -0.01 su 48 (1 nuove, 1 da Claude) | 0.2s
+18/12 06:31:12 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
+18/12 06:31:12 INFO       (-0.5 r0.9 claude) XRP Bulls Get Flushed: Binance Leverage Hits Lowest Level in 2 Years - Bitcoin News
+18/12 06:31:12 INFO       (+0.4 r0.4 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
+18/12 06:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista

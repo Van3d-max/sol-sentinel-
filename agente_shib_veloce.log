@@ -18094,3 +18094,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 06:16:17 INFO    === shib_veloce (SHIB-EUR) ===
 18/12 06:16:18 INFO    Prezzo 2.96e-06 | medie 2.96222e-06/3.00048e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 18/12 06:16:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 06:31:13 INFO    === shib_veloce (SHIB-EUR) ===
+18/12 06:31:13 INFO    Prezzo 2.97e-06 | medie 2.96333e-06/2.99667e-06 trend GIU | notizie +0.00 su 8 (0 nuove, 0 da Claude) | 0.1s
+18/12 06:31:13 INFO       (+0.7 r1.0 claude) Shiba Inu rallies while buyers dominate and short-term momentum remains strong - Traders Union
+18/12 06:31:13 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
+18/12 06:31:13 INFO       (-0.5 r0.9 claude) Shiba Inu's 4-Year Cycle: What Awaits SHIB Holders After 54% Drop in 2026? - Cryptonews.net
+18/12 06:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
