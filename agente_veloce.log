@@ -26912,3 +26912,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 03:15:50 INFO       (+0.3 r0.6 claude) USDC Treasury mints 250 million USDC on Solana - Cryptonews.net
 18/12 03:15:50 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
 18/12 03:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 03:31:25 INFO    === veloce (SOL-EUR) ===
+18/12 03:31:26 INFO    Prezzo 51.6100 | medie 51.8567/52.3790 trend GIU | notizie -0.12 su 3 (0 nuove, 0 da Claude) | 0.5s
+18/12 03:31:26 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 03:31:26 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 03:31:26 INFO       (+0.0 r0.8 claude) Solana co-founder eyes quantum-resistant block finality in Q1 2027
+18/12 03:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista

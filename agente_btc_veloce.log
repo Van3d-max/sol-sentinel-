@@ -19258,3 +19258,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 03:15:54 INFO       (+0.4 r0.9 claude) MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive 
 18/12 03:15:54 INFO       (+0.4 r0.6 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
 18/12 03:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 03:31:30 INFO    === btc_veloce (BTC-EUR) ===
+18/12 03:31:30 INFO    Prezzo 41505.47 | medie 41728.33/41991.01 trend GIU | notizie +0.09 su 92 (1 nuove, 1 da Claude) | 0.3s
+18/12 03:31:30 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 03:31:30 INFO       (+0.4 r0.9 claude) MSTR, HOOD, ASST Stocks Rally As Bitcoin Reclaims $45,000: Analyst Sees $50K In Sight, But Coinbase Executive 
+18/12 03:31:30 INFO       (+0.4 r0.6 claude) Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar - Be
+18/12 03:31:30 INFO    -> ATTENDI: trend 15 minuti non rialzista
