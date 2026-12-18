@@ -18819,3 +18819,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:16:01 INFO       (+0.2 r1.0 claude) XRP faces 2027 amid RLUSD growth and post-quantum upgrades: Will the token finally benefit from it? - FXStreet
 18/12 11:16:01 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
 18/12 11:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 11:31:36 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 11:31:36 INFO    Prezzo 0.7079 | medie 0.706878/0.707686 trend GIU | notizie +0.04 su 53 (0 nuove, 0 da Claude) | 0.3s
+18/12 11:31:36 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - TradingView
+18/12 11:31:36 INFO       (+0.2 r1.0 claude) XRP faces 2027 amid RLUSD growth and post-quantum upgrades: Will the token finally benefit from it? - FXStreet
+18/12 11:31:36 INFO       (+0.4 r0.9 claude) Ripple's RLUSD Stablecoin Turns 2 — Here's How It Reached $3 Billion - Bitcoin News
+18/12 11:31:36 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -27104,3 +27104,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:15:54 INFO       (-0.3 r0.8 claude) Ethereum Beats Solana in Crypto Security Matters - Cointribune
 18/12 11:15:54 INFO       (-0.1 r0.9 claude) Who has to move your SOL when Solana rolls out quantum protection? - Crypto News
 18/12 11:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 11:31:32 INFO    === veloce (SOL-EUR) ===
+18/12 11:31:32 INFO    Prezzo 51.6000 | medie 51.4811/51.6390 trend GIU | notizie -0.06 su 60 (4 nuove, 4 da Claude) | 0.3s
+18/12 11:31:32 INFO       (-0.4 r0.6 claude) Solana treasury giant Forward Industries reports $548M annual loss - Crypto News
+18/12 11:31:32 INFO       (-0.3 r0.6 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
+18/12 11:31:32 INFO       (-0.3 r0.6 claude) S&P Puts Ethereum As Lowest-Risk Defi Lending Option Vs Solana, Base - Mena FN
+18/12 11:31:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
