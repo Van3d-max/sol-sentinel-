@@ -27337,3 +27337,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 21:15:54 INFO       (-0.6 r0.9 claude) Most big cryptocurrencies decline as Solana declines - MarketWatch
 18/12 21:15:54 INFO       (-0.4 r0.8 claude) Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure - BeInCrypto
 18/12 21:15:54 INFO    -> ATTENDI: obiettivo +1.65% sotto il minimo +2.20% (commissioni)
+18/12 21:31:15 INFO    === veloce (SOL-EUR) ===
+18/12 21:31:15 INFO    Prezzo 53.6400 | medie 53.7911/53.7081 trend SU | notizie -0.03 su 32 (1 nuove, 1 da Claude) | 0.2s
+18/12 21:31:15 INFO       (+0.3 r0.9 claude) Solana Price Eyes $100 as Co-Founder Targets Quantum Protection by Q1 2027 - Cryptonews.net
+18/12 21:31:15 INFO       (-0.5 r0.6 claude) US Fed stance keeps Solana subdued, with lower demand for crypto risk assets - Traders Union
+18/12 21:31:15 INFO       (-0.6 r0.9 claude) Most big cryptocurrencies decline as Solana declines - MarketWatch
+18/12 21:31:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

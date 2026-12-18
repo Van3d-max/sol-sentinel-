@@ -19690,3 +19690,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 21:15:58 INFO       (-0.7 r0.9 claude) JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Benzinga
 18/12 21:15:58 INFO       (-0.4 r1.0 claude) Bitcoin falls back to $45k: Here's what you need to know - CNBC
 18/12 21:15:58 INFO    -> ATTENDI: notizia shock: JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Ben
+18/12 21:31:17 INFO    === btc_veloce (BTC-EUR) ===
+18/12 21:31:18 INFO    Prezzo 42719.16 | medie 42721.93/42712.84 trend SU | notizie -0.20 su 96 (0 nuove, 0 da Claude) | 0.2s
+18/12 21:31:18 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+18/12 21:31:18 INFO       (-0.7 r0.9 claude) JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Benzinga
+18/12 21:31:18 INFO       (-0.4 r1.0 claude) Bitcoin falls back to $45k: Here's what you need to know - CNBC
+18/12 21:31:18 INFO    -> ATTENDI: notizia shock: JPMorgan: Bitcoin in 'Extreme Bearish Territory' as IBIT Shorts Hit Record - Ben
