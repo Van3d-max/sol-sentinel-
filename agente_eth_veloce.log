@@ -19399,3 +19399,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:15:53 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 18/12 13:15:53 INFO       (-0.1 r0.8 claude) Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards
 18/12 13:15:53 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
+18/12 13:31:10 INFO    === eth_veloce (ETH-EUR) ===
+18/12 13:31:11 INFO    Prezzo 1333.59 | medie 1340.37/1337.01 trend SU | notizie +0.06 su 8 (0 nuove, 0 da Claude) | 0.3s
+18/12 13:31:11 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+18/12 13:31:11 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
+18/12 13:31:11 INFO       (-0.1 r0.8 claude) Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards
+18/12 13:31:11 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)

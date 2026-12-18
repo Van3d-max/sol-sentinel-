@@ -18232,3 +18232,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 13:16:00 INFO       (+0.7 r1.0 claude) Shiba Inu rallies while buyers dominate and short-term momentum remains strong - Traders Union
 18/12 13:16:00 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
 18/12 13:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 13:31:12 INFO    === shib_veloce (SHIB-EUR) ===
+18/12 13:31:13 INFO    Prezzo 2.92e-06 | medie 2.94e-06/2.95048e-06 trend GIU | notizie -0.42 su 9 (0 nuove, 0 da Claude) | 0.3s
+18/12 13:31:13 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
+18/12 13:31:13 INFO       (+0.7 r1.0 claude) Shiba Inu rallies while buyers dominate and short-term momentum remains strong - Traders Union
+18/12 13:31:13 INFO       (-0.2 r0.8 claude) Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.
+18/12 13:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
