@@ -5685,3 +5685,8 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 22:16:02 INFO       (+0.3 r0.9 claude) XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - Coinpaper
 18/12 22:16:02 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7622) $0.85 Upside Target on Short Squeeze and Shrinking ETF Outflows - Tradi
 18/12 22:16:02 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 23:16:19 INFO    === xrp_intermedio (XRP-EUR) ===
+18/12 23:16:19 INFO    Trend superiore (ONE_DAY): GIU
+18/12 23:16:19 INFO    Prezzo 0.721 | medie 0.71342/0.711014 trend SU | notizie +0.06 su 1 (0 nuove, 0 da Claude) | 0.4s
+18/12 23:16:19 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
+18/12 23:16:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

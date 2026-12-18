@@ -5756,3 +5756,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 22:15:58 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
 18/12 22:15:58 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 18/12 22:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+18/12 23:16:15 INFO    === eth_intermedio (ETH-EUR) ===
+18/12 23:16:16 INFO    Trend superiore (ONE_DAY): GIU
+18/12 23:16:16 INFO    Prezzo 1422.48 | medie 1365.74/1347.19 trend SU | notizie +0.06 su 70 (0 nuove, 0 da Claude) | 0.4s
+18/12 23:16:16 INFO       (+0.3 r1.0 claude) Ether reclaims second spot with $175B market value, ahead of Tether’s USDt stablecoin - Cryptonews.net
+18/12 23:16:16 INFO       (-0.3 r0.6 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
+18/12 23:16:16 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
+18/12 23:16:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

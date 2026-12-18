@@ -5683,3 +5683,8 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 22:15:57 INFO       (-0.5 r0.8 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
 18/12 22:15:57 INFO       (+0.3 r1.0 claude) Solana Price Forecast — SOL-USD ($55.33) $62 Upside Target on 30% Faster Disinflation and a $52 Floor - Tradin
 18/12 22:15:57 INFO    -> ATTENDI: trend orario non rialzista
+18/12 23:16:14 INFO    === intermedio (SOL-EUR) ===
+18/12 23:16:15 INFO    Trend superiore (ONE_DAY): GIU
+18/12 23:16:15 INFO    Prezzo 53.9600 | medie 52.4920/52.5698 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.4s
+18/12 23:16:15 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
+18/12 23:16:15 INFO    -> ATTENDI: trend orario non rialzista
