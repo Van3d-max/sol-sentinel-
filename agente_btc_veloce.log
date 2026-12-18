@@ -19462,3 +19462,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:45:57 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 18/12 11:45:57 INFO       (-0.4 r1.0 claude) Bitcoin likely to remain subdued next year after a painful 2026 - The Lufkin Daily News
 18/12 11:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 12:01:28 INFO    === btc_veloce (BTC-EUR) ===
+18/12 12:01:28 INFO    Prezzo 41509.04 | medie 41459.16/41585.80 trend GIU | notizie -0.15 su 90 (3 nuove, 3 da Claude) | 0.3s
+18/12 12:01:28 INFO       (-0.4 r1.0 claude) Bitcoin Weekly Forecast: Can BTC avoid another crash? - FXStreet
+18/12 12:01:28 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+18/12 12:01:28 INFO       (-0.4 r1.0 claude) Kevin O’Leary Warns Bitcoin Could ‘Easily’ Crash To $25,000 After Talks With Top Investors — Here’s What’s Spo
+18/12 12:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista

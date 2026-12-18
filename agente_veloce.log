@@ -27116,3 +27116,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:45:52 INFO       (-0.3 r0.6 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
 18/12 11:45:52 INFO       (-0.3 r0.6 claude) S&P Puts Ethereum As Lowest-Risk Defi Lending Option Vs Solana, Base - Mena FN
 18/12 11:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 12:01:23 INFO    === veloce (SOL-EUR) ===
+18/12 12:01:23 INFO    Prezzo 51.5900 | medie 51.4967/51.6143 trend GIU | notizie +0.05 su 3 (0 nuove, 0 da Claude) | 0.3s
+18/12 12:01:23 INFO       (+0.1 r0.9 claude) Solana is racing to protect crypto exchange deposits from future quantum attacks
+18/12 12:01:23 INFO       (-0.3 r1.0 claude) Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years
+18/12 12:01:23 INFO       (-0.2 r0.4 claude) S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
+18/12 12:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -19363,3 +19363,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:45:54 INFO       (+0.3 r0.9 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
 18/12 11:45:54 INFO       (+0.4 r0.9 claude) Why Ethereum price is rebounding despite extreme fear in the crypto market - Invezz
 18/12 11:45:54 INFO    -> ATTENDI: notizia shock: Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Afri
+18/12 12:01:25 INFO    === eth_veloce (ETH-EUR) ===
+18/12 12:01:26 INFO    Prezzo 1342.29 | medie 1337.99/1335.14 trend SU | notizie +0.08 su 85 (2 nuove, 2 da Claude) | 0.3s
+18/12 12:01:26 INFO       (+0.6 r0.9 claude) Ethereum Reclaims $1,400 as Futures Open Interest Jumps to $19.3 Billion - finance.biggo.com
+18/12 12:01:26 INFO       (-0.7 r0.9 claude) Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Africa
+18/12 12:01:26 INFO       (+0.3 r0.9 claude) S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com
+18/12 12:01:26 INFO    -> ATTENDI: notizia shock: Ethereum Drops To $1,425 As Security Concerns Hurt Sentiment - MarketForces Afri

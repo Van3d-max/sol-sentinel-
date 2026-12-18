@@ -18831,3 +18831,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 11:45:58 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - TradingView
 18/12 11:45:58 INFO       (+0.2 r1.0 claude) XRP faces 2027 amid RLUSD growth and post-quantum upgrades: Will the token finally benefit from it? - FXStreet
 18/12 11:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 12:01:30 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 12:01:30 INFO    Prezzo 0.709 | medie 0.707644/0.707619 trend SU | notizie -0.01 su 51 (2 nuove, 2 da Claude) | 0.3s
+18/12 12:01:30 INFO       (-0.5 r0.6 claude) Crypto Today: Bitcoin, Ethereum and XRP recovery stalls amid sticky risk-off sentiment - FXStreet
+18/12 12:01:30 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - TradingView
+18/12 12:01:30 INFO       (+0.2 r1.0 claude) XRP faces 2027 amid RLUSD growth and post-quantum upgrades: Will the token finally benefit from it? - FXStreet
+18/12 12:01:30 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
