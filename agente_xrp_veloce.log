@@ -18573,3 +18573,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 00:45:49 INFO       (+0.5 r0.9 claude) BIS, World Bank and DTCC Papers Put XRP at the Center of Payments and Settlement Infrastructure - BigGo Financ
 18/12 00:45:49 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
 18/12 00:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 01:01:22 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 01:01:22 INFO    Prezzo 0.7199 | medie 0.716767/0.7231 trend GIU | notizie +0.00 su 50 (0 nuove, 0 da Claude) | 0.3s
+18/12 01:01:22 INFO       (-0.4 r1.0 claude) XRP Whales Pull Back to 2020 Levels on Binance. Who Is Left to Buy? - BeInCrypto
+18/12 01:01:22 INFO       (+0.5 r0.9 claude) BIS, World Bank and DTCC Papers Put XRP at the Center of Payments and Settlement Infrastructure - BigGo Financ
+18/12 01:01:22 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 01:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
