@@ -1,7 +1,32 @@
 {
-  "pos": null,
+  "pos": {
+    "apertura": "2026-12-18T17:31:24+01:00",
+    "quantita": 0.07083656991369912,
+    "entrata": 1403.23,
+    "costo": 100.00000000000001,
+    "comm": 0.6,
+    "sl": 1380.4642843188408,
+    "sl_limite": 1366.6596414756523,
+    "id_stop": null,
+    "tp": 1437.3785735217389,
+    "ordini": [
+      "paper-06a380d4"
+    ],
+    "notizie": 0.138,
+    "dibattito": "Il trend tecnico confermato e la volatilit\u00e0 contenuta giustificano un'esposizione spot senza leva, purch\u00e9 la dimensione della posizione resti limitata e venga definito uno stop-loss.",
+    "ctx": {
+      "ora": 17,
+      "giorno": 4,
+      "notizie": 0.138,
+      "distanza_media_pct": 3.468,
+      "forza_trend_pct": 1.725,
+      "atr_pct": 0.811,
+      "obiettivo_pct": 2.434,
+      "stop_pct": 1.622
+    }
+  },
   "giorno": "2026-12-18",
-  "ingressi_oggi": 0,
+  "ingressi_oggi": 1,
   "pnl_oggi": 0.0,
   "ultima_uscita": 1795447873.1891775,
   "bloccato": null

@@ -18935,3 +18935,7 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 16:16:06 INFO       (-0.5 r0.6 claude) Crypto Today: Bitcoin, Ethereum and XRP recovery stalls amid sticky risk-off sentiment - FXStreet
 18/12 16:16:06 INFO       (+0.2 r0.9 claude) Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27 - CCN.com
 18/12 16:16:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+18/12 16:31:26 INFO    === xrp_veloce (XRP-EUR) ===
+18/12 16:31:26 INFO    Prezzo 0.7209 | medie 0.713089/0.709138 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
+18/12 16:31:26 INFO       (-0.2 r0.9 claude) Uphold’s new XRP yield product could leave users waiting days to recover their tokens
+18/12 16:31:26 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
