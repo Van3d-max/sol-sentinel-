@@ -19318,3 +19318,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 05:45:53 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
 18/12 05:45:53 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull - Investing.com
 18/12 05:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+18/12 06:01:21 INFO    === btc_veloce (BTC-EUR) ===
+18/12 06:01:21 INFO    Prezzo 41736.08 | medie 41617.50/41706.60 trend GIU | notizie -0.02 su 91 (0 nuove, 0 da Claude) | 0.3s
+18/12 06:01:21 INFO       (-0.6 r0.9 claude) On the Chain: Bitcoin rally fades as ETF outflows top US$1 billion and Ethereum outperforms - Yahoo Finance Au
+18/12 06:01:21 INFO       (+0.7 r0.9 claude) 3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto
+18/12 06:01:21 INFO       (-0.5 r1.0 claude) Bitcoin pinned below $45k, set for weekly losses as crypto appetite remains dull - Investing.com
+18/12 06:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
