@@ -20269,3 +20269,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 23:01:22 INFO    Prezzo 1463.56 | medie 1460.24/1453.59 trend SU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 19/12 23:01:22 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
 19/12 23:01:22 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)
+19/12 23:16:04 INFO    === eth_veloce (ETH-EUR) ===
+19/12 23:16:04 INFO    Prezzo 1462.32 | medie 1461.53/1453.57 trend SU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
+19/12 23:16:04 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+19/12 23:16:04 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)
