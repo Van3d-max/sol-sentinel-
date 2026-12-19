@@ -19930,3 +19930,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 07:15:56 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 19/12 07:15:56 INFO       (-0.2 r0.9 claude) Bitcoin trades above $47k as custody risks reshape crypto market - Investing.com
 19/12 07:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+19/12 07:31:06 INFO    === btc_veloce (BTC-EUR) ===
+19/12 07:31:07 INFO    Prezzo 44119.27 | medie 44057.71/43983.29 trend SU | notizie -0.09 su 20 (0 nuove, 0 da Claude) | 0.2s
+19/12 07:31:07 INFO       (-0.2 r0.9 claude) Bitcoin users may need custodians to prove their wallets have quantum protection
+19/12 07:31:07 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
+19/12 07:31:07 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+19/12 07:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
