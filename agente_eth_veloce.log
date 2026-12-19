@@ -19772,3 +19772,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 04:15:54 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
 19/12 04:15:54 INFO       (+0.3 r1.0 claude) Ethereum Climbs 10.10% In Bullish Trade By Investing.com - Investing.com UK
 19/12 04:15:54 INFO    -> TIENI: trend su, notizie +0.16, stop 1443.68
+19/12 04:31:08 INFO    === eth_veloce (ETH-EUR) ===
+19/12 04:31:08 INFO    Prezzo 1459.32 | medie 1460.68/1450.52 trend SU | notizie +0.14 su 68 (1 nuove, 1 da Claude) | 0.2s
+19/12 04:31:08 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
+19/12 04:31:08 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 04:31:08 INFO       (+0.3 r1.0 claude) Ethereum Climbs 10.10% In Bullish Trade By Investing.com - Investing.com UK
+19/12 04:31:08 INFO    -> TIENI: trend su, notizie +0.14, stop 1443.68
