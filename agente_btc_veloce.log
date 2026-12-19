@@ -20086,3 +20086,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 13:46:00 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
 19/12 13:46:00 INFO       (+0.5 r0.8 claude) Bitcoin Climbs Back to $47,000 as Ether Jumps 10 Percent - www.trendingtopics.eu
 19/12 13:46:00 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)
+19/12 14:01:30 INFO    === btc_veloce (BTC-EUR) ===
+19/12 14:01:30 INFO    Prezzo 44360.08 | medie 44245.53/44170.74 trend SU | notizie -0.03 su 15 (0 nuove, 0 da Claude) | 0.1s
+19/12 14:01:30 INFO       (-0.2 r0.9 claude) Bitcoin users may need custodians to prove their wallets have quantum protection
+19/12 14:01:30 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
+19/12 14:01:30 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+19/12 14:01:30 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

@@ -19432,3 +19432,8 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 13:46:01 INFO       (-0.3 r1.0 claude) XRP’s Santa Rally Hopes Fade After a 46% Quarterly Drop, Whale Data Offers Hope - Coinpedia
 19/12 13:46:01 INFO       (-0.1 r1.0 claude) Key facts: XRP ETFs lose $36.12 million; amendment clears 80%; Evernorth holds 500 million+ - TradingView
 19/12 13:46:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 14:01:31 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 14:01:31 INFO    Prezzo 0.7444 | medie 0.746322/0.74669 trend GIU | notizie -0.03 su 2 (0 nuove, 0 da Claude) | 0.1s
+19/12 14:01:31 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
+19/12 14:01:31 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
+19/12 14:01:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
