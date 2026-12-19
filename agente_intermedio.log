@@ -5737,3 +5737,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 06:15:46 INFO       (-0.5 r0.8 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
 19/12 06:15:46 INFO       (-0.5 r0.9 claude) Solana Treasury Company Faces $548 Million Loss: Is the SOL Accumulation Strategy Failing? - Coinpaper
 19/12 06:15:46 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 07:15:50 INFO    === intermedio (SOL-EUR) ===
+19/12 07:15:51 INFO    Trend superiore (ONE_DAY): GIU
+19/12 07:15:51 INFO    Prezzo 56.4700 | medie 54.0795/53.2684 trend SU | notizie +0.05 su 34 (0 nuove, 0 da Claude) | 0.4s
+19/12 07:15:51 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
+19/12 07:15:51 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Crypto Briefing
+19/12 07:15:51 INFO       (-0.5 r0.8 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
+19/12 07:15:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

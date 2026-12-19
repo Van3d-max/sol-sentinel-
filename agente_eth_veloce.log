@@ -19839,3 +19839,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 07:01:13 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
 19/12 07:01:13 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 19/12 07:01:13 INFO    -> ATTENDI: obiettivo +1.49% sotto il minimo +2.20% (commissioni)
+19/12 07:15:54 INFO    === eth_veloce (ETH-EUR) ===
+19/12 07:15:54 INFO    Prezzo 1467.95 | medie 1463.39/1461.86 trend SU | notizie +0.09 su 66 (5 nuove, 5 da Claude) | 0.3s
+19/12 07:15:54 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
+19/12 07:15:54 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 07:15:54 INFO       (+0.3 r0.9 claude) IRS Drops 30% Withholding on Ethereum (ETH) Staking Rewards for Foreigners - Cryptonews.net
+19/12 07:15:54 INFO    -> ATTENDI: obiettivo +1.43% sotto il minimo +2.20% (commissioni)
