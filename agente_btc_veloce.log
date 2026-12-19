@@ -19912,3 +19912,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 06:31:04 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 19/12 06:31:04 INFO       (+0.2 r0.5 claude) Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News
 19/12 06:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+19/12 06:45:55 INFO    === btc_veloce (BTC-EUR) ===
+19/12 06:45:55 INFO    Prezzo 44060.91 | medie 43990.75/43979.89 trend SU | notizie -0.10 su 92 (0 nuove, 0 da Claude) | 0.3s
+19/12 06:45:55 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 06:45:55 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
+19/12 06:45:55 INFO       (+0.2 r0.5 claude) Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News
+19/12 06:45:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
