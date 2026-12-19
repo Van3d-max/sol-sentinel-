@@ -5765,3 +5765,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 10:15:53 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
 19/12 10:15:53 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Crypto Briefing
 19/12 10:15:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 11:15:54 INFO    === intermedio (SOL-EUR) ===
+19/12 11:15:54 INFO    Trend superiore (ONE_DAY): GIU
+19/12 11:15:54 INFO    Prezzo 56.1500 | medie 55.0455/53.5928 trend SU | notizie +0.03 su 37 (1 nuove, 1 da Claude) | 0.3s
+19/12 11:15:54 INFO       (+0.4 r0.9 claude) Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape? - Coinpedia
+19/12 11:15:54 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Cryptonews.net
+19/12 11:15:54 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
+19/12 11:15:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -27648,3 +27648,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 11:01:18 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
 19/12 11:01:18 INFO       (-0.2 r0.6 claude) Forward Industries Reports $548M Annual Loss and Restructures $177.5M Debt to Protect Solana Treasury - Crowdf
 19/12 11:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 11:15:53 INFO    === veloce (SOL-EUR) ===
+19/12 11:15:54 INFO    Prezzo 56.1500 | medie 56.3278/56.3943 trend GIU | notizie +0.03 su 37 (1 nuove, 1 da Claude) | 0.3s
+19/12 11:15:54 INFO       (+0.4 r0.9 claude) Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape? - Coinpedia
+19/12 11:15:54 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Cryptonews.net
+19/12 11:15:54 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
+19/12 11:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

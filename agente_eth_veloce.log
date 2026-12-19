@@ -19935,3 +19935,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 11:01:20 INFO       (+0.6 r0.9 claude) Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - TradingView
 19/12 11:01:20 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
 19/12 11:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 11:15:54 INFO    === eth_veloce (ETH-EUR) ===
+19/12 11:15:55 INFO    Prezzo 1468.91 | medie 1468.33/1470.32 trend GIU | notizie +0.21 su 56 (0 nuove, 0 da Claude) | 0.3s
+19/12 11:15:55 INFO       (+0.7 r0.9 claude) Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Stocktwits
+19/12 11:15:55 INFO       (+0.5 r1.0 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - CoinGape
+19/12 11:15:55 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
+19/12 11:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
