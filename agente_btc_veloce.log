@@ -20008,3 +20008,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 10:31:10 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 19/12 10:31:10 INFO       (+0.6 r0.9 claude) Bitcoin Retakes $47,000 as Record 14-Day Fear Streak Ends - PrimeXBT
 19/12 10:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 10:45:53 INFO    === btc_veloce (BTC-EUR) ===
+19/12 10:45:53 INFO    Prezzo 44101.20 | medie 44066.40/44102.60 trend GIU | notizie -0.03 su 90 (3 nuove, 3 da Claude) | 0.1s
+19/12 10:45:53 INFO       (+0.6 r1.0 claude) Will Crypto Go Back Up? Bitcoin Rises 5.5% - Bitcoin Foundation
+19/12 10:45:53 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 10:45:53 INFO       (+0.6 r0.9 claude) Bitcoin Retakes $47,000 as Record 14-Day Fear Streak Ends - PrimeXBT
+19/12 10:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista

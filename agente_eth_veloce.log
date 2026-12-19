@@ -19923,3 +19923,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 10:31:09 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
 19/12 10:31:09 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
 19/12 10:31:09 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
+19/12 10:45:51 INFO    === eth_veloce (ETH-EUR) ===
+19/12 10:45:51 INFO    Prezzo 1467.13 | medie 1469.26/1469.68 trend GIU | notizie +0.16 su 58 (0 nuove, 0 da Claude) | 0.2s
+19/12 10:45:51 INFO       (+0.6 r0.9 claude) Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - TradingView
+19/12 10:45:51 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
+19/12 10:45:51 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 10:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
