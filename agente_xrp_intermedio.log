@@ -5903,3 +5903,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 17:45:52 INFO       (+0.3 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - 24/7 Wall St.
 19/12 17:45:52 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 19/12 17:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 18:45:57 INFO    === xrp_intermedio (XRP-EUR) ===
+19/12 18:45:58 INFO    Trend superiore (ONE_DAY): GIU
+19/12 18:45:58 INFO    Prezzo 0.7401 | medie 0.73986/0.72546 trend SU | notizie +0.10 su 34 (0 nuove, 0 da Claude) | 1.4s
+19/12 18:45:58 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
+19/12 18:45:58 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+19/12 18:45:58 INFO       (+0.2 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - Yahoo Finance
+19/12 18:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
