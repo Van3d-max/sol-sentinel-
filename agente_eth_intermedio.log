@@ -5819,3 +5819,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 07:15:54 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
 19/12 07:15:54 INFO       (+0.3 r0.9 claude) IRS Drops 30% Withholding on Ethereum (ETH) Staking Rewards for Foreigners - Cryptonews.net
 19/12 07:15:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 08:15:48 INFO    === eth_intermedio (ETH-EUR) ===
+19/12 08:15:48 INFO    Trend superiore (ONE_DAY): GIU
+19/12 08:15:48 INFO    Prezzo 1484.64 | medie 1420.97/1377.10 trend SU | notizie +0.11 su 63 (0 nuove, 0 da Claude) | 0.3s
+19/12 08:15:48 INFO       (+0.7 r0.9 claude) Ethereum Jumps More Than 9%, Tops $1,550 as Short Liquidations Surge - bloomingbit
+19/12 08:15:48 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 08:15:48 INFO       (+0.2 r0.9 claude) Are investors starting to shift from Bitcoin to Ethereum? - Latest news from Azerbaijan
+19/12 08:15:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
