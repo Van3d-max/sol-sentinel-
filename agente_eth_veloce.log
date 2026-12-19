@@ -19663,3 +19663,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 00:01:29 INFO       (-0.2 r0.8 claude) Ethereum (ETH) Whale Who Bought at $4,752 Now Sits on a $96M Loss - Cryptonews.net
 19/12 00:01:29 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
 19/12 00:01:29 INFO    -> TIENI: trend su, notizie +0.05, stop 1380.46
+19/12 00:15:55 INFO    === eth_veloce (ETH-EUR) ===
+19/12 00:15:55 INFO    Prezzo 1427.56 | medie 1423.86/1413.12 trend SU | notizie +0.06 su 5 (0 nuove, 0 da Claude) | 0.2s
+19/12 00:15:55 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+19/12 00:15:55 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
+19/12 00:15:55 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+19/12 00:15:55 INFO    -> TIENI: trend su, notizie +0.06, stop 1380.46

@@ -5763,3 +5763,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 18/12 23:16:16 INFO       (-0.3 r0.6 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
 18/12 23:16:16 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
 18/12 23:16:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 00:15:55 INFO    === eth_intermedio (ETH-EUR) ===
+19/12 00:15:55 INFO    Trend superiore (ONE_DAY): GIU
+19/12 00:15:55 INFO    Prezzo 1427.56 | medie 1370.23/1350.31 trend SU | notizie +0.06 su 5 (0 nuove, 0 da Claude) | 0.3s
+19/12 00:15:55 INFO       (+0.4 r0.6 claude) Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital
+19/12 00:15:55 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
+19/12 00:15:55 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+19/12 00:15:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
