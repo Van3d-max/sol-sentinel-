@@ -19684,3 +19684,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 22:01:17 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
 19/12 22:01:17 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 19/12 22:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 22:15:52 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 22:15:52 INFO    Prezzo 0.7426 | medie 0.742178/0.74349 trend GIU | notizie -0.02 su 33 (2 nuove, 2 da Claude) | 0.3s
+19/12 22:15:52 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+19/12 22:15:52 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
+19/12 22:15:52 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+19/12 22:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
