@@ -18490,3 +18490,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 01:01:19 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
 19/12 01:01:19 INFO       (+0.1 r0.4 claude) Could a $1,000 Investment in Shiba Inu, Pepe, or TRUMP Meme Coin Still Become $10,000? - 24/7 Wall St.
 19/12 01:01:19 INFO    -> ATTENDI: obiettivo +1.02% sotto il minimo +2.20% (commissioni)
+19/12 01:15:56 INFO    === shib_veloce (SHIB-EUR) ===
+19/12 01:15:56 INFO    Prezzo 3.08e-06 | medie 3.04222e-06/3.02714e-06 trend SU | notizie +0.03 su 6 (1 nuove, 1 da Claude) | 0.2s
+19/12 01:15:56 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+19/12 01:15:56 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
+19/12 01:15:56 INFO       (+0.1 r0.4 claude) Could a $1,000 Investment in Shiba Inu, Pepe, or TRUMP Meme Coin Still Become $10,000? - 24/7 Wall St.
+19/12 01:15:56 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
