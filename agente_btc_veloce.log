@@ -19990,3 +19990,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 09:45:49 INFO       (+0.6 r0.9 claude) Bitcoin Retakes $47,000 as Record 14-Day Fear Streak Ends - PrimeXBT
 19/12 09:45:49 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 19/12 09:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+19/12 10:01:44 INFO    === btc_veloce (BTC-EUR) ===
+19/12 10:01:44 INFO    Prezzo 44062.77 | medie 44153.85/44089.63 trend SU | notizie -0.08 su 90 (0 nuove, 0 da Claude) | 0.3s
+19/12 10:01:44 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 10:01:44 INFO       (+0.6 r0.9 claude) Bitcoin Retakes $47,000 as Record 14-Day Fear Streak Ends - PrimeXBT
+19/12 10:01:44 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
+19/12 10:01:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
