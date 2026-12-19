@@ -19472,3 +19472,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 15:31:26 INFO       (+0.3 r0.5 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
 19/12 15:31:26 INFO       (+0.5 r0.7 claude) Cayman Islands Regulator Adds Ripple to Bank Payment Systems List Alongside SWIFT and Fedwire - BigGo Finance
 19/12 15:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 15:46:10 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 15:46:10 INFO    Prezzo 0.748 | medie 0.7472/0.747295 trend GIU | notizie +0.08 su 37 (2 nuove, 2 da Claude) | 0.2s
+19/12 15:46:10 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
+19/12 15:46:10 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+19/12 15:46:10 INFO       (+0.3 r0.5 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
+19/12 15:46:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
