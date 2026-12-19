@@ -27681,3 +27681,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:46:05 INFO       (+0.3 r1.0 claude) Solana rises over 8% as bullish momentum brings price near key resistance - Traders Union
 19/12 12:46:05 INFO       (+0.4 r0.9 claude) Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape? - Coinpedia
 19/12 12:46:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 13:01:21 INFO    === veloce (SOL-EUR) ===
+19/12 13:01:22 INFO    Prezzo 56.4900 | medie 56.4344/56.4333 trend SU | notizie -0.01 su 35 (0 nuove, 0 da Claude) | 0.3s
+19/12 13:01:22 INFO       (-0.4 r0.9 claude) Key facts: Solana SOL Strategies sold 69,000 SOL; spot ETFs had no net flows since Monday - TradingView
+19/12 13:01:22 INFO       (+0.3 r1.0 claude) Solana rises over 8% as bullish momentum brings price near key resistance - Traders Union
+19/12 13:01:22 INFO       (+0.4 r0.9 claude) Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape? - Coinpedia
+19/12 13:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
