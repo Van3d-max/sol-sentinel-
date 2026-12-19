@@ -20104,3 +20104,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 14:31:35 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
 19/12 14:31:35 INFO       (+0.5 r0.9 claude) Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear - FinanceFeeds
 19/12 14:31:35 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
+19/12 14:46:14 INFO    === btc_veloce (BTC-EUR) ===
+19/12 14:46:14 INFO    Prezzo 44370.52 | medie 44287.20/44209.47 trend SU | notizie +0.07 su 73 (3 nuove, 3 da Claude) | 0.3s
+19/12 14:46:14 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - Cryptonews.net
+19/12 14:46:14 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
+19/12 14:46:14 INFO       (-0.5 r0.9 claude) Bitcoin Faces Continued Pressure In 2027 As Analysts Cut Price Forecasts After Difficult Year - Arise News
+19/12 14:46:14 INFO    -> ATTENDI: obiettivo +0.89% sotto il minimo +2.20% (commissioni)
