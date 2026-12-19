@@ -5019,3 +5019,19 @@
 19/12 15:46:06 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 19/12 15:46:06 INFO       (+0.6 r0.9 claude) Key facts: Ethereum ETF inflows repeat; shorts fuel rally; Foundation eyes quantum defense - TradingView
 19/12 15:46:06 INFO    -> ATTENDI: trend giornaliero non rialzista
+19/12 16:46:49 INFO    === eth_lento (ETH-EUR) ===
+19/12 16:46:59 ERROR   [eth_lento] errore nel controllo: 400 Client Error: Bad Request for url: https://api.coinbase.com/api/v3/brokerage/market/products/ETH-EUR/candles?start=1787270400&end=1797638400&granularity=ONE_DAY&limit=120
+Traceback (most recent call last):
+  File "/home/runner/work/sol-sentinel-/sol-sentinel-/giro.py", line 210, in main
+    A.Agente(cfg, A.BrokerSimulato(mercato, cfg["commissione_taker"]), mercato, stato).controllo(notizie)
+  File "/home/runner/work/sol-sentinel-/sol-sentinel-/agente.py", line 202, in controllo
+    cand = self.m.candele(tr.get("candela", "ONE_DAY"), tr.get("secondi", 86400), 120)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sol-sentinel-/sol-sentinel-/agente.py", line 85, in candele
+    dati = self._get("/candles", start=fine - quante * secondi, end=fine,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/sol-sentinel-/sol-sentinel-/agente.py", line 66, in _get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://api.coinbase.com/api/v3/brokerage/market/products/ETH-EUR/candles?start=1787270400&end=1797638400&granularity=ONE_DAY&limit=120

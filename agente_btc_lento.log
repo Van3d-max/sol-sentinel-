@@ -5026,3 +5026,9 @@
 19/12 15:46:08 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
 19/12 15:46:08 INFO       (+0.5 r0.9 claude) Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear - FinanceFeeds
 19/12 15:46:08 INFO    -> ATTENDI: trend giornaliero non rialzista
+19/12 16:47:01 INFO    === btc_lento (BTC-EUR) ===
+19/12 16:47:01 INFO    Prezzo 44231.29 | medie 43129.80/48718.37 trend GIU | notizie -0.06 su 99 (2 nuove, 2 da Claude) | 0.4s
+19/12 16:47:01 INFO       (+0.8 r0.9 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk
+19/12 16:47:01 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - Cryptonews.net
+19/12 16:47:01 INFO       (-0.6 r0.7 claude) Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing
+19/12 16:47:01 INFO    -> ATTENDI: trend giornaliero non rialzista
