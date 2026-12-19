@@ -19960,3 +19960,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 08:31:32 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 19/12 08:31:32 INFO       (-0.2 r0.6 claude) BiT Global Moves 115,000 BTC of Wrapped Bitcoin (WBTC) Reserves to Shield Against Quantum Computing Risks - Cr
 19/12 08:31:32 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+19/12 08:45:52 INFO    === btc_veloce (BTC-EUR) ===
+19/12 08:45:52 INFO    Prezzo 44182.88 | medie 44186.19/44067.18 trend SU | notizie -0.13 su 91 (1 nuove, 1 da Claude) | 0.2s
+19/12 08:45:52 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 08:45:52 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
+19/12 08:45:52 INFO       (-0.2 r0.6 claude) Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback - Crypto News
+19/12 08:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
