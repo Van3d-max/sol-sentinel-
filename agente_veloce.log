@@ -27708,3 +27708,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 14:01:29 INFO    === veloce (SOL-EUR) ===
 19/12 14:01:29 INFO    Prezzo 56.5100 | medie 56.4922/56.4157 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 19/12 14:01:29 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
+19/12 14:15:55 INFO    === veloce (SOL-EUR) ===
+19/12 14:15:55 INFO    Prezzo 56.5800 | medie 56.4689/56.4119 trend SU | notizie +0.05 su 33 (2 nuove, 2 da Claude) | 0.1s
+19/12 14:15:55 INFO       (-0.4 r0.9 claude) Key facts: Solana SOL Strategies sold 69,000 SOL; spot ETFs had no net flows since Monday - TradingView
+19/12 14:15:55 INFO       (+0.5 r0.4 claude) Crypto market shows signs of recovery as Ethereum and Solana outpace Bitcoin - Latest news from Azerbaijan
+19/12 14:15:55 INFO       (+0.3 r1.0 claude) Solana rises over 8% as bullish momentum brings price near key resistance - Traders Union
+19/12 14:15:55 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
