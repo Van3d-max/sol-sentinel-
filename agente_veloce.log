@@ -27924,3 +27924,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 20:45:50 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
 19/12 20:45:50 INFO       (-0.2 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold - CryptoSlate
 19/12 20:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 21:01:12 INFO    === veloce (SOL-EUR) ===
+19/12 21:01:12 INFO    Prezzo 56.1500 | medie 56.0756/56.3252 trend GIU | notizie +0.06 su 27 (0 nuove, 0 da Claude) | 0.2s
+19/12 21:01:12 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
+19/12 21:01:12 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
+19/12 21:01:12 INFO       (-0.2 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold - CryptoSlate
+19/12 21:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista

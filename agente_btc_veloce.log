@@ -20254,3 +20254,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 20:45:53 INFO       (+0.8 r0.9 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk
 19/12 20:45:53 INFO       (-0.6 r0.8 claude) Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin - Benzinga
 19/12 20:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 21:01:15 INFO    === btc_veloce (BTC-EUR) ===
+19/12 21:01:15 INFO    Prezzo 44020.71 | medie 44004.72/44113.81 trend GIU | notizie -0.02 su 61 (2 nuove, 2 da Claude) | 0.2s
+19/12 21:01:15 INFO       (+0.6 r1.0 claude) Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune
+19/12 21:01:15 INFO       (+0.8 r0.9 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk
+19/12 21:01:15 INFO       (-0.3 r1.0 claude) Bitcoin price prediction 2027: Why Mike McGlone sees BTC USD crashing to $10,000 despite today's rebound t - T
+19/12 21:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
