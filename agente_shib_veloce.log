@@ -18745,3 +18745,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:32:00 INFO    === shib_veloce (SHIB-EUR) ===
 19/12 12:32:00 INFO    Prezzo 3.11e-06 | medie 3.12889e-06/3.12476e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 19/12 12:32:00 INFO    -> ATTENDI: obiettivo +0.79% sotto il minimo +2.20% (commissioni)
+19/12 12:46:12 INFO    === shib_veloce (SHIB-EUR) ===
+19/12 12:46:13 INFO    Prezzo 3.11e-06 | medie 3.12889e-06/3.12476e-06 trend SU | notizie +0.03 su 7 (0 nuove, 0 da Claude) | 0.3s
+19/12 12:46:13 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
+19/12 12:46:13 INFO       (-0.4 r1.0 claude) +80 Billion Shiba Inu (SHIB) in 24 Hours Added to Exchange as SHIB to Enter the Weekend - TradingView
+19/12 12:46:13 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+19/12 12:46:13 INFO    -> ATTENDI: obiettivo +0.79% sotto il minimo +2.20% (commissioni)

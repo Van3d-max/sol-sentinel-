@@ -19402,3 +19402,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:31:50 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
 19/12 12:31:50 INFO       (+0.2 r0.9 claude) Gemini’s thin XRP order book raises concerns over another potential price spike
 19/12 12:31:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+19/12 12:46:12 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 12:46:12 INFO    Prezzo 0.7457 | medie 0.747567/0.747395 trend SU | notizie -0.03 su 32 (0 nuove, 0 da Claude) | 0.3s
+19/12 12:46:12 INFO       (+0.5 r0.7 claude) Cayman Islands Regulator Adds Ripple to Bank Payment Systems List Alongside SWIFT and Fedwire - BigGo Finance
+19/12 12:46:12 INFO       (-0.3 r1.0 claude) XRP’s Santa Rally Hopes Fade After a 46% Quarterly Drop, Whale Data Offers Hope - Coinpedia
+19/12 12:46:12 INFO       (-0.1 r1.0 claude) Key facts: XRP ETFs lose $36.12 million; amendment clears 80%; Evernorth holds 500 million+ - TradingView
+19/12 12:46:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
