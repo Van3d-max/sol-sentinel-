@@ -20194,3 +20194,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 18:15:50 INFO       (+0.8 r0.9 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk
 19/12 18:15:50 INFO       (-0.6 r0.7 claude) Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing
 19/12 18:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+19/12 18:31:26 INFO    === btc_veloce (BTC-EUR) ===
+19/12 18:31:26 INFO    Prezzo 43782.33 | medie 44210.15/44235.09 trend GIU | notizie -0.08 su 63 (3 nuove, 3 da Claude) | 0.3s
+19/12 18:31:26 INFO       (-0.6 r0.8 claude) Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin - Benzinga
+19/12 18:31:26 INFO       (-0.5 r0.9 claude) Bitcoin realized cap posts record $64.4 billion 30-day drop, analyst says - Cryptonews.net
+19/12 18:31:26 INFO       (+0.3 r1.0 claude) Bitcoin Price Tops $47K as Santa Claus Rally Hopes Eye $50K - CoinMarketCap
+19/12 18:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
