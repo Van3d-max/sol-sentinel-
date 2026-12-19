@@ -18787,3 +18787,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 14:16:00 INFO       (-0.4 r1.0 claude) +80 Billion Shiba Inu (SHIB) in 24 Hours Added to Exchange as SHIB to Enter the Weekend - TradingView
 19/12 14:16:00 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
 19/12 14:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 14:31:36 INFO    === shib_veloce (SHIB-EUR) ===
+19/12 14:31:37 INFO    Prezzo 3.1e-06 | medie 3.11889e-06/3.12619e-06 trend GIU | notizie +0.03 su 5 (0 nuove, 0 da Claude) | 0.3s
+19/12 14:31:37 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
+19/12 14:31:37 INFO       (-0.4 r1.0 claude) +80 Billion Shiba Inu (SHIB) in 24 Hours Added to Exchange as SHIB to Enter the Weekend - TradingView
+19/12 14:31:37 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+19/12 14:31:37 INFO    -> ATTENDI: trend 15 minuti non rialzista
