@@ -1,33 +1,8 @@
 {
-  "pos": {
-    "apertura": "2026-12-19T03:30:23+01:00",
-    "quantita": 0.06780956019292299,
-    "entrata": 1465.87,
-    "costo": 100.00000000000001,
-    "comm": 0.6,
-    "sl": 1443.6787043658217,
-    "sl_limite": 1429.2419173221633,
-    "id_stop": null,
-    "tp": 1499.1569434512674,
-    "ordini": [
-      "paper-e767b209"
-    ],
-    "notizie": 0.098,
-    "dibattito": "Il trend \u00e8 confermato dalle medie mobili e la volatilit\u00e0 giornaliera contenuta (ATR circa 11) con spot senza leva limita il rischio, quindi l'operazione \u00e8 accettabile purch\u00e9 la dimensione della posizione resti modesta e venga definito uno stop-loss.",
-    "ctx": {
-      "ora": 3,
-      "giorno": 5,
-      "notizie": 0.098,
-      "distanza_media_pct": 2.137,
-      "forza_trend_pct": 1.311,
-      "atr_pct": 0.757,
-      "obiettivo_pct": 2.27,
-      "stop_pct": 1.513
-    }
-  },
+  "pos": null,
   "giorno": "2026-12-19",
   "ingressi_oggi": 1,
-  "pnl_oggi": 1.7094846888963389,
-  "ultima_uscita": 1797641153.7615836,
+  "pnl_oggi": 1.0671349061734503,
+  "ultima_uscita": 1797659151.1141999,
   "bloccato": null
 }

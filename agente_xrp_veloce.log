@@ -19239,3 +19239,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 05:31:08 INFO       (+0.1 r1.0 claude) XRP Climbs 3.81% to $0.79 as Short Covering, Not Fresh Demand, Drives the Bounce - BigGo Finance
 19/12 05:31:08 INFO       (+0.3 r0.9 claude) XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - Coinpaper
 19/12 05:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+19/12 05:45:52 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 05:45:52 INFO    Prezzo 0.7438 | medie 0.741244/0.739062 trend SU | notizie -0.02 su 26 (0 nuove, 0 da Claude) | 0.2s
+19/12 05:45:52 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop - FXEmpire
+19/12 05:45:52 INFO       (+0.1 r1.0 claude) XRP Climbs 3.81% to $0.79 as Short Covering, Not Fresh Demand, Drives the Bounce - BigGo Finance
+19/12 05:45:52 INFO       (+0.3 r0.9 claude) XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - Coinpaper
+19/12 05:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
