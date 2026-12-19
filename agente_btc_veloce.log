@@ -19966,3 +19966,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 08:45:52 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 19/12 08:45:52 INFO       (-0.2 r0.6 claude) Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback - Crypto News
 19/12 08:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+19/12 09:01:17 INFO    === btc_veloce (BTC-EUR) ===
+19/12 09:01:17 INFO    Prezzo 44117.52 | medie 44187.07/44074.19 trend SU | notizie -0.12 su 91 (2 nuove, 2 da Claude) | 0.2s
+19/12 09:01:17 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 09:01:17 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
+19/12 09:01:17 INFO       (-0.2 r0.6 claude) Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback - Crypto News
+19/12 09:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
