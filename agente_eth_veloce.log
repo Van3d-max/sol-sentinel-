@@ -20243,3 +20243,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 21:46:02 INFO       (+0.3 r1.0 claude) Ethereum Pushes Past $1,540 Breakout Level as $1.71K-$1.84K Supply Wall Looms - BigGo Finance
 19/12 21:46:02 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 19/12 21:46:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 22:01:11 INFO    === eth_veloce (ETH-EUR) ===
+19/12 22:01:12 INFO    Prezzo 1462.67 | medie 1454.57/1454.50 trend SU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.4s
+19/12 22:01:12 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+19/12 22:01:12 INFO    -> ATTENDI: obiettivo +1.11% sotto il minimo +2.20% (commissioni)
