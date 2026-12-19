@@ -19714,3 +19714,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 02:01:25 INFO       rialzista: Il prezzo (1463,51) è sopra la media mobile a 10 giorni (1444,8) e a 30 giorni (1429,52), e il flusso di ETF registra il migliore afflusso giornaliero dal 4 novembre.
 19/12 02:01:25 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,039), con titoli negativi su un possibile crollo sotto 1.000 $ e su deflussi di RWA verso altre blockchain, e il vantaggio tecnico sulle medie è modesto.
 19/12 02:01:25 INFO    -> BLOCCATO DAL DIBATTITO: Il quadro tecnico è solo moderatamente positivo, le notizie sono contrastanti e quasi neutrali, quindi l'evidenza a favore dell'acquisto spot è troppo debole per giustificare l'esposizione.
+19/12 02:15:54 INFO    === eth_veloce (ETH-EUR) ===
+19/12 02:15:54 INFO    Prezzo 1466.85 | medie 1450.07/1432.54 trend SU | notizie +0.10 su 67 (0 nuove, 0 da Claude) | 0.2s
+19/12 02:15:54 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 02:15:54 INFO       (+0.4 r1.0 claude) Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net
+19/12 02:15:54 INFO       (-0.2 r1.0 claude) Ethereum Price Prediction – Will ETH Crash Below $1,000 Before the End of 2026? - Coinpedia
+19/12 02:15:58 INFO       rialzista: Il prezzo (1466,85) è sopra la media mobile a 10 periodi (1450,07) e a 30 periodi (1432,54), segnalando un trend di breve termine positivo, con l'afflusso di 49,3 milioni di dollari negli ETF ETH a sostenere la domanda.
+19/12 02:15:58 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,101), il titolo del +10% potrebbe indicare un movimento già esteso, il titolo previsionale sul possibile crollo sotto 1.000 dollari segnala rischio di ribasso, e non sono definiti stop-loss né obiettivi.
+19/12 02:15:58 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono deboli: il sentiment delle notizie è quasi neutro, i titoli sono contrastanti e il rialzo recente appare esteso, quindi non si giustifica un ingresso spot senza un livello di stop-loss e un obiettivo chiari.

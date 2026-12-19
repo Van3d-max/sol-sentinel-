@@ -5807,3 +5807,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 01:15:52 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
 19/12 01:15:52 INFO       (-0.4 r0.7 claude) Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warre
 19/12 01:15:52 INFO    -> ATTENDI: trend orario non rialzista
+19/12 02:15:59 INFO    === btc_intermedio (BTC-EUR) ===
+19/12 02:16:00 INFO    Trend superiore (ONE_DAY): GIU
+19/12 02:16:00 INFO    Prezzo 44168.15 | medie 42320.15/42297.41 trend SU | notizie -0.19 su 92 (0 nuove, 0 da Claude) | 0.3s
+19/12 02:16:00 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 02:16:00 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+19/12 02:16:00 INFO       (-0.4 r0.7 claude) Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warre
+19/12 02:16:00 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
