@@ -18811,3 +18811,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 15:16:14 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
 19/12 15:16:14 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
 19/12 15:16:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 15:31:27 INFO    === shib_veloce (SHIB-EUR) ===
+19/12 15:31:27 INFO    Prezzo 3.1e-06 | medie 3.11222e-06/3.12476e-06 trend GIU | notizie -0.14 su 5 (0 nuove, 0 da Claude) | 0.2s
+19/12 15:31:27 INFO       (-0.3 r1.0 claude) Shiba Inu fell 41.6% in Q4 2026 through Dec. 19, its biggest fourth-quarter loss since launching in 2021. - Pl
+19/12 15:31:27 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
+19/12 15:31:27 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+19/12 15:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
