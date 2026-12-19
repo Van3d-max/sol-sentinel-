@@ -5779,3 +5779,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:15:59 INFO       (-0.3 r1.0 claude) XRP’s Santa Rally Hopes Fade After a 46% Quarterly Drop, Whale Data Offers Hope - Coinpedia
 19/12 12:15:59 INFO       (-0.1 r1.0 claude) Key facts: XRP ETFs lose $36.12 million; amendment clears 80%; Evernorth holds 500 million+ - TradingView
 19/12 12:15:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 13:16:11 INFO    === xrp_intermedio (XRP-EUR) ===
+19/12 13:16:12 INFO    Trend superiore (ONE_DAY): GIU
+19/12 13:16:12 INFO    Prezzo 0.7476 | medie 0.73578/0.723516 trend SU | notizie -0.03 su 31 (1 nuove, 1 da Claude) | 0.4s
+19/12 13:16:12 INFO       (+0.5 r0.7 claude) Cayman Islands Regulator Adds Ripple to Bank Payment Systems List Alongside SWIFT and Fedwire - BigGo Finance
+19/12 13:16:12 INFO       (-0.3 r1.0 claude) XRP’s Santa Rally Hopes Fade After a 46% Quarterly Drop, Whale Data Offers Hope - Coinpedia
+19/12 13:16:12 INFO       (-0.1 r1.0 claude) Key facts: XRP ETFs lose $36.12 million; amendment clears 80%; Evernorth holds 500 million+ - TradingView
+19/12 13:16:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

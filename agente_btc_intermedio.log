@@ -5884,3 +5884,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:15:56 INFO       (-0.6 r0.9 claude) Bitcoin Braced For ‘Devastating’ Crypto Attack As ‘Extreme Fear’ Fuels Price Panic - Forbes
 19/12 12:15:56 INFO       (-0.3 r1.0 claude) Will Bitcoin Crash in 2027? What the Data Says. - The Motley Fool
 19/12 12:15:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 13:16:09 INFO    === btc_intermedio (BTC-EUR) ===
+19/12 13:16:09 INFO    Trend superiore (ONE_DAY): GIU
+19/12 13:16:09 INFO    Prezzo 44323.39 | medie 43615.21/42739.62 trend SU | notizie +0.10 su 82 (3 nuove, 3 da Claude) | 0.5s
+19/12 13:16:09 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - Cryptonews.net
+19/12 13:16:09 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
+19/12 13:16:09 INFO       (+0.5 r0.8 claude) Bitcoin Climbs Back to $47,000 as Ether Jumps 10 Percent - www.trendingtopics.eu
+19/12 13:16:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
