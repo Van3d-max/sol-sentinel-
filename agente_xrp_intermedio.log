@@ -5924,3 +5924,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 20:45:54 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 19/12 20:45:54 INFO       (+0.2 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - Yahoo Finance
 19/12 20:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 21:46:06 INFO    === xrp_intermedio (XRP-EUR) ===
+19/12 21:46:06 INFO    Trend superiore (ONE_DAY): GIU
+19/12 21:46:06 INFO    Prezzo 0.7456 | medie 0.74234/0.72667 trend SU | notizie -0.03 su 2 (0 nuove, 0 da Claude) | 0.4s
+19/12 21:46:06 INFO       (-0.1 r0.6 claude) Flare is retiring two XRP payment routes at year-end. Which addresses change?
+19/12 21:46:06 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
+19/12 21:46:06 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

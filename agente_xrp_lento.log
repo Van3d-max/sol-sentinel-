@@ -5023,3 +5023,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 20:45:54 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 19/12 20:45:54 INFO       (+0.5 r0.7 claude) Cayman Islands Regulator Adds Ripple to Bank Payment Systems List Alongside SWIFT and Fedwire - BigGo Finance
 19/12 20:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista
+19/12 21:46:06 INFO    === xrp_lento (XRP-EUR) ===
+19/12 21:46:06 INFO    Prezzo 0.7456 | medie 0.71432/0.78158 trend GIU | notizie -0.06 su 2 (0 nuove, 0 da Claude) | 0.1s
+19/12 21:46:06 INFO       (-0.1 r0.6 claude) Flare is retiring two XRP payment routes at year-end. Which addresses change?
+19/12 21:46:06 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
+19/12 21:46:06 INFO    -> ATTENDI: trend giornaliero non rialzista

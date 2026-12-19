@@ -20272,3 +20272,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 21:31:10 INFO       (+0.1 r0.4 claude) Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills
 19/12 21:31:10 INFO       (+0.0 r0.7 claude) Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance
 19/12 21:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 21:46:04 INFO    === btc_veloce (BTC-EUR) ===
+19/12 21:46:05 INFO    Prezzo 44277.80 | medie 44089.26/44099.64 trend GIU | notizie -0.02 su 61 (2 nuove, 2 da Claude) | 0.3s
+19/12 21:46:05 INFO       (+0.6 r1.0 claude) Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune
+19/12 21:46:05 INFO       (+0.8 r0.9 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk
+19/12 21:46:05 INFO       (-0.3 r1.0 claude) Bitcoin price prediction 2027: Why Mike McGlone sees BTC USD crashing to $10,000 despite today's rebound t - T
+19/12 21:46:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
