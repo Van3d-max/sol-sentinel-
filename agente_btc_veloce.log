@@ -20140,3 +20140,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 16:01:27 INFO       (-0.2 r0.9 claude) Bitcoin users may need custodians to prove their wallets have quantum protection
 19/12 16:01:27 INFO       (-0.2 r0.5 claude) Texas adopts new power grid fees for Bitcoin miners, AI data centers
 19/12 16:01:27 INFO    -> ATTENDI: obiettivo +0.86% sotto il minimo +2.20% (commissioni)
+19/12 16:16:37 INFO    === btc_veloce (BTC-EUR) ===
+19/12 16:16:37 INFO    Prezzo 44231.29 | medie 44329.11/44280.82 trend SU | notizie -0.04 su 72 (7 nuove, 7 da Claude) | 0.1s
+19/12 16:16:37 INFO       (-0.6 r0.7 claude) Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing
+19/12 16:16:37 INFO       (-0.4 r0.9 claude) Are Bitcoin Whales Buying the Dip? VanEck’s Research Raises Serious Doubts - 24/7 Wall St.
+19/12 16:16:37 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - Cryptonews.net
+19/12 16:16:37 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
