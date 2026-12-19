@@ -20224,3 +20224,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 19:31:02 INFO       (-0.6 r0.8 claude) Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin - Benzinga
 19/12 19:31:02 INFO       (-0.5 r0.9 claude) Spot Bitcoin ETFs log $7.55 billion in net outflows in 2026 - Cryptonews.net
 19/12 19:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 19:45:53 INFO    === btc_veloce (BTC-EUR) ===
+19/12 19:45:53 INFO    Prezzo 44070.23 | medie 43986.57/44179.71 trend GIU | notizie -0.02 su 65 (3 nuove, 3 da Claude) | 0.2s
+19/12 19:45:53 INFO       (+0.6 r1.0 claude) Bitcoin jumps toward $47,000 as a short squeeze hits while fear stays extreme - Startup Fortune
+19/12 19:45:53 INFO       (+0.8 r0.9 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts - CoinDesk
+19/12 19:45:53 INFO       (-0.6 r0.8 claude) Michael Saylor's Net Worth Plunges to $2.9 Billion as Analyst Urges Strategy to Sell 350K Bitcoin - Benzinga
+19/12 19:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
