@@ -27672,3 +27672,6 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:15:51 INFO       (+0.3 r1.0 claude) Solana rises over 8% as bullish momentum brings price near key resistance - Traders Union
 19/12 12:15:51 INFO       (+0.4 r0.9 claude) Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape? - Coinpedia
 19/12 12:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 12:31:28 INFO    === veloce (SOL-EUR) ===
+19/12 12:31:29 INFO    Prezzo 56.5300 | medie 56.3744/56.4314 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+19/12 12:31:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
