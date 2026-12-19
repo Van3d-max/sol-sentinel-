@@ -4923,3 +4923,9 @@
 18/12 23:46:04 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
 18/12 23:46:04 INFO       (+0.5 r1.0 claude) Ethereum Price Forecast: ETH holds above $1,400 as ETF inflows return - FXStreet
 18/12 23:46:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+19/12 00:45:53 INFO    === eth_lento (ETH-EUR) ===
+19/12 00:45:54 INFO    Prezzo 1444.50 | medie 1339.58/1428.93 trend GIU | notizie +0.09 su 92 (1 nuove, 1 da Claude) | 0.3s
+19/12 00:45:54 INFO       (+0.4 r1.0 claude) Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net
+19/12 00:45:54 INFO       (+0.5 r0.9 claude) Ethereum Price Forecast — ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - 
+19/12 00:45:54 INFO       (+0.5 r1.0 claude) Ethereum Price Forecast: ETH holds above $1,400 as ETF inflows return - FXStreet
+19/12 00:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista

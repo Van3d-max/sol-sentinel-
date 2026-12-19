@@ -19675,3 +19675,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 00:31:24 INFO       (-0.2 r1.0 claude) Ethereum Price Prediction – Will ETH Crash Below $1,000 Before the End of 2026? - Coinpedia
 19/12 00:31:24 INFO       (-0.2 r0.8 claude) Ethereum (ETH) Whale Who Bought at $4,752 Now Sits on a $96M Loss - Cryptonews.net
 19/12 00:31:24 INFO    -> TIENI: trend su, notizie +0.03, stop 1380.46
+19/12 00:45:53 INFO    === eth_veloce (ETH-EUR) ===
+19/12 00:45:53 INFO    Prezzo 1444.50 | medie 1426.30/1416.42 trend SU | notizie +0.04 su 71 (1 nuove, 1 da Claude) | 0.3s
+19/12 00:45:53 INFO       (+0.4 r1.0 claude) Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net
+19/12 00:45:53 INFO       (-0.2 r1.0 claude) Ethereum Price Prediction – Will ETH Crash Below $1,000 Before the End of 2026? - Coinpedia
+19/12 00:45:53 INFO       (-0.2 r0.8 claude) Ethereum (ETH) Whale Who Bought at $4,752 Now Sits on a $96M Loss - Cryptonews.net
+19/12 00:45:53 INFO    POSIZIONE CHIUSA (take profit): +1.71 EUR
+19/12 00:45:53 INFO    -> VENDUTO: take profit
