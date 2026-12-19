@@ -19139,3 +19139,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 01:15:54 INFO       (+0.3 r0.9 claude) XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - Coinpaper
 19/12 01:15:54 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - Cryptonews.net
 19/12 01:15:54 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)
+19/12 01:31:12 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 01:31:12 INFO    Prezzo 0.7355 | medie 0.726833/0.724005 trend SU | notizie +0.01 su 36 (0 nuove, 0 da Claude) | 0.3s
+19/12 01:31:12 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop - FXEmpire
+19/12 01:31:12 INFO       (+0.3 r0.9 claude) XRP Treasury Strategy Evolves as Evernorth Begins Generating Yield - Coinpaper
+19/12 01:31:12 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - Cryptonews.net
+19/12 01:31:12 INFO    -> ATTENDI: obiettivo +1.50% sotto il minimo +2.20% (commissioni)
