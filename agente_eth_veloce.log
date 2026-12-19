@@ -19730,3 +19730,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 02:30:23 INFO       rialzista: Il prezzo (1466,35) è sopra sia la media a 10 giorni (1454,49) sia quella a 30 giorni (1435,67), l'ETF ha registrato afflussi positivi e il punteggio delle notizie è leggermente positivo.
 19/12 02:30:23 INFO       ribassista: Il punteggio delle notizie è molto vicino a zero, uno dei titoli è un'analisi ribassista su un possibile crollo sotto 1.000 dollari, e il rialzo del 10% recente potrebbe indicare un movimento già esteso.
 19/12 02:30:23 INFO    -> COMPRA: trend su + notizie +0.10; Il trend è confermato dalle medie mobili e la volatilità giornaliera contenuta (ATR circa 11) con spot senza leva limita il rischio, quindi l'operazione è accettabile purché la dimensione della posizione resti modesta e venga definito uno stop-loss.
+19/12 02:45:49 INFO    === eth_veloce (ETH-EUR) ===
+19/12 02:45:49 INFO    Prezzo 1468.01 | medie 1459.36/1438.85 trend SU | notizie +0.12 su 68 (2 nuove, 2 da Claude) | 0.2s
+19/12 02:45:49 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 02:45:49 INFO       (+0.3 r1.0 claude) Ethereum Climbs 10.10% In Bullish Trade By Investing.com - Investing.com UK
+19/12 02:45:49 INFO       (+0.4 r1.0 claude) Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net
+19/12 02:45:49 INFO    -> TIENI: trend su, notizie +0.12, stop 1443.68
