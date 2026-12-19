@@ -27654,3 +27654,6 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 11:15:54 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Cryptonews.net
 19/12 11:15:54 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
 19/12 11:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 11:31:37 INFO    === veloce (SOL-EUR) ===
+19/12 11:31:37 INFO    Prezzo 56.4100 | medie 56.3100/56.3952 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+19/12 11:31:37 INFO    -> ATTENDI: trend 15 minuti non rialzista

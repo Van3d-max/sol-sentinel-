@@ -20026,3 +20026,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 11:15:57 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
 19/12 11:15:57 INFO       (-0.6 r0.9 claude) Bitcoin Braced For ‘Devastating’ Crypto Attack As ‘Extreme Fear’ Fuels Price Panic - Forbes
 19/12 11:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 11:31:49 INFO    === btc_veloce (BTC-EUR) ===
+19/12 11:31:49 INFO    Prezzo 44289.82 | medie 44113.97/44133.22 trend GIU | notizie -0.05 su 18 (0 nuove, 0 da Claude) | 0.2s
+19/12 11:31:49 INFO       (-0.2 r0.9 claude) Bitcoin users may need custodians to prove their wallets have quantum protection
+19/12 11:31:49 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
+19/12 11:31:49 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
+19/12 11:31:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
