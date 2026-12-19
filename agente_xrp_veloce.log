@@ -19702,3 +19702,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 22:45:56 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
 19/12 22:45:56 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
 19/12 22:45:56 INFO    -> ATTENDI: obiettivo +0.91% sotto il minimo +2.20% (commissioni)
+19/12 23:01:26 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 23:01:26 INFO    Prezzo 0.7435 | medie 0.743689/0.742876 trend SU | notizie +0.00 su 33 (1 nuove, 1 da Claude) | 0.3s
+19/12 23:01:26 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+19/12 23:01:26 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
+19/12 23:01:26 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
+19/12 23:01:26 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
