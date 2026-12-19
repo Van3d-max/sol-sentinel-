@@ -27633,3 +27633,6 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 10:15:53 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
 19/12 10:15:53 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Crypto Briefing
 19/12 10:15:53 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+19/12 10:31:07 INFO    === veloce (SOL-EUR) ===
+19/12 10:31:07 INFO    Prezzo 56.2300 | medie 56.4444/56.3995 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+19/12 10:31:07 INFO    -> ATTENDI: obiettivo +1.28% sotto il minimo +2.20% (commissioni)
