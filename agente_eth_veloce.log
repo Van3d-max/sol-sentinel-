@@ -19958,3 +19958,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 12:01:17 INFO       (+0.5 r1.0 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - CoinGape
 19/12 12:01:17 INFO       (+0.3 r0.9 claude) Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff - Crypto Briefing
 19/12 12:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 12:15:53 INFO    === eth_veloce (ETH-EUR) ===
+19/12 12:15:53 INFO    Prezzo 1466.45 | medie 1467.73/1470.57 trend GIU | notizie +0.18 su 52 (1 nuove, 1 da Claude) | 0.2s
+19/12 12:15:53 INFO       (+0.7 r0.9 claude) Ethereum Hits 2-Week High As ETF Inflows Return, S&P Ranks ETH Lowest-Risk Score - Yahoo Finance
+19/12 12:15:53 INFO       (+0.5 r1.0 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - CoinGape
+19/12 12:15:53 INFO       (+0.3 r0.9 claude) Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff - Crypto Briefing
+19/12 12:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
