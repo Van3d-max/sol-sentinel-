@@ -19894,3 +19894,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 05:45:52 INFO       (-0.5 r0.8 claude) Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yah
 19/12 05:45:52 INFO       (-0.6 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
 19/12 05:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+19/12 06:01:15 INFO    === btc_veloce (BTC-EUR) ===
+19/12 06:01:15 INFO    Prezzo 44084.86 | medie 43977.86/43906.42 trend SU | notizie -0.15 su 92 (1 nuove, 1 da Claude) | 0.2s
+19/12 06:01:15 INFO       (-0.5 r0.8 claude) Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yah
+19/12 06:01:15 INFO       (-0.6 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
+19/12 06:01:15 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+19/12 06:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
