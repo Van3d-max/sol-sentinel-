@@ -19736,3 +19736,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 02:45:49 INFO       (+0.3 r1.0 claude) Ethereum Climbs 10.10% In Bullish Trade By Investing.com - Investing.com UK
 19/12 02:45:49 INFO       (+0.4 r1.0 claude) Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net
 19/12 02:45:49 INFO    -> TIENI: trend su, notizie +0.12, stop 1443.68
+19/12 03:01:16 INFO    === eth_veloce (ETH-EUR) ===
+19/12 03:01:16 INFO    Prezzo 1457.56 | medie 1460.44/1441.08 trend SU | notizie +0.11 su 68 (0 nuove, 0 da Claude) | 0.2s
+19/12 03:01:16 INFO       (+0.7 r1.0 claude) Ethereum Climbs 10% In Bullish Trade - Investing.com
+19/12 03:01:16 INFO       (+0.3 r1.0 claude) Ethereum Climbs 10.10% In Bullish Trade By Investing.com - Investing.com UK
+19/12 03:01:16 INFO       (+0.4 r1.0 claude) Ethereum (ETH) ETF Inflows Hit $49.3M, Best Day Since November 4 - Cryptonews.net
+19/12 03:01:16 INFO    -> TIENI: trend su, notizie +0.11, stop 1443.68

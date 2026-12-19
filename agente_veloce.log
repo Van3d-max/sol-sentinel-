@@ -27465,3 +27465,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 02:45:47 INFO       (-0.5 r0.9 claude) Solana Treasury Company Faces $548 Million Loss: Is the SOL Accumulation Strategy Failing? - Coinpaper
 19/12 02:45:47 INFO       (-0.3 r0.7 claude) Forward Industries reports $548M loss — Reality check for Solana DATs? - AMBCrypto
 19/12 02:45:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+19/12 03:01:16 INFO    === veloce (SOL-EUR) ===
+19/12 03:01:16 INFO    Prezzo 55.5200 | medie 55.6644/54.9271 trend SU | notizie -0.06 su 33 (0 nuove, 0 da Claude) | 0.2s
+19/12 03:01:16 INFO       (-0.5 r0.8 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
+19/12 03:01:16 INFO       (-0.5 r0.9 claude) Solana Treasury Company Faces $548 Million Loss: Is the SOL Accumulation Strategy Failing? - Coinpaper
+19/12 03:01:16 INFO       (-0.3 r0.7 claude) Forward Industries reports $548M loss — Reality check for Solana DATs? - AMBCrypto
+19/12 03:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
