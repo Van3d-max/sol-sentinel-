@@ -27627,3 +27627,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 10:01:42 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Crypto Briefing
 19/12 10:01:42 INFO       (-0.5 r0.8 claude) BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - Coinpedia
 19/12 10:01:42 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
+19/12 10:15:53 INFO    === veloce (SOL-EUR) ===
+19/12 10:15:53 INFO    Prezzo 56.3300 | medie 56.4944/56.3938 trend SU | notizie +0.13 su 37 (1 nuove, 1 da Claude) | 0.2s
+19/12 10:15:53 INFO       (+0.4 r0.9 claude) Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape? - Coinpedia
+19/12 10:15:53 INFO       (+0.4 r0.9 claude) Solana advances while buyers maintain dominance despite overbought conditions - Traders Union
+19/12 10:15:53 INFO       (-0.2 r0.7 claude) Aptos CEO says Solana’s validator count makes a post-quantum switch hard - Crypto Briefing
+19/12 10:15:53 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)

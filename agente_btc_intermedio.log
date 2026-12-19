@@ -5863,3 +5863,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 09:15:58 INFO       (+0.3 r0.9 claude) Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 19/12 09:15:58 INFO       (-0.2 r0.6 claude) Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback - Crypto News
 19/12 09:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 10:15:57 INFO    === btc_intermedio (BTC-EUR) ===
+19/12 10:15:58 INFO    Trend superiore (ONE_DAY): GIU
+19/12 10:15:58 INFO    Prezzo 44037.77 | medie 43322.56/42612.42 trend SU | notizie +0.03 su 90 (4 nuove, 4 da Claude) | 0.2s
+19/12 10:15:58 INFO       (+0.6 r1.0 claude) Will Crypto Go Back Up? Bitcoin Rises 5.5% - Bitcoin Foundation
+19/12 10:15:58 INFO       (+0.4 r1.0 claude) Bitcoin Eyes $50K as Bullish Pattern Emerges: Here’s What Traders Need to Watch - Coinpedia
+19/12 10:15:58 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 10:15:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
