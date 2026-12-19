@@ -5593,3 +5593,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 08:15:52 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
 19/12 08:15:52 INFO       (+0.1 r0.4 claude) Could a $1,000 Investment in Shiba Inu, Pepe, or TRUMP Meme Coin Still Become $10,000? - 24/7 Wall St.
 19/12 08:15:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 09:16:01 INFO    === shib_intermedio (SHIB-EUR) ===
+19/12 09:16:01 INFO    Trend superiore (ONE_DAY): GIU
+19/12 09:16:01 INFO    Prezzo 3.14e-06 | medie 3.041e-06/3.0002e-06 trend SU | notizie +0.04 su 8 (0 nuove, 0 da Claude) | 0.3s
+19/12 09:16:01 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
+19/12 09:16:01 INFO       (-0.4 r1.0 claude) +80 Billion Shiba Inu (SHIB) in 24 Hours Added to Exchange as SHIB to Enter the Weekend - TradingView
+19/12 09:16:01 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+19/12 09:16:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
