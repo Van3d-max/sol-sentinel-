@@ -27986,3 +27986,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 23:31:04 INFO       (+0.2 r0.9 claude) Solana President Refutes 'Blockchain Dying', Says Tech Is Evolving - Cryptonews.net
 19/12 23:31:04 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
 19/12 23:31:04 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
+19/12 23:46:01 INFO    === veloce (SOL-EUR) ===
+19/12 23:46:01 INFO    Prezzo 56.6100 | medie 56.4822/56.2714 trend SU | notizie +0.11 su 29 (2 nuove, 2 da Claude) | 0.3s
+19/12 23:46:01 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
+19/12 23:46:01 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
+19/12 23:46:01 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
+19/12 23:46:01 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)

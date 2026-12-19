@@ -5119,3 +5119,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 22:45:52 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 19/12 22:45:52 INFO       (+0.6 r0.9 claude) Key facts: Ethereum ETF inflows repeat; shorts fuel rally; Foundation eyes quantum defense - TradingView
 19/12 22:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista
+19/12 23:46:04 INFO    === eth_lento (ETH-EUR) ===
+19/12 23:46:04 INFO    Prezzo 1466.34 | medie 1339.58/1428.93 trend GIU | notizie +0.13 su 66 (2 nuove, 2 da Claude) | 0.1s
+19/12 23:46:04 INFO       (-0.5 r1.0 claude) 22,590 Ethereum (ETH) Hit Binance From Abraxas Capital, Most of It Borrowed - Cryptonews.net
+19/12 23:46:04 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
+19/12 23:46:04 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
+19/12 23:46:04 INFO    -> ATTENDI: trend giornaliero non rialzista
