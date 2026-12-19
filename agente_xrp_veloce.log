@@ -19478,3 +19478,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 15:46:10 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 19/12 15:46:10 INFO       (+0.3 r0.5 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
 19/12 15:46:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 16:01:28 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 16:01:29 INFO    Prezzo 0.7473 | medie 0.747644/0.747338 trend SU | notizie +0.08 su 37 (1 nuove, 1 da Claude) | 0.3s
+19/12 16:01:29 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
+19/12 16:01:29 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+19/12 16:01:29 INFO       (+0.3 r0.5 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
+19/12 16:01:29 INFO    -> ATTENDI: obiettivo +0.82% sotto il minimo +2.20% (commissioni)

@@ -20134,3 +20134,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 15:46:08 INFO       (+0.7 r1.0 claude) Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
 19/12 15:46:08 INFO       (+0.5 r0.9 claude) Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear - FinanceFeeds
 19/12 15:46:08 INFO    -> ATTENDI: obiettivo +0.84% sotto il minimo +2.20% (commissioni)
+19/12 16:01:26 INFO    === btc_veloce (BTC-EUR) ===
+19/12 16:01:27 INFO    Prezzo 44255.97 | medie 44340.07/44280.20 trend SU | notizie +0.04 su 10 (1 nuove, 1 da Claude) | 0.3s
+19/12 16:01:27 INFO       (+0.1 r0.4 claude) Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills
+19/12 16:01:27 INFO       (-0.2 r0.9 claude) Bitcoin users may need custodians to prove their wallets have quantum protection
+19/12 16:01:27 INFO       (-0.2 r0.5 claude) Texas adopts new power grid fees for Bitcoin miners, AI data centers
+19/12 16:01:27 INFO    -> ATTENDI: obiettivo +0.86% sotto il minimo +2.20% (commissioni)

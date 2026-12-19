@@ -20044,3 +20044,7 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 15:46:06 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 19/12 15:46:06 INFO       (+0.5 r1.0 claude) Ethereum Price $1,561: 9% Jump Leads Saturday Crypto Rally - FinanceFeeds
 19/12 15:46:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 16:01:24 INFO    === eth_veloce (ETH-EUR) ===
+19/12 16:01:24 INFO    Prezzo 1464.48 | medie 1465.06/1465.49 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+19/12 16:01:24 INFO       (+0.1 r0.4 claude) Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit
+19/12 16:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
