@@ -19033,3 +19033,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 22:31:08 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
 19/12 22:31:08 INFO       (+0.1 r0.4 claude) Could a $1,000 Investment in Shiba Inu, Pepe, or TRUMP Meme Coin Still Become $10,000? - 24/7 Wall St.
 19/12 22:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 22:45:57 INFO    === shib_veloce (SHIB-EUR) ===
+19/12 22:45:57 INFO    Prezzo 3.09e-06 | medie 3.07778e-06/3.09857e-06 trend GIU | notizie +0.04 su 4 (0 nuove, 0 da Claude) | 0.1s
+19/12 22:45:57 INFO       (+0.2 r0.4 claude) Pepe Is Up 50% in 2 Weeks. Is Its Recovery a Sign of What's Coming for Dogecoin and Shiba Inu? - 24/7 Wall St.
+19/12 22:45:57 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
+19/12 22:45:57 INFO       (+0.1 r0.4 claude) Could a $1,000 Investment in Shiba Inu, Pepe, or TRUMP Meme Coin Still Become $10,000? - 24/7 Wall St.
+19/12 22:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista

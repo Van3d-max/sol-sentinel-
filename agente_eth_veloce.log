@@ -20259,3 +20259,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 22:31:04 INFO       (+0.3 r1.0 claude) Ethereum Pushes Past $1,540 Breakout Level as $1.71K-$1.84K Supply Wall Looms - BigGo Finance
 19/12 22:31:04 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 19/12 22:31:04 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
+19/12 22:45:52 INFO    === eth_veloce (ETH-EUR) ===
+19/12 22:45:52 INFO    Prezzo 1464.48 | medie 1458.86/1453.60 trend SU | notizie +0.12 su 36 (1 nuove, 1 da Claude) | 0.2s
+19/12 22:45:52 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
+19/12 22:45:52 INFO       (-0.2 r0.6 claude) Aave Eyes $53M Treasury to Cover Kelp ETH Debt - Briefs Finance
+19/12 22:45:52 INFO       (+0.3 r1.0 claude) Ethereum Pushes Past $1,540 Breakout Level as $1.71K-$1.84K Supply Wall Looms - BigGo Finance
+19/12 22:45:52 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
