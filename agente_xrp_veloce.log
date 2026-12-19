@@ -19621,3 +19621,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 19:15:53 INFO       (-0.1 r0.6 claude) Flare is retiring two XRP payment routes at year-end. Which addresses change?
 19/12 19:15:53 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
 19/12 19:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+19/12 19:31:02 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 19:31:02 INFO    Prezzo 0.7422 | medie 0.7447/0.745786 trend GIU | notizie -0.04 su 2 (0 nuove, 0 da Claude) | 0.1s
+19/12 19:31:02 INFO       (-0.1 r0.6 claude) Flare is retiring two XRP payment routes at year-end. Which addresses change?
+19/12 19:31:02 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
+19/12 19:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
