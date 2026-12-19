@@ -19762,3 +19762,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 00:15:57 INFO       (-0.7 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
 19/12 00:15:57 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
 19/12 00:15:57 INFO    -> ATTENDI: notizia shock: Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
+19/12 00:31:26 INFO    === btc_veloce (BTC-EUR) ===
+19/12 00:31:26 INFO    Prezzo 42916.71 | medie 42882.45/42832.89 trend SU | notizie -0.21 su 96 (1 nuove, 1 da Claude) | 0.3s
+19/12 00:31:26 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 00:31:26 INFO       (-0.7 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com
+19/12 00:31:26 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+19/12 00:31:26 INFO    -> ATTENDI: notizia shock: Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg.com

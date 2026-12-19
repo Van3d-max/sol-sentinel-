@@ -18472,3 +18472,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 00:15:59 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
 19/12 00:15:59 INFO       (+0.0 r0.3 claude) What $1,000 in Shiba Inu, Stellar or Chainlink 5 Years Ago Is Worth Today - 24/7 Wall St.
 19/12 00:15:59 INFO    -> ATTENDI: obiettivo +0.81% sotto il minimo +2.20% (commissioni)
+19/12 00:31:30 INFO    === shib_veloce (SHIB-EUR) ===
+19/12 00:31:30 INFO    Prezzo 3.03e-06 | medie 3.02222e-06/3.01143e-06 trend SU | notizie +0.01 su 4 (0 nuove, 0 da Claude) | 0.3s
+19/12 00:31:30 INFO       (+0.4 r1.0 claude) Unknown Shiba Inu Whale Grabs 122.8 Billion SHIB Ahead of Potential Santa Rally - TradingView
+19/12 00:31:30 INFO       (-1.0 r1.0 claude) Shiba Inu weekly forecast: Downside bias remains while resistance at $0.00000328 limits recovery - Traders Uni
+19/12 00:31:30 INFO       (+0.0 r0.3 claude) What $1,000 in Shiba Inu, Stellar or Chainlink 5 Years Ago Is Worth Today - 24/7 Wall St.
+19/12 00:31:30 INFO    -> ATTENDI: obiettivo +0.81% sotto il minimo +2.20% (commissioni)
