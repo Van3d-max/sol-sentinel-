@@ -5083,3 +5083,9 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://api.coinbase.com/api/v3/brokerage/market/products/ETH-EUR/candles?start=1787270400&end=1797638400&granularity=ONE_DAY&limit=120
+19/12 17:45:50 INFO    === eth_lento (ETH-EUR) ===
+19/12 17:45:50 INFO    Prezzo 1463.91 | medie 1339.58/1428.93 trend GIU | notizie +0.17 su 79 (0 nuove, 0 da Claude) | 0.1s
+19/12 17:45:50 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
+19/12 17:45:50 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
+19/12 17:45:50 INFO       (+0.6 r0.9 claude) Key facts: Ethereum ETF inflows repeat; shorts fuel rally; Foundation eyes quantum defense - TradingView
+19/12 17:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista

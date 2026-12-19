@@ -5896,3 +5896,10 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://api.coinbase.com/api/v3/brokerage/market/products/XRP-EUR/candles?start=1797267600&end=1797699600&granularity=ONE_HOUR&limit=120
+19/12 17:45:52 INFO    === xrp_intermedio (XRP-EUR) ===
+19/12 17:45:52 INFO    Trend superiore (ONE_DAY): GIU
+19/12 17:45:52 INFO    Prezzo 0.7473 | medie 0.73986/0.72546 trend SU | notizie +0.14 su 35 (0 nuove, 0 da Claude) | 0.2s
+19/12 17:45:52 INFO       (+0.4 r1.0 claude) XRP Price Prediction: XRP Rebounds 23% From December Low, Bulls Target $1 - Coinpaper
+19/12 17:45:52 INFO       (+0.3 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - 24/7 Wall St.
+19/12 17:45:52 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+19/12 17:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
