@@ -19287,3 +19287,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 07:31:09 INFO       (+0.1 r1.0 claude) XRP Posts a +4.33% Move With Turnover at 1.10x Median in CMC Data - CoinMarketCap
 19/12 07:31:09 INFO       (+0.1 r1.0 claude) XRP Climbs 3.81% to $0.79 as Short Covering, Not Fresh Demand, Drives the Bounce - BigGo Finance
 19/12 07:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+19/12 07:45:54 INFO    === xrp_veloce (XRP-EUR) ===
+19/12 07:45:54 INFO    Prezzo 0.7456 | medie 0.743/0.741495 trend SU | notizie -0.01 su 27 (0 nuove, 0 da Claude) | 0.2s
+19/12 07:45:54 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Null XRP ETF Inflows Sentiment Sets Stage for 10% Drop - FXEmpire
+19/12 07:45:54 INFO       (+0.1 r1.0 claude) XRP Posts a +4.33% Move With Turnover at 1.10x Median in CMC Data - CoinMarketCap
+19/12 07:45:54 INFO       (+0.2 r0.9 claude) 'A Really Big' Upgrade for XRP Ledger: Ripple Veteran Proposes 85% Cut in Calculation Time - Cryptonews.net
+19/12 07:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
