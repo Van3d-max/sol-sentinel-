@@ -19828,3 +19828,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 19/12 03:01:17 INFO       (-0.6 r0.9 claude) Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion
 19/12 03:01:17 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates
 19/12 03:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+19/12 03:16:21 INFO    === btc_veloce (BTC-EUR) ===
+19/12 03:16:21 INFO    Prezzo 43832.59 | medie 43897.48/43364.95 trend SU | notizie -0.18 su 90 (0 nuove, 0 da Claude) | 0.2s
+19/12 03:16:21 INFO       (-0.5 r0.9 claude) Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative - Bloomberg
+19/12 03:16:21 INFO       (-0.6 r0.9 claude) Watch Bitcoin Paper Losses Top $400 Billion After Painful Rout - Bloomberg
+19/12 03:16:21 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On? - Benzinga
+19/12 03:16:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
