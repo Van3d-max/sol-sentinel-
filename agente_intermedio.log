@@ -5917,3 +5917,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 19:45:49 INFO       (-0.5 r0.9 claude) Nasdaq-Listed SOL Strategies Plans Another Solana Sale to Repay Debt - Kriptofoni
 19/12 19:45:49 INFO       (+0.5 r0.9 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
 19/12 19:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+19/12 20:45:50 INFO    === intermedio (SOL-EUR) ===
+19/12 20:45:51 INFO    Trend superiore (ONE_DAY): GIU
+19/12 20:45:51 INFO    Prezzo 56.1700 | medie 56.1220/54.0930 trend SU | notizie +0.06 su 30 (1 nuove, 1 da Claude) | 0.5s
+19/12 20:45:51 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
+19/12 20:45:51 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
+19/12 20:45:51 INFO       (-0.2 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold - CryptoSlate
+19/12 20:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
