@@ -20782,3 +20782,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 19:31:06 INFO       (-0.5 r0.9 claude) Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
 20/12 19:31:06 INFO       (+0.3 r1.0 claude) Bitcoin climbs 8.6% from December 16 low while open interest slips - Cryptonews.net
 20/12 19:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+20/12 19:45:57 INFO    === btc_veloce (BTC-EUR) ===
+20/12 19:45:57 INFO    Prezzo 43958.63 | medie 43867.28/43695.62 trend SU | notizie -0.17 su 64 (0 nuove, 0 da Claude) | 0.3s
+20/12 19:45:57 INFO       (-0.6 r0.7 claude) Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026 - Bitcoin News
+20/12 19:45:57 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
+20/12 19:45:57 INFO       (-0.4 r0.8 claude) Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning - Bitcoin News
+20/12 19:45:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)

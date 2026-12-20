@@ -20162,3 +20162,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 19:31:07 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
 20/12 19:31:07 INFO       (-0.1 r1.0 claude) XRP December Odds Put a Return to $1 at 7% - Bitcoin Foundation
 20/12 19:31:08 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
+20/12 19:45:59 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 19:45:59 INFO    Prezzo 0.7397 | medie 0.738144/0.735405 trend SU | notizie +0.04 su 27 (2 nuove, 2 da Claude) | 0.3s
+20/12 19:45:59 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
+20/12 19:45:59 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
+20/12 19:45:59 INFO       (-0.3 r0.9 claude) XRP to $1? December Prediction Odds Drop to 7% - TradingView
+20/12 19:46:00 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
