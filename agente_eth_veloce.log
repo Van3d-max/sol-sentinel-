@@ -20686,3 +20686,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 18:01:17 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
 20/12 18:01:17 INFO       (+0.3 r0.6 claude) Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Cr
 20/12 18:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 18:15:48 INFO    === eth_veloce (ETH-EUR) ===
+20/12 18:15:48 INFO    Prezzo 1448.43 | medie 1448.19/1447.57 trend SU | notizie +0.08 su 33 (1 nuove, 1 da Claude) | 0.2s
+20/12 18:15:48 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
+20/12 18:15:48 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 18:15:48 INFO       (+0.3 r0.6 claude) Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Cr
+20/12 18:15:48 INFO    -> ATTENDI: obiettivo +1.49% sotto il minimo +2.20% (commissioni)

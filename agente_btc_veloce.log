@@ -20746,3 +20746,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 18:01:18 INFO       (+0.2 r0.9 claude) BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows
 20/12 18:01:18 INFO       (-0.2 r0.6 claude) Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss
 20/12 18:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+20/12 18:15:50 INFO    === btc_veloce (BTC-EUR) ===
+20/12 18:15:50 INFO    Prezzo 43824.26 | medie 43773.06/43724.79 trend SU | notizie -0.21 su 64 (5 nuove, 5 da Claude) | 0.3s
+20/12 18:15:50 INFO       (-0.5 r0.9 claude) Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
+20/12 18:15:50 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
+20/12 18:15:50 INFO       (-0.4 r0.8 claude) CleanSpark Liquidates $372M in Bitcoin (BTC) to Accelerate 585 MW Texas Data Center Expansion - Crowdfund Insi
+20/12 18:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
