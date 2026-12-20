@@ -28496,3 +28496,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 23:31:02 INFO       (-0.4 r0.9 claude) Solana’s $59.53 rebound remains capped by a bearish daily trend - Cryptonews.net
 20/12 23:31:02 INFO       (+0.3 r0.8 claude) Bitcoin, Ethereum and Solana Race to Go Quantum-Resistant — Solana Moves Rollout Up to February - BigGo Financ
 20/12 23:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 23:45:47 INFO    === veloce (SOL-EUR) ===
+20/12 23:45:47 INFO    Prezzo 55.5700 | medie 55.5078/56.0705 trend GIU | notizie +0.11 su 22 (0 nuove, 0 da Claude) | 0.2s
+20/12 23:45:47 INFO       (+0.4 r0.8 claude) Zelle’s Solana Demo Previewed Cross-Border Payments - The Defiant
+20/12 23:45:47 INFO       (-0.4 r0.9 claude) Solana’s $59.53 rebound remains capped by a bearish daily trend - Cryptonews.net
+20/12 23:45:47 INFO       (+0.3 r0.8 claude) Bitcoin, Ethereum and Solana Race to Go Quantum-Resistant — Solana Moves Rollout Up to February - BigGo Financ
+20/12 23:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista

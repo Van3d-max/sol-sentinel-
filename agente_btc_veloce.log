@@ -20872,3 +20872,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 23:31:06 INFO       (-0.6 r1.0 claude) Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News
 20/12 23:31:06 INFO       (-0.5 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Cryptonews.net
 20/12 23:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 23:45:48 INFO    === btc_veloce (BTC-EUR) ===
+20/12 23:45:48 INFO    Prezzo 43400.00 | medie 43350.18/43636.29 trend GIU | notizie -0.21 su 64 (0 nuove, 0 da Claude) | 0.1s
+20/12 23:45:48 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
+20/12 23:45:48 INFO       (-0.6 r1.0 claude) Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News
+20/12 23:45:48 INFO       (-0.5 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Cryptonews.net
+20/12 23:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
