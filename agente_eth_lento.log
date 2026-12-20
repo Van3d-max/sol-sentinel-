@@ -5191,3 +5191,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 10:45:52 INFO       (-0.2 r0.7 claude) Tornado Cash Net Outflows Reach $118.30 Million After Ethereum Foundation BN254 Warning - PrimeXBT
 20/12 10:45:52 INFO       (+0.3 r0.9 claude) Ethereum (ETH) Wallets Can Go Quantum-Safe as Devs Lock In 2 Upgrades - Cryptonews.net
 20/12 10:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 11:45:53 INFO    === eth_lento (ETH-EUR) ===
+20/12 11:45:53 INFO    Prezzo 1455.66 | medie 1347.48/1424.43 trend GIU | notizie +0.06 su 66 (1 nuove, 1 da Claude) | 0.2s
+20/12 11:45:53 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 11:45:53 INFO       (+0.4 r0.9 claude) Bitcoin Falls 1.7% on the Week While Ethereum Alone Rebounds 6.8%, Year-End Santa Rally Hopes Fade - BigGo Fin
+20/12 11:45:53 INFO       (-0.5 r0.3 claude) Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News
+20/12 11:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista

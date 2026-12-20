@@ -6094,3 +6094,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 10:45:52 INFO       (+0.1 r0.9 claude) Ethereum plans quantum-resistant wallet upgrades without moving funds in 2027 - Crypto News
 20/12 10:45:52 INFO       (+0.1 r0.9 claude) Ethereum's Hegótá Fork Finalized: Wallets Can Retire Old Keys in Q1 2027, Migrate to Post-Quantum Without Movi
 20/12 10:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 11:45:53 INFO    === eth_intermedio (ETH-EUR) ===
+20/12 11:45:53 INFO    Trend superiore (ONE_DAY): GIU
+20/12 11:45:53 INFO    Prezzo 1455.66 | medie 1456.10/1434.01 trend SU | notizie +0.04 su 47 (1 nuove, 1 da Claude) | 0.4s
+20/12 11:45:53 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 11:45:53 INFO       (-0.5 r0.3 claude) Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News
+20/12 11:45:53 INFO       (-0.2 r0.7 claude) Tornado Cash Net Outflows Reach $118.30 Million After Ethereum Foundation BN254 Warning - PrimeXBT
+20/12 11:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

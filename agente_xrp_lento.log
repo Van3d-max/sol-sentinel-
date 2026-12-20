@@ -5106,3 +5106,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 10:45:57 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
 20/12 10:45:57 INFO       (-0.2 r0.9 claude) XRP Pushed Out of Top Three by Two Obscure Altcoins on South Korea's Largest Exchange - TradingView
 20/12 10:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 11:45:57 INFO    === xrp_lento (XRP-EUR) ===
+20/12 11:45:57 INFO    Prezzo 0.735 | medie 0.71393/0.777233 trend GIU | notizie -0.10 su 27 (0 nuove, 0 da Claude) | 0.1s
+20/12 11:45:57 INFO       (-0.6 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - BeInCrypto
+20/12 11:45:57 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 11:45:57 INFO       (-0.2 r0.9 claude) XRP Pushed Out of Top Three by Two Obscure Altcoins on South Korea's Largest Exchange - TradingView
+20/12 11:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -20554,3 +20554,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 11:31:14 INFO       (-0.5 r0.3 claude) Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News
 20/12 11:31:14 INFO       (-0.2 r0.7 claude) Tornado Cash Net Outflows Reach $118.30 Million After Ethereum Foundation BN254 Warning - PrimeXBT
 20/12 11:31:14 INFO    -> ATTENDI: obiettivo +0.92% sotto il minimo +2.20% (commissioni)
+20/12 11:45:52 INFO    === eth_veloce (ETH-EUR) ===
+20/12 11:45:53 INFO    Prezzo 1455.66 | medie 1453.12/1452.68 trend SU | notizie +0.04 su 47 (1 nuove, 1 da Claude) | 0.3s
+20/12 11:45:53 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 11:45:53 INFO       (-0.5 r0.3 claude) Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News
+20/12 11:45:53 INFO       (-0.2 r0.7 claude) Tornado Cash Net Outflows Reach $118.30 Million After Ethereum Foundation BN254 Warning - PrimeXBT
+20/12 11:45:53 INFO    -> ATTENDI: obiettivo +0.91% sotto il minimo +2.20% (commissioni)
