@@ -6053,3 +6053,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 04:45:55 INFO       (+0.3 r0.9 claude) Ethereum (ETH) Wallets Can Go Quantum-Safe as Devs Lock In 2 Upgrades - Cryptonews.net
 20/12 04:45:55 INFO       (-0.2 r0.9 claude) Ethereum Price Prediction: Could ETH Fall Below $1,000 in 2027? - CryptoRank
 20/12 04:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 05:45:51 INFO    === eth_intermedio (ETH-EUR) ===
+20/12 05:45:51 INFO    Trend superiore (ONE_DAY): GIU
+20/12 05:45:51 INFO    Prezzo 1446.66 | medie 1460.73/1419.36 trend SU | notizie +0.10 su 26 (0 nuove, 0 da Claude) | 0.3s
+20/12 05:45:51 INFO       (+0.4 r0.9 claude) Bitcoin Falls 1.7% on the Week While Ethereum Alone Rebounds 6.8%, Year-End Santa Rally Hopes Fade - BigGo Fin
+20/12 05:45:51 INFO       (+0.3 r0.9 claude) Ethereum (ETH) Wallets Can Go Quantum-Safe as Devs Lock In 2 Upgrades - Cryptonews.net
+20/12 05:45:51 INFO       (-0.2 r0.9 claude) Ethereum Price Prediction: Could ETH Fall Below $1,000 in 2027? - CryptoRank
+20/12 05:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

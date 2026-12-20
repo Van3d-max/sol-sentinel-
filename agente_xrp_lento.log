@@ -5070,3 +5070,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 04:45:56 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 20/12 04:45:56 INFO       (+0.3 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - 24/7 Wall St.
 20/12 04:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 05:45:55 INFO    === xrp_lento (XRP-EUR) ===
+20/12 05:45:55 INFO    Prezzo 0.7321 | medie 0.71393/0.777233 trend GIU | notizie -0.02 su 36 (0 nuove, 0 da Claude) | 0.1s
+20/12 05:45:55 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 05:45:55 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+20/12 05:45:55 INFO       (+0.3 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - 24/7 Wall St.
+20/12 05:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista

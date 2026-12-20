@@ -19861,3 +19861,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 05:31:17 INFO       (-0.1 r0.6 claude) Flare is retiring two XRP payment routes at year-end. Which addresses change?
 20/12 05:31:17 INFO       (-0.1 r0.9 claude) Why Evernorth needed 20 million more XRP just to stand still
 20/12 05:31:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 05:45:54 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 05:45:54 INFO    Prezzo 0.7321 | medie 0.732733/0.735043 trend GIU | notizie -0.01 su 22 (0 nuove, 0 da Claude) | 0.4s
+20/12 05:45:54 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 05:45:54 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
+20/12 05:45:54 INFO       (+0.3 r0.9 claude) An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now? - 24/7 Wall St.
+20/12 05:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

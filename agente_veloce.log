@@ -28120,3 +28120,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 05:31:15 INFO       (+0.2 r0.9 claude) Solana Opens Public Testnet for Post-Quantum Signing - The Defiant
 20/12 05:31:15 INFO       (+0.1 r0.9 claude) Solana Opens Edgenet to Test ML-DSA-44 Transaction Signatures - WEEX
 20/12 05:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 05:45:49 INFO    === veloce (SOL-EUR) ===
+20/12 05:45:49 INFO    Prezzo 55.5400 | medie 55.6078/55.8638 trend GIU | notizie +0.01 su 25 (1 nuove, 1 da Claude) | 0.3s
+20/12 05:45:49 INFO       (-0.3 r0.9 claude) Standard Chartered Cuts Solana 2026 Target to $250, Ties Bull Case to Stablecoin Payments - BigGo Finance
+20/12 05:45:49 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
+20/12 05:45:49 INFO       (+0.2 r0.9 claude) Solana Opens Public Testnet for Post-Quantum Signing - The Defiant
+20/12 05:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
