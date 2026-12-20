@@ -5082,3 +5082,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 06:45:53 INFO       (+0.3 r0.5 claude) Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind? - U.Today
 20/12 06:45:53 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
 20/12 06:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 07:45:50 INFO    === xrp_lento (XRP-EUR) ===
+20/12 07:45:50 INFO    Prezzo 0.7339 | medie 0.71393/0.777233 trend GIU | notizie +0.00 su 37 (0 nuove, 0 da Claude) | 0.1s
+20/12 07:45:50 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 07:45:50 INFO       (+0.3 r0.5 claude) Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind? - U.Today
+20/12 07:45:50 INFO       (+0.5 r0.8 claude) UAE's Zand Bank Goes Live With Ripple Payments, RLUSD for Round-the-Clock Cross-Border Settlement - BigGo Fina
+20/12 07:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
