@@ -19261,3 +19261,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 08:15:56 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
 20/12 08:15:56 INFO       (+0.0 r1.0 claude) 138 Billion SHIB in 24 Hours: Shiba Inu Netflow Diverts From Market Trend - TradingView
 20/12 08:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 08:31:03 INFO    === shib_veloce (SHIB-EUR) ===
+20/12 08:31:04 INFO    Prezzo 3.04e-06 | medie 3.07e-06/3.0781e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+20/12 08:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
