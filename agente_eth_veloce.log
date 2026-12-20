@@ -20353,3 +20353,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 02:45:46 INFO       (+0.1 r0.9 claude) Base and Arbitrum Publish Post-Quantum Roadmaps, Ethereum Core Devs Set Two Migration EIPs for Hegotá - BigGo 
 20/12 02:45:46 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
 20/12 02:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 03:01:13 INFO    === eth_veloce (ETH-EUR) ===
+20/12 03:01:13 INFO    Prezzo 1450.62 | medie 1461.12/1462.35 trend GIU | notizie +0.14 su 31 (1 nuove, 1 da Claude) | 0.2s
+20/12 03:01:13 INFO       (+0.4 r0.9 claude) Bitcoin Falls 1.7% on the Week While Ethereum Alone Rebounds 6.8%, Year-End Santa Rally Hopes Fade - BigGo Fin
+20/12 03:01:13 INFO       (-0.5 r1.0 claude) 22,590 Ethereum (ETH) Hit Binance From Abraxas Capital, Most of It Borrowed - Cryptonews.net
+20/12 03:01:13 INFO       (+0.1 r0.9 claude) Base and Arbitrum Publish Post-Quantum Roadmaps, Ethereum Core Devs Set Two Migration EIPs for Hegotá - BigGo 
+20/12 03:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
