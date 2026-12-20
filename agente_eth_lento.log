@@ -5137,3 +5137,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 01:45:48 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
 20/12 01:45:48 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 20/12 01:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 02:45:46 INFO    === eth_lento (ETH-EUR) ===
+20/12 02:45:46 INFO    Prezzo 1453.58 | medie 1347.48/1424.43 trend GIU | notizie +0.13 su 58 (0 nuove, 0 da Claude) | 0.1s
+20/12 02:45:46 INFO       (-0.5 r1.0 claude) 22,590 Ethereum (ETH) Hit Binance From Abraxas Capital, Most of It Borrowed - Cryptonews.net
+20/12 02:45:46 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
+20/12 02:45:46 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
+20/12 02:45:46 INFO    -> ATTENDI: trend giornaliero non rialzista

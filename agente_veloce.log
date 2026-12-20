@@ -28052,3 +28052,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 02:31:01 INFO    Prezzo 55.8800 | medie 56.2611/56.3719 trend GIU | notizie -0.09 su 1 (0 nuove, 0 da Claude) | 0.2s
 20/12 02:31:01 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
 20/12 02:31:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 02:45:44 INFO    === veloce (SOL-EUR) ===
+20/12 02:45:45 INFO    Prezzo 55.8500 | medie 56.2144/56.3481 trend GIU | notizie +0.12 su 27 (0 nuove, 0 da Claude) | 0.3s
+20/12 02:45:45 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
+20/12 02:45:45 INFO       (+0.2 r0.9 claude) Solana Opens Public Testnet for Post-Quantum Signing - The Defiant
+20/12 02:45:45 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
+20/12 02:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
