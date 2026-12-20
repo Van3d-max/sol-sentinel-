@@ -19509,3 +19509,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 20:15:52 INFO       (+0.1 r1.0 claude) Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test - TradingView
 20/12 20:15:52 INFO       (+0.0 r0.4 claude) How Much Dogecoin or Shiba Inu Do You Need for $100,000 at Their All-Time Highs? - 24/7 Wall St.
 20/12 20:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 20:46:48 INFO    === shib_veloce (SHIB-EUR) ===
+20/12 20:46:49 INFO    Prezzo 3.02e-06 | medie 2.99889e-06/3.01857e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+20/12 20:46:49 INFO    -> ATTENDI: trend 15 minuti non rialzista

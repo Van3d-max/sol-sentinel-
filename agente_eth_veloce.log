@@ -20738,3 +20738,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 20:15:47 INFO       (+0.3 r0.8 claude) Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
 20/12 20:15:47 INFO       (+0.2 r0.8 claude) Ethereum stablecoin market cap grows by $1 billion in 30 days, Token Terminal says - Crypto Briefing
 20/12 20:15:47 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
+20/12 20:46:22 INFO    === eth_veloce (ETH-EUR) ===
+20/12 20:46:23 INFO    Prezzo 1452.57 | medie 1454.66/1449.73 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+20/12 20:46:23 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+20/12 20:46:23 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
