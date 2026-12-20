@@ -6075,3 +6075,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 19:01:42 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
 20/12 19:01:42 INFO       (+0.2 r0.6 claude) XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall
 20/12 19:01:42 INFO    -> ATTENDI: trend orario non rialzista
+20/12 20:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+20/12 20:01:29 INFO    Trend superiore (ONE_DAY): GIU
+20/12 20:01:29 INFO    Prezzo 0.7386 | medie 0.7356/0.736798 trend GIU | notizie +0.04 su 29 (1 nuove, 1 da Claude) | 0.5s
+20/12 20:01:29 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
+20/12 20:01:29 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
+20/12 20:01:29 INFO       (-0.3 r0.9 claude) XRP to $1? December Prediction Odds Drop to 7% - TradingView
+20/12 20:01:29 INFO    -> ATTENDI: trend orario non rialzista

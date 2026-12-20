@@ -5911,3 +5911,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 19:01:43 INFO    Trend superiore (ONE_DAY): GIU
 20/12 19:01:43 INFO    Prezzo 3.02e-06 | medie 3.0485e-06/3.043e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 20/12 19:01:43 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 20:01:29 INFO    === shib_intermedio (SHIB-EUR) ===
+20/12 20:01:30 INFO    Trend superiore (ONE_DAY): GIU
+20/12 20:01:30 INFO    Prezzo 3.02e-06 | medie 3.0485e-06/3.043e-06 trend SU | notizie -0.05 su 5 (0 nuove, 0 da Claude) | 0.3s
+20/12 20:01:30 INFO       (-0.3 r0.9 claude) Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
+20/12 20:01:30 INFO       (+0.1 r1.0 claude) Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test - TradingView
+20/12 20:01:30 INFO       (+0.0 r0.4 claude) How Much Dogecoin or Shiba Inu Do You Need for $100,000 at Their All-Time Highs? - 24/7 Wall St.
+20/12 20:01:30 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
