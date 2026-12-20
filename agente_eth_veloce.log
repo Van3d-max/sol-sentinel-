@@ -20359,3 +20359,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 03:01:13 INFO       (-0.5 r1.0 claude) 22,590 Ethereum (ETH) Hit Binance From Abraxas Capital, Most of It Borrowed - Cryptonews.net
 20/12 03:01:13 INFO       (+0.1 r0.9 claude) Base and Arbitrum Publish Post-Quantum Roadmaps, Ethereum Core Devs Set Two Migration EIPs for Hegotá - BigGo 
 20/12 03:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 03:16:00 INFO    === eth_veloce (ETH-EUR) ===
+20/12 03:16:00 INFO    Prezzo 1444.05 | medie 1458.79/1461.43 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
+20/12 03:16:00 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+20/12 03:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
