@@ -20323,3 +20323,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 01:31:03 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
 20/12 01:31:03 INFO       (-0.2 r0.6 claude) Aave Eyes $53M Treasury to Cover Kelp ETH Debt - Briefs Finance
 20/12 01:31:03 INFO    -> ATTENDI: obiettivo +0.93% sotto il minimo +2.20% (commissioni)
+20/12 01:45:47 INFO    === eth_veloce (ETH-EUR) ===
+20/12 01:45:47 INFO    Prezzo 1465.39 | medie 1465.00/1462.27 trend SU | notizie +0.07 su 33 (1 nuove, 1 da Claude) | 0.3s
+20/12 01:45:47 INFO       (-0.5 r1.0 claude) 22,590 Ethereum (ETH) Hit Binance From Abraxas Capital, Most of It Borrowed - Cryptonews.net
+20/12 01:45:47 INFO       (+0.1 r0.9 claude) Base and Arbitrum Publish Post-Quantum Roadmaps, Ethereum Core Devs Set Two Migration EIPs for Hegotá - BigGo 
+20/12 01:45:47 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
+20/12 01:45:47 INFO    -> ATTENDI: obiettivo +0.95% sotto il minimo +2.20% (commissioni)
