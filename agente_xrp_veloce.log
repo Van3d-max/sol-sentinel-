@@ -20206,3 +20206,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 21:45:54 INFO       (+0.2 r0.8 claude) 'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net
 20/12 21:45:54 INFO       (+0.2 r0.6 claude) Dubai's New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? - 24/7 Wall St.
 20/12 21:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 22:01:37 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 22:01:37 INFO    Prezzo 0.7306 | medie 0.735122/0.736638 trend GIU | notizie +0.09 su 27 (1 nuove, 1 da Claude) | 0.3s
+20/12 22:01:37 INFO       (+0.3 r0.5 claude) Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? - Yahoo Finance
+20/12 22:01:37 INFO       (+0.2 r0.9 claude) XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? - 24/7 Wall St.
+20/12 22:01:37 INFO       (+0.2 r0.8 claude) 'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net
+20/12 22:01:37 INFO    -> ATTENDI: trend 15 minuti non rialzista

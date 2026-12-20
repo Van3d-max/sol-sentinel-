@@ -28454,3 +28454,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 21:45:49 INFO       (+0.4 r0.9 claude) Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days - Crypto Briefing
 20/12 21:45:49 INFO       (-0.2 r0.6 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
 20/12 21:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 22:01:30 INFO    === veloce (SOL-EUR) ===
+20/12 22:01:30 INFO    Prezzo 55.8200 | medie 56.3078/56.3971 trend GIU | notizie -0.03 su 27 (0 nuove, 0 da Claude) | 0.3s
+20/12 22:01:30 INFO       (-0.4 r0.9 claude) Solana’s $59.53 rebound remains capped by a bearish daily trend - Cryptonews.net
+20/12 22:01:30 INFO       (+0.4 r0.9 claude) Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days - Crypto Briefing
+20/12 22:01:30 INFO       (-0.2 r0.6 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 22:01:30 INFO    -> ATTENDI: trend 15 minuti non rialzista
