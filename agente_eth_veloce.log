@@ -20594,3 +20594,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 13:15:53 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
 20/12 13:15:53 INFO       (+0.2 r1.0 claude) Key facts: Ethereum ETFs drew $43 million; upgrade set for 2027; Glamsterdam live on Hoodi - TradingView
 20/12 13:15:53 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
+20/12 13:31:07 INFO    === eth_veloce (ETH-EUR) ===
+20/12 13:31:07 INFO    Prezzo 1472.96 | medie 1459.44/1455.79 trend SU | notizie +0.08 su 43 (0 nuove, 0 da Claude) | 0.3s
+20/12 13:31:07 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
+20/12 13:31:07 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 13:31:07 INFO       (+0.2 r1.0 claude) Key facts: Ethereum ETFs drew $43 million; upgrade set for 2027; Glamsterdam live on Hoodi - TradingView
+20/12 13:31:07 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)
