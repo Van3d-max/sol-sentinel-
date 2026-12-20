@@ -20506,3 +20506,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 07:15:56 INFO       (+0.4 r0.9 claude) Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
 20/12 07:15:56 INFO       (+0.3 r0.9 claude) Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT
 20/12 07:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 07:31:03 INFO    === btc_veloce (BTC-EUR) ===
+20/12 07:31:03 INFO    Prezzo 43537.72 | medie 43593.98/43578.40 trend SU | notizie -0.10 su 58 (1 nuove, 1 da Claude) | 0.1s
+20/12 07:31:03 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 07:31:03 INFO       (+0.4 r0.9 claude) Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
+20/12 07:31:03 INFO       (+0.3 r0.9 claude) Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT
+20/12 07:31:03 INFO    -> ATTENDI: notizia shock: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yaho
