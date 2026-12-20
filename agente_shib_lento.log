@@ -5000,3 +5000,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 18:01:22 INFO       (+0.1 r1.0 claude) Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test - TradingView
 20/12 18:01:22 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
 20/12 18:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 19:01:43 INFO    === shib_lento (SHIB-EUR) ===
+20/12 19:01:43 INFO    Prezzo 3.02e-06 | medie 2.978e-06/3.119e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+20/12 19:01:43 INFO    -> ATTENDI: trend giornaliero non rialzista

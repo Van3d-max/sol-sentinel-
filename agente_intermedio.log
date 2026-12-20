@@ -6064,3 +6064,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 18:01:15 INFO    Trend superiore (ONE_DAY): GIU
 20/12 18:01:15 INFO    Prezzo 56.2800 | medie 56.1500/55.7612 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 20/12 18:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 19:01:35 INFO    === intermedio (SOL-EUR) ===
+20/12 19:01:36 INFO    Trend superiore (ONE_DAY): GIU
+20/12 19:01:36 INFO    Prezzo 56.6200 | medie 56.1600/55.8402 trend SU | notizie +0.03 su 32 (1 nuove, 1 da Claude) | 0.5s
+20/12 19:01:36 INFO       (-0.2 r0.6 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 19:01:36 INFO       (+0.2 r0.6 claude) Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Cryptonews.net
+20/12 19:01:36 INFO       (+0.2 r0.6 claude) Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Crypto Briefing
+20/12 19:01:36 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
