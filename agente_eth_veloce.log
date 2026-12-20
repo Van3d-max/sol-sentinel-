@@ -20696,3 +20696,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 18:31:10 INFO    Prezzo 1447.37 | medie 1448.66/1446.49 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
 20/12 18:31:10 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 20/12 18:31:10 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)
+20/12 18:46:00 INFO    === eth_veloce (ETH-EUR) ===
+20/12 18:46:01 INFO    Prezzo 1455.91 | medie 1449.36/1445.32 trend SU | notizie +0.09 su 33 (2 nuove, 2 da Claude) | 0.3s
+20/12 18:46:01 INFO       (+0.2 r0.8 claude) Ethereum stablecoin market cap grows by $1 billion in 30 days, Token Terminal says - Crypto Briefing
+20/12 18:46:01 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
+20/12 18:46:01 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 18:46:01 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)

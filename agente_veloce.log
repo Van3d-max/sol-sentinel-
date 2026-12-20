@@ -28391,3 +28391,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 18:31:09 INFO    === veloce (SOL-EUR) ===
 20/12 18:31:09 INFO    Prezzo 56.2700 | medie 56.3700/56.4862 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 20/12 18:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 18:45:58 INFO    === veloce (SOL-EUR) ===
+20/12 18:45:58 INFO    Prezzo 56.4100 | medie 56.3822/56.4324 trend GIU | notizie +0.08 su 31 (1 nuove, 1 da Claude) | 0.3s
+20/12 18:45:58 INFO       (+0.2 r0.6 claude) Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Cryptonews.net
+20/12 18:45:58 INFO       (+0.2 r0.6 claude) Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Crypto Briefing
+20/12 18:45:58 INFO       (+0.2 r0.9 claude) Solana: Post-quantum upgrade targets asset security and finality - Feb 2027 - TradingView
+20/12 18:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
