@@ -6080,3 +6080,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 16:31:08 INFO       (+0.6 r0.9 claude) Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
 20/12 16:31:08 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 20/12 16:31:08 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 17:31:05 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 17:31:05 INFO    Trend superiore (ONE_DAY): GIU
+20/12 17:31:05 INFO    Prezzo 43878.06 | medie 43742.74/43660.66 trend SU | notizie -0.15 su 62 (0 nuove, 0 da Claude) | 0.3s
+20/12 17:31:05 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
+20/12 17:31:05 INFO       (-0.6 r0.7 claude) Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026 - Bitcoin News
+20/12 17:31:05 INFO       (+0.6 r0.9 claude) Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
+20/12 17:31:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
