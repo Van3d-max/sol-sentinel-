@@ -1,6 +1,6 @@
 # Revisione settimanale degli agenti
 
-Generata il 14/12/2026 09:17. Modalità **automatica**: le proposte forti vengono applicate da sole (al massimo 3 filtri per agente) e un filtro che peggiora i risultati viene tolto da solo.
+Generata il 20/12/2026 22:55. Modalità **automatica**: le proposte forti vengono applicate da sole (al massimo 3 filtri per agente) e un filtro che peggiora i risultati viene tolto da solo.
 
 ## Agente lenta (SOL-EUR)
 
@@ -96,10 +96,10 @@ Dati insufficienti: 0 operazioni, ne servono almeno 8 per proporre regole affida
 
 | | Operazioni | Vinte | Risultato | Senza commissioni | Commissioni | Calo massimo |
 |---|---|---|---|---|---|---|
-| Ultimi 7 giorni | 0 | — | — | — | — | — |
-| Dall'inizio | 1 | 0% | -0.71 € | +0.49 € | 1.20 € | 0.71 € |
+| Ultimi 7 giorni | 2 | 50% | +1.07 € | +3.48 € | 2.41 € | 0.64 € |
+| Dall'inizio | 3 | 33% | +0.36 € | +3.97 € | 3.61 € | 0.71 € |
 
-Motivi di uscita: notizia shock 1 (-0.71 €)
+Motivi di uscita: notizia shock 1 (-0.71 €), take profit 1 (+1.71 €), trend finito 1 (-0.64 €)
 
 **Freno automatico:** non attivo, l'agente puo' entrare
 
@@ -109,26 +109,28 @@ Motivi di uscita: notizia shock 1 (-0.71 €)
 ### Analisi di Claude
 
 ### Cosa è successo
-In una settimana il bot ha fatto **una sola operazione** su ETH-EUR, lunedì 23 novembre alle 16:15. È durata circa 16 minuti (0,26 ore) ed è stata chiusa da una regola di "notizia shock": un titolo su BlackRock che vende 1 milione di ETH. Il risultato netto è **-0,71 €**.
-
-Al momento dell'ingresso il trend era regolare: distanza dalla media 2,4%, forza del trend 1,9%, ATR 0,98%. Il punteggio notizie era leggermente positivo (0,094).
+- Ci sono state solo **3 operazioni**: 1 vinta e 2 perse. Il totale netto è **+0,36 €**.
+- La vincita è stata un take profit da +1,71 €, dopo 8,2 ore.
+- Una perdita (-0,71 €) è arrivata dopo soli 15 minuti, per una "notizia shock" su vendite di ETH da parte di BlackRock.
+- L'altra perdita (-0,64 €) è stata un'uscita per "trend finito", di notte e nel weekend.
+- Le commissioni sono state 3,61 € su un guadagno lordo di 3,97 €. Si sono mangiate circa il 91% del lordo, e questo è il dato più solido della settimana.
+- Le date delle operazioni (23 novembre, 18-19 dicembre) non coprono una sola settimana. Controllerei da dove arrivano i dati.
 
 ### Perché ha perso (cause probabili)
-- **La notizia negativa è la causa diretta.** L'uscita non è stata né lo stop né il take profit, ma la regola sulle notizie. Dai dati di ingresso non si poteva prevedere: la notizia è arrivata dopo.
-- **Le commissioni hanno pesato più del movimento.** Senza commissioni l'operazione era a **+0,49 €**, ma le commissioni sono state **1,2 €**, quindi il netto è -0,71 €. L'uscita rapida ha quindi chiuso un trade quasi in pareggio e le commissioni lo hanno reso negativo. È un dato di questo solo trade, non una prova che le commissioni siano sempre troppo alte.
-- **Il campione è troppo piccolo.** Con un'operazione non si può dire se la strategia funzioni o no, né se la fascia oraria (13-18), il giorno o i livelli di ATR c'entrino qualcosa. La percentuale di vinte (0%) e la media (-0,71 €) non hanno significato statistico.
+- **Notizia shock:** è un evento esterno, non un errore evidente di ingresso. Al momento dell'apertura il valore notizie era basso (0,094), quindi non c'era nessun segnale d'allarme. È sfortuna, almeno con questi dati.
+- **Trend finito:** il trend era il più debole dei tre (forza 1,31%) e l'operazione è partita di notte. Ma è un solo caso, quindi non posso dire che l'orario o il weekend c'entrino.
+- **Commissioni:** con un obiettivo di circa 2,2-2,9% e stop di circa 1,5-1,9%, i costi pesano molto. Anche un'operazione perfetta lascia poco margine.
+- Con 3 operazioni non c'è alcuno schema statistico. Il 33% di vinte e la media di +0,12 € non dicono nulla di affidabile.
 
 ### Cosa proverei
-- **Non cambiare le regole.** Una perdita da 0,71 € causata da una notizia esterna non giustifica nuovi filtri.
-- **Continuare a raccogliere dati** finché ci sono almeno 8-10 operazioni, che è il minimo richiesto dal test sui filtri.
-- **Controllare un'altra cosa, senza modificare nulla:** quanto pesano le commissioni rispetto al guadagno atteso. Con un obiettivo minimo del 2,2% il rapporto dovrebbe essere ragionevole, ma conviene verificarlo sulle prossime operazioni.
-- **Ripetere questa analisi** quando ci saranno più operazioni.
-
-Il filtro candidato sull'orario (13-18) non è valido: è basato su un solo trade e il test lo ha già respinto. Non propongo filtri.
+- **Non cambierei nessuna regola** per ora. Servono molte più operazioni, almeno 8 per testare un filtro, meglio 20 o più.
+- Terrei sotto controllo il peso delle commissioni. Se resta così alto, proverei a verificare se il tipo di ordine o la dimensione della posizione possono ridurle.
+- Verificherei il periodo dei dati, per capire perché le operazioni sono così distanti nel tempo.
+- I due filtri candidati (ora 0-6 e weekend) si basano su una sola operazione persa. Non li proporrei: sarebbe inventare uno schema.
 
 ### Proposte di questa settimana
 
-Dati insufficienti: 1 operazioni, ne servono almeno 8 per proporre regole affidabili. Il freno automatico e le regole attuali restano in funzione.
+Dati insufficienti: 3 operazioni, ne servono almeno 8 per proporre regole affidabili. Il freno automatico e le regole attuali restano in funzione.
 
 ## Agente intermedio (SOL-EUR)
 
@@ -192,27 +194,28 @@ Motivi di uscita: stop loss 2 (-5.56 €), trend finito 1 (-2.16 €)
 ### Analisi di Claude
 
 ### Cosa è successo
-Nella settimana il bot ha fatto **3 operazioni, tutte in perdita**: totale **-7,72 €**, media -2,57 € a operazione.
-- 2 uscite per stop loss (-5,56 €) e 1 per "trend finito" (-2,16 €).
-- Senza commissioni la perdita sarebbe stata -4,15 €. Le commissioni (3,56 €) pesano quindi quasi metà del risultato negativo.
-- Le operazioni sono durate in media 14,5 ore, ma una è finita in 2 ore e due in circa 20 ore.
-- Il limite di perdita giornaliera (10 €) non è mai stato raggiunto.
+- In settimana ci sono state solo **3 operazioni**, tutte in perdita: totale **-7,72 €**, media -2,57 € a operazione.
+- Due sono uscite per stop loss (-5,56 €) e una per "trend finito" (-2,16 €).
+- Le commissioni valgono 3,56 €. Senza commissioni il risultato sarebbe -4,15 €, quindi le commissioni pesano per quasi metà della perdita, ma anche senza di esse il bot avrebbe perso.
+- Due operazioni sono durate circa 20-21 ore, la terza 2 ore. Per una strategia su candele da 15 minuti sono tempi lunghi, ma con 3 casi non so dire se sia normale o un'anomalia.
 
 ### Perché ha perso (cause probabili)
-Con 3 sole operazioni **non si può parlare di schemi**. Posso solo fare osservazioni, non conclusioni:
-- **Commissioni:** sono un costo fisso per operazione, e con un obiettivo di circa 2,2-2,4% e uno stop di circa 1,5% lasciano poco margine. Questo è un fatto, non una scoperta statistica.
-- **Stop vicini:** su SHIB-EUR con candele da 15 minuti, uno stop a 2 ATR (circa 1,5%) può essere toccato dal normale rumore del prezzo. Con 2 stop loss su 3 è solo un'ipotesi, non una prova.
-- **Due ingressi lo stesso giorno (4 novembre):** il secondo è partito esattamente un'ora dopo l'uscita del primo, cioè appena finita la pausa. È un solo caso, non un comportamento dimostrato.
-- **Fasce orarie e giorni:** ogni fascia ha 1 operazione e tutte sono feriali. Non significa niente, perché ogni fascia sembra "cattiva" solo perché ha una sola operazione persa.
-- **Forza del trend:** l'operazione chiusa per "trend finito" aveva una forza del trend molto bassa (0,149%) rispetto alle altre. Un solo esempio non basta per farne una regola.
+Con 3 operazioni non c'è abbastanza materiale per individuare uno schema. Posso solo fare osservazioni, non conclusioni:
+- **Commissioni contro obiettivo piccolo.** L'obiettivo è circa 2,2% e lo stop circa 1,5%. Con questi margini le commissioni consumano una parte rilevante del guadagno possibile. È un fatto strutturale, non legato a questa settimana.
+- **Un ingresso con trend debole.** L'operazione "trend finito" è entrata con forza del trend di 0,15%, molto più bassa delle altre due (1,1% e 1,5%). Può essere una coincidenza, perché è un solo caso.
+- **Un ingresso lontano dalla media.** Il primo trade è entrato con distanza dalla media del 4,2%, contro circa 1% e 1,5% degli altri. Anche qui è un caso isolato.
+- **Fasce orarie.** Le tre perdite cadono in tre fasce diverse (notte, pomeriggio, sera), quindi l'orario non sembra spiegare nulla.
+- **Mercato.** Due perdite su tre sono nello stesso giorno (4 novembre). Potrebbe essere stata una giornata sfavorevole, ma non ho dati per verificarlo.
 
-Anche i filtri candidati sui dati (ora 13-18, 19-23, 0-6) sono stati bocciati dal test, perché servono almeno 8 operazioni e ce ne sono 3.
+Tutti e tre i filtri candidati per fascia oraria scartano una sola operazione e non passano il test (servono almeno 8 operazioni). Sarebbero filtri costruiti a posteriori su un campione troppo piccolo.
 
 ### Cosa proverei
-1. **Non cambiare nulla di importante per ora.** Servono più operazioni, almeno 8-10 come minimo per valutare un filtro e molte di più per fidarsi.
-2. **Controllare l'impatto delle commissioni** rispetto alla dimensione della posizione, per capire se l'obiettivo del 2,2% è davvero sostenibile.
-3. **Lasciare la simulazione in corso** e rivedere i dati quando ci sono più operazioni. Se gli stop loss restano frequenti, valutare in quel momento uno stop più largo, confrontandolo con i dati e non per sensazione.
-4. **Nessun filtro proposto** questa settimana, perché qualsiasi filtro sarebbe costruito su 3 casi.
+- **Non cambiare le regole per ora.** Modificare il bot dopo 3 operazioni significherebbe adattarsi al caso.
+- **Raccogliere più operazioni**, almeno 8-10 per un primo controllo e meglio 30 o più prima di fidarsi di un filtro.
+- **Controllare l'impatto delle commissioni.** Va verificato se l'obiettivo del 2,2% è sufficiente rispetto ai costi reali di ingresso e uscita. Se le commissioni restano quasi il 50% delle perdite anche con più dati, il problema è lì.
+- **Tenere d'occhio** forza del trend e distanza dalla media, senza ancora trasformarli in filtri. Se anche con più operazioni le perdite si concentrano su valori estremi, allora varrà la pena testarli.
+
+Non propongo filtri: i dati non li giustificano.
 
 ### Proposte di questa settimana
 
@@ -235,24 +238,23 @@ Motivi di uscita: trend finito 1 (-1.70 €), stop loss 1 (-3.12 €), take prof
 ### Analisi di Claude
 
 ### Cosa è successo
-- Solo **4 operazioni** su SOL-EUR, tutte nei giorni feriali: 2 vinte e 2 perse, per un totale di **-0,80 €**.
-- Uscite: 2 take profit (+4,02 €), 1 stop loss (-3,12 €) e 1 "trend finito" (-1,70 €).
-- Prima delle commissioni il risultato era **+4,01 €**. Le commissioni (4,81 €) hanno mangiato tutto il guadagno e anche di più.
-- Il calo massimo (4,82 €) è la somma delle due perdite consecutive del 3 novembre.
-- I dati non sono del tutto coerenti con "ultima settimana": tre operazioni sono del 3-4 novembre e una del 25 novembre. L'ultima ha anche campi in più (ATR, obiettivo, stop) e una durata registrata, quindi probabilmente è stata fatta con una versione diversa del bot. La durata media di 8,5 ore si basa quindi su una sola operazione.
+- Ci sono solo **4 operazioni**, troppo poche per trarre conclusioni.
+- Risultato netto: **-0,80 €**. 2 vinte (entrambe a take profit, +2,01 € ciascuna) e 2 perse (-1,70 € per "trend finito", -3,12 € per stop loss).
+- Prima delle commissioni il bot era in **positivo (+4,01 €)**. Le commissioni (4,81 €) hanno mangiato tutto e di più.
+- Il calo massimo è stato di 4,82 €. Il limite di perdita giornaliera (10 €) non è mai stato toccato.
+- **Dati strani:** tre operazioni sono del 3-4 novembre e una del 25 novembre, quindi non sono tutte dell'ultima settimana. L'ultima ha anche campi diversi (ATR, obiettivo, stop) e l'unica durata registrata (8,5 ore). La "durata media" quindi riguarda una sola operazione. Controllerei da dove arrivano questi dati.
 
 ### Perché ha perso (cause probabili)
-- **Commissioni troppo pesanti rispetto ai guadagni.** Sono circa 1,2 € a operazione, contro vincite nette medie di 2,01 €. Con operazioni così piccole basta una perdita per azzerare due vittorie. Questa è la causa più solida, perché si vede direttamente nei numeri.
-- **Perdite più grandi delle vincite.** La perdita media (-2,41 €) supera la vincita media (+2,01 €). Con il 50% di vincite il conto non torna.
-- **Le fasce orarie, le notizie, la distanza dalla media e la forza del trend non dicono nulla di affidabile.** Ogni gruppo contiene 1 o 2 operazioni.
-  - Per esempio le due operazioni con forza del trend bassa hanno perso 4,82 € e le due con forza alta ne hanno guadagnati 4,02 €. Con 4 operazioni può essere solo un caso.
-  - Gli strumenti di analisi richiedono almeno 8 operazioni per accettare un filtro, e qui non ci siamo.
+- **Commissioni:** sono l'unica cosa chiara nei numeri. In media pesano circa 1,2 € a operazione, contro una vincita media netta di 2,01 €. Con un rapporto rischio/rendimento di 2 ATR contro 3 ATR, il bot ha poco margine e deve vincere spesso per restare in positivo.
+- **Perdita media (-2,41 €) più grande della vincita media (+2,01 €).** Con 50% di vinte questo basta a chiudere in negativo. Ma con 4 operazioni il 50% può essere solo fortuna.
+- **Trend debole:** le due perdite avevano forza del trend bassa (0,24% e 0,27%), le due vittorie alta (0,354% e 0,599%). Sembra un indizio, ma sono 2 contro 2, quindi **non lo considero un risultato affidabile**.
+- Ora del giorno, notizie e distanza dalla media: le differenze sono dovute a 1-2 operazioni per fascia, quindi **non ci vedo nessuno schema**. I filtri candidati sull'ora non superano nemmeno il test minimo (servono almeno 8 operazioni).
 
 ### Cosa proverei
-- **Non cambierei le regole in base a questa settimana.** Un campione così piccolo non giustifica nessuna modifica.
-- Raccogliere almeno 8-10 operazioni con la stessa versione del bot, prima di valutare qualsiasi filtro.
-- Controllare quanto pesano le commissioni su ogni operazione. Ha senso chiedersi se l'obiettivo minimo (2,2%) e il take profit a 3 ATR siano abbastanza larghi da coprirle, o se servano meno operazioni ma più selettive.
-- Tenere d'occhio la forza del trend (soglia circa 0,35%) come semplice ipotesi da verificare con più dati, senza usarla ancora come filtro.
+- **Non cambiare le regole ora.** Aspetterei di avere almeno 8-10 operazioni, meglio 20 o più, prima di mettere filtri.
+- Controllerei le **commissioni**: tipo di ordine (maker o taker), dimensione della posizione, e se l'obiettivo minimo del 2,2% copre davvero i costi di entrata e uscita.
+- Verificherei i dati dell'operazione del 25 novembre e perché mancano le durate nelle altre.
+- Come ipotesi da tenere d'occhio, non da applicare: la forza del trend sotto circa 0,35% potrebbe essere un segnale debole. La ricontrollerei quando ci saranno più dati.
 
 ### Proposte di questa settimana
 
@@ -305,26 +307,20 @@ Motivi di uscita: trend finito 1 (-2.13 €)
 ### Analisi di Claude
 
 ### Cosa è successo
-
-Nell'ultima settimana il bot ha fatto **una sola operazione** su XRP-EUR. È stata aperta martedì 10 novembre alle 19:45 ed è durata circa 3,75 ore. È uscita per "trend finito" con una perdita netta di **-2,13 €**. Le commissioni sono state 1,19 €, quindi senza commissioni la perdita sarebbe stata di -0,94 €. Oltre la metà del risultato negativo viene dai costi, non dal movimento del prezzo.
+Nell'ultima settimana il bot ha fatto **una sola operazione** su XRP-EUR: aperta martedì 10 alle 19:45 e chiusa dopo circa 3,75 ore con il motivo "trend finito". Il risultato netto è **-2,13 €**. Senza commissioni la perdita sarebbe stata di -0,94 €, quindi le commissioni (1,19 €) pesano più del movimento di prezzo. Lo stop (1,51%) non è scattato: il bot è uscito prima, perché le medie si sono girate.
 
 ### Perché ha perso (cause probabili)
-
-Con un solo campione non si può dire che ci sia uno schema. Posso solo indicare ipotesi, da prendere con cautela:
-
-- **Commissioni pesanti rispetto al movimento.** Con un obiettivo del 2,27% e uno stop dell'1,51%, i costi (1,19 €) incidono molto su un'operazione sola. Questo però non spiega perché il prezzo sia andato male.
-- **Ingresso lontano dalla media.** La distanza dalla media era 1,6%, abbastanza alta: il bot può essere entrato dopo che il movimento era già in buona parte avvenuto. È un'ipotesi, non una prova.
-- **Trend debole.** La forza del trend era 0,004%, quasi nulla. Può voler dire che il segnale era fragile, ma non so come si confronti con altre operazioni, perché non ne ho.
-- **Uscita per "trend finito" prima dello stop.** Il bot è uscito prima di toccare lo stop (-1,51%), quindi la perdita è rimasta contenuta. Questo sembra il sistema che ha fatto il suo lavoro.
-
-La fascia "sera 19-23" e i "feriali" risultano in perdita solo perché contengono l'unica operazione. Non significa nulla.
+Con un solo trade non si può parlare di schemi. Posso solo indicare cosa si nota in questa operazione, tenendo presente che potrebbe essere un caso:
+- **Trend molto debole all'ingresso**: la forza del trend era 0,004%, cioè medie veloce e lenta quasi uguali. Con soglia d'ingresso a 0,0 basta pochissimo per entrare, quindi il segnale può essere rumore.
+- **Prezzo già lontano dalla media** (1,6%, più del doppio dell'ATR di 0,755%): forse il bot è entrato dopo che il movimento era già avvenuto. È solo un'ipotesi.
+- **Commissioni alte rispetto al movimento**: l'obiettivo è circa 2,3%, e una perdita lorda di -0,94 € è diventata -2,13 € dopo i costi.
+- La fascia serale e il giorno feriale non dicono nulla: è un solo dato.
 
 ### Cosa proverei
-
-- **Non cambiare nulla per ora.** Una sola operazione non basta per modificare le regole.
-- **Aspettare più dati.** Il test dei filtri richiede almeno 8 operazioni, e ne abbiamo 1. Il filtro serale proposto non passa e non va attivato.
-- **Tenere d'occhio le commissioni.** Se anche nelle prossime operazioni le commissioni superano metà del risultato lordo, vale la pena valutare un obiettivo minimo più alto o meno operazioni.
-- **Osservare la distanza dalla media e la forza del trend** sulle prossime operazioni, per vedere se si ripete qualcosa. Per ora non propongo filtri.
+- **Non cambierei nulla ora**. Con n=1 qualsiasi modifica sarebbe basata sul niente. Aspetterei almeno 8-10 operazioni, meglio 20 o più.
+- Nel frattempo registrerei bene i dati di contesto di ogni trade (forza del trend, distanza dalla media, ATR).
+- Se con più operazioni la forza del trend bassa continuasse a coincidere con le perdite, si potrebbe alzare la soglia d'ingresso sopra 0,0. Per ora è solo un'ipotesi da verificare.
+- Il filtro candidato sulla fascia 19-23 non ha passato il test (1 operazione su 8 necessarie), e non lo proporrei.
 
 ### Proposte di questa settimana
 
