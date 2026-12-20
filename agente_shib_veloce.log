@@ -19416,3 +19416,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 16:01:19 INFO       (+0.2 r0.4 claude) Pepe Is Up 50% in 2 Weeks. Is Its Recovery a Sign of What's Coming for Dogecoin and Shiba Inu? - 24/7 Wall St.
 20/12 16:01:19 INFO       (+0.0 r0.9 claude) Could Shiba Inu Ever Become One of the 20 Biggest Cryptocurrencies Again? - 24/7 Wall St.
 20/12 16:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 16:16:16 INFO    === shib_veloce (SHIB-EUR) ===
+20/12 16:16:16 INFO    Prezzo 2.97e-06 | medie 3.02444e-06/3.02714e-06 trend GIU | notizie -0.18 su 3 (0 nuove, 0 da Claude) | 0.3s
+20/12 16:16:16 INFO       (-0.3 r0.9 claude) Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
+20/12 16:16:16 INFO       (+0.2 r0.4 claude) Pepe Is Up 50% in 2 Weeks. Is Its Recovery a Sign of What's Coming for Dogecoin and Shiba Inu? - 24/7 Wall St.
+20/12 16:16:16 INFO       (+0.0 r0.9 claude) Could Shiba Inu Ever Become One of the 20 Biggest Cryptocurrencies Again? - 24/7 Wall St.
+20/12 16:16:16 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -20646,3 +20646,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 16:01:16 INFO    Prezzo 1436.90 | medie 1439.36/1450.38 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 20/12 16:01:16 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 20/12 16:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 16:16:12 INFO    === eth_veloce (ETH-EUR) ===
+20/12 16:16:12 INFO    Prezzo 1441.12 | medie 1436.72/1450.00 trend GIU | notizie +0.07 su 38 (0 nuove, 0 da Claude) | 0.3s
+20/12 16:16:12 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
+20/12 16:16:12 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 16:16:12 INFO       (+0.3 r0.6 claude) Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Cr
+20/12 16:16:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
