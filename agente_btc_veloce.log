@@ -20470,3 +20470,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 05:45:53 INFO       (+0.1 r1.0 claude) Bitcoin Devs Unveil Hashstone, a Leaner Post-Quantum Soft Fork - Bitbo
 20/12 05:45:53 INFO       (-0.1 r0.9 claude) Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started - Yahoo
 20/12 05:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 06:01:18 INFO    === btc_veloce (BTC-EUR) ===
+20/12 06:01:18 INFO    Prezzo 43586.89 | medie 43511.72/43679.81 trend GIU | notizie -0.10 su 58 (1 nuove, 1 da Claude) | 0.2s
+20/12 06:01:18 INFO       (-0.6 r1.0 claude) Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets -
+20/12 06:01:18 INFO       (-0.3 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com
+20/12 06:01:18 INFO       (+0.1 r1.0 claude) Bitcoin Devs Unveil Hashstone, a Leaner Post-Quantum Soft Fork - Bitbo
+20/12 06:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
