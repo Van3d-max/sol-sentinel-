@@ -19399,3 +19399,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 14:45:58 INFO       (+0.0 r1.0 claude) 138 Billion SHIB in 24 Hours: Shiba Inu Netflow Diverts From Market Trend - TradingView
 20/12 14:45:58 INFO       (+0.0 r0.9 claude) Could Shiba Inu Ever Become One of the 20 Biggest Cryptocurrencies Again? - 24/7 Wall St.
 20/12 14:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 15:10:55 INFO    === shib_veloce (SHIB-EUR) ===
+20/12 15:10:55 INFO    Prezzo 3e-06 | medie 3.03222e-06/3.03238e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+20/12 15:10:55 INFO    -> ATTENDI: trend 15 minuti non rialzista

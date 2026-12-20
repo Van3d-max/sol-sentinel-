@@ -20680,3 +20680,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 14:45:56 INFO       (-0.5 r1.0 claude) Bitcoin Update: Is Demand Still Disappearing? - StoneX
 20/12 14:45:56 INFO       (-0.6 r0.7 claude) Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026 - Bitcoin News
 20/12 14:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+20/12 15:10:52 INFO    === btc_veloce (BTC-EUR) ===
+20/12 15:10:52 INFO    Prezzo 43330.07 | medie 43801.13/43660.47 trend SU | notizie -0.14 su 66 (2 nuove, 2 da Claude) | 0.2s
+20/12 15:10:52 INFO       (+0.6 r0.9 claude) Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
+20/12 15:10:52 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+20/12 15:10:52 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas - Bitcoin News
+20/12 15:10:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
