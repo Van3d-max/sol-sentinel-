@@ -20860,3 +20860,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 23:01:22 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
 20/12 23:01:22 INFO       (-0.1 r0.7 claude) When can France’s tax rules block a Bitcoin withdrawal?
 20/12 23:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 23:16:00 INFO    === btc_veloce (BTC-EUR) ===
+20/12 23:16:01 INFO    Prezzo 43273.79 | medie 43424.11/43676.69 trend GIU | notizie -0.05 su 8 (0 nuove, 0 da Claude) | 0.3s
+20/12 23:16:01 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+20/12 23:16:01 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
+20/12 23:16:01 INFO       (-0.1 r0.7 claude) When can France’s tax rules block a Bitcoin withdrawal?
+20/12 23:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
