@@ -20692,3 +20692,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 18:15:48 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
 20/12 18:15:48 INFO       (+0.3 r0.6 claude) Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Cr
 20/12 18:15:48 INFO    -> ATTENDI: obiettivo +1.49% sotto il minimo +2.20% (commissioni)
+20/12 18:31:10 INFO    === eth_veloce (ETH-EUR) ===
+20/12 18:31:10 INFO    Prezzo 1447.37 | medie 1448.66/1446.49 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
+20/12 18:31:10 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+20/12 18:31:10 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)

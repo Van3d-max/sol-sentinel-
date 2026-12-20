@@ -20752,3 +20752,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 18:15:50 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
 20/12 18:15:50 INFO       (-0.4 r0.8 claude) CleanSpark Liquidates $372M in Bitcoin (BTC) to Accelerate 585 MW Texas Data Center Expansion - Crowdfund Insi
 20/12 18:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+20/12 18:31:12 INFO    === btc_veloce (BTC-EUR) ===
+20/12 18:31:12 INFO    Prezzo 43813.91 | medie 43792.18/43708.93 trend SU | notizie -0.18 su 66 (5 nuove, 5 da Claude) | 0.2s
+20/12 18:31:12 INFO       (-0.5 r0.9 claude) Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
+20/12 18:31:12 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
+20/12 18:31:12 INFO       (+0.3 r1.0 claude) Bitcoin climbs 8.6% from December 16 low while open interest slips - Cryptonews.net
+20/12 18:31:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
