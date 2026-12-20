@@ -5125,3 +5125,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 23:46:04 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
 19/12 23:46:04 INFO       (+0.5 r0.9 claude) Ethereum Soars 9% While XRP Climbs 5%. Could Renewed ETF Demand Help Ethereum Keep Outperforming XRP? - 24/7 W
 19/12 23:46:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 00:45:59 INFO    === eth_lento (ETH-EUR) ===
+20/12 00:45:59 INFO    Prezzo 1466.13 | medie 1347.48/1424.43 trend GIU | notizie +0.03 su 4 (0 nuove, 0 da Claude) | 0.1s
+20/12 00:45:59 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+20/12 00:45:59 INFO       (+0.2 r0.9 claude) Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K
+20/12 00:45:59 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
+20/12 00:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista

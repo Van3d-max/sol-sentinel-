@@ -19743,3 +19743,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 00:31:09 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
 20/12 00:31:09 INFO       (+0.1 r0.8 claude) XRP vs. Bitcoin: Which Has More Growth Potential in 2027? - Coinpaper
 20/12 00:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+20/12 00:46:01 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 00:46:01 INFO    Prezzo 0.7415 | medie 0.743411/0.742733 trend SU | notizie -0.00 su 30 (1 nuove, 1 da Claude) | 0.3s
+20/12 00:46:01 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 00:46:01 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
+20/12 00:46:01 INFO       (+0.1 r0.8 claude) XRP vs. Bitcoin: Which Has More Growth Potential in 2027? - Coinpaper
+20/12 00:46:02 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

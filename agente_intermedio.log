@@ -5945,3 +5945,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 19/12 23:46:01 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
 19/12 23:46:01 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
 19/12 23:46:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 00:45:58 INFO    === intermedio (SOL-EUR) ===
+20/12 00:45:58 INFO    Trend superiore (ONE_DAY): GIU
+20/12 00:45:58 INFO    Prezzo 56.4300 | medie 56.3730/54.2794 trend SU | notizie -0.12 su 1 (0 nuove, 0 da Claude) | 0.4s
+20/12 00:45:58 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
+20/12 00:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
