@@ -20656,3 +20656,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 13:31:08 INFO       (-0.6 r0.8 claude) 'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbe
 20/12 13:31:08 INFO       (-0.4 r0.9 claude) Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom - Bitcoin News
 20/12 13:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)
+20/12 13:45:52 INFO    === btc_veloce (BTC-EUR) ===
+20/12 13:45:52 INFO    Prezzo 44217.12 | medie 43812.85/43666.34 trend SU | notizie -0.20 su 64 (3 nuove, 3 da Claude) | 0.3s
+20/12 13:45:52 INFO       (-0.6 r0.7 claude) Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026 - Bitcoin News
+20/12 13:45:52 INFO       (-0.6 r0.9 claude) Bitcoin Slips Below $47,000 as OpenAI Research Renews Security Concerns and ETFs See Outflows - PrimeXBT
+20/12 13:45:52 INFO       (-0.6 r0.8 claude) 'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbe
+20/12 13:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
