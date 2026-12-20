@@ -5968,3 +5968,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 00:15:53 INFO       (-0.3 r0.9 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Cryptonews.net
 20/12 00:15:53 INFO       (-0.3 r1.0 claude) 15-Year Dormant Bitcoin Wallet Moves 500 BTC - Briefs Finance
 20/12 00:15:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 01:15:50 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 01:15:51 INFO    Trend superiore (ONE_DAY): GIU
+20/12 01:15:51 INFO    Prezzo 44032.07 | medie 44140.72/43037.04 trend SU | notizie -0.05 su 60 (2 nuove, 2 da Claude) | 0.4s
+20/12 01:15:51 INFO       (-0.3 r1.0 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News
+20/12 01:15:51 INFO       (-0.3 r0.9 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Cryptonews.net
+20/12 01:15:51 INFO       (-0.3 r1.0 claude) 15-Year Dormant Bitcoin Wallet Moves 500 BTC - Briefs Finance
+20/12 01:15:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
