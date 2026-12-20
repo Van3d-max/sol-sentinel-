@@ -28138,3 +28138,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 06:16:08 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
 20/12 06:16:08 INFO       (+0.2 r0.9 claude) Solana Opens Public Testnet for Post-Quantum Signing - The Defiant
 20/12 06:16:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 06:31:05 INFO    === veloce (SOL-EUR) ===
+20/12 06:31:05 INFO    Prezzo 55.7800 | medie 55.6544/55.7686 trend GIU | notizie -0.12 su 26 (1 nuove, 1 da Claude) | 0.2s
+20/12 06:31:05 INFO       (-0.5 r1.0 claude) Solana price outlook: Bearish structure holds as sellers lead short-term trend - Traders Union
+20/12 06:31:05 INFO       (-0.3 r0.9 claude) Standard Chartered Cuts Solana 2026 Target to $250, Ties Bull Case to Stablecoin Payments - BigGo Finance
+20/12 06:31:05 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
+20/12 06:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
