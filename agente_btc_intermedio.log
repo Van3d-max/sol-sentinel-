@@ -5989,3 +5989,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 03:16:01 INFO       (-0.3 r1.0 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News
 20/12 03:16:01 INFO       (-0.3 r0.9 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Cryptonews.net
 20/12 03:16:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 04:15:51 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 04:15:51 INFO    Trend superiore (ONE_DAY): GIU
+20/12 04:15:51 INFO    Prezzo 43530.15 | medie 44105.71/43136.64 trend SU | notizie -0.18 su 59 (1 nuove, 1 da Claude) | 0.4s
+20/12 04:15:51 INFO       (-0.6 r1.0 claude) Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets -
+20/12 04:15:51 INFO       (-0.6 r0.9 claude) Bitcoin’s Biggest Withdrawals Explode As Investors Lock In Their Worst Losses In 15 Years, Data Shows - Stockt
+20/12 04:15:51 INFO       (-0.5 r1.0 claude) Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets -
+20/12 04:15:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
