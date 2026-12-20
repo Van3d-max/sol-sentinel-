@@ -6108,3 +6108,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 20:46:31 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
 20/12 20:46:31 INFO       (-0.1 r0.7 claude) When can France’s tax rules block a Bitcoin withdrawal?
 20/12 20:46:31 INFO    -> ATTENDI: trend orario non rialzista
+20/12 21:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 21:45:53 INFO    Trend superiore (ONE_DAY): GIU
+20/12 21:45:53 INFO    Prezzo 43384.66 | medie 43680.48/43775.30 trend GIU | notizie -0.20 su 65 (2 nuove, 2 da Claude) | 0.5s
+20/12 21:45:53 INFO       (-0.6 r1.0 claude) Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News
+20/12 21:45:53 INFO       (-0.5 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Cryptonews.net
+20/12 21:45:53 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas - Bitcoin News
+20/12 21:45:53 INFO    -> ATTENDI: trend orario non rialzista

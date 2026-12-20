@@ -20758,3 +20758,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 21:31:09 INFO    Prezzo 1450.78 | medie 1453.90/1451.47 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 20/12 21:31:09 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 20/12 21:31:09 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+20/12 21:45:50 INFO    === eth_veloce (ETH-EUR) ===
+20/12 21:45:51 INFO    Prezzo 1439.60 | medie 1452.25/1451.37 trend SU | notizie +0.08 su 34 (1 nuove, 1 da Claude) | 0.3s
+20/12 21:45:51 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link
+20/12 21:45:51 INFO       (+0.3 r1.0 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 21:45:51 INFO       (+0.3 r0.8 claude) Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 21:45:51 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
