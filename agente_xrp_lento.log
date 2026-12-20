@@ -5158,3 +5158,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 20:01:29 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
 20/12 20:01:29 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
 20/12 20:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 21:01:21 INFO    === xrp_lento (XRP-EUR) ===
+20/12 21:01:21 INFO    Prezzo 0.7343 | medie 0.71393/0.777233 trend GIU | notizie +0.04 su 31 (1 nuove, 1 da Claude) | 0.1s
+20/12 21:01:21 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
+20/12 21:01:21 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
+20/12 21:01:21 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
+20/12 21:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista

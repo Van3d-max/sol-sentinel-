@@ -5245,3 +5245,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 20:01:25 INFO       (+0.3 r0.8 claude) Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
 20/12 20:01:25 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
 20/12 20:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 21:01:16 INFO    === eth_lento (ETH-EUR) ===
+20/12 21:01:16 INFO    Prezzo 1449.49 | medie 1347.48/1424.43 trend GIU | notizie +0.10 su 49 (3 nuove, 3 da Claude) | 0.1s
+20/12 21:01:16 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link
+20/12 21:01:16 INFO       (+0.3 r1.0 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 21:01:16 INFO       (+0.3 r0.8 claude) Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 21:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista

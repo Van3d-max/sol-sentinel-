@@ -28436,3 +28436,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 20:46:17 INFO    === veloce (SOL-EUR) ===
 20/12 20:46:17 INFO    Prezzo 56.5500 | medie 56.5600/56.4219 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 20/12 20:46:17 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
+20/12 21:01:13 INFO    === veloce (SOL-EUR) ===
+20/12 21:01:14 INFO    Prezzo 56.2200 | medie 56.5600/56.4343 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+20/12 21:01:14 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)

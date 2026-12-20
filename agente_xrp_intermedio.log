@@ -6082,3 +6082,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 20:01:29 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
 20/12 20:01:29 INFO       (-0.3 r0.9 claude) XRP to $1? December Prediction Odds Drop to 7% - TradingView
 20/12 20:01:29 INFO    -> ATTENDI: trend orario non rialzista
+20/12 21:01:20 INFO    === xrp_intermedio (XRP-EUR) ===
+20/12 21:01:21 INFO    Trend superiore (ONE_DAY): GIU
+20/12 21:01:21 INFO    Prezzo 0.7343 | medie 0.73523/0.737138 trend GIU | notizie +0.07 su 25 (1 nuove, 1 da Claude) | 0.3s
+20/12 21:01:21 INFO       (+0.2 r0.9 claude) XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? - 24/7 Wall St.
+20/12 21:01:21 INFO       (+0.2 r0.8 claude) 'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net
+20/12 21:01:21 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
+20/12 21:01:21 INFO    -> ATTENDI: trend orario non rialzista
