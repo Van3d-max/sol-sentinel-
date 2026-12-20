@@ -20494,3 +20494,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 06:45:51 INFO       (-0.6 r1.0 claude) Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets -
 20/12 06:45:51 INFO       (-0.3 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com
 20/12 06:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 07:01:13 INFO    === btc_veloce (BTC-EUR) ===
+20/12 07:01:13 INFO    Prezzo 43508.34 | medie 43582.79/43619.12 trend GIU | notizie -0.19 su 58 (0 nuove, 0 da Claude) | 0.1s
+20/12 07:01:13 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 07:01:13 INFO       (-0.6 r1.0 claude) Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets -
+20/12 07:01:13 INFO       (-0.3 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com
+20/12 07:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
