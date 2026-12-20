@@ -20602,3 +20602,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 11:13:32 INFO       (-0.4 r1.0 claude) Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - PrimeXBT
 20/12 11:13:32 INFO       (-0.4 r0.9 claude) Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Globe and Mail
 20/12 11:13:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 11:31:14 INFO    === btc_veloce (BTC-EUR) ===
+20/12 11:31:14 INFO    Prezzo 43583.01 | medie 43540.93/43594.98 trend GIU | notizie -0.07 su 62 (0 nuove, 0 da Claude) | 0.3s
+20/12 11:31:14 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 11:31:14 INFO       (-0.4 r1.0 claude) Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - PrimeXBT
+20/12 11:31:14 INFO       (-0.4 r0.9 claude) Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Globe and Mail
+20/12 11:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
