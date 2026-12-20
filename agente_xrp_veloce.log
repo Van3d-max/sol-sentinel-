@@ -20190,3 +20190,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 21:01:20 INFO       (+0.2 r0.8 claude) 'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net
 20/12 21:01:20 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
 20/12 21:01:20 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
+20/12 21:16:02 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 21:16:02 INFO    Prezzo 0.7338 | medie 0.737722/0.736933 trend SU | notizie +0.02 su 1 (0 nuove, 0 da Claude) | 0.3s
+20/12 21:16:02 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
+20/12 21:16:02 INFO    -> ATTENDI: obiettivo +0.98% sotto il minimo +2.20% (commissioni)

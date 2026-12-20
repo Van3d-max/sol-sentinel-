@@ -28439,3 +28439,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 21:01:13 INFO    === veloce (SOL-EUR) ===
 20/12 21:01:14 INFO    Prezzo 56.2200 | medie 56.5600/56.4343 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 20/12 21:01:14 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)
+20/12 21:15:57 INFO    === veloce (SOL-EUR) ===
+20/12 21:15:58 INFO    Prezzo 56.2600 | medie 56.5233/56.4376 trend SU | notizie +0.11 su 26 (0 nuove, 0 da Claude) | 0.3s
+20/12 21:15:58 INFO       (+0.4 r0.9 claude) Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days - Crypto Briefing
+20/12 21:15:58 INFO       (-0.2 r0.6 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 21:15:58 INFO       (+0.2 r0.6 claude) Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Cryptonews.net
+20/12 21:15:58 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)
