@@ -19949,3 +19949,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 09:15:52 INFO       (+0.3 r0.5 claude) Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind? - U.Today
 20/12 09:15:52 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
 20/12 09:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+20/12 09:31:07 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 09:31:07 INFO    Prezzo 0.7345 | medie 0.733667/0.73341 trend SU | notizie -0.09 su 16 (0 nuove, 0 da Claude) | 0.3s
+20/12 09:31:07 INFO       (-0.6 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - BeInCrypto
+20/12 09:31:07 INFO       (+0.3 r0.5 claude) Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind? - U.Today
+20/12 09:31:07 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 09:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
