@@ -20644,3 +20644,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 13:01:28 INFO       (-0.2 r0.6 claude) Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss
 20/12 13:01:28 INFO       (+0.2 r0.6 claude) Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum
 20/12 13:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 13:15:56 INFO    === btc_veloce (BTC-EUR) ===
+20/12 13:15:56 INFO    Prezzo 44092.91 | medie 43653.49/43612.27 trend SU | notizie -0.20 su 62 (5 nuove, 5 da Claude) | 0.2s
+20/12 13:15:56 INFO       (-0.6 r0.9 claude) Bitcoin Slips Below $47,000 as OpenAI Research Renews Security Concerns and ETFs See Outflows - PrimeXBT
+20/12 13:15:56 INFO       (-0.6 r0.8 claude) 'I'm Scared To Death’—Leak Fuels Bank Collapse Fears After Serious Warning Sparked Bitcoin Price Panic - Forbe
+20/12 13:15:56 INFO       (-0.4 r0.9 claude) Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom - Bitcoin News
+20/12 13:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)

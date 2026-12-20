@@ -20032,3 +20032,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 13:01:28 INFO    === xrp_veloce (XRP-EUR) ===
 20/12 13:01:29 INFO    Prezzo 0.7358 | medie 0.734778/0.734495 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 20/12 13:01:29 INFO    -> ATTENDI: obiettivo +0.70% sotto il minimo +2.20% (commissioni)
+20/12 13:15:57 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 13:15:57 INFO    Prezzo 0.7437 | medie 0.736144/0.735014 trend SU | notizie -0.14 su 15 (1 nuove, 1 da Claude) | 0.1s
+20/12 13:15:57 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
+20/12 13:15:57 INFO       (-0.6 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - BeInCrypto
+20/12 13:15:57 INFO       (-0.2 r0.9 claude) XRP Pushed Out of Top Three by Two Obscure Altcoins on South Korea's Largest Exchange - TradingView
+20/12 13:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
