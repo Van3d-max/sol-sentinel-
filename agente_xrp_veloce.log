@@ -20050,3 +20050,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 13:45:53 INFO       (-0.6 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - BeInCrypto
 20/12 13:45:53 INFO       (-0.1 r0.9 claude) Ripple’s 30.8 billion XRP escrow could last unt... - Pluang
 20/12 13:45:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+20/12 14:01:19 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 14:01:19 INFO    Prezzo 0.7349 | medie 0.740022/0.736814 trend SU | notizie +0.03 su 18 (2 nuove, 2 da Claude) | 0.2s
+20/12 14:01:19 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
+20/12 14:01:19 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
+20/12 14:01:19 INFO       (+0.2 r0.8 claude) XRP Ledger vs. Nasdaq: Who Will Power the Future of Tokenized Stocks? - Coinpaper
+20/12 14:01:19 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
