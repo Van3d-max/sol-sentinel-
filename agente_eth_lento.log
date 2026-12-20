@@ -5179,3 +5179,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 08:45:50 INFO       (+0.3 r0.9 claude) Ethereum (ETH) Wallets Can Go Quantum-Safe as Devs Lock In 2 Upgrades - Cryptonews.net
 20/12 08:45:50 INFO       (+0.6 r0.9 claude) Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months - Cryptonews.net
 20/12 08:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 09:45:52 INFO    === eth_lento (ETH-EUR) ===
+20/12 09:45:52 INFO    Prezzo 1454.41 | medie 1347.48/1424.43 trend GIU | notizie +0.01 su 3 (0 nuove, 0 da Claude) | 0.1s
+20/12 09:45:52 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+20/12 09:45:52 INFO       (+0.1 r0.5 claude) Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
+20/12 09:45:52 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+20/12 09:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista

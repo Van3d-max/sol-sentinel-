@@ -28212,3 +28212,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 09:31:04 INFO       (-0.3 r0.9 claude) Aptos, Solana Founders Clash Over Quantum Defense After Ching Says Solana ‘Has No Path to Survival’ - blooming
 20/12 09:31:04 INFO       (-0.3 r0.9 claude) Standard Chartered Cuts Solana 2026 Target to $250, Ties Bull Case to Stablecoin Payments - BigGo Finance
 20/12 09:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+20/12 09:45:50 INFO    === veloce (SOL-EUR) ===
+20/12 09:45:50 INFO    Prezzo 56.0400 | medie 55.9733/55.8210 trend SU | notizie -0.18 su 28 (0 nuove, 0 da Claude) | 0.3s
+20/12 09:45:50 INFO       (-0.6 r0.9 claude) Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune
+20/12 09:45:50 INFO       (-0.3 r0.9 claude) Aptos, Solana Founders Clash Over Quantum Defense After Ching Says Solana ‘Has No Path to Survival’ - blooming
+20/12 09:45:50 INFO       (-0.3 r0.9 claude) Standard Chartered Cuts Solana 2026 Target to $250, Ties Bull Case to Stablecoin Payments - BigGo Finance
+20/12 09:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
