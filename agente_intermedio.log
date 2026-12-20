@@ -6041,3 +6041,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 13:45:49 INFO       (+0.5 r0.7 claude) MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026 - BitKE
 20/12 13:45:49 INFO       (-0.2 r0.9 claude) Key facts: Solana plans February 2027 quantum upgrade; nyk flags fee flaw, proposes extra fees - TradingView
 20/12 13:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 14:45:51 INFO    === intermedio (SOL-EUR) ===
+20/12 14:45:51 INFO    Trend superiore (ONE_DAY): GIU
+20/12 14:45:51 INFO    Prezzo 56.3400 | medie 56.1280/55.3856 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
+20/12 14:45:51 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
+20/12 14:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
