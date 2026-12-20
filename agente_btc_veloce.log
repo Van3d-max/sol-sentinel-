@@ -20524,3 +20524,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 08:01:18 INFO       (+0.4 r0.9 claude) Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
 20/12 08:01:18 INFO       (+0.3 r0.9 claude) Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT
 20/12 08:01:18 INFO    -> ATTENDI: notizia shock: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yaho
+20/12 08:15:53 INFO    === btc_veloce (BTC-EUR) ===
+20/12 08:15:54 INFO    Prezzo 43711.32 | medie 43653.72/43567.85 trend SU | notizie -0.05 su 62 (3 nuove, 3 da Claude) | 0.3s
+20/12 08:15:54 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 08:15:54 INFO       (+0.4 r0.9 claude) Key facts: MSTR repurchased $307.2M in STRC; bought 500 Bitcoin at $47,590 per coin on average - TradingView
+20/12 08:15:54 INFO       (+0.4 r0.9 claude) Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
+20/12 08:15:54 INFO    -> ATTENDI: notizia shock: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yaho
