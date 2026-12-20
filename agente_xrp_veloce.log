@@ -19896,3 +19896,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 07:01:14 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
 20/12 07:01:14 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
 20/12 07:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 07:15:57 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 07:15:58 INFO    Prezzo 0.7328 | medie 0.733233/0.733495 trend GIU | notizie +0.04 su 23 (1 nuove, 1 da Claude) | 0.3s
+20/12 07:15:58 INFO       (+0.3 r0.5 claude) Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind? - U.Today
+20/12 07:15:58 INFO       (-0.5 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - Yahoo Finance
+20/12 07:15:58 INFO       (+0.1 r0.9 claude) What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper
+20/12 07:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

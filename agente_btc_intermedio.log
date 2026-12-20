@@ -6010,3 +6010,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 06:16:10 INFO       (+0.1 r0.4 claude) Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills
 20/12 06:16:10 INFO       (+0.0 r0.7 claude) Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance
 20/12 06:16:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 07:15:56 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 07:15:56 INFO    Trend superiore (ONE_DAY): GIU
+20/12 07:15:56 INFO    Prezzo 43548.40 | medie 44015.00/43246.34 trend SU | notizie -0.11 su 58 (2 nuove, 2 da Claude) | 0.4s
+20/12 07:15:56 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 07:15:56 INFO       (+0.4 r0.9 claude) Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
+20/12 07:15:56 INFO       (+0.3 r0.9 claude) Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT
+20/12 07:15:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
