@@ -19973,3 +19973,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 10:16:07 INFO       (-0.2 r0.9 claude) XRP Pushed Out of Top Three by Two Obscure Altcoins on South Korea's Largest Exchange - TradingView
 20/12 10:16:07 INFO       (+0.3 r0.5 claude) Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind? - U.Today
 20/12 10:16:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+20/12 10:31:18 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 10:31:18 INFO    Prezzo 0.7336 | medie 0.734056/0.73369 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+20/12 10:31:18 INFO       (-0.1 r0.6 claude) Flare is retiring two XRP payment routes at year-end. Which addresses change?
+20/12 10:31:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

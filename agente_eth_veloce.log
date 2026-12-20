@@ -20524,3 +20524,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 10:16:03 INFO       (+0.1 r0.9 claude) Ethereum plans quantum-resistant wallet upgrades without moving funds in 2027 - Crypto News
 20/12 10:16:03 INFO       (+0.4 r0.9 claude) Bitcoin Falls 1.7% on the Week While Ethereum Alone Rebounds 6.8%, Year-End Santa Rally Hopes Fade - BigGo Fin
 20/12 10:16:03 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
+20/12 10:31:17 INFO    === eth_veloce (ETH-EUR) ===
+20/12 10:31:17 INFO    Prezzo 1454.66 | medie 1453.54/1452.14 trend SU | notizie +0.02 su 31 (3 nuove, 3 da Claude) | 0.3s
+20/12 10:31:17 INFO       (-0.2 r0.7 claude) Tornado Cash Net Outflows Reach $118.30 Million After Ethereum Foundation BN254 Warning - PrimeXBT
+20/12 10:31:17 INFO       (+0.1 r0.9 claude) Ethereum plans quantum-resistant wallet upgrades without moving funds in 2027 - Crypto News
+20/12 10:31:17 INFO       (+0.1 r0.9 claude) Ethereum's Hegótá Fork Finalized: Wallets Can Retire Old Keys in Q1 2027, Migrate to Post-Quantum Without Movi
+20/12 10:31:17 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
