@@ -7324,3 +7324,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 14:45:51 INFO    Prezzo 56.3400 | medie 52.9760/58.8427 trend GIU | notizie -0.08 su 1 (0 nuove, 0 da Claude) | 0.1s
 20/12 14:45:51 INFO       (-0.3 r0.9 claude) How Solana lost market share even as its tokenized stock trading grew 28-fold
 20/12 14:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 15:46:00 INFO    === lenta (SOL-EUR) ===
+20/12 15:46:00 INFO    Prezzo 56.0700 | medie 52.9760/58.8427 trend GIU | notizie +0.01 su 53 (0 nuove, 0 da Claude) | 0.1s
+20/12 15:46:00 INFO       (-0.6 r0.9 claude) Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune
+20/12 15:46:00 INFO       (+0.5 r0.7 claude) MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026 - BitKE
+20/12 15:46:00 INFO       (+0.2 r0.9 claude) Solana: Post-quantum upgrade targets asset security and finality - Feb 2027 - TradingView
+20/12 15:46:00 INFO    -> ATTENDI: trend giornaliero non rialzista

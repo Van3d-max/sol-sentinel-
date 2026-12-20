@@ -20692,3 +20692,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 15:31:11 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 20/12 15:31:11 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas - Bitcoin News
 20/12 15:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+20/12 15:46:03 INFO    === btc_veloce (BTC-EUR) ===
+20/12 15:46:03 INFO    Prezzo 43451.87 | medie 43595.78/43644.55 trend GIU | notizie -0.15 su 68 (3 nuove, 3 da Claude) | 0.1s
+20/12 15:46:03 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
+20/12 15:46:03 INFO       (+0.6 r0.9 claude) Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
+20/12 15:46:03 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+20/12 15:46:03 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -6049,3 +6049,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 14:45:57 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
 20/12 14:45:57 INFO       (+0.2 r0.8 claude) XRP Ledger vs. Nasdaq: Who Will Power the Future of Tokenized Stocks? - Coinpaper
 20/12 14:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 15:46:03 INFO    === xrp_intermedio (XRP-EUR) ===
+20/12 15:46:04 INFO    Trend superiore (ONE_DAY): GIU
+20/12 15:46:04 INFO    Prezzo 0.731 | medie 0.737205/0.73409 trend SU | notizie +0.05 su 20 (0 nuove, 0 da Claude) | 0.3s
+20/12 15:46:04 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
+20/12 15:46:04 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
+20/12 15:46:04 INFO       (+0.2 r0.8 claude) 'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - TradingView
+20/12 15:46:04 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
