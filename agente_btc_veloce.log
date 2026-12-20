@@ -20734,3 +20734,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 17:31:05 INFO       (-0.6 r0.7 claude) Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026 - Bitcoin News
 20/12 17:31:05 INFO       (+0.6 r0.9 claude) Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
 20/12 17:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 17:45:49 INFO    === btc_veloce (BTC-EUR) ===
+20/12 17:45:49 INFO    Prezzo 43857.31 | medie 43692.83/43705.75 trend GIU | notizie -0.18 su 63 (2 nuove, 2 da Claude) | 0.3s
+20/12 17:45:49 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
+20/12 17:45:49 INFO       (-0.6 r0.7 claude) Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026 - Bitcoin News
+20/12 17:45:49 INFO       (+0.6 r0.9 claude) Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
+20/12 17:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
