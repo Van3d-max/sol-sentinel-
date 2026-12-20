@@ -4988,3 +4988,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 15:46:05 INFO    === shib_lento (SHIB-EUR) ===
 20/12 15:46:05 INFO    Prezzo 3e-06 | medie 2.978e-06/3.119e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 20/12 15:46:05 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 17:01:24 INFO    === shib_lento (SHIB-EUR) ===
+20/12 17:01:25 INFO    Prezzo 2.98e-06 | medie 2.978e-06/3.119e-06 trend GIU | notizie -0.06 su 9 (1 nuove, 1 da Claude) | 0.1s
+20/12 17:01:25 INFO       (-0.3 r0.9 claude) Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
+20/12 17:01:25 INFO       (+0.1 r1.0 claude) Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test - TradingView
+20/12 17:01:25 INFO       (+0.2 r1.0 claude) Shiba Inu Burn Rate Jumps 664% as 1.14 Million Tokens Go Up in Smoke - BigGo Finance
+20/12 17:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

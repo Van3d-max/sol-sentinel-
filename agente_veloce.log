@@ -28358,3 +28358,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 16:31:05 INFO       (-0.6 r0.9 claude) Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune
 20/12 16:31:05 INFO       (+0.5 r0.7 claude) MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026 - BitKE
 20/12 16:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 17:01:18 INFO    === veloce (SOL-EUR) ===
+20/12 17:01:18 INFO    Prezzo 56.4000 | medie 56.2122/56.4662 trend GIU | notizie +0.05 su 34 (1 nuove, 1 da Claude) | 0.3s
+20/12 17:01:18 INFO       (+0.2 r0.6 claude) Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor - Crypto Briefing
+20/12 17:01:18 INFO       (+0.2 r0.9 claude) Solana: Post-quantum upgrade targets asset security and finality - Feb 2027 - TradingView
+20/12 17:01:18 INFO       (-0.6 r0.9 claude) Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune
+20/12 17:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista

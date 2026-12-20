@@ -19428,3 +19428,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 16:31:10 INFO       (+0.0 r0.1 claude) Reward Offered For Gigi, Missing Shiba Inu Last Seen In Boca Raton - BocaNewsNow.com
 20/12 16:31:10 INFO       (+0.0 r0.9 claude) Could Shiba Inu Ever Become One of the 20 Biggest Cryptocurrencies Again? - 24/7 Wall St.
 20/12 16:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 17:01:24 INFO    === shib_veloce (SHIB-EUR) ===
+20/12 17:01:24 INFO    Prezzo 2.98e-06 | medie 3.01667e-06/3.02429e-06 trend GIU | notizie -0.08 su 4 (1 nuove, 1 da Claude) | 0.2s
+20/12 17:01:24 INFO       (-0.3 r0.9 claude) Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
+20/12 17:01:24 INFO       (+0.1 r1.0 claude) Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test - TradingView
+20/12 17:01:24 INFO       (+0.0 r0.1 claude) Reward Offered For Gigi, Missing Shiba Inu Last Seen In Boca Raton - BocaNewsNow.com
+20/12 17:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista

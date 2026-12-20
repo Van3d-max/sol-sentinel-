@@ -5136,3 +5136,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 15:46:04 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
 20/12 15:46:04 INFO       (-0.6 r0.9 claude) XRP ETFs Record Their Worst Month. Will Price Drop Lower? - BeInCrypto
 20/12 15:46:04 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 17:01:22 INFO    === xrp_lento (XRP-EUR) ===
+20/12 17:01:22 INFO    Prezzo 0.7351 | medie 0.71393/0.777233 trend GIU | notizie +0.03 su 25 (1 nuove, 1 da Claude) | 0.1s
+20/12 17:01:22 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
+20/12 17:01:22 INFO       (+0.3 r0.9 claude) XRP Can Now Back Yen Loans in Japan. Does That Create a New Use for the Token? - 24/7 Wall St.
+20/12 17:01:22 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
+20/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
