@@ -6094,3 +6094,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 18:31:12 INFO       (-0.7 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades - CryptoSlate
 20/12 18:31:12 INFO       (+0.3 r1.0 claude) Bitcoin climbs 8.6% from December 16 low while open interest slips - Cryptonews.net
 20/12 18:31:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 19:31:06 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 19:31:07 INFO    Trend superiore (ONE_DAY): GIU
+20/12 19:31:07 INFO    Prezzo 43914.72 | medie 43707.55/43727.80 trend GIU | notizie -0.16 su 66 (0 nuove, 0 da Claude) | 0.2s
+20/12 19:31:07 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
+20/12 19:31:07 INFO       (-0.5 r0.9 claude) Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
+20/12 19:31:07 INFO       (+0.3 r1.0 claude) Bitcoin climbs 8.6% from December 16 low while open interest slips - Cryptonews.net
+20/12 19:31:07 INFO    -> ATTENDI: trend orario non rialzista

@@ -20714,3 +20714,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 19:15:51 INFO       (+0.2 r0.8 claude) Ethereum stablecoin market cap grows by $1 billion in 30 days, Token Terminal says - Crypto Briefing
 20/12 19:15:51 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
 20/12 19:15:51 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)
+20/12 19:31:06 INFO    === eth_veloce (ETH-EUR) ===
+20/12 19:31:06 INFO    Prezzo 1454.95 | medie 1451.86/1444.61 trend SU | notizie +0.13 su 32 (0 nuove, 0 da Claude) | 0.1s
+20/12 19:31:06 INFO       (+0.3 r1.0 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+20/12 19:31:06 INFO       (+0.2 r0.8 claude) Ethereum stablecoin market cap grows by $1 billion in 30 days, Token Terminal says - Crypto Briefing
+20/12 19:31:06 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
+20/12 19:31:06 INFO    -> ATTENDI: obiettivo +1.34% sotto il minimo +2.20% (commissioni)
