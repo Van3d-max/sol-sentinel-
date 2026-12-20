@@ -7254,3 +7254,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 02:45:45 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
 20/12 02:45:45 INFO       (+0.5 r0.9 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
 20/12 02:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 03:45:52 INFO    === lenta (SOL-EUR) ===
+20/12 03:45:52 INFO    Prezzo 55.5700 | medie 52.9760/58.8427 trend GIU | notizie +0.08 su 52 (1 nuove, 1 da Claude) | 0.1s
+20/12 03:45:52 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
+20/12 03:45:52 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
+20/12 03:45:52 INFO       (+0.5 r0.9 claude) Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
+20/12 03:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista

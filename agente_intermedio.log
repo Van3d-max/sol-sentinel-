@@ -5964,3 +5964,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 02:45:45 INFO       (+0.2 r0.9 claude) Solana Opens Public Testnet for Post-Quantum Signing - The Defiant
 20/12 02:45:45 INFO       (+0.5 r0.9 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - CoinGape
 20/12 02:45:45 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 03:45:51 INFO    === intermedio (SOL-EUR) ===
+20/12 03:45:52 INFO    Trend superiore (ONE_DAY): GIU
+20/12 03:45:52 INFO    Prezzo 55.5700 | medie 56.3800/54.4570 trend SU | notizie +0.11 su 27 (1 nuove, 1 da Claude) | 0.5s
+20/12 03:45:52 INFO       (+0.4 r1.0 claude) Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next? - Cryptonews.net
+20/12 03:45:52 INFO       (+0.2 r0.9 claude) Solana Opens Public Testnet for Post-Quantum Signing - The Defiant
+20/12 03:45:52 INFO       (+0.1 r0.9 claude) Solana Opens Edgenet to Test ML-DSA-44 Transaction Signatures - WEEX
+20/12 03:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

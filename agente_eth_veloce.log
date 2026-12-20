@@ -20367,3 +20367,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 03:31:00 INFO    Prezzo 1448.80 | medie 1456.40/1460.84 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 20/12 03:31:00 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
 20/12 03:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 03:45:54 INFO    === eth_veloce (ETH-EUR) ===
+20/12 03:45:54 INFO    Prezzo 1447.34 | medie 1454.59/1460.22 trend GIU | notizie +0.09 su 32 (3 nuove, 3 da Claude) | 0.4s
+20/12 03:45:54 INFO       (+0.4 r0.9 claude) Bitcoin Falls 1.7% on the Week While Ethereum Alone Rebounds 6.8%, Year-End Santa Rally Hopes Fade - BigGo Fin
+20/12 03:45:54 INFO       (+0.3 r0.9 claude) Ethereum (ETH) Wallets Can Go Quantum-Safe as Devs Lock In 2 Upgrades - Cryptonews.net
+20/12 03:45:54 INFO       (-0.2 r0.9 claude) Ethereum Price Prediction: Could ETH Fall Below $1,000 in 2027? - CryptoRank
+20/12 03:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
