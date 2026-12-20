@@ -20488,3 +20488,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 06:31:07 INFO       (-0.3 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com
 20/12 06:31:07 INFO       (-0.2 r1.0 claude) Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027? - CryptoRank
 20/12 06:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 06:45:51 INFO    === btc_veloce (BTC-EUR) ===
+20/12 06:45:51 INFO    Prezzo 43707.18 | medie 43569.81/43637.59 trend GIU | notizie -0.19 su 58 (4 nuove, 4 da Claude) | 0.3s
+20/12 06:45:51 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 06:45:51 INFO       (-0.6 r1.0 claude) Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets -
+20/12 06:45:51 INFO       (-0.3 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Investing.com
+20/12 06:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
