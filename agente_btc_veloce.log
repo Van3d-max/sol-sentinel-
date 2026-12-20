@@ -20548,3 +20548,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 09:01:31 INFO       (+0.2 r0.6 claude) Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum
 20/12 09:01:31 INFO       (+0.1 r0.4 claude) Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills
 20/12 09:01:31 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+20/12 09:15:50 INFO    === btc_veloce (BTC-EUR) ===
+20/12 09:15:50 INFO    Prezzo 43478.55 | medie 43621.46/43589.33 trend SU | notizie -0.07 su 64 (2 nuove, 2 da Claude) | 0.1s
+20/12 09:15:50 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 09:15:50 INFO       (+0.4 r0.9 claude) Key facts: MSTR repurchased $307.2M in STRC; bought 500 Bitcoin at $47,590 per coin on average - TradingView
+20/12 09:15:50 INFO       (-0.3 r0.8 claude) Quantum computing fears threaten confidence among South Korea’s older Bitcoin investors - Crypto News
+20/12 09:15:50 INFO    -> ATTENDI: notizia shock: Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yaho
