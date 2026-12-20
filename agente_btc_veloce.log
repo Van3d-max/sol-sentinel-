@@ -20380,3 +20380,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 02:01:14 INFO       (-0.3 r1.0 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News
 20/12 02:01:14 INFO       (-0.3 r0.9 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Cryptonews.net
 20/12 02:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 02:15:53 INFO    === btc_veloce (BTC-EUR) ===
+20/12 02:15:53 INFO    Prezzo 43832.91 | medie 43989.12/44097.77 trend GIU | notizie -0.02 su 63 (1 nuove, 1 da Claude) | 0.3s
+20/12 02:15:53 INFO       (+0.6 r0.9 claude) Morgan Stanley Buys Bitcoin (BTC) Amid Crypto Market Downturn - Cryptonews.net
+20/12 02:15:53 INFO       (-0.3 r1.0 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News
+20/12 02:15:53 INFO       (-0.3 r0.9 claude) McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Cryptonews.net
+20/12 02:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
