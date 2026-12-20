@@ -20122,3 +20122,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 17:45:50 INFO       (+0.5 r0.9 claude) Saudi Royal Family Member Backed $121 Million XRP Treasury Deal, SEC Filing Reveals - Coinpaper
 20/12 17:45:50 INFO       (-0.4 r0.9 claude) Key facts: XRP ETFs set $36.12 million outflow record; 630,000 XRP exit; Binance adds 30 million - TradingView
 20/12 17:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+20/12 18:01:19 INFO    === xrp_veloce (XRP-EUR) ===
+20/12 18:01:19 INFO    Prezzo 0.7368 | medie 0.735344/0.736524 trend GIU | notizie +0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
+20/12 18:01:19 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
+20/12 18:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

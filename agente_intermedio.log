@@ -6060,3 +6060,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 17:01:18 INFO       (+0.2 r0.9 claude) Solana: Post-quantum upgrade targets asset security and finality - Feb 2027 - TradingView
 20/12 17:01:18 INFO       (-0.6 r0.9 claude) Tokenized Stocks: Solana’s Market Share Plunges From 86% to 22% in One Year - Cointribune
 20/12 17:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 18:01:14 INFO    === intermedio (SOL-EUR) ===
+20/12 18:01:15 INFO    Trend superiore (ONE_DAY): GIU
+20/12 18:01:15 INFO    Prezzo 56.2800 | medie 56.1500/55.7612 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+20/12 18:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

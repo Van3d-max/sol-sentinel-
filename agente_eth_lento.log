@@ -5227,3 +5227,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 17:01:19 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
 20/12 17:01:19 INFO       (+0.3 r0.6 claude) Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Cr
 20/12 17:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+20/12 18:01:17 INFO    === eth_lento (ETH-EUR) ===
+20/12 18:01:17 INFO    Prezzo 1450.27 | medie 1347.48/1424.43 trend GIU | notizie +0.08 su 51 (1 nuove, 1 da Claude) | 0.1s
+20/12 18:01:17 INFO       (+0.5 r0.8 claude) Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted
+20/12 18:01:17 INFO       (+0.3 r0.9 claude) Short Squeeze Fuelled Ethereum’s Rebound: $160M In Shorts Liquidated - TalkMarkets - Howl.link
+20/12 18:01:17 INFO       (+0.3 r0.6 claude) Bitcoin Fear, Ethereum’s Rebound and the Altcoin That Standard Chartered Thinks Could Explode: This Week in Cr
+20/12 18:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista
