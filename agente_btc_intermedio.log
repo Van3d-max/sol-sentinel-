@@ -6031,3 +6031,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 20/12 09:15:51 INFO       (+0.4 r0.9 claude) Key facts: MSTR repurchased $307.2M in STRC; bought 500 Bitcoin at $47,590 per coin on average - TradingView
 20/12 09:15:51 INFO       (-0.3 r0.8 claude) Quantum computing fears threaten confidence among South Korea’s older Bitcoin investors - Crypto News
 20/12 09:15:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+20/12 10:16:05 INFO    === btc_intermedio (BTC-EUR) ===
+20/12 10:16:05 INFO    Trend superiore (ONE_DAY): GIU
+20/12 10:16:05 INFO    Prezzo 43488.99 | medie 43923.64/43363.33 trend SU | notizie -0.10 su 64 (3 nuove, 3 da Claude) | 0.4s
+20/12 10:16:05 INFO       (-1.0 r1.0 claude) Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
+20/12 10:16:05 INFO       (-0.4 r1.0 claude) Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - PrimeXBT
+20/12 10:16:05 INFO       (-0.4 r0.9 claude) Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Motley Fool
+20/12 10:16:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
