@@ -6103,3 +6103,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 20/12 23:01:25 INFO       (+0.2 r0.9 claude) XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum? - 24/7 Wall St.
 20/12 23:01:25 INFO       (+0.2 r0.8 claude) 'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs - Cryptonews.net
 20/12 23:01:25 INFO    -> ATTENDI: trend orario non rialzista
+21/12 00:02:00 INFO    === xrp_intermedio (XRP-EUR) ===
+21/12 00:02:00 INFO    Trend superiore (ONE_DAY): GIU
+21/12 00:02:00 INFO    Prezzo 0.7281 | medie 0.73396/0.73756 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.7s
+21/12 00:02:00 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
+21/12 00:02:00 INFO    -> ATTENDI: trend orario non rialzista
