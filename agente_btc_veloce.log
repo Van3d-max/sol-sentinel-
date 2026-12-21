@@ -20908,3 +20908,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 01:01:18 INFO       (-0.3 r0.9 claude) Bitcoin Investors Rack Up $400 Billion in Losses - PYMNTS.com
 21/12 01:01:18 INFO       (-0.6 r1.0 claude) Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News
 21/12 01:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 01:31:16 INFO    === btc_veloce (BTC-EUR) ===
+21/12 01:31:17 INFO    Prezzo 42959.62 | medie 43209.45/43385.65 trend GIU | notizie -0.17 su 63 (4 nuove, 4 da Claude) | 0.3s
+21/12 01:31:17 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea
+21/12 01:31:17 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
+21/12 01:31:17 INFO       (-0.3 r0.9 claude) Michael Saylor Warns a ‘Panicked’ Post-Quantum Upgrade Could Endanger Bitcoin - Bitcoin News
+21/12 01:31:17 INFO    -> ATTENDI: trend 15 minuti non rialzista

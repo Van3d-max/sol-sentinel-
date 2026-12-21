@@ -28526,3 +28526,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 01:01:14 INFO    === veloce (SOL-EUR) ===
 21/12 01:01:15 INFO    Prezzo 54.9900 | medie 55.3722/55.7910 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 21/12 01:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 01:31:14 INFO    === veloce (SOL-EUR) ===
+21/12 01:31:14 INFO    Prezzo 54.9300 | medie 55.3056/55.6324 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+21/12 01:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
