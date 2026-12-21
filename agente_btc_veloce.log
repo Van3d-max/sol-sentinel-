@@ -21142,3 +21142,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 11:01:31 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows - TradingView
 21/12 11:01:31 INFO       (-0.6 r1.0 claude) Bitcoin Slips Back Below $46,000 as Weekend Rally Fizzles - www.trendingtopics.eu
 21/12 11:01:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 11:16:03 INFO    === btc_veloce (BTC-EUR) ===
+21/12 11:16:04 INFO    Prezzo 42101.47 | medie 42266.52/42600.23 trend GIU | notizie -0.24 su 80 (2 nuove, 2 da Claude) | 0.3s
+21/12 11:16:04 INFO       (-0.7 r1.0 claude) Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog
+21/12 11:16:04 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 11:16:04 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows - TradingView
+21/12 11:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
