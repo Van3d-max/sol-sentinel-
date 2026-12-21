@@ -20646,3 +20646,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 18:01:43 INFO    === xrp_veloce (XRP-EUR) ===
 21/12 18:01:43 INFO    Prezzo 0.7004 | medie 0.701144/0.70119 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 21/12 18:01:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 18:16:02 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 18:16:02 INFO    Prezzo 0.7023 | medie 0.701456/0.701071 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+21/12 18:16:02 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
