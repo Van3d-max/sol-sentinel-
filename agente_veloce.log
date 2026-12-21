@@ -28967,3 +28967,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 21:31:05 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
 21/12 21:31:05 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
 21/12 21:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 21:45:49 INFO    === veloce (SOL-EUR) ===
+21/12 21:45:50 INFO    Prezzo 53.6600 | medie 53.4011/53.5043 trend GIU | notizie +0.12 su 46 (0 nuove, 0 da Claude) | 0.3s
+21/12 21:45:50 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+21/12 21:45:50 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+21/12 21:45:50 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
+21/12 21:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista

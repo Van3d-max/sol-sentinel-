@@ -21306,3 +21306,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 21:31:06 INFO       (+0.3 r1.0 claude) Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500 - Cryptonews.net
 21/12 21:31:06 INFO       (+0.5 r0.9 claude) BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH - CoinMarketCap
 21/12 21:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 21:45:51 INFO    === eth_veloce (ETH-EUR) ===
+21/12 21:45:52 INFO    Prezzo 1377.16 | medie 1375.97/1379.36 trend GIU | notizie +0.03 su 78 (2 nuove, 2 da Claude) | 0.3s
+21/12 21:45:52 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+21/12 21:45:52 INFO       (+0.3 r1.0 claude) Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500 - Cryptonews.net
+21/12 21:45:52 INFO       (-0.3 r0.8 claude) BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities
+21/12 21:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
