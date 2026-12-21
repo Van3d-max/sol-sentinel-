@@ -7408,3 +7408,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 10:01:19 INFO    === lenta (SOL-EUR) ===
 21/12 10:01:19 INFO    Prezzo 54.2800 | medie 53.1590/58.6067 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 21/12 10:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 11:01:26 INFO    === lenta (SOL-EUR) ===
+21/12 11:01:27 INFO    Prezzo 53.9900 | medie 53.1590/58.6067 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.1s
+21/12 11:01:27 INFO       (-0.1 r0.3 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 11:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
