@@ -21196,3 +21196,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 13:16:01 INFO       (-0.7 r0.9 claude) Key facts: Bitcoin ETFs lose $902 million; Smarter Web targets 1 BTC; Waystone drops limits - TradingView
 21/12 13:16:01 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance
 21/12 13:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 13:31:30 INFO    === btc_veloce (BTC-EUR) ===
+21/12 13:31:30 INFO    Prezzo 41978.68 | medie 42072.74/42231.20 trend GIU | notizie -0.18 su 82 (8 nuove, 8 da Claude) | 0.1s
+21/12 13:31:30 INFO       (-0.7 r1.0 claude) Bitcoin Crash 2026: Why BTC Has Lost Nearly Half Its Value and What Is Driving the Sell-Off - Coinpedia
+21/12 13:31:30 INFO       (+0.6 r0.9 claude) Strategy Triples Weekly Bitcoin Purchase as Holdings Reach 855,000 BTC - Bitcoin News
+21/12 13:31:30 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
+21/12 13:31:30 INFO    -> ATTENDI: trend 15 minuti non rialzista
