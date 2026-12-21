@@ -20854,3 +20854,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 02:02:31 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link
 21/12 02:02:31 INFO       (+0.3 r1.0 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
 21/12 02:02:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 02:15:48 INFO    === eth_veloce (ETH-EUR) ===
+21/12 02:15:48 INFO    Prezzo 1419.24 | medie 1424.75/1433.48 trend GIU | notizie -0.05 su 32 (0 nuove, 0 da Claude) | 0.2s
+21/12 02:15:48 INFO       (-0.3 r0.9 claude) Ethereum Exit Queue Hits 25 Days: What It Means for Stakers - Memeburn
+21/12 02:15:48 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link
+21/12 02:15:48 INFO       (+0.3 r1.0 claude) Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
+21/12 02:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
