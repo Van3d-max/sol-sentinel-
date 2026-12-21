@@ -29008,3 +29008,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 23:15:54 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
 21/12 23:15:54 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
 21/12 23:15:54 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)
+21/12 23:31:02 INFO    === veloce (SOL-EUR) ===
+21/12 23:31:03 INFO    Prezzo 54.0100 | medie 53.9133/53.6257 trend SU | notizie +0.10 su 49 (0 nuove, 0 da Claude) | 0.3s
+21/12 23:31:03 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+21/12 23:31:03 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+21/12 23:31:03 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+21/12 23:31:03 INFO    -> ATTENDI: obiettivo +1.23% sotto il minimo +2.20% (commissioni)
