@@ -6122,3 +6122,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 02:02:35 INFO       (-0.2 r1.0 claude) Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News
 21/12 02:02:35 INFO       (+0.3 r0.5 claude) Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? - Yahoo Finance
 21/12 02:02:35 INFO    -> ATTENDI: trend orario non rialzista
+21/12 03:01:22 INFO    === xrp_intermedio (XRP-EUR) ===
+21/12 03:01:22 INFO    Trend superiore (ONE_DAY): GIU
+21/12 03:01:22 INFO    Prezzo 0.717 | medie 0.731925/0.737306 trend GIU | notizie -0.04 su 35 (0 nuove, 0 da Claude) | 0.2s
+21/12 03:01:22 INFO       (-0.6 r0.9 claude) Polymarket Sees 1% Chance of XRP Reclaiming $2 This Year as Spot ETF Outflows Widen - bloomingbit
+21/12 03:01:22 INFO       (-0.2 r1.0 claude) Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News
+21/12 03:01:22 INFO       (+0.3 r0.5 claude) Dubai’s New Stablecoin Rules Could Give RLUSD an Edge Over USDT. What Does It Mean for XRP? - Yahoo Finance
+21/12 03:01:22 INFO    -> ATTENDI: trend orario non rialzista
