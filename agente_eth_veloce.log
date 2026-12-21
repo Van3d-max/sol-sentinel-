@@ -20946,3 +20946,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 06:01:18 INFO       (-0.3 r0.9 claude) Ethereum ICO-Era Whale Wallet Wakes Up After 11 Years, Splits 100,000 ETH Into 20 Transfers Worth About $155 M
 21/12 06:01:18 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
 21/12 06:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 06:15:52 INFO    === eth_veloce (ETH-EUR) ===
+21/12 06:15:52 INFO    Prezzo 1416.26 | medie 1412.06/1412.94 trend GIU | notizie -0.02 su 35 (1 nuove, 1 da Claude) | 0.1s
+21/12 06:15:52 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - Yahoo Finance
+21/12 06:15:52 INFO       (-0.3 r0.9 claude) Ethereum ICO-Era Whale Wallet Wakes Up After 11 Years, Splits 100,000 ETH Into 20 Transfers Worth About $155 M
+21/12 06:15:52 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 06:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
