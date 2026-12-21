@@ -7454,3 +7454,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 19:01:20 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
 21/12 19:01:20 INFO       (+0.3 r0.9 claude) Solana leads blockchains with 2.55 million real-world asset holders, SolanaFloor reports - Crypto Briefing
 21/12 19:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 20:01:25 INFO    === lenta (SOL-EUR) ===
+21/12 20:01:25 INFO    Prezzo 53.4000 | medie 53.1590/58.6067 trend GIU | notizie +0.03 su 66 (1 nuove, 1 da Claude) | 0.1s
+21/12 20:01:25 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+21/12 20:01:25 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
+21/12 20:01:25 INFO       (+0.4 r0.9 claude) Solana takes 40% of tokenized Anthropic stock trading since IPO, SolanaFloor says - Crypto Briefing
+21/12 20:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

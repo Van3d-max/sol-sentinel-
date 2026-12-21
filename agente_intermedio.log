@@ -6204,3 +6204,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 19:01:20 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
 21/12 19:01:20 INFO       (+0.3 r0.9 claude) Solana leads blockchains with 2.55 million real-world asset holders, SolanaFloor reports - Crypto Briefing
 21/12 19:01:20 INFO    -> ATTENDI: trend orario non rialzista
+21/12 20:01:25 INFO    === intermedio (SOL-EUR) ===
+21/12 20:01:25 INFO    Trend superiore (ONE_DAY): GIU
+21/12 20:01:25 INFO    Prezzo 53.4000 | medie 54.4125/55.4360 trend GIU | notizie +0.06 su 45 (1 nuove, 1 da Claude) | 0.4s
+21/12 20:01:25 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+21/12 20:01:25 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
+21/12 20:01:25 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
+21/12 20:01:25 INFO    -> ATTENDI: trend orario non rialzista
