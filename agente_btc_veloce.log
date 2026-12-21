@@ -21124,3 +21124,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 10:15:57 INFO       (-0.6 r0.9 claude) Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
 21/12 10:15:57 INFO       (-0.7 r0.9 claude) Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall? - 深潮TechFlow
 21/12 10:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:31:21 INFO    === btc_veloce (BTC-EUR) ===
+21/12 10:31:21 INFO    Prezzo 42196.94 | medie 42417.06/42681.57 trend GIU | notizie -0.21 su 78 (8 nuove, 8 da Claude) | 0.3s
+21/12 10:31:21 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 10:31:21 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows - TradingView
+21/12 10:31:21 INFO       (-0.6 r0.9 claude) Bitcoin Is Heading for Its First-ever Back-to-back Annual Loss - Moomoo
+21/12 10:31:21 INFO    -> ATTENDI: trend 15 minuti non rialzista

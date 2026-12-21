@@ -28709,3 +28709,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 10:15:54 INFO       (-0.6 r0.7 claude) Forward Industries confirms $548M loss in audited 10-K as Solana treasury halves - Yahoo Finance
 21/12 10:15:54 INFO       (-0.4 r0.8 claude) Forward Industries 10-K confirms $548M loss as SOL halves - Cryptonews
 21/12 10:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:31:13 INFO    === veloce (SOL-EUR) ===
+21/12 10:31:13 INFO    Prezzo 54.0800 | medie 54.3200/54.9119 trend GIU | notizie -0.21 su 22 (2 nuove, 2 da Claude) | 0.3s
+21/12 10:31:13 INFO       (-0.4 r1.0 claude) Why is Solana struggling to break $60, and could it sink to $50? - Invezz
+21/12 10:31:13 INFO       (-0.6 r0.7 claude) Forward Industries confirms $548M loss in audited 10-K as Solana treasury halves - Yahoo Finance
+21/12 10:31:13 INFO       (-0.4 r0.8 claude) Forward Industries 10-K confirms $548M loss as SOL halves - Cryptonews
+21/12 10:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
