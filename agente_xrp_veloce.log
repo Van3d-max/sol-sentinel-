@@ -20376,3 +20376,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 05:31:10 INFO       (-0.6 r0.9 claude) Polymarket Sees 1% Chance of XRP Reclaiming $2 This Year as Spot ETF Outflows Widen - bloomingbit
 21/12 05:31:10 INFO       (-0.2 r1.0 claude) Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News
 21/12 05:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 05:46:13 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 05:46:13 INFO    Prezzo 0.7169 | medie 0.717767/0.7189 trend GIU | notizie -0.14 su 35 (0 nuove, 0 da Claude) | 0.3s
+21/12 05:46:13 INFO       (-0.6 r0.9 claude) Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains - CryptoPotato
+21/12 05:46:13 INFO       (-0.6 r0.9 claude) Polymarket Sees 1% Chance of XRP Reclaiming $2 This Year as Spot ETF Outflows Widen - bloomingbit
+21/12 05:46:13 INFO       (-0.2 r1.0 claude) Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News
+21/12 05:46:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
