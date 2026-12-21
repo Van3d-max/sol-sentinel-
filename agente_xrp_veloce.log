@@ -20610,3 +20610,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 16:16:02 INFO       (-0.4 r1.0 claude) XRP extends decline, but is the bottom nigh? - FXStreet
 21/12 16:16:02 INFO       (-0.3 r1.0 claude) XRP Drops 2.5%: What Is Going On? - Benzinga
 21/12 16:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 16:31:35 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 16:31:35 INFO    Prezzo 0.7008 | medie 0.699167/0.702848 trend GIU | notizie -0.11 su 41 (1 nuove, 1 da Claude) | 0.2s
+21/12 16:31:35 INFO       (-0.3 r0.9 claude) XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? - 24/7 Wall 
+21/12 16:31:35 INFO       (-0.4 r1.0 claude) XRP extends decline, but is the bottom nigh? - FXStreet
+21/12 16:31:35 INFO       (-0.3 r1.0 claude) XRP Drops 2.5%: What Is Going On? - Benzinga
+21/12 16:31:35 INFO    -> ATTENDI: trend 15 minuti non rialzista
