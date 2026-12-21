@@ -21172,3 +21172,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 12:16:02 INFO       (-0.7 r1.0 claude) Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog
 21/12 12:16:02 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
 21/12 12:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 12:31:33 INFO    === btc_veloce (BTC-EUR) ===
+21/12 12:31:33 INFO    Prezzo 42047.07 | medie 42116.18/42407.41 trend GIU | notizie -0.21 su 82 (4 nuove, 4 da Claude) | 0.3s
+21/12 12:31:33 INFO       (-0.7 r0.9 claude) Key facts: Bitcoin ETFs lose $902 million; Smarter Web targets 1 BTC; Waystone drops limits - TradingView
+21/12 12:31:33 INFO       (-0.7 r1.0 claude) Analyst Predicts Bitcoin Could Fall Below $44,000 - ForkLog
+21/12 12:31:33 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 12:31:33 INFO    -> ATTENDI: trend 15 minuti non rialzista
