@@ -21076,3 +21076,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 08:16:32 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 21/12 08:16:32 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
 21/12 08:16:32 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
+21/12 08:31:30 INFO    === btc_veloce (BTC-EUR) ===
+21/12 08:31:30 INFO    Prezzo 42673.00 | medie 42921.73/42792.37 trend SU | notizie -0.03 su 72 (8 nuove, 8 da Claude) | 0.3s
+21/12 08:31:30 INFO       (+0.4 r0.9 claude) Key facts: MSTR adds 4,984 Bitcoin in seven weeks; details could emerge as early as Dec. 21 - TradingView
+21/12 08:31:30 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
+21/12 08:31:30 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
+21/12 08:31:30 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

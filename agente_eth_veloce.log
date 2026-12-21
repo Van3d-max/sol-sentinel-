@@ -20996,3 +20996,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 08:16:22 INFO    Prezzo 1415.06 | medie 1421.01/1415.27 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
 21/12 08:16:22 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 21/12 08:16:22 INFO    -> ATTENDI: obiettivo +1.23% sotto il minimo +2.20% (commissioni)
+21/12 08:31:26 INFO    === eth_veloce (ETH-EUR) ===
+21/12 08:31:26 INFO    Prezzo 1412.01 | medie 1420.53/1415.24 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+21/12 08:31:26 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+21/12 08:31:26 INFO    -> ATTENDI: obiettivo +1.33% sotto il minimo +2.20% (commissioni)
