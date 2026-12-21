@@ -21292,3 +21292,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 17:16:01 INFO       (-0.5 r1.0 claude) Bitcoin Dips to $45,000 as Satoshi Nakamoto Uncertainty Lingers - Benzinga
 21/12 17:16:01 INFO       (-0.8 r1.0 claude) Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com
 21/12 17:16:01 INFO    -> ATTENDI: notizia shock: Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com
+21/12 17:31:39 INFO    === btc_veloce (BTC-EUR) ===
+21/12 17:31:39 INFO    Prezzo 42092.34 | medie 42134.84/42082.97 trend SU | notizie +0.03 su 15 (0 nuove, 0 da Claude) | 0.4s
+21/12 17:31:39 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 17:31:39 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
+21/12 17:31:39 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
+21/12 17:31:39 INFO    -> ATTENDI: notizia shock: Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
