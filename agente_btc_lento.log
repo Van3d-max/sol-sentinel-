@@ -5302,3 +5302,9 @@
 21/12 14:01:29 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
 21/12 14:01:29 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M - TradingView
 21/12 14:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 15:01:33 INFO    === btc_lento (BTC-EUR) ===
+21/12 15:01:33 INFO    Prezzo 42107.46 | medie 42894.44/47964.63 trend GIU | notizie -0.06 su 98 (3 nuove, 3 da Claude) | 0.2s
+21/12 15:01:33 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 15:01:33 INFO       (+0.7 r1.0 claude) Strategy triples Bitcoin purchase to 1,500 BTC as stock sales raise $629.5M - PrimeXBT
+21/12 15:01:33 INFO       (-0.7 r1.0 claude) Bitcoin Price Update: BTC Faces $40K Risk as ETF Outflows Hit $902M and Short Bets Rise - CoinCodex
+21/12 15:01:33 INFO    -> ATTENDI: trend giornaliero non rialzista

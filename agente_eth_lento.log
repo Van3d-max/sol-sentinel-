@@ -5349,3 +5349,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 14:01:26 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
 21/12 14:01:26 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
 21/12 14:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 15:01:29 INFO    === eth_lento (ETH-EUR) ===
+21/12 15:01:29 INFO    Prezzo 1382.78 | medie 1357.14/1423.25 trend GIU | notizie +0.04 su 74 (1 nuove, 1 da Claude) | 0.1s
+21/12 15:01:29 INFO       (+0.5 r1.0 claude) Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying - The Block
+21/12 15:01:29 INFO       (-0.7 r1.0 claude) Ethereum falls below $1,500 as Bitcoin slips toward $45,000 - Crypto Briefing
+21/12 15:01:29 INFO       (+0.5 r0.9 claude) BitMine Secures 5% of Ethereum Supply After 76 Straight Weeks of Buying - bloomingbit
+21/12 15:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
