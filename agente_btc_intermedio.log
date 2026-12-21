@@ -6192,3 +6192,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 08:45:55 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
 21/12 08:45:55 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
 21/12 08:45:55 INFO    -> ATTENDI: trend orario non rialzista
+21/12 09:45:28 INFO    === btc_intermedio (BTC-EUR) ===
+21/12 09:45:29 INFO    Trend superiore (ONE_DAY): GIU
+21/12 09:45:29 INFO    Prezzo 42420.85 | medie 43265.58/43674.83 trend GIU | notizie -0.12 su 73 (5 nuove, 5 da Claude) | 0.3s
+21/12 09:45:29 INFO       (-0.7 r0.9 claude) Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall? - 深潮TechFlow
+21/12 09:45:29 INFO       (-0.7 r1.0 claude) Bitcoin Price $45,900: On Course for Worst Year Since 2022 - FinanceFeeds
+21/12 09:45:29 INFO       (-0.4 r0.9 claude) Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk
+21/12 09:45:29 INFO    -> ATTENDI: trend orario non rialzista

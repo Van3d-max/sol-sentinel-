@@ -28694,3 +28694,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 09:31:11 INFO    === veloce (SOL-EUR) ===
 21/12 09:31:11 INFO    Prezzo 54.2200 | medie 54.7800/55.1219 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 21/12 09:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 09:45:24 INFO    === veloce (SOL-EUR) ===
+21/12 09:45:24 INFO    Prezzo 54.3200 | medie 54.6611/55.0743 trend GIU | notizie -0.12 su 20 (1 nuove, 1 da Claude) | 0.3s
+21/12 09:45:24 INFO       (-0.4 r0.8 claude) Forward Industries 10-K confirms $548M loss as SOL halves - Cryptonews
+21/12 09:45:24 INFO       (-0.3 r0.9 claude) Quantum Threat Countdown: Solana Developer Proposes Full Ban on Ed25519-Signed Transactions - BigGo Finance
+21/12 09:45:24 INFO       (-0.1 r0.9 claude) Solana developer proposes blocking Ed25519 signatures with post-quantum asset recovery - PrimeXBT
+21/12 09:45:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
