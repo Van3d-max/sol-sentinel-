@@ -21034,3 +21034,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 10:01:21 INFO       (+0.6 r0.8 claude) Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds
 21/12 10:01:21 INFO       (-0.4 r1.0 claude) Ethereum OG moves $152 million in ETH after six years of dormancy - The Block
 21/12 10:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:15:56 INFO    === eth_veloce (ETH-EUR) ===
+21/12 10:15:56 INFO    Prezzo 1396.07 | medie 1402.06/1411.52 trend GIU | notizie +0.08 su 40 (4 nuove, 4 da Claude) | 0.1s
+21/12 10:15:56 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 10:15:56 INFO       (+0.6 r0.8 claude) Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds
+21/12 10:15:56 INFO       (-0.4 r1.0 claude) Ethereum OG moves $152 million in ETH after six years of dormancy - The Block
+21/12 10:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista

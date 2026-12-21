@@ -20474,3 +20474,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 10:01:25 INFO    Prezzo 0.7132 | medie 0.714878/0.71759 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 21/12 10:01:25 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
 21/12 10:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:15:59 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 10:15:59 INFO    Prezzo 0.7107 | medie 0.7137/0.7172 trend GIU | notizie -0.08 su 24 (2 nuove, 2 da Claude) | 0.2s
+21/12 10:15:59 INFO       (-0.6 r0.9 claude) Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains - CryptoPotato
+21/12 10:15:59 INFO       (-0.6 r0.9 claude) Polymarket Sees 1% Chance of XRP Reclaiming $2 This Year as Spot ETF Outflows Widen - bloomingbit
+21/12 10:15:59 INFO       (-0.2 r1.0 claude) Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028 - Bitcoin News
+21/12 10:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -28703,3 +28703,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 10:01:18 INFO    === veloce (SOL-EUR) ===
 21/12 10:01:18 INFO    Prezzo 54.2800 | medie 54.5567/55.0286 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 21/12 10:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:15:54 INFO    === veloce (SOL-EUR) ===
+21/12 10:15:54 INFO    Prezzo 54.2100 | medie 54.4211/54.9667 trend GIU | notizie -0.22 su 20 (2 nuove, 2 da Claude) | 0.2s
+21/12 10:15:54 INFO       (-0.4 r1.0 claude) Why is Solana struggling to break $60, and could it sink to $50? - Invezz
+21/12 10:15:54 INFO       (-0.6 r0.7 claude) Forward Industries confirms $548M loss in audited 10-K as Solana treasury halves - Yahoo Finance
+21/12 10:15:54 INFO       (-0.4 r0.8 claude) Forward Industries 10-K confirms $548M loss as SOL halves - Cryptonews
+21/12 10:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
