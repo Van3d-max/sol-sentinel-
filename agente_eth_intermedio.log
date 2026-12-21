@@ -6315,3 +6315,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 20:01:29 INFO       (+0.5 r0.9 claude) BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH - CoinMarketCap
 21/12 20:01:29 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
 21/12 20:01:29 INFO    -> ATTENDI: trend orario non rialzista
+21/12 21:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 21:01:26 INFO    Trend superiore (ONE_DAY): GIU
+21/12 21:01:26 INFO    Prezzo 1374.73 | medie 1396.65/1429.20 trend GIU | notizie +0.06 su 78 (0 nuove, 0 da Claude) | 0.5s
+21/12 21:01:26 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+21/12 21:01:26 INFO       (+0.5 r0.9 claude) BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH - CoinMarketCap
+21/12 21:01:26 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+21/12 21:01:26 INFO    -> ATTENDI: trend orario non rialzista

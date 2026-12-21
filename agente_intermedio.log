@@ -6211,3 +6211,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 20:01:25 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
 21/12 20:01:25 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
 21/12 20:01:25 INFO    -> ATTENDI: trend orario non rialzista
+21/12 21:01:24 INFO    === intermedio (SOL-EUR) ===
+21/12 21:01:24 INFO    Trend superiore (ONE_DAY): GIU
+21/12 21:01:24 INFO    Prezzo 53.3200 | medie 54.3270/55.3822 trend GIU | notizie +0.12 su 48 (1 nuove, 1 da Claude) | 0.6s
+21/12 21:01:24 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+21/12 21:01:24 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+21/12 21:01:24 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
+21/12 21:01:24 INFO    -> ATTENDI: trend orario non rialzista
