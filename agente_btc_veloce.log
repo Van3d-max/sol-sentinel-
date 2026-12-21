@@ -21358,3 +21358,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 20:01:31 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
 21/12 20:01:31 INFO       (+0.6 r0.9 claude) Strategy Triples Weekly Bitcoin Purchase as Holdings Reach 855,000 BTC - Bitcoin News
 21/12 20:01:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 20:15:58 INFO    === btc_veloce (BTC-EUR) ===
+21/12 20:15:58 INFO    Prezzo 41836.76 | medie 41849.14/41998.32 trend GIU | notizie -0.10 su 96 (3 nuove, 3 da Claude) | 0.1s
+21/12 20:15:58 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance
+21/12 20:15:58 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+21/12 20:15:58 INFO       (-0.5 r0.9 claude) Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs - investin
+21/12 20:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
