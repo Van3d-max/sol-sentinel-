@@ -6126,3 +6126,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 05:01:22 INFO       (-0.3 r0.6 claude) Are DeFi Audits Enough? Inside Solana's $9.9 Million Hylo Exploit - Coinpaper
 21/12 05:01:22 INFO       (-0.4 r0.9 claude) Solana’s $59.53 rebound remains capped by a bearish daily trend - Cryptonews.net
 21/12 05:01:22 INFO    -> ATTENDI: trend orario non rialzista
+21/12 06:01:15 INFO    === intermedio (SOL-EUR) ===
+21/12 06:01:16 INFO    Trend superiore (ONE_DAY): GIU
+21/12 06:01:16 INFO    Prezzo 55.4500 | medie 55.9085/56.0940 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+21/12 06:01:16 INFO    -> ATTENDI: trend orario non rialzista

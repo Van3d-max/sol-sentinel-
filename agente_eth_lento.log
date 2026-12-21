@@ -5296,3 +5296,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 05:01:24 INFO       (-0.3 r1.0 claude) Ethereum wallet moves 100,000 ETH after more than six years dormant - Crypto Briefing
 21/12 05:01:24 INFO       (-0.3 r0.9 claude) Ethereum Exit Queue Hits 25 Days: What It Means for Stakers - Memeburn
 21/12 05:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 06:01:18 INFO    === eth_lento (ETH-EUR) ===
+21/12 06:01:19 INFO    Prezzo 1416.18 | medie 1357.14/1423.25 trend GIU | notizie +0.05 su 49 (1 nuove, 1 da Claude) | 0.1s
+21/12 06:01:19 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - Yahoo Finance
+21/12 06:01:19 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 06:01:19 INFO       (-0.3 r0.9 claude) Ethereum ICO-Era Whale Wallet Wakes Up After 11 Years, Splits 100,000 ETH Into 20 Transfers Worth About $155 M
+21/12 06:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -5248,3 +5248,9 @@
 21/12 05:01:25 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 21/12 05:01:25 INFO       (+0.2 r0.9 claude) BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows
 21/12 05:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 06:01:21 INFO    === btc_lento (BTC-EUR) ===
+21/12 06:01:21 INFO    Prezzo 42797.95 | medie 42894.44/47964.63 trend GIU | notizie -0.18 su 76 (2 nuove, 2 da Claude) | 0.3s
+21/12 06:01:21 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
+21/12 06:01:21 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
+21/12 06:01:21 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea
+21/12 06:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista

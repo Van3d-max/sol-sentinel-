@@ -7390,3 +7390,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 05:01:22 INFO       (-0.4 r0.9 claude) Solana’s $59.53 rebound remains capped by a bearish daily trend - Cryptonews.net
 21/12 05:01:22 INFO       (+0.4 r0.9 claude) Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days - Crypto Briefing
 21/12 05:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 06:01:16 INFO    === lenta (SOL-EUR) ===
+21/12 06:01:16 INFO    Prezzo 55.4500 | medie 53.1590/58.6067 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+21/12 06:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
