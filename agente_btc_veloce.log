@@ -20998,3 +20998,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 05:01:25 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 21/12 05:01:25 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
 21/12 05:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 05:15:49 INFO    === btc_veloce (BTC-EUR) ===
+21/12 05:15:49 INFO    Prezzo 42671.21 | medie 42694.67/42893.29 trend GIU | notizie -0.18 su 64 (2 nuove, 2 da Claude) | 0.2s
+21/12 05:15:49 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
+21/12 05:15:49 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
+21/12 05:15:49 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea
+21/12 05:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
