@@ -20655,3 +20655,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 18:31:45 INFO       (-0.3 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7476) $0.87 Upside Target on Record $36M ETF Outflows and RLUSD at $3.04B - T
 21/12 18:31:45 INFO       (-0.3 r0.9 claude) XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? - 24/7 Wall 
 21/12 18:31:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+21/12 18:46:21 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 18:46:21 INFO    Prezzo 0.7009 | medie 0.701578/0.700767 trend SU | notizie -0.11 su 41 (0 nuove, 0 da Claude) | 0.3s
+21/12 18:46:21 INFO       (-0.6 r1.0 claude) Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop - CryptoPotato
+21/12 18:46:21 INFO       (-0.3 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7476) $0.87 Upside Target on Record $36M ETF Outflows and RLUSD at $3.04B - T
+21/12 18:46:21 INFO       (-0.3 r0.9 claude) XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? - 24/7 Wall 
+21/12 18:46:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)

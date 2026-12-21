@@ -28897,3 +28897,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 18:31:37 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
 21/12 18:31:37 INFO       (+0.3 r0.9 claude) Solana leads blockchains with 2.55 million real-world asset holders, SolanaFloor reports - Crypto Briefing
 21/12 18:31:37 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 18:46:16 INFO    === veloce (SOL-EUR) ===
+21/12 18:46:17 INFO    Prezzo 53.5500 | medie 53.6256/53.7314 trend GIU | notizie +0.06 su 42 (1 nuove, 1 da Claude) | 0.3s
+21/12 18:46:17 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
+21/12 18:46:17 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
+21/12 18:46:17 INFO       (+0.3 r0.9 claude) Solana leads blockchains with 2.55 million real-world asset holders, SolanaFloor reports - Crypto Briefing
+21/12 18:46:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
