@@ -28731,3 +28731,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 11:15:59 INFO       (-0.4 r0.8 claude) Forward Industries 10-K confirms $548M loss as SOL halves - Cryptonews
 21/12 11:15:59 INFO       (-0.3 r0.9 claude) Quantum Threat Countdown: Solana Developer Proposes Full Ban on Ed25519-Signed Transactions - BigGo Finance
 21/12 11:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 11:31:13 INFO    === veloce (SOL-EUR) ===
+21/12 11:31:13 INFO    Prezzo 53.9000 | medie 54.1367/54.6595 trend GIU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.2s
+21/12 11:31:13 INFO       (-0.1 r0.3 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 11:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
