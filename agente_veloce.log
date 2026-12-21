@@ -28827,3 +28827,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 15:31:13 INFO       (-0.3 r1.0 claude) Why is Solana price down 5.9% today? - Traders Union
 21/12 15:31:13 INFO       (+0.2 r0.9 claude) Solana hosted over 500,000 new token launches, more than all other chains combined, SolanaFloor says - Crypto 
 21/12 15:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 15:45:49 INFO    === veloce (SOL-EUR) ===
+21/12 15:45:49 INFO    Prezzo 53.8200 | medie 53.7889/53.8833 trend GIU | notizie -0.01 su 35 (0 nuove, 0 da Claude) | 0.2s
+21/12 15:45:49 INFO       (+0.4 r0.9 claude) Solana takes 40% of tokenized Anthropic stock trading since IPO, SolanaFloor says - Crypto Briefing
+21/12 15:45:49 INFO       (-0.3 r1.0 claude) Why is Solana price down 5.9% today? - Traders Union
+21/12 15:45:49 INFO       (+0.2 r0.9 claude) Solana hosted over 500,000 new token launches, more than all other chains combined, SolanaFloor says - Crypto 
+21/12 15:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista

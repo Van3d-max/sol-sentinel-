@@ -21162,3 +21162,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 15:31:15 INFO       (+0.5 r1.0 claude) Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying - The Block
 21/12 15:31:15 INFO       (+0.5 r0.9 claude) Bitmine Completes 76-Week Ethereum Buying Streak, Secures 5% of Total Supply - BigGo Finance
 21/12 15:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 15:45:52 INFO    === eth_veloce (ETH-EUR) ===
+21/12 15:45:52 INFO    Prezzo 1378.94 | medie 1382.63/1387.82 trend GIU | notizie +0.15 su 71 (7 nuove, 7 da Claude) | 0.2s
+21/12 15:45:52 INFO       (-0.6 r1.0 claude) Ethereum price slips as $1,300 support comes into focus - Crypto News
+21/12 15:45:52 INFO       (+0.6 r1.0 claude) BitMine Reaches 5% Ethereum Supply Target as ETH Holdings Hit 6.116 Million - CoinGape
+21/12 15:45:52 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 15:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
