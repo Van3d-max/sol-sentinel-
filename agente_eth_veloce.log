@@ -21186,3 +21186,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 16:31:32 INFO       (+0.6 r1.0 claude) Tom Lee’s BitMine Adds 6,548 ETH, Reaches 5% Supply Target - Benzinga
 21/12 16:31:32 INFO       (-0.6 r1.0 claude) Ethereum price slips as $1,300 support comes into focus - Crypto News
 21/12 16:31:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 16:45:57 INFO    === eth_veloce (ETH-EUR) ===
+21/12 16:45:57 INFO    Prezzo 1385.53 | medie 1380.12/1385.71 trend GIU | notizie +0.09 su 73 (1 nuove, 1 da Claude) | 0.4s
+21/12 16:45:57 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH slides below $1,500 psychological support level - FXStreet
+21/12 16:45:57 INFO       (+0.6 r1.0 claude) Tom Lee’s BitMine Adds 6,548 ETH, Reaches 5% Supply Target - Benzinga
+21/12 16:45:57 INFO       (-0.6 r1.0 claude) Ethereum price slips as $1,300 support comes into focus - Crypto News
+21/12 16:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
