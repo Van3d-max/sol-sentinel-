@@ -21058,3 +21058,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 07:31:07 INFO       (-0.4 r1.0 claude) Bitcoin Slips Back Below $46,000 After Weekend Rally Fades - Moomoo
 21/12 07:31:07 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
 21/12 07:31:07 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Financ
+21/12 07:45:51 INFO    === btc_veloce (BTC-EUR) ===
+21/12 07:45:51 INFO    Prezzo 43018.11 | medie 42887.63/42787.61 trend SU | notizie -0.07 su 66 (1 nuove, 1 da Claude) | 0.1s
+21/12 07:45:51 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
+21/12 07:45:51 INFO       (-0.4 r1.0 claude) Bitcoin Slips Back Below $46,000 After Weekend Rally Fades - Moomoo
+21/12 07:45:51 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
+21/12 07:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
