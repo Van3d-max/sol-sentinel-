@@ -21034,3 +21034,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 06:31:11 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
 21/12 06:31:11 INFO       (-0.5 r0.9 claude) YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD) - Seeking Alpha
 21/12 06:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 06:45:52 INFO    === btc_veloce (BTC-EUR) ===
+21/12 06:45:53 INFO    Prezzo 42947.91 | medie 42772.79/42806.12 trend GIU | notizie -0.19 su 65 (1 nuove, 1 da Claude) | 0.3s
+21/12 06:45:53 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
+21/12 06:45:53 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
+21/12 06:45:53 INFO       (-0.5 r0.9 claude) YouTuber-turned-boxer Jake Paul sells bitcoin at $82K amid crypto crash fears (BTC-USD) - Seeking Alpha
+21/12 06:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
