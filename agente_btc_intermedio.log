@@ -6262,3 +6262,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 18:46:20 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
 21/12 18:46:20 INFO       (-0.4 r0.9 claude) Bitcoin Price Forecast — BTC-USD ($45,080) $51,500 Upside Target on $902M ETF Outflows and Quantum Fear - Trad
 21/12 18:46:20 INFO    -> ATTENDI: trend orario non rialzista
+21/12 19:45:59 INFO    === btc_intermedio (BTC-EUR) ===
+21/12 19:46:00 INFO    Trend superiore (ONE_DAY): GIU
+21/12 19:46:00 INFO    Prezzo 41896.90 | medie 42490.00/43252.05 trend GIU | notizie -0.10 su 93 (2 nuove, 2 da Claude) | 0.5s
+21/12 19:46:00 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance
+21/12 19:46:00 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+21/12 19:46:00 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 19:46:00 INFO    -> ATTENDI: trend orario non rialzista

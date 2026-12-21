@@ -28919,3 +28919,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 19:31:07 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
 21/12 19:31:07 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
 21/12 19:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 19:45:55 INFO    === veloce (SOL-EUR) ===
+21/12 19:45:55 INFO    Prezzo 53.6200 | medie 53.5078/53.6590 trend GIU | notizie +0.04 su 44 (1 nuove, 1 da Claude) | 0.4s
+21/12 19:45:55 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
+21/12 19:45:55 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
+21/12 19:45:55 INFO       (+0.2 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment - TradingView
+21/12 19:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
