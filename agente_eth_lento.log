@@ -5319,3 +5319,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 09:01:26 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
 21/12 09:01:26 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 21/12 09:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 10:01:21 INFO    === eth_lento (ETH-EUR) ===
+21/12 10:01:22 INFO    Prezzo 1399.54 | medie 1357.14/1423.25 trend GIU | notizie +0.07 su 52 (2 nuove, 2 da Claude) | 0.1s
+21/12 10:01:22 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 10:01:22 INFO       (+0.6 r0.8 claude) Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds
+21/12 10:01:22 INFO       (-0.5 r0.9 claude) Why Ethereum's latest recovery could turn into another painful sell-off - Invezz
+21/12 10:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

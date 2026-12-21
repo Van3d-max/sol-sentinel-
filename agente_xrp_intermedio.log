@@ -6167,3 +6167,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 09:01:30 INFO    Prezzo 0.7125 | medie 0.72693/0.735162 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 21/12 09:01:30 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
 21/12 09:01:30 INFO    -> ATTENDI: trend orario non rialzista
+21/12 10:01:25 INFO    === xrp_intermedio (XRP-EUR) ===
+21/12 10:01:25 INFO    Trend superiore (ONE_DAY): GIU
+21/12 10:01:25 INFO    Prezzo 0.7132 | medie 0.72534/0.734564 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
+21/12 10:01:25 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
+21/12 10:01:25 INFO    -> ATTENDI: trend orario non rialzista

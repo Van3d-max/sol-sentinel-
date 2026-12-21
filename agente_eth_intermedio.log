@@ -6240,3 +6240,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 09:01:26 INFO    Prezzo 1397.79 | medie 1431.37/1448.27 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 21/12 09:01:26 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 21/12 09:01:26 INFO    -> ATTENDI: trend orario non rialzista
+21/12 10:01:21 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 10:01:21 INFO    Trend superiore (ONE_DAY): GIU
+21/12 10:01:21 INFO    Prezzo 1399.54 | medie 1428.03/1446.92 trend GIU | notizie +0.09 su 38 (2 nuove, 2 da Claude) | 0.4s
+21/12 10:01:21 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 10:01:21 INFO       (+0.6 r0.8 claude) Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds
+21/12 10:01:21 INFO       (-0.4 r1.0 claude) Ethereum OG moves $152 million in ETH after six years of dormancy - The Block
+21/12 10:01:21 INFO    -> ATTENDI: trend orario non rialzista

@@ -21112,3 +21112,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 09:45:28 INFO       (-0.7 r1.0 claude) Bitcoin Price $45,900: On Course for Worst Year Since 2022 - FinanceFeeds
 21/12 09:45:28 INFO       (-0.4 r0.9 claude) Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk
 21/12 09:45:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:01:23 INFO    === btc_veloce (BTC-EUR) ===
+21/12 10:01:24 INFO    Prezzo 42374.82 | medie 42577.86/42730.44 trend GIU | notizie -0.10 su 73 (2 nuove, 2 da Claude) | 0.3s
+21/12 10:01:24 INFO       (-0.7 r0.9 claude) Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall? - 深潮TechFlow
+21/12 10:01:24 INFO       (-0.7 r1.0 claude) Bitcoin Price $45,900: On Course for Worst Year Since 2022 - FinanceFeeds
+21/12 10:01:24 INFO       (-0.4 r0.9 claude) Bitcoin is again struggling to join the Wall Street recovery. Here's why - CoinDesk
+21/12 10:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista

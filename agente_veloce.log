@@ -28700,3 +28700,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 09:45:24 INFO       (-0.3 r0.9 claude) Quantum Threat Countdown: Solana Developer Proposes Full Ban on Ed25519-Signed Transactions - BigGo Finance
 21/12 09:45:24 INFO       (-0.1 r0.9 claude) Solana developer proposes blocking Ed25519 signatures with post-quantum asset recovery - PrimeXBT
 21/12 09:45:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 10:01:18 INFO    === veloce (SOL-EUR) ===
+21/12 10:01:18 INFO    Prezzo 54.2800 | medie 54.5567/55.0286 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+21/12 10:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
