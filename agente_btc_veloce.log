@@ -21298,3 +21298,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 17:31:39 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
 21/12 17:31:39 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
 21/12 17:31:39 INFO    -> ATTENDI: notizia shock: Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 17:45:59 INFO    === btc_veloce (BTC-EUR) ===
+21/12 17:46:00 INFO    Prezzo 42052.18 | medie 42132.64/42083.39 trend SU | notizie +0.03 su 15 (0 nuove, 0 da Claude) | 0.2s
+21/12 17:46:00 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 17:46:00 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
+21/12 17:46:00 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
+21/12 17:46:00 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)

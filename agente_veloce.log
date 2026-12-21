@@ -28873,3 +28873,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 17:31:37 INFO       (+0.4 r0.9 claude) Solana takes 40% of tokenized Anthropic stock trading since IPO, SolanaFloor says - Crypto Briefing
 21/12 17:31:37 INFO       (+0.2 r0.9 claude) Solana Agave 4.5.1 and Firedancer Ship - App Developer Magazine
 21/12 17:31:37 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 17:45:58 INFO    === veloce (SOL-EUR) ===
+21/12 17:45:58 INFO    Prezzo 53.5600 | medie 53.7611/53.7876 trend GIU | notizie +0.10 su 40 (3 nuove, 3 da Claude) | 0.3s
+21/12 17:45:58 INFO       (+0.3 r0.9 claude) Solana leads blockchains with 2.55 million real-world asset holders, SolanaFloor reports - Cryptonews.net
+21/12 17:45:58 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
+21/12 17:45:58 INFO       (+0.4 r0.9 claude) Solana takes 40% of tokenized Anthropic stock trading since IPO, SolanaFloor says - Crypto Briefing
+21/12 17:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

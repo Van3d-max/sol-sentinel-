@@ -6248,3 +6248,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 16:46:01 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
 21/12 16:46:01 INFO       (+0.6 r0.9 claude) Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more - The Block
 21/12 16:46:01 INFO    -> ATTENDI: trend orario non rialzista
+21/12 17:46:00 INFO    === btc_intermedio (BTC-EUR) ===
+21/12 17:46:00 INFO    Trend superiore (ONE_DAY): GIU
+21/12 17:46:00 INFO    Prezzo 42052.18 | medie 42629.07/43348.24 trend GIU | notizie +0.03 su 15 (0 nuove, 0 da Claude) | 0.4s
+21/12 17:46:00 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 17:46:00 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
+21/12 17:46:00 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
+21/12 17:46:00 INFO    -> ATTENDI: trend orario non rialzista
