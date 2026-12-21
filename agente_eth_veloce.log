@@ -20962,3 +20962,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 06:45:50 INFO       (+0.3 r0.8 claude) Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade - Stocktwits
 21/12 06:45:50 INFO       (-0.3 r0.9 claude) Ethereum ICO-Era Whale Wallet Wakes Up After 11 Years, Splits 100,000 ETH Into 20 Transfers Worth About $155 M
 21/12 06:45:50 INFO    -> ATTENDI: obiettivo +1.29% sotto il minimo +2.20% (commissioni)
+21/12 07:01:22 INFO    === eth_veloce (ETH-EUR) ===
+21/12 07:01:22 INFO    Prezzo 1421.03 | medie 1415.78/1413.29 trend SU | notizie +0.05 su 37 (1 nuove, 1 da Claude) | 0.3s
+21/12 07:01:22 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - Yahoo Finance
+21/12 07:01:22 INFO       (+0.3 r0.8 claude) Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade - Stocktwits
+21/12 07:01:22 INFO       (+0.3 r0.8 claude) Ethereum Could Keep Beating Bitcoin, Says Van De Poppe — UNI Is His ‘Straightforward’ Trade - TradingView
+21/12 07:01:22 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)

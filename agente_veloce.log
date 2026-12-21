@@ -28640,3 +28640,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 06:45:49 INFO       (-0.3 r0.6 claude) Are DeFi Audits Enough? Inside Solana's $9.9 Million Hylo Exploit - Coinpaper
 21/12 06:45:49 INFO       (+0.2 r0.4 claude) Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains - CryptoPotato
 21/12 06:45:49 INFO    -> ATTENDI: obiettivo +1.15% sotto il minimo +2.20% (commissioni)
+21/12 07:01:20 INFO    === veloce (SOL-EUR) ===
+21/12 07:01:20 INFO    Prezzo 55.3700 | medie 55.3978/55.2990 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+21/12 07:01:20 INFO    -> ATTENDI: obiettivo +1.11% sotto il minimo +2.20% (commissioni)

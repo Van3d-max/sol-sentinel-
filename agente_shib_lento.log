@@ -5054,3 +5054,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 06:01:23 INFO       (-0.3 r0.9 claude) Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
 21/12 06:01:23 INFO       (+0.1 r1.0 claude) Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test - TradingView
 21/12 06:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 07:01:30 INFO    === shib_lento (SHIB-EUR) ===
+21/12 07:01:30 INFO    Prezzo 2.98e-06 | medie 2.978e-06/3.11e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+21/12 07:01:30 INFO    -> ATTENDI: trend giornaliero non rialzista
