@@ -19986,3 +19986,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 18:46:22 INFO       (-0.3 r1.0 claude) Are Shiba Inu (SHIB) Millionaires Selling? - TradingView
 21/12 18:46:22 INFO       (-0.3 r1.0 claude) Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames - Cryptonews.net
 21/12 18:46:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 19:01:25 INFO    === shib_veloce (SHIB-EUR) ===
+21/12 19:01:26 INFO    Prezzo 2.9e-06 | medie 2.89444e-06/2.91048e-06 trend GIU | notizie -0.11 su 6 (0 nuove, 0 da Claude) | 0.3s
+21/12 19:01:26 INFO       (-0.4 r0.9 claude) Shiba Inu Golden Cross Triggers False Hope for Bulls Amid Market Selloff - TradingView
+21/12 19:01:26 INFO       (-0.3 r1.0 claude) Are Shiba Inu (SHIB) Millionaires Selling? - TradingView
+21/12 19:01:26 INFO       (-0.3 r1.0 claude) Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames - Cryptonews.net
+21/12 19:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
