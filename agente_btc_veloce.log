@@ -20992,3 +20992,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 04:45:51 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea
 21/12 04:45:51 INFO       (+0.2 r0.9 claude) Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
 21/12 04:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 05:01:25 INFO    === btc_veloce (BTC-EUR) ===
+21/12 05:01:25 INFO    Prezzo 42753.64 | medie 42696.31/42929.60 trend GIU | notizie +0.09 su 9 (0 nuove, 0 da Claude) | 0.3s
+21/12 05:01:25 INFO       (+0.2 r0.9 claude) Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
+21/12 05:01:25 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+21/12 05:01:25 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
+21/12 05:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

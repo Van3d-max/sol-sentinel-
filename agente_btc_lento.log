@@ -5242,3 +5242,9 @@
 21/12 04:01:30 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 21/12 04:01:30 INFO       (+0.2 r0.9 claude) BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows
 21/12 04:01:30 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 05:01:25 INFO    === btc_lento (BTC-EUR) ===
+21/12 05:01:25 INFO    Prezzo 42753.64 | medie 42894.44/47964.63 trend GIU | notizie +0.01 su 11 (0 nuove, 0 da Claude) | 0.3s
+21/12 05:01:25 INFO       (+0.2 r0.9 claude) Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
+21/12 05:01:25 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+21/12 05:01:25 INFO       (+0.2 r0.9 claude) BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows
+21/12 05:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
