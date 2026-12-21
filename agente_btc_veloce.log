@@ -21280,3 +21280,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 16:46:01 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
 21/12 16:46:01 INFO       (+0.6 r0.9 claude) Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more - The Block
 21/12 16:46:01 INFO    -> ATTENDI: notizia shock: Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com
+21/12 17:01:30 INFO    === btc_veloce (BTC-EUR) ===
+21/12 17:01:31 INFO    Prezzo 42256.15 | medie 42140.93/42083.38 trend SU | notizie -0.05 su 91 (4 nuove, 4 da Claude) | 0.3s
+21/12 17:01:31 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
+21/12 17:01:31 INFO       (-0.5 r1.0 claude) Bitcoin Dips to $45,000 as Satoshi Nakamoto Uncertainty Lingers - Benzinga
+21/12 17:01:31 INFO       (-0.8 r1.0 claude) Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com
+21/12 17:01:31 INFO    -> ATTENDI: notizia shock: Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com

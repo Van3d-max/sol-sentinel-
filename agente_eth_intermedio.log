@@ -6287,3 +6287,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 16:01:20 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
 21/12 16:01:20 INFO       (+0.0 r0.2 claude) Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?
 21/12 16:01:20 INFO    -> ATTENDI: trend orario non rialzista
+21/12 17:01:28 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 17:01:28 INFO    Trend superiore (ONE_DAY): GIU
+21/12 17:01:28 INFO    Prezzo 1388.53 | medie 1407.75/1435.65 trend GIU | notizie +0.09 su 72 (4 nuove, 4 da Claude) | 0.4s
+21/12 17:01:28 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH slides below $1,500 psychological support level - FXStreet
+21/12 17:01:28 INFO       (+0.6 r1.0 claude) Tom Lee’s BitMine Adds 6,548 ETH, Reaches 5% Supply Target - Benzinga
+21/12 17:01:28 INFO       (-0.6 r1.0 claude) Ethereum price slips as $1,300 support comes into focus - Crypto News
+21/12 17:01:28 INFO    -> ATTENDI: trend orario non rialzista

@@ -5266,3 +5266,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 16:01:24 INFO       (-0.5 r0.9 claude) Polymarket Gives XRP Just 7% Odds of Reaching $1 by Year-End as Selling Pressure Persists - BigGo Finance
 21/12 16:01:24 INFO       (-0.3 r1.0 claude) XRP Drops 2.5%: What Is Going On? - Benzinga
 21/12 16:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 17:01:33 INFO    === xrp_lento (XRP-EUR) ===
+21/12 17:01:33 INFO    Prezzo 0.706 | medie 0.71428/0.773867 trend GIU | notizie -0.12 su 49 (1 nuove, 1 da Claude) | 0.3s
+21/12 17:01:33 INFO       (-0.6 r1.0 claude) Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop - CryptoPotato
+21/12 17:01:33 INFO       (-0.4 r1.0 claude) XRP extends decline, but is the bottom nigh? - FXStreet
+21/12 17:01:33 INFO       (-0.5 r0.9 claude) Polymarket Gives XRP Just 7% Odds of Reaching $1 by Year-End as Selling Pressure Persists - BigGo Finance
+21/12 17:01:33 INFO    -> ATTENDI: trend giornaliero non rialzista
