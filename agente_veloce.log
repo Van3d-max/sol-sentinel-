@@ -28985,3 +28985,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 22:16:12 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
 21/12 22:16:12 INFO       (-0.2 r1.0 claude) 0xNyk Drafts Solana (SOL) SIMD-0782 to Reject 100% of Ed25519 Signatures - Cryptonews.net
 21/12 22:16:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 22:31:13 INFO    === veloce (SOL-EUR) ===
+21/12 22:31:13 INFO    Prezzo 53.9800 | medie 53.5456/53.5190 trend SU | notizie +0.12 su 45 (2 nuove, 2 da Claude) | 0.2s
+21/12 22:31:13 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+21/12 22:31:13 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+21/12 22:31:13 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+21/12 22:31:13 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)

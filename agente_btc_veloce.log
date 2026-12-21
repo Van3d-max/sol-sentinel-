@@ -21412,3 +21412,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 22:16:17 INFO       (-0.6 r0.9 claude) Schiff’s Bitcoin price prediction sets a $25,000 target as Bitcoin ETFs shed $6.2B - Cryptonews.net
 21/12 22:16:17 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
 21/12 22:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 22:31:18 INFO    === btc_veloce (BTC-EUR) ===
+21/12 22:31:18 INFO    Prezzo 42031.05 | medie 41862.22/41874.94 trend GIU | notizie -0.14 su 106 (3 nuove, 3 da Claude) | 0.2s
+21/12 22:31:18 INFO       (-0.6 r1.0 claude) Bitcoin Falls 3.14% as Analysts Eye $54K-$58K Target After Friday Bounce - PrimeXBT
+21/12 22:31:18 INFO       (-0.6 r0.9 claude) Schiff’s Bitcoin price prediction sets a $25,000 target as Bitcoin ETFs shed $6.2B - Cryptonews.net
+21/12 22:31:18 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 22:31:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
