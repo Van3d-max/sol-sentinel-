@@ -6213,3 +6213,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 11:46:25 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
 21/12 11:46:25 INFO       (-0.7 r1.0 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows - TradingView
 21/12 11:46:25 INFO    -> ATTENDI: trend orario non rialzista
+21/12 12:45:58 INFO    === btc_intermedio (BTC-EUR) ===
+21/12 12:45:59 INFO    Trend superiore (ONE_DAY): GIU
+21/12 12:45:59 INFO    Prezzo 42120.93 | medie 43053.68/43558.83 trend GIU | notizie -0.24 su 81 (6 nuove, 6 da Claude) | 0.3s
+21/12 12:45:59 INFO       (-0.7 r0.9 claude) Key facts: Bitcoin ETFs lose $902 million; Smarter Web targets 1 BTC; Waystone drops limits - TradingView
+21/12 12:45:59 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance
+21/12 12:45:59 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance - CryptoSlate
+21/12 12:45:59 INFO    -> ATTENDI: trend orario non rialzista
