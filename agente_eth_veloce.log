@@ -21099,3 +21099,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 12:45:55 INFO       (-0.6 r0.7 claude) Why are Bitcoin, Ethereum and trading under pressure? - FXStreet
 21/12 12:45:55 INFO       (-0.3 r0.9 claude) Dormant Ethereum Wallet Moves $152M After Six Years - Bitcoin Foundation
 21/12 12:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 13:01:45 INFO    === eth_veloce (ETH-EUR) ===
+21/12 13:01:46 INFO    Prezzo 1390.04 | medie 1392.40/1398.34 trend GIU | notizie -0.11 su 2 (0 nuove, 0 da Claude) | 0.3s
+21/12 13:01:46 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 13:01:46 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 13:01:46 INFO    -> ATTENDI: trend 15 minuti non rialzista

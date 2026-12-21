@@ -5337,3 +5337,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 12:01:48 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
 21/12 12:01:48 INFO       (-0.6 r0.7 claude) Why are Bitcoin, Ethereum and trading under pressure? - FXStreet
 21/12 12:01:48 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 13:01:46 INFO    === eth_lento (ETH-EUR) ===
+21/12 13:01:46 INFO    Prezzo 1390.04 | medie 1357.14/1423.25 trend GIU | notizie -0.13 su 4 (0 nuove, 0 da Claude) | 0.2s
+21/12 13:01:46 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 13:01:46 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+21/12 13:01:46 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 13:01:46 INFO    -> ATTENDI: trend giornaliero non rialzista

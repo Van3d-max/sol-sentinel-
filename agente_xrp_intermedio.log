@@ -6184,3 +6184,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 12:01:52 INFO    Prezzo 0.7085 | medie 0.723/0.733048 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 21/12 12:01:52 INFO       (+0.1 r0.7 claude) Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?
 21/12 12:01:52 INFO    -> ATTENDI: trend orario non rialzista
+21/12 13:01:50 INFO    === xrp_intermedio (XRP-EUR) ===
+21/12 13:01:50 INFO    Trend superiore (ONE_DAY): GIU
+21/12 13:01:50 INFO    Prezzo 0.705 | medie 0.7215/0.732218 trend GIU | notizie -0.11 su 37 (3 nuove, 3 da Claude) | 0.4s
+21/12 13:01:50 INFO       (-0.4 r1.0 claude) XRP extends decline, but is the bottom nigh? - FXStreet
+21/12 13:01:50 INFO       (-0.3 r1.0 claude) XRP Drops 2.5%: What Is Going On? - Benzinga
+21/12 13:01:50 INFO       (-0.5 r0.9 claude) Polymarket Gives XRP Just 7% Odds of Reaching $1 by Year-End as Selling Pressure Persists - BigGo Finance
+21/12 13:01:50 INFO    -> ATTENDI: trend orario non rialzista

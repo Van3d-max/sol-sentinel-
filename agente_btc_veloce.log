@@ -21184,3 +21184,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 12:45:58 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance
 21/12 12:45:58 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance - CryptoSlate
 21/12 12:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 13:01:46 INFO    === btc_veloce (BTC-EUR) ===
+21/12 13:01:47 INFO    Prezzo 42109.65 | medie 42085.76/42315.42 trend GIU | notizie -0.24 su 77 (0 nuove, 0 da Claude) | 0.3s
+21/12 13:01:47 INFO       (-0.6 r0.9 claude) Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
+21/12 13:01:47 INFO       (-0.7 r0.9 claude) Key facts: Bitcoin ETFs lose $902 million; Smarter Web targets 1 BTC; Waystone drops limits - TradingView
+21/12 13:01:47 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance
+21/12 13:01:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
