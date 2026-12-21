@@ -5268,3 +5268,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 00:01:42 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
 21/12 00:01:42 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 21/12 00:01:42 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 01:01:16 INFO    === eth_lento (ETH-EUR) ===
+21/12 01:01:16 INFO    Prezzo 1423.25 | medie 1357.14/1423.25 trend GIU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.1s
+21/12 01:01:16 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+21/12 01:01:16 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+21/12 01:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista

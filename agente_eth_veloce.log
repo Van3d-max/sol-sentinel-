@@ -20832,3 +20832,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 00:45:52 INFO       (+0.3 r0.8 claude) Ethereum Got S&P Global’s Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana 
 21/12 00:45:52 INFO       (+0.2 r0.9 claude) Ethereum narrowly leads tokenized ETF market cap at $347.1M, Token Terminal data shows - Crypto Briefing
 21/12 00:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 01:01:16 INFO    === eth_veloce (ETH-EUR) ===
+21/12 01:01:16 INFO    Prezzo 1423.25 | medie 1434.99/1441.75 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+21/12 01:01:16 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+21/12 01:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista

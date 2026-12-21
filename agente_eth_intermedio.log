@@ -6183,3 +6183,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 00:01:42 INFO    Prezzo 1442.41 | medie 1448.88/1454.30 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 21/12 00:01:42 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 21/12 00:01:42 INFO    -> ATTENDI: trend orario non rialzista
+21/12 01:01:16 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 01:01:16 INFO    Trend superiore (ONE_DAY): GIU
+21/12 01:01:16 INFO    Prezzo 1423.25 | medie 1447.72/1454.15 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
+21/12 01:01:16 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
+21/12 01:01:16 INFO    -> ATTENDI: trend orario non rialzista

@@ -5218,3 +5218,9 @@
 21/12 00:01:52 INFO       (+0.2 r0.9 claude) BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows
 21/12 00:01:52 INFO       (-0.1 r0.7 claude) When can France’s tax rules block a Bitcoin withdrawal?
 21/12 00:01:52 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 01:01:18 INFO    === btc_lento (BTC-EUR) ===
+21/12 01:01:19 INFO    Prezzo 42979.91 | medie 42894.44/47964.63 trend GIU | notizie -0.18 su 76 (1 nuove, 1 da Claude) | 0.2s
+21/12 01:01:19 INFO       (-0.6 r1.0 claude) Bitcoin Price Today: BTC Slips as ETF Outflows Persist - Eurasia Business News
+21/12 01:01:19 INFO       (-0.5 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Cryptonews.net
+21/12 01:01:19 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
+21/12 01:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
