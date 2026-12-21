@@ -20974,3 +20974,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 04:01:30 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
 21/12 04:01:30 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
 21/12 04:01:30 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 04:16:19 INFO    === btc_veloce (BTC-EUR) ===
+21/12 04:16:19 INFO    Prezzo 42547.15 | medie 42803.19/43024.68 trend GIU | notizie +0.09 su 9 (0 nuove, 0 da Claude) | 0.1s
+21/12 04:16:19 INFO       (+0.2 r0.9 claude) Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
+21/12 04:16:19 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+21/12 04:16:19 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
+21/12 04:16:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
