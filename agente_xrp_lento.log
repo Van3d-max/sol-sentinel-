@@ -5272,3 +5272,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 17:01:33 INFO       (-0.4 r1.0 claude) XRP extends decline, but is the bottom nigh? - FXStreet
 21/12 17:01:33 INFO       (-0.5 r0.9 claude) Polymarket Gives XRP Just 7% Odds of Reaching $1 by Year-End as Selling Pressure Persists - BigGo Finance
 21/12 17:01:33 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 18:01:43 INFO    === xrp_lento (XRP-EUR) ===
+21/12 18:01:43 INFO    Prezzo 0.7004 | medie 0.71428/0.773867 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+21/12 18:01:43 INFO    -> ATTENDI: trend giornaliero non rialzista

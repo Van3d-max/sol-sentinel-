@@ -21304,3 +21304,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 17:46:00 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
 21/12 17:46:00 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
 21/12 17:46:00 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)
+21/12 18:01:42 INFO    === btc_veloce (BTC-EUR) ===
+21/12 18:01:42 INFO    Prezzo 41925.49 | medie 42111.17/42073.07 trend SU | notizie -0.10 su 96 (12 nuove, 12 da Claude) | 0.1s
+21/12 18:01:42 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+21/12 18:01:42 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 18:01:42 INFO       (-0.5 r1.0 claude) Bitcoin Dips to $45,000 as Satoshi Nakamoto Uncertainty Lingers - Benzinga
+21/12 18:01:42 INFO    -> ATTENDI: notizia shock: Bitcoin falls toward $45K as Iran vows to break US naval blockade

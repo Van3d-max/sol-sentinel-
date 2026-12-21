@@ -6217,3 +6217,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 17:01:33 INFO       (-0.3 r0.9 claude) XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? - 24/7 Wall 
 21/12 17:01:33 INFO       (-0.2 r1.0 claude) XRP Has Fallen in the Final 11 Days of the Year for 8 Straight Years. Will 2026 Break the Streak? - AOL.com
 21/12 17:01:33 INFO    -> ATTENDI: trend orario non rialzista
+21/12 18:01:43 INFO    === xrp_intermedio (XRP-EUR) ===
+21/12 18:01:43 INFO    Trend superiore (ONE_DAY): GIU
+21/12 18:01:43 INFO    Prezzo 0.7004 | medie 0.712845/0.727668 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+21/12 18:01:43 INFO    -> ATTENDI: trend orario non rialzista

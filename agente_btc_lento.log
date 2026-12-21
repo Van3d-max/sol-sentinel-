@@ -5320,3 +5320,9 @@
 21/12 17:01:31 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
 21/12 17:01:31 INFO       (-0.7 r1.0 claude) Bitcoin Price Update: BTC Faces $40K Risk as ETF Outflows Hit $902M and Short Bets Rise - CoinCodex
 21/12 17:01:31 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 18:01:42 INFO    === btc_lento (BTC-EUR) ===
+21/12 18:01:42 INFO    Prezzo 41925.49 | medie 42894.44/47964.63 trend GIU | notizie -0.10 su 101 (12 nuove, 12 da Claude) | 0.1s
+21/12 18:01:42 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+21/12 18:01:42 INFO       (-0.8 r1.0 claude) Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com
+21/12 18:01:42 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 18:01:42 INFO    -> ATTENDI: trend giornaliero non rialzista
