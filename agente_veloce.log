@@ -28673,3 +28673,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 08:31:25 INFO       (-0.1 r0.9 claude) Solana developer proposes Ed25519 ban and quantum-resistant asset recovery - Crypto News
 21/12 08:31:25 INFO       (+0.4 r0.8 claude) Zelle’s Solana Demo Previewed Cross-Border Payments - The Defiant
 21/12 08:31:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 08:45:52 INFO    === veloce (SOL-EUR) ===
+21/12 08:45:52 INFO    Prezzo 54.6100 | medie 55.1867/55.2681 trend GIU | notizie -0.10 su 18 (1 nuove, 1 da Claude) | 0.2s
+21/12 08:45:52 INFO       (-0.4 r0.8 claude) Forward Industries 10-K confirms $548M loss as SOL halves - Cryptonews
+21/12 08:45:52 INFO       (-0.1 r0.9 claude) Solana developer proposes blocking Ed25519 signatures with post-quantum asset recovery - PrimeXBT
+21/12 08:45:52 INFO       (-0.1 r0.9 claude) Solana developer proposes Ed25519 ban and quantum-resistant asset recovery - Crypto News
+21/12 08:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -21000,3 +21000,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 08:31:26 INFO    Prezzo 1412.01 | medie 1420.53/1415.24 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 21/12 08:31:26 INFO       (+0.0 r0.8 claude) Ethereum wallets should be quantum-safe without moving funds in 2027
 21/12 08:31:26 INFO    -> ATTENDI: obiettivo +1.33% sotto il minimo +2.20% (commissioni)
+21/12 08:45:54 INFO    === eth_veloce (ETH-EUR) ===
+21/12 08:45:54 INFO    Prezzo 1404.90 | medie 1419.04/1415.15 trend SU | notizie +0.01 su 41 (5 nuove, 5 da Claude) | 0.1s
+21/12 08:45:54 INFO       (+0.6 r0.8 claude) Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak - FinanceFeeds
+21/12 08:45:54 INFO       (-0.4 r1.0 claude) Ethereum OG moves $152 million in ETH after six years of dormancy - The Block
+21/12 08:45:54 INFO       (-0.6 r1.0 claude) Ethereum faces ongoing weakness as sellers keep control - Traders Union
+21/12 08:45:54 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
