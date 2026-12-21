@@ -21116,3 +21116,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 13:31:27 INFO       (-0.6 r0.7 claude) Why are Bitcoin, Ethereum and trading under pressure? - FXStreet
 21/12 13:31:27 INFO       (-0.3 r0.9 claude) Dormant Ethereum Wallet Moves $152M After Six Years - Bitcoin Foundation
 21/12 13:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 13:45:54 INFO    === eth_veloce (ETH-EUR) ===
+21/12 13:45:54 INFO    Prezzo 1384.90 | medie 1390.61/1393.97 trend GIU | notizie -0.05 su 65 (1 nuove, 1 da Claude) | 0.3s
+21/12 13:45:54 INFO       (+0.5 r0.9 claude) Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.116 Million Tokens, and Total Crypto and 
+21/12 13:45:54 INFO       (-0.7 r1.0 claude) Ethereum falls below $1,500 as Bitcoin slips toward $45,000 - Crypto Briefing
+21/12 13:45:54 INFO       (-0.6 r0.7 claude) Why are Bitcoin, Ethereum and trading under pressure? - FXStreet
+21/12 13:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

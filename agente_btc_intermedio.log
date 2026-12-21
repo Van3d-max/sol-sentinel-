@@ -6220,3 +6220,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 12:45:59 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance
 21/12 12:45:59 INFO       (-0.5 r0.9 claude) How a gold loss can push Bitcoin futures closer to liquidation on Binance - CryptoSlate
 21/12 12:45:59 INFO    -> ATTENDI: trend orario non rialzista
+21/12 13:45:58 INFO    === btc_intermedio (BTC-EUR) ===
+21/12 13:45:58 INFO    Trend superiore (ONE_DAY): GIU
+21/12 13:45:58 INFO    Prezzo 42074.37 | medie 42963.92/43517.20 trend GIU | notizie -0.07 su 84 (7 nuove, 7 da Claude) | 0.4s
+21/12 13:45:58 INFO       (-0.7 r1.0 claude) Bitcoin Crash 2026: Why BTC Has Lost Nearly Half Its Value and What Is Driving the Sell-Off - Coinpedia
+21/12 13:45:58 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
+21/12 13:45:58 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M - TradingView
+21/12 13:45:58 INFO    -> ATTENDI: trend orario non rialzista
