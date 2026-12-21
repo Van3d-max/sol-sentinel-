@@ -28791,3 +28791,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 14:01:24 INFO    Prezzo 53.8700 | medie 53.8922/54.0324 trend GIU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.3s
 21/12 14:01:24 INFO       (-0.1 r0.3 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
 21/12 14:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 14:15:55 INFO    === veloce (SOL-EUR) ===
+21/12 14:15:55 INFO    Prezzo 53.8700 | medie 53.8689/54.0138 trend GIU | notizie -0.12 su 32 (2 nuove, 2 da Claude) | 0.2s
+21/12 14:15:55 INFO       (-0.3 r1.0 claude) Why is Solana price down 5.9% today? - Traders Union
+21/12 14:15:55 INFO       (-0.5 r0.6 claude) Key facts: GALA tokens minted by attacker on Solana; chain and Ethereum transfers halted - TradingView
+21/12 14:15:55 INFO       (-0.4 r1.0 claude) Why is Solana struggling to break $60, and could it sink to $50? - Invezz
+21/12 14:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista

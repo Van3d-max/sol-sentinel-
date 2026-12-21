@@ -21127,3 +21127,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 14:01:25 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
 21/12 14:01:25 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
 21/12 14:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 14:15:57 INFO    === eth_veloce (ETH-EUR) ===
+21/12 14:15:58 INFO    Prezzo 1386.22 | medie 1389.26/1392.85 trend GIU | notizie -0.05 su 64 (5 nuove, 5 da Claude) | 0.2s
+21/12 14:15:58 INFO       (+0.4 r0.9 claude) Bitmine reaches 5% of Ethereum supply after 76 weeks of buying - PrimeXBT
+21/12 14:15:58 INFO       (+0.4 r0.9 claude) Tom Lee’s Bitmine now owns 5% of Ethereum after 76 weeks of buying - Crypto News
+21/12 14:15:58 INFO       (-0.7 r1.0 claude) Ethereum falls below $1,500 as Bitcoin slips toward $45,000 - Crypto Briefing
+21/12 14:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

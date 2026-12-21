@@ -21214,3 +21214,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 14:01:29 INFO       (+0.6 r0.9 claude) Strategy Triples Bitcoin Buying Ahead Of Christmas, Adds 1,500 BTC - Benzinga
 21/12 14:01:29 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
 21/12 14:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 14:16:00 INFO    === btc_veloce (BTC-EUR) ===
+21/12 14:16:00 INFO    Prezzo 42117.86 | medie 42068.28/42160.79 trend GIU | notizie -0.04 su 87 (6 nuove, 6 da Claude) | 0.1s
+21/12 14:16:00 INFO       (+0.7 r1.0 claude) Strategy triples Bitcoin purchase to 1,500 BTC as stock sales raise $629.5M - PrimeXBT
+21/12 14:16:00 INFO       (-0.7 r1.0 claude) Bitcoin Price Update: BTC Faces $40K Risk as ETF Outflows Hit $902M and Short Bets Rise - CoinCodex
+21/12 14:16:00 INFO       (-0.7 r1.0 claude) Bitcoin Crash 2026: Why BTC Has Lost Nearly Half Its Value and What Is Driving the Sell-Off - Coinpedia
+21/12 14:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
