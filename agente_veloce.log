@@ -28913,3 +28913,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 19:16:15 INFO    Prezzo 53.4800 | medie 53.5444/53.6971 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
 21/12 19:16:15 INFO       (-0.1 r0.3 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
 21/12 19:16:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 19:31:07 INFO    === veloce (SOL-EUR) ===
+21/12 19:31:07 INFO    Prezzo 53.3900 | medie 53.5189/53.6748 trend GIU | notizie +0.02 su 42 (3 nuove, 3 da Claude) | 0.2s
+21/12 19:31:07 INFO       (-0.3 r1.0 claude) Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time - PrimeXBT
+21/12 19:31:07 INFO       (-0.4 r0.6 claude) Tighter monetary outlook may deepen risk context for Solana as speculative investments face headwinds - Trader
+21/12 19:31:07 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
+21/12 19:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
