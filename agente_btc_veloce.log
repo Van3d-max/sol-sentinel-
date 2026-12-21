@@ -21070,3 +21070,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 08:01:29 INFO       (-0.4 r0.9 claude) Bitcoin sold at a loss for 45 straight days, third-longest streak on record - Crypto Briefing
 21/12 08:01:29 INFO       (-0.4 r1.0 claude) Bitcoin Slips Back Below $46,000 After Weekend Rally Fades - Moomoo
 21/12 08:01:29 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+21/12 08:16:32 INFO    === btc_veloce (BTC-EUR) ===
+21/12 08:16:32 INFO    Prezzo 42824.20 | medie 42933.83/42800.55 trend SU | notizie +0.05 su 9 (0 nuove, 0 da Claude) | 0.2s
+21/12 08:16:32 INFO       (+0.2 r0.9 claude) Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
+21/12 08:16:32 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+21/12 08:16:32 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
+21/12 08:16:32 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
