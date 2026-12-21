@@ -21168,3 +21168,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 15:45:52 INFO       (+0.6 r1.0 claude) BitMine Reaches 5% Ethereum Supply Target as ETH Holdings Hit 6.116 Million - CoinGape
 21/12 15:45:52 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
 21/12 15:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 16:01:20 INFO    === eth_veloce (ETH-EUR) ===
+21/12 16:01:20 INFO    Prezzo 1380.07 | medie 1382.28/1387.24 trend GIU | notizie +0.20 su 4 (0 nuove, 0 da Claude) | 0.2s
+21/12 16:01:20 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+21/12 16:01:20 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 16:01:20 INFO       (+0.0 r0.2 claude) Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?
+21/12 16:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
