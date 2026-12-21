@@ -21100,3 +21100,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 09:15:58 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
 21/12 09:15:58 INFO       (-0.3 r0.9 claude) Maartunn says $8.8M of Hyperliquid Bitcoin longs face liquidation at $44,875 - Crypto Briefing
 21/12 09:15:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+21/12 09:31:14 INFO    === btc_veloce (BTC-EUR) ===
+21/12 09:31:14 INFO    Prezzo 42400.42 | medie 42721.01/42757.55 trend GIU | notizie +0.05 su 9 (0 nuove, 0 da Claude) | 0.3s
+21/12 09:31:14 INFO       (+0.2 r0.9 claude) Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
+21/12 09:31:14 INFO       (-0.5 r1.0 claude) Bitcoin slips below $47,000 as weekend spot buying fades
+21/12 09:31:14 INFO       (+0.1 r0.6 claude) Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
+21/12 09:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
