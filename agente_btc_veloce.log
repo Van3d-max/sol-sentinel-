@@ -20920,3 +20920,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 01:45:47 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
 21/12 01:45:47 INFO       (-0.3 r0.9 claude) Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times
 21/12 01:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 02:02:33 INFO    === btc_veloce (BTC-EUR) ===
+21/12 02:02:33 INFO    Prezzo 43112.68 | medie 43129.61/43305.75 trend GIU | notizie -0.18 su 63 (1 nuove, 1 da Claude) | 0.4s
+21/12 02:02:33 INFO       (-0.6 r1.0 claude) Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects - Businesskorea
+21/12 02:02:33 INFO       (-0.4 r0.9 claude) The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
+21/12 02:02:33 INFO       (-0.3 r0.9 claude) Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further? - The Economic Times
+21/12 02:02:33 INFO    -> ATTENDI: trend 15 minuti non rialzista
