@@ -21430,3 +21430,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 23:01:24 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
 21/12 23:01:24 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
 21/12 23:01:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+21/12 23:15:58 INFO    === btc_veloce (BTC-EUR) ===
+21/12 23:15:58 INFO    Prezzo 42044.09 | medie 41988.84/41888.61 trend SU | notizie -0.14 su 105 (6 nuove, 6 da Claude) | 0.3s
+21/12 23:15:58 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
+21/12 23:15:58 INFO       (-0.6 r1.0 claude) Bitcoin Falls 3.14% as Analysts Eye $54K-$58K Target After Friday Bounce - PrimeXBT
+21/12 23:15:58 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 23:15:58 INFO    -> ATTENDI: notizia shock: Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benz
