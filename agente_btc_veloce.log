@@ -21262,3 +21262,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 16:01:23 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
 21/12 16:01:23 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
 21/12 16:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 16:16:00 INFO    === btc_veloce (BTC-EUR) ===
+21/12 16:16:00 INFO    Prezzo 42139.04 | medie 42047.50/42068.45 trend GIU | notizie -0.01 su 93 (7 nuove, 7 da Claude) | 0.3s
+21/12 16:16:00 INFO       (-0.8 r1.0 claude) Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus - Bloomberg.com
+21/12 16:16:00 INFO       (+0.6 r0.9 claude) Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more - The Block
+21/12 16:16:00 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 16:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
