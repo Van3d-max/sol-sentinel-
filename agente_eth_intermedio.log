@@ -6329,3 +6329,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 22:01:25 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
 21/12 22:01:25 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
 21/12 22:01:25 INFO    -> ATTENDI: trend orario non rialzista
+21/12 23:01:23 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 23:01:23 INFO    Trend superiore (ONE_DAY): GIU
+21/12 23:01:23 INFO    Prezzo 1383.83 | medie 1393.85/1426.56 trend GIU | notizie +0.02 su 5 (0 nuove, 0 da Claude) | 0.3s
+21/12 23:01:23 INFO       (-0.3 r0.8 claude) BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities
+21/12 23:01:23 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+21/12 23:01:23 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+21/12 23:01:23 INFO    -> ATTENDI: trend orario non rialzista

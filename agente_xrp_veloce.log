@@ -20751,3 +20751,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 22:45:52 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
 21/12 22:45:52 INFO       (-0.4 r0.9 claude) XRP ETF Price Forecast — XRP ($8.34), XRPR, XRPI $9.71 Upside Target on Record $36M December Outflows - Tradin
 21/12 22:45:52 INFO    -> ATTENDI: notizia shock: Ripple XRP Price Slides 5% As Crypto Market Burns Value - MarketForces Africa
+21/12 23:01:24 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 23:01:24 INFO    Prezzo 0.7026 | medie 0.701933/0.700848 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+21/12 23:01:24 INFO    -> ATTENDI: obiettivo +1.02% sotto il minimo +2.20% (commissioni)
