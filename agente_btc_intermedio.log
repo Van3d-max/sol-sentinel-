@@ -6269,3 +6269,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 19:46:00 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
 21/12 19:46:00 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
 21/12 19:46:00 INFO    -> ATTENDI: trend orario non rialzista
+21/12 20:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+21/12 20:45:56 INFO    Trend superiore (ONE_DAY): GIU
+21/12 20:45:56 INFO    Prezzo 41708.99 | medie 42409.17/43204.25 trend GIU | notizie -0.12 su 96 (2 nuove, 2 da Claude) | 0.4s
+21/12 20:45:56 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance
+21/12 20:45:56 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+21/12 20:45:56 INFO       (-0.5 r0.9 claude) Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs - investin
+21/12 20:45:56 INFO    -> ATTENDI: trend orario non rialzista

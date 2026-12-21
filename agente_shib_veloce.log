@@ -20019,3 +20019,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 20:31:15 INFO    === shib_veloce (SHIB-EUR) ===
 21/12 20:31:15 INFO    Prezzo 2.88e-06 | medie 2.89222e-06/2.90048e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 21/12 20:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 20:45:59 INFO    === shib_veloce (SHIB-EUR) ===
+21/12 20:45:59 INFO    Prezzo 2.88e-06 | medie 2.89111e-06/2.89762e-06 trend GIU | notizie -0.10 su 5 (0 nuove, 0 da Claude) | 0.3s
+21/12 20:45:59 INFO       (-0.4 r0.9 claude) Shiba Inu Golden Cross Triggers False Hope for Bulls Amid Market Selloff - TradingView
+21/12 20:45:59 INFO       (-0.3 r1.0 claude) Are Shiba Inu (SHIB) Millionaires Selling? - TradingView
+21/12 20:45:59 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
+21/12 20:45:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
