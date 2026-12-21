@@ -20890,3 +20890,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 03:31:05 INFO       (-0.3 r0.9 claude) Ethereum Exit Queue Hits 25 Days: What It Means for Stakers - Memeburn
 21/12 03:31:05 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Elliott Wave: Incomplete Bearish Sequences Call for a Decline - Howl.link
 21/12 03:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 03:45:47 INFO    === eth_veloce (ETH-EUR) ===
+21/12 03:45:47 INFO    Prezzo 1407.23 | medie 1412.92/1423.82 trend GIU | notizie -0.02 su 30 (1 nuove, 1 da Claude) | 0.1s
+21/12 03:45:47 INFO       (+0.6 r0.9 claude) Wall Street Buys Ethereum ETFs Again After a Record 11-Week Exit - BeInCrypto
+21/12 03:45:47 INFO       (-0.3 r1.0 claude) Ethereum wallet moves 100,000 ETH after more than six years dormant - Crypto Briefing
+21/12 03:45:47 INFO       (-0.3 r0.9 claude) Ethereum Exit Queue Hits 25 Days: What It Means for Stakers - Memeburn
+21/12 03:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
