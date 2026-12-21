@@ -6242,3 +6242,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 21:01:31 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
 21/12 21:01:31 INFO       (-0.6 r1.0 claude) Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop - CryptoPotato
 21/12 21:01:31 INFO    -> ATTENDI: trend orario non rialzista
+21/12 22:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+21/12 22:01:28 INFO    Trend superiore (ONE_DAY): GIU
+21/12 22:01:28 INFO    Prezzo 0.7025 | medie 0.70839/0.724182 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.5s
+21/12 22:01:28 INFO    -> ATTENDI: trend orario non rialzista

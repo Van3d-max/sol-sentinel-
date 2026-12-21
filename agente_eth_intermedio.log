@@ -6322,3 +6322,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 21:01:26 INFO       (+0.5 r0.9 claude) BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH - CoinMarketCap
 21/12 21:01:26 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
 21/12 21:01:26 INFO    -> ATTENDI: trend orario non rialzista
+21/12 22:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 22:01:25 INFO    Trend superiore (ONE_DAY): GIU
+21/12 22:01:25 INFO    Prezzo 1380.15 | medie 1394.60/1427.86 trend GIU | notizie +0.02 su 5 (0 nuove, 0 da Claude) | 0.5s
+21/12 22:01:25 INFO       (-0.3 r0.8 claude) BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities
+21/12 22:01:25 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+21/12 22:01:25 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+21/12 22:01:25 INFO    -> ATTENDI: trend orario non rialzista

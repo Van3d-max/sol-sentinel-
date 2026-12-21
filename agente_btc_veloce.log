@@ -21400,3 +21400,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 21:45:54 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
 21/12 21:45:54 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance
 21/12 21:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 22:01:26 INFO    === btc_veloce (BTC-EUR) ===
+21/12 22:01:27 INFO    Prezzo 41953.42 | medie 41828.51/41892.48 trend GIU | notizie -0.14 su 104 (3 nuove, 3 da Claude) | 0.4s
+21/12 22:01:27 INFO       (-0.6 r0.9 claude) Schiff’s Bitcoin price prediction sets a $25,000 target as Bitcoin ETFs shed $6.2B - Cryptonews.net
+21/12 22:01:27 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 22:01:27 INFO       (-0.5 r1.0 claude) Live updates: Bitcoin is heading for its first-ever back-to-back annual loss - CoinDesk
+21/12 22:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
