@@ -21228,3 +21228,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 18:15:59 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
 21/12 18:15:59 INFO       (+0.0 r0.2 claude) Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?
 21/12 18:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 18:31:40 INFO    === eth_veloce (ETH-EUR) ===
+21/12 18:31:40 INFO    Prezzo 1381.05 | medie 1382.69/1382.64 trend SU | notizie +0.10 su 78 (6 nuove, 6 da Claude) | 0.3s
+21/12 18:31:40 INFO       (+0.5 r0.9 claude) BitMine (BMNR) Now Holds 5% of Ethereum Supply, 6.1M ETH - CoinMarketCap
+21/12 18:31:40 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,490) $1,707 Upside Target on BitMine 5% Stake and Hegotá Quantum Plan - 
+21/12 18:31:40 INFO       (-0.6 r1.0 claude) Ethereum Price Forecast: ETH slides below $1,500 psychological support level - FXStreet
+21/12 18:31:40 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
