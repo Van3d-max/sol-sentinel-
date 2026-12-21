@@ -21088,3 +21088,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 08:45:54 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
 21/12 08:45:54 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
 21/12 08:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+21/12 09:01:28 INFO    === btc_veloce (BTC-EUR) ===
+21/12 09:01:29 INFO    Prezzo 42401.39 | medie 42838.54/42780.53 trend SU | notizie -0.03 su 74 (6 nuove, 6 da Claude) | 0.3s
+21/12 09:01:29 INFO       (+0.4 r0.9 claude) Key facts: MSTR adds 4,984 Bitcoin in seven weeks; details could emerge as early as Dec. 21 - TradingView
+21/12 09:01:29 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
+21/12 09:01:29 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
+21/12 09:01:29 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
