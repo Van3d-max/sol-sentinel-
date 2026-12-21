@@ -6267,3 +6267,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 13:01:46 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
 21/12 13:01:46 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
 21/12 13:01:46 INFO    -> ATTENDI: trend orario non rialzista
+21/12 14:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+21/12 14:01:26 INFO    Trend superiore (ONE_DAY): GIU
+21/12 14:01:26 INFO    Prezzo 1390.13 | medie 1418.34/1440.55 trend GIU | notizie -0.09 su 2 (0 nuove, 0 da Claude) | 0.4s
+21/12 14:01:26 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 14:01:26 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 14:01:26 INFO    -> ATTENDI: trend orario non rialzista

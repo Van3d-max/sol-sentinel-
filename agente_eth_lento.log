@@ -5343,3 +5343,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 13:01:46 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
 21/12 13:01:46 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
 21/12 13:01:46 INFO    -> ATTENDI: trend giornaliero non rialzista
+21/12 14:01:26 INFO    === eth_lento (ETH-EUR) ===
+21/12 14:01:26 INFO    Prezzo 1390.13 | medie 1357.14/1423.25 trend GIU | notizie -0.12 su 4 (0 nuove, 0 da Claude) | 0.1s
+21/12 14:01:26 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+21/12 14:01:26 INFO       (+0.1 r0.4 claude) Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027
+21/12 14:01:26 INFO       (+0.0 r0.1 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 14:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
