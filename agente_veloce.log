@@ -28909,3 +28909,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 19:01:20 INFO       (+0.3 r0.8 claude) Forward Industries' Solana Ambitions Go Beyond Crypto Treasury, Kyle Samani Says - Benzinga
 21/12 19:01:20 INFO       (+0.3 r0.9 claude) Solana leads blockchains with 2.55 million real-world asset holders, SolanaFloor reports - Crypto Briefing
 21/12 19:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 19:16:14 INFO    === veloce (SOL-EUR) ===
+21/12 19:16:15 INFO    Prezzo 53.4800 | medie 53.5444/53.6971 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
+21/12 19:16:15 INFO       (-0.1 r0.3 claude) Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions
+21/12 19:16:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
