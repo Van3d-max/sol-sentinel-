@@ -21330,3 +21330,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 22:31:15 INFO       (+0.3 r0.9 claude) BitMine reaches 5% of Ethereum supply as cash and marketable securities fall to $211 million - PrimeXBT
 21/12 22:31:15 INFO       (+0.3 r1.0 claude) Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500 - Cryptonews.net
 21/12 22:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 22:45:49 INFO    === eth_veloce (ETH-EUR) ===
+21/12 22:45:49 INFO    Prezzo 1388.39 | medie 1378.76/1379.42 trend GIU | notizie +0.04 su 77 (0 nuove, 0 da Claude) | 0.2s
+21/12 22:45:49 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+21/12 22:45:49 INFO       (+0.3 r0.9 claude) BitMine reaches 5% of Ethereum supply as cash and marketable securities fall to $211 million - PrimeXBT
+21/12 22:45:49 INFO       (+0.3 r1.0 claude) Ethereum ETF net inflows reach $47.7 million, ETH holds near $1,500 - Cryptonews.net
+21/12 22:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
