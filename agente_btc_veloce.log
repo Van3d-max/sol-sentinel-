@@ -21388,3 +21388,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 21:16:20 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance
 21/12 21:16:20 INFO       (+0.5 r0.9 claude) Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat - Bloomberg.com
 21/12 21:16:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 21:31:08 INFO    === btc_veloce (BTC-EUR) ===
+21/12 21:31:08 INFO    Prezzo 41862.58 | medie 41807.33/41918.33 trend GIU | notizie -0.09 su 102 (4 nuove, 4 da Claude) | 0.2s
+21/12 21:31:08 INFO       (-0.6 r1.0 claude) Bears Keep Tugging Bitcoin's Price Below $45K as Glassnode Flags Year-End Risks - Bitcoin News
+21/12 21:31:08 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $46K After $900M ETF Outflows - Briefs Finance
+21/12 21:31:08 INFO       (+0.5 r0.9 claude) Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat - Bloomberg.com
+21/12 21:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
