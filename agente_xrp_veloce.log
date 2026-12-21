@@ -20712,3 +20712,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 21:01:31 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
 21/12 21:01:31 INFO       (-0.6 r1.0 claude) Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop - CryptoPotato
 21/12 21:01:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 21:16:22 INFO    === xrp_veloce (XRP-EUR) ===
+21/12 21:16:22 INFO    Prezzo 0.6998 | medie 0.699167/0.700486 trend GIU | notizie -0.17 su 41 (3 nuove, 3 da Claude) | 0.3s
+21/12 21:16:22 INFO       (-0.7 r0.9 claude) Ripple XRP Price Slides 5% As Crypto Market Burns Value - MarketForces Africa
+21/12 21:16:22 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
+21/12 21:16:22 INFO       (-0.6 r1.0 claude) Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop - CryptoPotato
+21/12 21:16:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
