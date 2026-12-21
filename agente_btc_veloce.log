@@ -21046,3 +21046,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 07:01:27 INFO       (-0.8 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Investing.com
 21/12 07:01:27 INFO       (-0.7 r1.0 claude) Bitcoin falls below $46,000 as ETF outflows, security fears weigh - Yahoo Finance
 21/12 07:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 07:15:53 INFO    === btc_veloce (BTC-EUR) ===
+21/12 07:15:53 INFO    Prezzo 42925.80 | medie 42810.33/42792.77 trend SU | notizie -0.11 su 67 (4 nuove, 4 da Claude) | 0.2s
+21/12 07:15:53 INFO       (+0.5 r0.9 claude) Michael Saylor Hints at Strategy Bitcoin Buy for Christmas - CoinMarketCap
+21/12 07:15:53 INFO       (-0.7 r1.0 claude) Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook - BigGo Finance
+21/12 07:15:53 INFO       (-0.4 r1.0 claude) Bitcoin Slips Back Below $46,000 After Weekend Rally Fades - Moomoo
+21/12 07:15:53 INFO    -> ATTENDI: notizia shock: Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook
