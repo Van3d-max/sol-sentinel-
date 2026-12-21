@@ -21226,3 +21226,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 14:31:12 INFO       (+0.6 r0.9 claude) Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M
 21/12 14:31:12 INFO       (+0.6 r0.9 claude) 'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase
 21/12 14:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+21/12 14:46:20 INFO    === btc_veloce (BTC-EUR) ===
+21/12 14:46:20 INFO    Prezzo 41771.90 | medie 42033.17/42112.62 trend GIU | notizie -0.04 su 91 (14 nuove, 14 da Claude) | 0.3s
+21/12 14:46:20 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+21/12 14:46:20 INFO       (+0.7 r1.0 claude) Strategy triples Bitcoin purchase to 1,500 BTC as stock sales raise $629.5M - PrimeXBT
+21/12 14:46:20 INFO       (-0.6 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades - Bitcoin Magazine
+21/12 14:46:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
