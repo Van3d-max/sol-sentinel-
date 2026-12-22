@@ -21438,3 +21438,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 03:01:18 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
 22/12 03:01:18 INFO       (-0.3 r1.0 claude) Ethereum Early Investor Dormant for Over 6 Years Moves 100,000 ETH (About 24.5 Billion Yen) to 20 Addresses - 
 22/12 03:01:18 INFO    -> ATTENDI: notizia shock: [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Down
+22/12 03:16:01 INFO    === eth_veloce (ETH-EUR) ===
+22/12 03:16:01 INFO    Prezzo 1414.09 | medie 1394.97/1389.81 trend SU | notizie +0.11 su 3 (0 nuove, 0 da Claude) | 0.2s
+22/12 03:16:01 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+22/12 03:16:01 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+22/12 03:16:01 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+22/12 03:16:01 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
