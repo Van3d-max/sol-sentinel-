@@ -20097,3 +20097,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 00:16:51 INFO    === shib_veloce (SHIB-EUR) ===
 22/12 00:16:51 INFO    Prezzo 2.92e-06 | medie 2.89444e-06/2.89476e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 22/12 00:16:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 00:31:14 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 00:31:14 INFO    Prezzo 2.92e-06 | medie 2.89444e-06/2.89476e-06 trend GIU | notizie -0.06 su 6 (3 nuove, 3 da Claude) | 0.4s
+22/12 00:31:14 INFO       (-0.4 r1.0 claude) Shiba Inu Golden Cross Triggers False Hope for Bulls Amid Market Selloff - U.Today
+22/12 00:31:14 INFO       (-0.5 r1.0 claude) Are Shiba Inu (SHIB) Millionaires Selling? - U.Today
+22/12 00:31:14 INFO       (+0.0 r0.3 claude) Bitcoin (BTC), Shiba Inu (SHIB) and Hyperliquid (HYPE) Price Analysis for December 22: Volatility Surge Is Aro
+22/12 00:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista

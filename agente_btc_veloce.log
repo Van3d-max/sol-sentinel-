@@ -21460,3 +21460,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 00:16:36 INFO       (-0.3 r0.8 claude) Former Bitcoin Core Dev Responds to Google’s Cryptography Warning
 22/12 00:16:36 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
 22/12 00:16:36 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+22/12 00:31:10 INFO    === btc_veloce (BTC-EUR) ===
+22/12 00:31:10 INFO    Prezzo 42145.00 | medie 42031.12/41922.67 trend SU | notizie -0.12 su 103 (2 nuove, 2 da Claude) | 0.4s
+22/12 00:31:10 INFO       (+0.7 r1.0 claude) Strategy Triples Weekly Bitcoin Buys to 1,500 BTC After $629.5M Stock Sale - Briefs Finance
+22/12 00:31:10 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
+22/12 00:31:10 INFO       (-0.6 r1.0 claude) Bitcoin Falls 3.14% as Analysts Eye $54K-$58K Target After Friday Bounce - PrimeXBT
+22/12 00:31:10 INFO    -> ATTENDI: notizia shock: Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benz
