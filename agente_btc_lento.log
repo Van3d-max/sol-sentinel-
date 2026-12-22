@@ -5422,3 +5422,9 @@
 22/12 10:01:26 INFO       (-0.4 r0.6 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 22/12 10:01:26 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
 22/12 10:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 11:01:37 INFO    === btc_lento (BTC-EUR) ===
+22/12 11:01:37 INFO    Prezzo 42591.75 | medie 42742.20/47535.96 trend GIU | notizie -0.10 su 25 (0 nuove, 0 da Claude) | 0.1s
+22/12 11:01:37 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 11:01:37 INFO       (+0.3 r0.9 claude) Bitcoin rebounds above $45K as Asian stocks slide on US chip bill
+22/12 11:01:37 INFO       (-0.4 r0.6 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 11:01:37 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -21015,3 +21015,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 10:45:54 INFO       (+0.3 r0.7 claude) Dubai’s Stablecoin Rules Put RLUSD Ahead of USDT, Can It Lift XRP? - Coinpedia
 22/12 10:45:54 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
 22/12 10:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
+22/12 11:01:39 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 11:01:39 INFO    Prezzo 0.7 | medie 0.698567/0.69561 trend SU | notizie -0.12 su 39 (1 nuove, 1 da Claude) | 0.2s
+22/12 11:01:39 INFO       (-0.5 r1.0 claude) XRP Posts a -4.06% Move With Turnover at 0.82x Median in CMC Data - CoinMarketCap
+22/12 11:01:39 INFO       (+0.3 r0.9 claude) XRP News Today: Can Dubai’s New Rules Give Ripple an Edge Over Tether? - Coinpedia
+22/12 11:01:39 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
+22/12 11:01:39 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
