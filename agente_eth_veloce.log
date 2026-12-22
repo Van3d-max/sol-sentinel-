@@ -21846,3 +21846,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 20:01:17 INFO       (-0.3 r0.9 claude) Bitmine may be done buying ethereum after reaching 5% goal - Yahoo Finance
 22/12 20:01:17 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
 22/12 20:01:17 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)
+22/12 20:15:50 INFO    === eth_veloce (ETH-EUR) ===
+22/12 20:15:50 INFO    Prezzo 1381.80 | medie 1375.71/1373.09 trend SU | notizie +0.14 su 83 (2 nuove, 2 da Claude) | 0.2s
+22/12 20:15:50 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 20:15:50 INFO       (+0.3 r0.9 claude) Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - FXEmpire
+22/12 20:15:50 INFO       (-0.3 r0.9 claude) Bitmine may be done buying ethereum after reaching 5% goal - Yahoo Finance
+22/12 20:15:50 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)
