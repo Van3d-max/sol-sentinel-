@@ -6074,3 +6074,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 21/12 23:01:26 INFO    Trend superiore (ONE_DAY): GIU
 21/12 23:01:26 INFO    Prezzo 2.91e-06 | medie 2.9275e-06/2.9946e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 21/12 23:01:26 INFO    -> ATTENDI: trend orario non rialzista
+22/12 00:01:50 INFO    === shib_intermedio (SHIB-EUR) ===
+22/12 00:01:51 INFO    Trend superiore (ONE_DAY): GIU
+22/12 00:01:51 INFO    Prezzo 2.92e-06 | medie 2.925e-06/2.9906e-06 trend GIU | notizie +0.00 su 3 (0 nuove, 0 da Claude) | 0.4s
+22/12 00:01:51 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
+22/12 00:01:51 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
+22/12 00:01:51 INFO       (+0.0 r0.3 claude) $Shiba Inu (SHIB.CC)$ never misses. 🏀 - Moomoo
+22/12 00:01:51 INFO    -> ATTENDI: trend orario non rialzista

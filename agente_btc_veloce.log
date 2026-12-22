@@ -21448,3 +21448,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 21/12 23:45:53 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
 21/12 23:45:53 INFO       (-0.6 r1.0 claude) Bitcoin Falls 3.14% as Analysts Eye $54K-$58K Target After Friday Bounce - PrimeXBT
 21/12 23:45:53 INFO    -> ATTENDI: notizia shock: Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benz
+22/12 00:01:46 INFO    === btc_veloce (BTC-EUR) ===
+22/12 00:01:47 INFO    Prezzo 42027.69 | medie 42017.58/41905.28 trend SU | notizie -0.07 su 20 (0 nuove, 0 da Claude) | 0.3s
+22/12 00:01:47 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+22/12 00:01:47 INFO       (-0.3 r0.8 claude) Former Bitcoin Core Dev Responds to Google’s Cryptography Warning
+22/12 00:01:47 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
+22/12 00:01:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
