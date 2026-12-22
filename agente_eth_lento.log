@@ -5529,3 +5529,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 20:01:18 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
 22/12 20:01:18 INFO       (+0.3 r0.9 claude) Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - FXEmpire
 22/12 20:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 21:01:17 INFO    === eth_lento (ETH-EUR) ===
+22/12 21:01:18 INFO    Prezzo 1420.92 | medie 1361.54/1418.31 trend GIU | notizie +0.12 su 95 (1 nuove, 1 da Claude) | 0.1s
+22/12 21:01:18 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 21:01:18 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
+22/12 21:01:18 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 21:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

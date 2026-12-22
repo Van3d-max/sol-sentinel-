@@ -7595,3 +7595,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 20:01:16 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
 22/12 20:01:16 INFO       (+0.5 r0.9 claude) Solana (SOL) Signs Korean Telecom Stage Five for Stablecoin Payments - Cryptonews.net
 22/12 20:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 21:01:16 INFO    === lenta (SOL-EUR) ===
+22/12 21:01:16 INFO    Prezzo 55.7700 | medie 53.2630/58.2757 trend GIU | notizie +0.05 su 72 (1 nuove, 1 da Claude) | 0.1s
+22/12 21:01:16 INFO       (-0.7 r1.0 claude) Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume - BigGo Finance
+22/12 21:01:16 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
+22/12 21:01:16 INFO       (+0.5 r0.9 claude) Solana (SOL) Signs Korean Telecom Stage Five for Stablecoin Payments - Cryptonews.net
+22/12 21:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
