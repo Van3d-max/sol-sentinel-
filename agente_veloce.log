@@ -29172,3 +29172,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 06:15:50 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
 22/12 06:15:50 INFO       (+0.1 r0.7 claude) Solana Risk Rankings Put Blackrock, Vaneck Funds On Top - Mena FN
 22/12 06:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 06:31:28 INFO    === veloce (SOL-EUR) ===
+22/12 06:31:28 INFO    Prezzo 53.1900 | medie 53.6433/53.9057 trend GIU | notizie -0.04 su 48 (1 nuove, 1 da Claude) | 0.3s
+22/12 06:31:28 INFO       (-0.4 r0.9 claude) Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News
+22/12 06:31:28 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 06:31:28 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
+22/12 06:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
