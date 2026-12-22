@@ -21964,3 +21964,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 21:15:57 INFO       (+0.5 r1.0 claude) Bitcoin Rallies After Anthropic Reseach on Quatum Threat - Bloomberg.com
 22/12 21:15:57 INFO       (-0.6 r1.0 claude) Bitcoin could fall to $US10,000, Bloomberg strategist says - Ticker News
 22/12 21:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+22/12 21:31:11 INFO    === btc_veloce (BTC-EUR) ===
+22/12 21:31:12 INFO    Prezzo 44704.00 | medie 43262.77/42660.80 trend SU | notizie -0.13 su 103 (5 nuove, 5 da Claude) | 0.2s
+22/12 21:31:12 INFO       (-0.6 r0.9 claude) Bitcoin Price Outlook as ETF Outflows Hit $14B, Holders Face 40% Losses: Will $45K Hold? - Cryptonews.net
+22/12 21:31:12 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 21:31:12 INFO       (+0.5 r1.0 claude) Bitcoin Rallies After Anthropic Reseach on Quatum Threat - Bloomberg.com
+22/12 21:31:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)

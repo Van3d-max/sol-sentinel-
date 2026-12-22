@@ -21876,3 +21876,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 21:15:52 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 22/12 21:15:52 INFO       (+0.3 r0.9 claude) Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - FXEmpire
 22/12 21:15:52 INFO    -> ATTENDI: obiettivo +2.07% sotto il minimo +2.20% (commissioni)
+22/12 21:31:08 INFO    === eth_veloce (ETH-EUR) ===
+22/12 21:31:09 INFO    Prezzo 1437.41 | medie 1404.00/1384.68 trend SU | notizie +0.16 su 82 (0 nuove, 0 da Claude) | 0.2s
+22/12 21:31:09 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 21:31:09 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 21:31:09 INFO       (+0.3 r0.9 claude) Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes - FXEmpire
+22/12 21:31:09 INFO    -> ATTENDI: obiettivo +2.14% sotto il minimo +2.20% (commissioni)

@@ -29516,3 +29516,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 21:15:52 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
 22/12 21:15:52 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
 22/12 21:15:52 INFO    -> ATTENDI: obiettivo +2.20% sotto il minimo +2.20% (commissioni)
+22/12 21:31:03 INFO    === veloce (SOL-EUR) ===
+22/12 21:31:04 INFO    Prezzo 56.7200 | medie 55.0278/54.1376 trend SU | notizie +0.09 su 48 (4 nuove, 4 da Claude) | 0.3s
+22/12 21:31:04 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 21:31:04 INFO       (-0.7 r1.0 claude) Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume - BigGo Finance
+22/12 21:31:04 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 21:31:08 INFO       rialzista: Il prezzo (56.72) sta sopra la media mobile a 10 periodi (55.03) e a 30 periodi (54.14), con una volatilità giornaliera contenuta (ATR 0.45), quindi il trend di breve-medio periodo è positivo e il rischio giornaliero appare limitato.
+22/12 21:31:08 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0.087), due titoli su tre sono negativi (vendite di balena da 540.000 SOL, ripresa dei deflussi dagli ETF spot, vendita di 4 milioni di dollari da parte di SOL Strategies) e il titolo positivo è una previsione di prezzo di scarsa affidabilità.
+22/12 21:31:08 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è positivo ma debole e il flusso di notizie è prevalentemente negativo e contraddittorio, senza livelli di stop-loss e target definiti, quindi le prove non giustificano l'acquisto spot.
