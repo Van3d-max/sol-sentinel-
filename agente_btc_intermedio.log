@@ -6444,3 +6444,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 20:46:13 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
 22/12 20:46:13 INFO       (-0.5 r1.0 claude) Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView
 22/12 20:46:13 INFO    -> ATTENDI: trend orario non rialzista
+22/12 21:46:09 INFO    === btc_intermedio (BTC-EUR) ===
+22/12 21:46:09 INFO    Trend superiore (ONE_DAY): GIU
+22/12 21:46:09 INFO    Prezzo 44618.57 | medie 42402.94/42474.50 trend GIU | notizie -0.07 su 98 (4 nuove, 4 da Claude) | 0.4s
+22/12 21:46:09 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 21:46:09 INFO       (+0.5 r1.0 claude) Bitcoin Rallies After Anthropic Reseach on Quatum Threat - Bloomberg.com
+22/12 21:46:09 INFO       (+0.5 r0.9 claude) Why Is Bitcoin Up Today? BTC Tops $47,000 as Anthropic Posts Quantum Notes - Around Prague
+22/12 21:46:09 INFO    -> ATTENDI: trend orario non rialzista

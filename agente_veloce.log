@@ -29524,3 +29524,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 21:31:08 INFO       rialzista: Il prezzo (56.72) sta sopra la media mobile a 10 periodi (55.03) e a 30 periodi (54.14), con una volatilità giornaliera contenuta (ATR 0.45), quindi il trend di breve-medio periodo è positivo e il rischio giornaliero appare limitato.
 22/12 21:31:08 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0.087), due titoli su tre sono negativi (vendite di balena da 540.000 SOL, ripresa dei deflussi dagli ETF spot, vendita di 4 milioni di dollari da parte di SOL Strategies) e il titolo positivo è una previsione di prezzo di scarsa affidabilità.
 22/12 21:31:08 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è positivo ma debole e il flusso di notizie è prevalentemente negativo e contraddittorio, senza livelli di stop-loss e target definiti, quindi le prove non giustificano l'acquisto spot.
+22/12 21:46:01 INFO    === veloce (SOL-EUR) ===
+22/12 21:46:01 INFO    Prezzo 56.7900 | medie 55.3533/54.2810 trend SU | notizie +0.09 su 47 (0 nuove, 0 da Claude) | 0.3s
+22/12 21:46:01 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 21:46:01 INFO       (-0.7 r1.0 claude) Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume - BigGo Finance
+22/12 21:46:01 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 21:46:05 INFO       rialzista: Il prezzo (56,79) è sopra le medie mobili a 10 e 30 giorni, con trend di breve e medio periodo positivo e un punteggio notizie leggermente positivo (+0,087), oltre a un rallentamento dei deflussi dagli ETF che potrebbe sostenere un rimbalzo.
+22/12 21:46:05 INFO       ribassista: I deflussi dagli ETF spot riprendono, una balena ha trasferito 540.000 SOL su quattro exchange (segnale di possibile pressione di vendita) e una società ha venduto 4 milioni di dollari in SOL per ripagare il debito, quindi il sentiment recente è negativo.
+22/12 21:46:05 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono contrastanti e il punteggio notizie è quasi neutro, con segnali di vendita istituzionale e flussi in uscita che rendono debole il caso per un acquisto spot non a leva.
