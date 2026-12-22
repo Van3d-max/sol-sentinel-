@@ -21754,3 +21754,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 12:31:13 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
 22/12 12:31:13 INFO       (-0.5 r1.0 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin - TradingView
 22/12 12:31:13 INFO    -> ATTENDI: notizia shock: South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 12:45:57 INFO    === btc_veloce (BTC-EUR) ===
+22/12 12:45:57 INFO    Prezzo 42300.84 | medie 42457.22/42369.72 trend SU | notizie -0.24 su 98 (1 nuove, 1 da Claude) | 0.3s
+22/12 12:45:57 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 12:45:57 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
+22/12 12:45:57 INFO       (-0.5 r1.0 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin - TradingView
+22/12 12:45:57 INFO    -> ATTENDI: notizia shock: South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin

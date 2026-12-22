@@ -21051,3 +21051,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 12:31:14 INFO       (-0.4 r1.0 claude) Why Is XRP’s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St.
 22/12 12:31:14 INFO       (-0.2 r0.9 claude) XRP Bulls Face $47M Christmas Showdown as 99.6% of Calls Sit Out of the Money - CCN.com
 22/12 12:31:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+22/12 12:45:58 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 12:45:59 INFO    Prezzo 0.6939 | medie 0.697511/0.696924 trend SU | notizie -0.18 su 41 (1 nuove, 1 da Claude) | 0.3s
+22/12 12:45:59 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet
+22/12 12:45:59 INFO       (-0.4 r1.0 claude) Why Is XRP’s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St.
+22/12 12:45:59 INFO       (-0.3 r0.9 claude) XRP price falls below $0.75 despite whale accumulation and Ripple’s Dubai regulatory boost - Crypto News
+22/12 12:45:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)

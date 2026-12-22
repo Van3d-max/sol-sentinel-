@@ -6381,3 +6381,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 11:46:02 INFO       (-0.7 r1.0 claude) Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits
 22/12 11:46:02 INFO       (-0.5 r0.9 claude) Bitcoin Treasury Strategy Backfires? South Korea’s Bitmax Plans $26M BTC Exit - CCN.com
 22/12 11:46:02 INFO    -> ATTENDI: trend orario non rialzista
+22/12 12:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+22/12 12:45:57 INFO    Trend superiore (ONE_DAY): GIU
+22/12 12:45:57 INFO    Prezzo 42300.84 | medie 42171.30/42688.84 trend GIU | notizie -0.24 su 98 (1 nuove, 1 da Claude) | 0.3s
+22/12 12:45:57 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 12:45:57 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
+22/12 12:45:57 INFO       (-0.5 r1.0 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin - TradingView
+22/12 12:45:57 INFO    -> ATTENDI: trend orario non rialzista
