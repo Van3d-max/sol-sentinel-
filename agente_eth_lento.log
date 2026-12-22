@@ -5535,3 +5535,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 21:01:18 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
 22/12 21:01:18 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 22/12 21:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 22:01:20 INFO    === eth_lento (ETH-EUR) ===
+22/12 22:01:20 INFO    Prezzo 1447.23 | medie 1361.54/1418.31 trend GIU | notizie +0.11 su 95 (1 nuove, 1 da Claude) | 0.1s
+22/12 22:01:20 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 22:01:20 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
+22/12 22:01:20 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 22:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista

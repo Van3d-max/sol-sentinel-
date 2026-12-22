@@ -6377,3 +6377,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 21:01:16 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
 22/12 21:01:16 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
 22/12 21:01:16 INFO    -> ATTENDI: trend orario non rialzista
+22/12 22:01:16 INFO    === intermedio (SOL-EUR) ===
+22/12 22:01:17 INFO    Trend superiore (ONE_DAY): GIU
+22/12 22:01:17 INFO    Prezzo 57.1200 | medie 53.9450/54.2622 trend GIU | notizie +0.09 su 46 (0 nuove, 0 da Claude) | 0.4s
+22/12 22:01:17 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 22:01:17 INFO       (-0.7 r1.0 claude) Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume - BigGo Finance
+22/12 22:01:17 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 22:01:17 INFO    -> ATTENDI: trend orario non rialzista

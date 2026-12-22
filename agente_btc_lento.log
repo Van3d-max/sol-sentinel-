@@ -5488,3 +5488,9 @@
 22/12 21:01:18 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
 22/12 21:01:18 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
 22/12 21:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 22:01:23 INFO    === btc_lento (BTC-EUR) ===
+22/12 22:01:23 INFO    Prezzo 44834.65 | medie 42742.20/47535.96 trend GIU | notizie -0.07 su 118 (8 nuove, 8 da Claude) | 0.2s
+22/12 22:01:23 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 22:01:23 INFO       (+0.6 r0.9 claude) Bitcoin Rises After Anthropic Posts Quantum Research on GitHub - Emergent
+22/12 22:01:23 INFO       (+0.6 r0.9 claude) Bitcoin Jumps 5.7% After Anthropic Posts Quantum Wallet Research - Bitbo
+22/12 22:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista

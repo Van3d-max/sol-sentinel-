@@ -21976,3 +21976,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 21:46:09 INFO       (+0.5 r1.0 claude) Bitcoin Rallies After Anthropic Reseach on Quatum Threat - Bloomberg.com
 22/12 21:46:09 INFO       (+0.5 r0.9 claude) Why Is Bitcoin Up Today? BTC Tops $47,000 as Anthropic Posts Quantum Notes - Around Prague
 22/12 21:46:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+22/12 22:01:22 INFO    === btc_veloce (BTC-EUR) ===
+22/12 22:01:23 INFO    Prezzo 44834.65 | medie 43800.60/42880.62 trend SU | notizie -0.01 su 104 (8 nuove, 8 da Claude) | 0.3s
+22/12 22:01:23 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 22:01:23 INFO       (+0.6 r0.9 claude) Bitcoin Rises After Anthropic Posts Quantum Research on GitHub - Emergent
+22/12 22:01:23 INFO       (+0.6 r0.9 claude) Bitcoin Jumps 5.7% After Anthropic Posts Quantum Wallet Research - Bitbo
+22/12 22:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
