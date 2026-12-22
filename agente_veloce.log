@@ -29569,3 +29569,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:01:22 INFO       rialzista: Il prezzo (57,55) è sopra la media mobile a 10 periodi (56,96) e a 30 periodi (55,23), con un trend di breve-medio termine positivo e una volatilità giornaliera contenuta (ATR 0,53).
 22/12 23:01:22 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,125), la vendita di 4 milioni di SOL da parte di SOL Strategies segnala pressione di debito, e il titolo rialzista sul target a 64,76 è un articolo promozionale non verificabile.
 22/12 23:01:22 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è moderatamente positivo ma le notizie sono contrastanti e deboli, con una fonte promozionale e un titolo potenzialmente datato, quindi l'evidenza non giustifica l'ingresso ora.
+22/12 23:16:01 INFO    === veloce (SOL-EUR) ===
+22/12 23:16:01 INFO    Prezzo 57.2000 | medie 57.0900/55.4148 trend SU | notizie +0.12 su 45 (1 nuove, 1 da Claude) | 0.4s
+22/12 23:16:01 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 23:16:01 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 23:16:01 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+22/12 23:16:05 INFO       rialzista: Il prezzo (57,2) è sopra la media mobile a 10 periodi (57,09) e a 30 periodi (55,41), con un punteggio notizie leggermente positivo (0,116) e un titolo che indica un possibile target a 64,76 grazie al calo dei deflussi dagli ETF.
+22/12 23:16:05 INFO       ribassista: I segnali sono deboli: il prezzo è appena sopra la media a 10 periodi, il punteggio notizie è quasi neutro, c'è una notizia negativa sulla vendita di SOL da parte di SOL Strategies e i titoli sono incoerenti tra loro (ad esempio Bitcoin a 49.000 dollari e un prezzo SOL di 56,94 dollari in un articolo), quindi potrebbero essere datati o inaffidabili.
+22/12 23:16:05 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole e contrastante: il segnale tecnico è marginale, il sentiment è quasi neutro, le notizie sono in conflitto e alcune sembrano incoerenti, quindi il rischio non è giustificato per un acquisto spot.

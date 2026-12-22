@@ -21920,3 +21920,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:01:25 INFO       (+0.6 r0.4 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
 22/12 23:01:25 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 22/12 23:01:25 INFO    -> TIENI: trend su, notizie +0.14, stop 1437.25
+22/12 23:16:06 INFO    === eth_veloce (ETH-EUR) ===
+22/12 23:16:06 INFO    Prezzo 1455.84 | medie 1448.71/1412.78 trend SU | notizie +0.13 su 82 (0 nuove, 0 da Claude) | 0.3s
+22/12 23:16:06 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 23:16:06 INFO       (+0.6 r0.4 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+22/12 23:16:06 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 23:16:06 INFO    -> TIENI: trend su, notizie +0.13, stop 1437.25

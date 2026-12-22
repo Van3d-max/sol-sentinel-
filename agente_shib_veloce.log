@@ -20582,3 +20582,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:01:38 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
 22/12 23:01:38 INFO       (+0.0 r0.0 claude) NParks Investigating After Man, 48, & His Shiba Inu Allegedly Attacked by Two Unleashed Dogs in Dunearn Estate
 22/12 23:01:38 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+22/12 23:16:20 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 23:16:20 INFO    Prezzo 3.05e-06 | medie 3.00556e-06/2.94762e-06 trend SU | notizie -0.03 su 3 (0 nuove, 0 da Claude) | 0.3s
+22/12 23:16:20 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
+22/12 23:16:20 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+22/12 23:16:20 INFO       (+0.0 r0.0 claude) NParks Investigating After Man, 48, & His Shiba Inu Allegedly Attacked by Two Unleashed Dogs in Dunearn Estate
+22/12 23:16:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

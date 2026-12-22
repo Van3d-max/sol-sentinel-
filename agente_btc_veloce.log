@@ -22012,3 +22012,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 23:01:30 INFO       rialzista: Il prezzo (45.432) si trova sopra la media mobile a 10 giorni (44.868) e a 30 giorni (43.494), e la media a 10 giorni è sopra quella a 30, segnalando un trend rialzista di breve-medio periodo.
 22/12 23:01:30 INFO       ribassista: Il punteggio delle notizie è sostanzialmente neutro (0,007), il titolo che parla di un rialzo oltre 48.000 dollari non è coerente con il prezzo di mercato, e la possibile vendita coreana di partecipazioni aziendali in BTC introduce un rischio di offerta.
 22/12 23:01:30 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è favorevole ma le notizie sono contrastanti, neutre nel complesso e in parte non verificabili, mentre la volatilità giornaliera (ATR circa 429, quasi l'1%) e il rischio di offerta da parte di grandi detentori rendono l'evidenza troppo debole per un acquisto spot senza leva.
+22/12 23:16:10 INFO    === btc_veloce (BTC-EUR) ===
+22/12 23:16:10 INFO    Prezzo 45225.00 | medie 45020.63/43647.13 trend SU | notizie +0.09 su 105 (11 nuove, 11 da Claude) | 0.3s
+22/12 23:16:10 INFO       (+0.5 r1.0 claude) Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune
+22/12 23:16:10 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 23:16:10 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 23:16:14 INFO       rialzista: Il prezzo (45.225) è sopra le medie mobili a 10 e 30 periodi, con un trend di fondo leggermente positivo.
+22/12 23:16:14 INFO       ribassista: Le notizie rialziste sono di qualità dubbia, lo spunto di Anthropic non è verificabile come causa di un rialzo del 6%, mentre l'avviso di Wintermute su un possibile calo sotto i 40.000 $ pesa in senso contrario.
+22/12 23:16:14 INFO    -> BLOCCATO DAL DIBATTITO: Il punteggio delle notizie è quasi neutro (0,093), il vantaggio sul trend è marginale e le evidenze a favore dell'acquisto sono deboli o contraddittorie, quindi il rischio non è giustificato.
