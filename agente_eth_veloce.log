@@ -21834,3 +21834,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 19:31:08 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 22/12 19:31:08 INFO       (+0.1 r0.3 claude) Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains
 22/12 19:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 19:45:51 INFO    === eth_veloce (ETH-EUR) ===
+22/12 19:45:51 INFO    Prezzo 1380.32 | medie 1371.85/1372.42 trend GIU | notizie +0.11 su 82 (1 nuove, 1 da Claude) | 0.2s
+22/12 19:45:51 INFO       (-0.3 r0.9 claude) Bitmine may be done buying ethereum after reaching 5% goal - Yahoo Finance
+22/12 19:45:51 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
+22/12 19:45:51 INFO       (+0.3 r0.9 claude) Crypto firms join forces to protect Ethereum against quantum computing threats - A News
+22/12 19:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

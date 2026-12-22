@@ -21198,3 +21198,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 19:31:14 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
 22/12 19:31:14 INFO       (+0.3 r0.6 claude) Coinbase CEO Says Most Tokens Were 'Noise': XRP Could Benefit From That - Benzinga
 22/12 19:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 19:45:53 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 19:45:54 INFO    Prezzo 0.6925 | medie 0.691044/0.691619 trend GIU | notizie -0.04 su 56 (1 nuove, 1 da Claude) | 0.2s
+22/12 19:45:54 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+22/12 19:45:54 INFO       (+0.3 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock - Trad
+22/12 19:45:54 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
+22/12 19:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
