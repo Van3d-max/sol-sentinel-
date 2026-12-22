@@ -5434,3 +5434,9 @@
 22/12 12:01:32 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
 22/12 12:01:32 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
 22/12 12:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 13:01:28 INFO    === btc_lento (BTC-EUR) ===
+22/12 13:01:28 INFO    Prezzo 42205.00 | medie 42742.20/47535.96 trend GIU | notizie -0.17 su 26 (0 nuove, 0 da Claude) | 0.2s
+22/12 13:01:28 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 13:01:28 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 13:01:28 INFO       (+0.3 r0.9 claude) Bitcoin rebounds above $45K as Asian stocks slide on US chip bill
+22/12 13:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista

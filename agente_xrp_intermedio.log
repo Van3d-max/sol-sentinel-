@@ -6332,3 +6332,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 12:01:33 INFO    Trend superiore (ONE_DAY): GIU
 22/12 12:01:33 INFO    Prezzo 0.6952 | medie 0.700515/0.713768 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 22/12 12:01:33 INFO    -> ATTENDI: trend orario non rialzista
+22/12 13:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+22/12 13:01:29 INFO    Trend superiore (ONE_DAY): GIU
+22/12 13:01:29 INFO    Prezzo 0.6925 | medie 0.699915/0.712952 trend GIU | notizie -0.18 su 41 (0 nuove, 0 da Claude) | 0.4s
+22/12 13:01:29 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet
+22/12 13:01:29 INFO       (-0.4 r1.0 claude) Why Is XRP’s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St.
+22/12 13:01:29 INFO       (-0.3 r0.9 claude) XRP price falls below $0.75 despite whale accumulation and Ripple’s Dubai regulatory boost - Crypto News
+22/12 13:01:29 INFO    -> ATTENDI: trend orario non rialzista

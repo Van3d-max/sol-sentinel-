@@ -6153,3 +6153,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 12:01:34 INFO       (-0.3 r0.9 claude) Are Shiba Inu (SHIB) Millionaires Selling? - Cryptonews.net
 22/12 12:01:34 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
 22/12 12:01:34 INFO    -> ATTENDI: trend orario non rialzista
+22/12 13:01:30 INFO    === shib_intermedio (SHIB-EUR) ===
+22/12 13:01:30 INFO    Trend superiore (ONE_DAY): GIU
+22/12 13:01:30 INFO    Prezzo 2.9e-06 | medie 2.907e-06/2.9584e-06 trend GIU | notizie -0.12 su 2 (0 nuove, 0 da Claude) | 0.3s
+22/12 13:01:30 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+22/12 13:01:30 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
+22/12 13:01:30 INFO    -> ATTENDI: trend orario non rialzista

@@ -6427,3 +6427,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 12:01:29 INFO       (+0.5 r0.9 claude) BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over - AMBCrypto
 22/12 12:01:29 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 22/12 12:01:29 INFO    -> ATTENDI: trend orario non rialzista
+22/12 13:01:27 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 13:01:27 INFO    Trend superiore (ONE_DAY): GIU
+22/12 13:01:27 INFO    Prezzo 1368.55 | medie 1380.41/1405.37 trend GIU | notizie +0.00 su 78 (1 nuove, 1 da Claude) | 0.3s
+22/12 13:01:27 INFO       (+0.4 r0.9 claude) Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga
+22/12 13:01:27 INFO       (-0.4 r0.9 claude) Why is ETH falling despite spot ETF inflows? - FXStreet
+22/12 13:01:27 INFO       (-0.4 r1.0 claude) Tom Lee’s Bitmine To Stop Buying Ethereum After Reaching Historic 5% of ETH Supply - CoinCodex
+22/12 13:01:27 INFO    -> ATTENDI: trend orario non rialzista
