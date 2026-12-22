@@ -21916,3 +21916,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 19:16:17 INFO       (-0.7 r1.0 claude) Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com
 22/12 19:16:17 INFO       (-0.3 r0.9 claude) Bitcoin puts would keep a $738 million edge ahead of $12B Christmas options expiry - Cryptonews.net
 22/12 19:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 19:31:11 INFO    === btc_veloce (BTC-EUR) ===
+22/12 19:31:11 INFO    Prezzo 42270.59 | medie 42160.11/42285.60 trend GIU | notizie -0.18 su 96 (6 nuove, 6 da Claude) | 0.2s
+22/12 19:31:11 INFO       (-0.6 r1.0 claude) Bitcoin could fall to $US10,000, Bloomberg strategist says - Ticker News
+22/12 19:31:11 INFO       (-0.5 r1.0 claude) Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView
+22/12 19:31:11 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 19:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista

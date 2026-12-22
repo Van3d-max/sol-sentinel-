@@ -20504,3 +20504,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 19:16:18 INFO    === shib_veloce (SHIB-EUR) ===
 22/12 19:16:19 INFO    Prezzo 2.91e-06 | medie 2.89889e-06/2.90429e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 22/12 19:16:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 19:31:14 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 19:31:15 INFO    Prezzo 2.91e-06 | medie 2.89889e-06/2.90429e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+22/12 19:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
