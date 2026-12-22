@@ -20211,3 +20211,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 05:31:29 INFO    === shib_veloce (SHIB-EUR) ===
 22/12 05:31:29 INFO    Prezzo 2.94e-06 | medie 2.91e-06/2.9e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 22/12 05:31:29 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
+22/12 05:45:57 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 05:45:57 INFO    Prezzo 2.94e-06 | medie 2.91e-06/2.9e-06 trend SU | notizie +0.00 su 3 (0 nuove, 0 da Claude) | 0.2s
+22/12 05:45:57 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
+22/12 05:45:57 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
+22/12 05:45:57 INFO       (+0.0 r0.3 claude) $Shiba Inu (SHIB.CC)$ never misses. 🏀 - Moomoo
+22/12 05:45:57 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
