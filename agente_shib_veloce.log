@@ -20465,3 +20465,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 17:31:47 INFO    === shib_veloce (SHIB-EUR) ===
 22/12 17:31:47 INFO    Prezzo 2.89e-06 | medie 2.9e-06/2.90286e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 22/12 17:31:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 17:45:53 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 17:45:54 INFO    Prezzo 2.89e-06 | medie 2.89778e-06/2.90286e-06 trend GIU | notizie -0.07 su 4 (0 nuove, 0 da Claude) | 0.3s
+22/12 17:45:54 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
+22/12 17:45:54 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+22/12 17:45:54 INFO       (-0.3 r0.9 claude) Are Shiba Inu (SHIB) Millionaires Selling? - Cryptonews.net
+22/12 17:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

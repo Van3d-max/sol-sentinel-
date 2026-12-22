@@ -29431,3 +29431,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 17:31:20 INFO    Prezzo 53.2100 | medie 53.5800/53.5671 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 22/12 17:31:20 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
 22/12 17:31:20 INFO    -> ATTENDI: obiettivo +1.53% sotto il minimo +2.20% (commissioni)
+22/12 17:45:50 INFO    === veloce (SOL-EUR) ===
+22/12 17:45:50 INFO    Prezzo 53.4100 | medie 53.5589/53.5557 trend SU | notizie +0.06 su 53 (1 nuove, 1 da Claude) | 0.3s
+22/12 17:45:50 INFO       (-0.7 r1.0 claude) Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume - BigGo Finance
+22/12 17:45:50 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
+22/12 17:45:50 INFO       (-0.4 r0.9 claude) Solana Price Prediction: Can SOL Break $60 as a Treasury Firm Sells? - Cryptonews.net
+22/12 17:45:50 INFO    -> ATTENDI: notizia shock: Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume 
