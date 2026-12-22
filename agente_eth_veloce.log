@@ -21684,3 +21684,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 13:16:14 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What? - Decrypt
 22/12 13:16:14 INFO       (+0.4 r0.9 claude) Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga
 22/12 13:16:14 INFO    -> ATTENDI: obiettivo +1.33% sotto il minimo +2.20% (commissioni)
+22/12 13:31:27 INFO    === eth_veloce (ETH-EUR) ===
+22/12 13:31:27 INFO    Prezzo 1369.13 | medie 1372.60/1373.32 trend GIU | notizie +0.06 su 78 (2 nuove, 2 da Claude) | 0.3s
+22/12 13:31:27 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 13:31:27 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What? - Decrypt
+22/12 13:31:27 INFO       (+0.4 r0.9 claude) Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga
+22/12 13:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista

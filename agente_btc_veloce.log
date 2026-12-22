@@ -21772,3 +21772,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 13:16:17 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
 22/12 13:16:17 INFO       (-0.7 r1.0 claude) Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits
 22/12 13:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 13:31:29 INFO    === btc_veloce (BTC-EUR) ===
+22/12 13:31:29 INFO    Prezzo 42203.30 | medie 42350.38/42404.63 trend GIU | notizie -0.24 su 101 (1 nuove, 1 da Claude) | 0.3s
+22/12 13:31:29 INFO       (-0.6 r0.9 claude) Bitcoin heads for worst quarter since 2022 crypto winter on quantum fears - Quartz
+22/12 13:31:29 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 13:31:29 INFO       (-0.7 r1.0 claude) Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits
+22/12 13:31:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
