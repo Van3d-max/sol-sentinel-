@@ -29577,3 +29577,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:16:05 INFO       rialzista: Il prezzo (57,2) è sopra la media mobile a 10 periodi (57,09) e a 30 periodi (55,41), con un punteggio notizie leggermente positivo (0,116) e un titolo che indica un possibile target a 64,76 grazie al calo dei deflussi dagli ETF.
 22/12 23:16:05 INFO       ribassista: I segnali sono deboli: il prezzo è appena sopra la media a 10 periodi, il punteggio notizie è quasi neutro, c'è una notizia negativa sulla vendita di SOL da parte di SOL Strategies e i titoli sono incoerenti tra loro (ad esempio Bitcoin a 49.000 dollari e un prezzo SOL di 56,94 dollari in un articolo), quindi potrebbero essere datati o inaffidabili.
 22/12 23:16:05 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole e contrastante: il segnale tecnico è marginale, il sentiment è quasi neutro, le notizie sono in conflitto e alcune sembrano incoerenti, quindi il rischio non è giustificato per un acquisto spot.
+22/12 23:31:02 INFO    === veloce (SOL-EUR) ===
+22/12 23:31:02 INFO    Prezzo 56.6900 | medie 57.1389/55.5810 trend SU | notizie +0.12 su 45 (0 nuove, 0 da Claude) | 0.2s
+22/12 23:31:02 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 23:31:02 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 23:31:02 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+22/12 23:31:05 INFO       rialzista: Il prezzo (56,69) resta sopra la media mobile a 30 periodi (55,58), il sentiment delle notizie è leggermente positivo (0,119) e un titolo segnala afflussi più lenti negli ETF e un possibile target a 64,76.
+22/12 23:31:05 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (57,14), la volatilità è contenuta e il titolo sulla vendita di SOL da parte di SOL Strategies segnala pressione di vendita, mentre i titoli sono contrastanti.
+22/12 23:31:05 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole e contraddittorio: il prezzo è sotto la media a 10 periodi, il sentiment è appena positivo e le notizie sono discordanti, quindi non giustifica un acquisto spot senza una conferma più solida.

@@ -22020,3 +22020,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 23:16:14 INFO       rialzista: Il prezzo (45.225) è sopra le medie mobili a 10 e 30 periodi, con un trend di fondo leggermente positivo.
 22/12 23:16:14 INFO       ribassista: Le notizie rialziste sono di qualità dubbia, lo spunto di Anthropic non è verificabile come causa di un rialzo del 6%, mentre l'avviso di Wintermute su un possibile calo sotto i 40.000 $ pesa in senso contrario.
 22/12 23:16:14 INFO    -> BLOCCATO DAL DIBATTITO: Il punteggio delle notizie è quasi neutro (0,093), il vantaggio sul trend è marginale e le evidenze a favore dell'acquisto sono deboli o contraddittorie, quindi il rischio non è giustificato.
+22/12 23:31:08 INFO    === btc_veloce (BTC-EUR) ===
+22/12 23:31:08 INFO    Prezzo 44966.94 | medie 45096.62/43787.95 trend SU | notizie +0.09 su 109 (5 nuove, 5 da Claude) | 0.1s
+22/12 23:31:08 INFO       (+0.5 r1.0 claude) Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune
+22/12 23:31:08 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 23:31:08 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 23:31:12 INFO       rialzista: Il prezzo (44.966,94) sta sopra la media mobile a 30 giorni (43.787,95), quindi il trend di medio periodo resta positivo, e il sentiment medio delle notizie è leggermente positivo (0,091).
+22/12 23:31:12 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (45.096,62), i titoli rialzisti sul balzo del 6% legato ad Anthropic sono poco affidabili e in conflitto con l'avviso ribassista di Wintermute su un possibile calo sotto i 40.000 $, e con un ATR di circa 422 il rischio giornaliero è significativo.
+22/12 23:31:12 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli e contrastanti: i segnali di trend sono misti, il sentiment è quasi neutro, la notizia che giustifica il rialzo è dubbia e non verificata, e il rischio di una mossa avversa non è adeguatamente giustificato per un acquisto spot.
