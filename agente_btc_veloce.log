@@ -21796,3 +21796,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 14:16:13 INFO       (-0.5 r0.8 claude) Bitcoin’s lending market faces a $319 million liquidation cliff
 22/12 14:16:13 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
 22/12 14:16:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 14:31:14 INFO    === btc_veloce (BTC-EUR) ===
+22/12 14:31:14 INFO    Prezzo 42403.79 | medie 42285.01/42373.87 trend GIU | notizie -0.27 su 20 (0 nuove, 0 da Claude) | 0.2s
+22/12 14:31:14 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 14:31:14 INFO       (-0.5 r0.8 claude) Bitcoin’s lending market faces a $319 million liquidation cliff
+22/12 14:31:14 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 14:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
