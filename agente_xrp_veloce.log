@@ -21280,3 +21280,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:46:04 INFO       rialzista: Il prezzo (0.7315) è sopra le medie mobili a 10 e 30 periodi (0.7276 e 0.7083), suggerendo un trend di breve-medio termine ancora positivo.
 22/12 22:46:04 INFO       ribassista: Il vantaggio rispetto alla media a 10 periodi è inferiore all'1% e l'ATR giornaliero di 0.0061 indica una volatilità che può facilmente annullarlo, mentre i titoli recenti sono in maggioranza negativi o incoerenti con il prezzo attuale (un titolo cita un target di $8.49 o $9.26).
 22/12 22:46:04 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli: il punteggio delle notizie è quasi neutro (0.016), i titoli sono contrastanti e in parte inaffidabili, e il segnale tecnico è troppo marginale per giustificare l'ingresso.
+22/12 23:01:31 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 23:01:31 INFO    Prezzo 0.7356 | medie 0.730156/0.710581 trend SU | notizie +0.01 su 54 (0 nuove, 0 da Claude) | 0.4s
+22/12 23:01:31 INFO       (+0.5 r0.9 claude) XRP ETF Price Forecast — XRP ($8.49), XRPR, XRPI $9.26 Upside Target on Late Rally and Zero-Outflow Streak - T
+22/12 23:01:31 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+22/12 23:01:31 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+22/12 23:01:36 INFO       rialzista: Il prezzo (0.7356) è sopra la media mobile a 10 periodi (0.7302) e quella a 30 (0.7106), con la media a 10 sopra quella a 30, il che indica un leggero trend rialzista di breve periodo e una volatilità contenuta (ATR circa lo 0.8% del prezzo).
+22/12 23:01:36 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0.015), due titoli su tre sono negativi, uno dei titoli rialzisti cita un prezzo di 8.49 dollari incoerente con il prezzo di mercato, e le analisi segnalano rally che continuano a fallire.
+22/12 23:01:36 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è debole, le notizie sono neutre o contraddittorie e una fonte è palesemente inaffidabile, quindi il rischio non è giustificato da un vantaggio chiaro.

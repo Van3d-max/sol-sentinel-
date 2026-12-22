@@ -22004,3 +22004,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 22:45:59 INFO       rialzista: Il prezzo (45.268,59) è sopra le medie mobili a 10 e 30 giorni, indicando un trend di breve e medio periodo positivo, e le notizie sono lievemente favorevoli.
 22/12 22:45:59 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,035), i titoli citati riportano prezzi di 47.580-48.000 dollari che non coincidono con il prezzo di mercato, e la volatilità giornaliera (ATR circa 0,95%) rende rischioso un acquisto spot senza conferme più solide.
 22/12 22:45:59 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole perché i titoli non sono coerenti con i dati di mercato e il sentiment è neutro, quindi il solo segnale di trend non giustifica un acquisto spot con questa volatilità.
+22/12 23:01:26 INFO    === btc_veloce (BTC-EUR) ===
+22/12 23:01:26 INFO    Prezzo 45432.36 | medie 44868.50/43493.85 trend SU | notizie +0.01 su 23 (0 nuove, 0 da Claude) | 0.3s
+22/12 23:01:26 INFO       (+0.5 r0.9 claude) Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses
+22/12 23:01:26 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
+22/12 23:01:26 INFO       (+0.4 r0.9 claude) Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals
+22/12 23:01:30 INFO       rialzista: Il prezzo (45.432) si trova sopra la media mobile a 10 giorni (44.868) e a 30 giorni (43.494), e la media a 10 giorni è sopra quella a 30, segnalando un trend rialzista di breve-medio periodo.
+22/12 23:01:30 INFO       ribassista: Il punteggio delle notizie è sostanzialmente neutro (0,007), il titolo che parla di un rialzo oltre 48.000 dollari non è coerente con il prezzo di mercato, e la possibile vendita coreana di partecipazioni aziendali in BTC introduce un rischio di offerta.
+22/12 23:01:30 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è favorevole ma le notizie sono contrastanti, neutre nel complesso e in parte non verificabili, mentre la volatilità giornaliera (ATR circa 429, quasi l'1%) e il rischio di offerta da parte di grandi detentori rendono l'evidenza troppo debole per un acquisto spot senza leva.

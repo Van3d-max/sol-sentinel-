@@ -5419,3 +5419,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:01:26 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
 22/12 22:01:26 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 22/12 22:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 23:01:37 INFO    === xrp_lento (XRP-EUR) ===
+22/12 23:01:37 INFO    Prezzo 0.7356 | medie 0.71289/0.76905 trend GIU | notizie -0.05 su 67 (0 nuove, 0 da Claude) | 0.1s
+22/12 23:01:37 INFO       (+0.5 r0.9 claude) XRP ETF Price Forecast — XRP ($8.49), XRPR, XRPI $9.26 Upside Target on Late Rally and Zero-Outflow Streak - T
+22/12 23:01:37 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
+22/12 23:01:37 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+22/12 23:01:37 INFO    -> ATTENDI: trend giornaliero non rialzista

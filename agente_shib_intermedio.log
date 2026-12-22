@@ -6213,3 +6213,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:01:27 INFO    Trend superiore (ONE_DAY): GIU
 22/12 22:01:27 INFO    Prezzo 3.01e-06 | medie 2.9185e-06/2.9378e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 22/12 22:01:27 INFO    -> ATTENDI: trend orario non rialzista
+22/12 23:01:38 INFO    === shib_intermedio (SHIB-EUR) ===
+22/12 23:01:38 INFO    Trend superiore (ONE_DAY): GIU
+22/12 23:01:38 INFO    Prezzo 3.05e-06 | medie 2.9255e-06/2.9388e-06 trend GIU | notizie -0.03 su 3 (0 nuove, 0 da Claude) | 0.4s
+22/12 23:01:38 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
+22/12 23:01:38 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+22/12 23:01:38 INFO       (+0.0 r0.0 claude) NParks Investigating After Man, 48, & His Shiba Inu Allegedly Attacked by Two Unleashed Dogs in Dunearn Estate
+22/12 23:01:38 INFO    -> ATTENDI: trend orario non rialzista

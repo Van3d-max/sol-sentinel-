@@ -6497,3 +6497,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:01:20 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 22/12 22:01:20 INFO       (+0.3 r0.9 claude) Coinbase, BNY and Kraken join Bitmine push to quantum-proof Ethereum - Cryptopolitan
 22/12 22:01:20 INFO    -> ATTENDI: trend orario non rialzista
+22/12 23:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 23:01:25 INFO    Trend superiore (ONE_DAY): GIU
+22/12 23:01:25 INFO    Prezzo 1460.71 | medie 1385.46/1394.33 trend GIU | notizie +0.14 su 84 (1 nuove, 1 da Claude) | 0.4s
+22/12 23:01:25 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 23:01:25 INFO       (+0.6 r0.4 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+22/12 23:01:25 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 23:01:25 INFO    -> ATTENDI: trend orario non rialzista

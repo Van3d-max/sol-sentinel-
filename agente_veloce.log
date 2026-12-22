@@ -29561,3 +29561,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:45:51 INFO       rialzista: Il prezzo (57,43) è sopra la media mobile a 10 periodi (56,72) e a 30 periodi (55,02), e la volatilità giornaliera contenuta (ATR 0,53, circa 0,9%) rende il rischio di un acquisto spot relativamente limitato.
 22/12 22:45:51 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,106), i titoli sono contrastanti (un obiettivo rialzista promozionale contro la vendita di 4 milioni di dollari in SOL per debito superiore al tesoro) e il segnale di trend si basa su una distanza dalle medie di appena circa 1%.
 22/12 22:45:51 INFO    -> BLOCCATO DAL DIBATTITO: Il trend tecnico è positivo ma debole e le notizie sono neutre e contrastanti, quindi le prove non sono sufficienti a giustificare l'acquisto spot.
+22/12 23:01:18 INFO    === veloce (SOL-EUR) ===
+22/12 23:01:19 INFO    Prezzo 57.5500 | medie 56.9567/55.2286 trend SU | notizie +0.12 su 45 (1 nuove, 1 da Claude) | 0.3s
+22/12 23:01:19 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 23:01:19 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 23:01:19 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+22/12 23:01:22 INFO       rialzista: Il prezzo (57,55) è sopra la media mobile a 10 periodi (56,96) e a 30 periodi (55,23), con un trend di breve-medio termine positivo e una volatilità giornaliera contenuta (ATR 0,53).
+22/12 23:01:22 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,125), la vendita di 4 milioni di SOL da parte di SOL Strategies segnala pressione di debito, e il titolo rialzista sul target a 64,76 è un articolo promozionale non verificabile.
+22/12 23:01:22 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è moderatamente positivo ma le notizie sono contrastanti e deboli, con una fonte promozionale e un titolo potenzialmente datato, quindi l'evidenza non giustifica l'ingresso ora.
