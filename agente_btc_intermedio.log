@@ -6388,3 +6388,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 12:45:57 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
 22/12 12:45:57 INFO       (-0.5 r1.0 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin - TradingView
 22/12 12:45:57 INFO    -> ATTENDI: trend orario non rialzista
+22/12 13:46:10 INFO    === btc_intermedio (BTC-EUR) ===
+22/12 13:46:10 INFO    Trend superiore (ONE_DAY): GIU
+22/12 13:46:10 INFO    Prezzo 42152.18 | medie 42172.02/42664.54 trend GIU | notizie -0.25 su 99 (8 nuove, 8 da Claude) | 0.4s
+22/12 13:46:10 INFO       (-0.6 r1.0 claude) Bitcoin More Likely to Test New Lows Than Rebound -- Market Talk - Moomoo
+22/12 13:46:10 INFO       (-0.6 r0.9 claude) Bitcoin heads for worst quarter since 2022 crypto winter on quantum fears - Quartz
+22/12 13:46:10 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 13:46:10 INFO    -> ATTENDI: trend orario non rialzista
