@@ -21940,3 +21940,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 20:15:52 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
 22/12 20:15:52 INFO       (-0.5 r1.0 claude) Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView
 22/12 20:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 20:31:06 INFO    === btc_veloce (BTC-EUR) ===
+22/12 20:31:06 INFO    Prezzo 43253.13 | medie 42425.24/42340.02 trend SU | notizie -0.18 su 23 (1 nuove, 1 da Claude) | 0.2s
+22/12 20:31:06 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
+22/12 20:31:06 INFO       (+0.4 r0.9 claude) Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals
+22/12 20:31:06 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
+22/12 20:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
