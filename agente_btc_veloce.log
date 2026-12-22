@@ -21868,3 +21868,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 17:16:16 INFO       (-0.7 r1.0 claude) Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com
 22/12 17:16:16 INFO       (+0.4 r1.0 claude) Bitcoin Back Over $45k Despite Sinking Equities -- Market Talk - Moomoo
 22/12 17:16:16 INFO    -> ATTENDI: notizia shock: Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com
+22/12 17:31:31 INFO    === btc_veloce (BTC-EUR) ===
+22/12 17:31:31 INFO    Prezzo 42067.45 | medie 42347.70/42327.74 trend SU | notizie -0.14 su 23 (2 nuove, 2 da Claude) | 0.2s
+22/12 17:31:31 INFO       (+0.4 r0.9 claude) Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals
+22/12 17:31:31 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
+22/12 17:31:31 INFO       (-0.3 r0.9 claude) South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit
+22/12 17:31:31 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
