@@ -29397,3 +29397,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 16:01:19 INFO    Prezzo 53.8300 | medie 53.6489/53.6576 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 22/12 16:01:19 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
 22/12 16:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 16:15:53 INFO    === veloce (SOL-EUR) ===
+22/12 16:15:53 INFO    Prezzo 53.4600 | medie 53.6544/53.6319 trend SU | notizie +0.14 su 53 (4 nuove, 4 da Claude) | 0.2s
+22/12 16:15:53 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
+22/12 16:15:53 INFO       (+0.5 r0.9 claude) Solana (SOL) Signs Korean Telecom Stage Five for Stablecoin Payments - Cryptonews.net
+22/12 16:15:53 INFO       (+0.4 r0.9 claude) Solana Foundation Signs Tokenization Agreement With Vietnam’s Sovico Group - Cryptonews.net
+22/12 16:15:53 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)
