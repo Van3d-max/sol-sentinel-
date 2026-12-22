@@ -21982,3 +21982,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 22:01:23 INFO       (+0.6 r0.9 claude) Bitcoin Rises After Anthropic Posts Quantum Research on GitHub - Emergent
 22/12 22:01:23 INFO       (+0.6 r0.9 claude) Bitcoin Jumps 5.7% After Anthropic Posts Quantum Wallet Research - Bitbo
 22/12 22:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+22/12 22:16:03 INFO    === btc_veloce (BTC-EUR) ===
+22/12 22:16:03 INFO    Prezzo 45338.97 | medie 44136.32/43027.33 trend SU | notizie -0.01 su 23 (2 nuove, 2 da Claude) | 0.2s
+22/12 22:16:03 INFO       (+0.5 r0.9 claude) Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses
+22/12 22:16:03 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
+22/12 22:16:03 INFO       (+0.4 r0.9 claude) Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals
+22/12 22:16:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

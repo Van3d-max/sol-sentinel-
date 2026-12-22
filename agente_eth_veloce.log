@@ -21894,3 +21894,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:01:19 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 22/12 22:01:19 INFO       (+0.3 r0.9 claude) Coinbase, BNY and Kraken join Bitmine push to quantum-proof Ethereum - Cryptopolitan
 22/12 22:01:19 INFO    -> ATTENDI: obiettivo +2.17% sotto il minimo +2.20% (commissioni)
+22/12 22:15:57 INFO    === eth_veloce (ETH-EUR) ===
+22/12 22:15:57 INFO    Prezzo 1459.67 | medie 1426.95/1395.46 trend SU | notizie +0.13 su 83 (1 nuove, 1 da Claude) | 0.2s
+22/12 22:15:57 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 22:15:57 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 22:15:57 INFO       (+0.3 r0.9 claude) Coinbase, BNY and Kraken join Bitmine push to quantum-proof Ethereum - Cryptopolitan
+22/12 22:16:01 INFO       rialzista: Il prezzo (1459,67) è sopra la media mobile a 10 periodi (1426,95) e quella a 30 (1395,46), con un trend rialzista coerente e notizie prevalentemente positive (punteggio 0,133, con l'adozione istituzionale di Bitmine, Coinbase e BNY come segnale di fondo).
+22/12 22:16:01 INFO       ribassista: Il prezzo si trova circa 4,6% sopra la media a 30 periodi, quindi il movimento potrebbe essere esteso, e le notizie sono in gran parte promozionali e il punteggio complessivo resta modesto.
+22/12 22:16:01 INFO    -> COMPRA: trend su + notizie +0.13; Il trade è spot senza leva, l'allineamento delle medie e la volatilità contenuta (ATR circa 0,76% del prezzo) giustificano un'esposizione limitata, a condizione di definire uno stop-loss prima dell'ingresso.

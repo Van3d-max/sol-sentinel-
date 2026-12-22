@@ -29540,3 +29540,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:01:16 INFO       rialzista: Il prezzo di 57,12 si trova sopra sia la media a 10 giorni (55,73) che quella a 30 giorni (54,44), e il punteggio medio delle notizie è leggermente positivo (0,086).
 22/12 22:01:16 INFO       ribassista: Un whale ha trasferito 540.000 SOL verso quattro exchange, i deflussi dagli ETF spot sono ripresi e SOL Strategies ha venduto 4 milioni di dollari in SOL, segnali di pressione in vendita con un punteggio delle notizie quasi neutro.
 22/12 22:01:16 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono contrastanti e il punteggio delle notizie è quasi neutro, mentre i segnali di distribuzione da parte di whale e ETF pesano sul breve periodo, quindi il vantaggio atteso non giustifica l'ingresso.
+22/12 22:15:52 INFO    === veloce (SOL-EUR) ===
+22/12 22:15:52 INFO    Prezzo 57.6300 | medie 56.1356/54.6395 trend SU | notizie +0.11 su 46 (0 nuove, 0 da Claude) | 0.2s
+22/12 22:15:52 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 22:15:52 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 22:15:52 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
+22/12 22:15:56 INFO       rialzista: Il prezzo (57.63) è sopra la media mobile a 10 periodi (56.14) e quella a 30 (54.64), con un trend di breve e medio termine positivo, e un titolo di notizia cita rallentamento dei deflussi dagli ETF.
+22/12 22:15:56 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0.112) e due titoli negativi segnalano vendite forzate da parte di società di tesoreria in SOL, con una possibile capitolazione, un rischio di offerta che potrebbe limitare i rialzi.
+22/12 22:15:56 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale di trend è modesto, le notizie sono contrastanti con un sentiment quasi neutro e i rischi di vendita da parte delle treasury company non sono compensati da un'evidenza sufficientemente forte per giustificare l'ingresso.
