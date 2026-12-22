@@ -21588,3 +21588,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 09:15:57 INFO       (-0.4 r1.0 claude) Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds
 22/12 09:15:57 INFO       (-0.5 r0.5 claude) Bitcoin, Ethereum, XRP Drag Crypto Market Cap Lower By 4% - MarketForces Africa
 22/12 09:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 09:31:09 INFO    === eth_veloce (ETH-EUR) ===
+22/12 09:31:09 INFO    Prezzo 1378.57 | medie 1366.32/1372.04 trend GIU | notizie +0.00 su 4 (0 nuove, 0 da Claude) | 0.1s
+22/12 09:31:09 INFO       (-0.3 r0.8 claude) BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities
+22/12 09:31:09 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+22/12 09:31:09 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+22/12 09:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista

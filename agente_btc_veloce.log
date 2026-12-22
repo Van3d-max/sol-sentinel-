@@ -21676,3 +21676,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 09:15:59 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu
 22/12 09:15:59 INFO       (-0.6 r0.9 claude) Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data - TradingView
 22/12 09:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 09:31:10 INFO    === btc_veloce (BTC-EUR) ===
+22/12 09:31:11 INFO    Prezzo 42578.52 | medie 42247.28/42223.95 trend SU | notizie -0.28 su 103 (3 nuove, 3 da Claude) | 0.1s
+22/12 09:31:11 INFO       (-0.6 r0.9 claude) Bitcoin ETF outflows hit $7.4bn as institutional enthusiasm wanes - Hedgeweek
+22/12 09:31:11 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu
+22/12 09:31:11 INFO       (-0.6 r0.9 claude) Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data - TradingView
+22/12 09:31:11 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu
