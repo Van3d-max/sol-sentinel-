@@ -20298,3 +20298,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 09:31:12 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
 22/12 09:31:12 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
 22/12 09:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 09:46:01 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 09:46:01 INFO    Prezzo 2.92e-06 | medie 2.89778e-06/2.90048e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+22/12 09:46:01 INFO    -> ATTENDI: trend 15 minuti non rialzista

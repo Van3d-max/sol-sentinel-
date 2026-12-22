@@ -21594,3 +21594,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 09:31:09 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
 22/12 09:31:09 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
 22/12 09:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 09:45:57 INFO    === eth_veloce (ETH-EUR) ===
+22/12 09:45:58 INFO    Prezzo 1367.99 | medie 1367.39/1370.39 trend GIU | notizie -0.03 su 79 (2 nuove, 2 da Claude) | 0.3s
+22/12 09:45:58 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 09:45:58 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
+22/12 09:45:58 INFO       (-0.4 r1.0 claude) Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds
+22/12 09:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
