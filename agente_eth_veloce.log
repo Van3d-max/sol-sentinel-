@@ -21384,3 +21384,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 00:46:02 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
 22/12 00:46:02 INFO       (+0.3 r0.8 claude) Bitmine Reaches Its 5% Ethereum Target After 17 Months of Accumulation - Coinpaper
 22/12 00:46:02 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+22/12 01:01:18 INFO    === eth_veloce (ETH-EUR) ===
+22/12 01:01:18 INFO    Prezzo 1382.84 | medie 1386.28/1381.63 trend SU | notizie -0.05 su 78 (1 nuove, 1 da Claude) | 0.2s
+22/12 01:01:18 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
+22/12 01:01:18 INFO       (-1.0 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance
+22/12 01:01:18 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+22/12 01:01:18 INFO    -> ATTENDI: notizia shock: [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Down

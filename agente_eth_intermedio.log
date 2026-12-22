@@ -6343,3 +6343,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 00:01:46 INFO       (+0.3 r0.8 claude) Bitmine Reaches Its 5% Ethereum Target After 17 Months of Accumulation - Coinpaper
 22/12 00:01:46 INFO       (+0.3 r0.9 claude) BitMine reaches 5% of Ethereum supply as cash and marketable securities fall to $211 million - PrimeXBT
 22/12 00:01:46 INFO    -> ATTENDI: trend orario non rialzista
+22/12 01:01:18 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 01:01:19 INFO    Trend superiore (ONE_DAY): GIU
+22/12 01:01:19 INFO    Prezzo 1382.84 | medie 1391.53/1423.51 trend GIU | notizie -0.05 su 78 (1 nuove, 1 da Claude) | 0.4s
+22/12 01:01:19 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
+22/12 01:01:19 INFO       (-1.0 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance
+22/12 01:01:19 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+22/12 01:01:19 INFO    -> ATTENDI: trend orario non rialzista
