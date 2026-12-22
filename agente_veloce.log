@@ -29219,3 +29219,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 08:15:51 INFO       (-0.4 r0.9 claude) Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News
 22/12 08:15:51 INFO       (-0.3 r0.9 claude) Solana (SOL) Just Minted Over 500,000 New Tokens in One Week - Cryptonews.net
 22/12 08:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 08:31:04 INFO    === veloce (SOL-EUR) ===
+22/12 08:31:04 INFO    Prezzo 53.5300 | medie 53.2033/53.5995 trend GIU | notizie -0.08 su 45 (1 nuove, 1 da Claude) | 0.2s
+22/12 08:31:04 INFO       (-0.6 r0.9 claude) Will Solana avoid deeper losses amid strong downside momentum and sellers dominating the trend? - Traders Unio
+22/12 08:31:04 INFO       (-0.4 r0.9 claude) Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News
+22/12 08:31:04 INFO       (-0.3 r0.9 claude) Solana (SOL) Just Minted Over 500,000 New Tokens in One Week - Cryptonews.net
+22/12 08:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
