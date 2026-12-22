@@ -29178,3 +29178,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 06:31:28 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
 22/12 06:31:28 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
 22/12 06:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 06:45:50 INFO    === veloce (SOL-EUR) ===
+22/12 06:45:50 INFO    Prezzo 53.1100 | medie 53.5144/53.8757 trend GIU | notizie -0.14 su 49 (1 nuove, 1 da Claude) | 0.3s
+22/12 06:45:50 INFO       (-0.6 r0.9 claude) Will Solana avoid deeper losses amid strong downside momentum and sellers dominating the trend? - Traders Unio
+22/12 06:45:50 INFO       (-0.4 r0.9 claude) Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News
+22/12 06:45:50 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 06:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista

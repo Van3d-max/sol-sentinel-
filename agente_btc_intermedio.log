@@ -6339,3 +6339,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 05:45:56 INFO       (+0.7 r1.0 claude) Strategy Triples Weekly Bitcoin Buys to 1,500 BTC After $629.5M Stock Sale - Briefs Finance
 22/12 05:45:56 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
 22/12 05:45:56 INFO    -> ATTENDI: trend orario non rialzista
+22/12 06:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+22/12 06:45:53 INFO    Trend superiore (ONE_DAY): GIU
+22/12 06:45:53 INFO    Prezzo 41836.10 | medie 42120.98/42846.48 trend GIU | notizie -0.11 su 102 (1 nuove, 1 da Claude) | 0.4s
+22/12 06:45:53 INFO       (-0.4 r0.9 claude) Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring - Yahoo Finance
+22/12 06:45:53 INFO       (-0.5 r0.9 claude) Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring - BeInCrypto
+22/12 06:45:53 INFO       (+0.3 r0.9 claude) 210k Capital raises $55.9M for Bitcoin-focused fund - Dealroom
+22/12 06:45:53 INFO    -> ATTENDI: trend orario non rialzista
