@@ -21946,3 +21946,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 20:31:06 INFO       (+0.4 r0.9 claude) Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals
 22/12 20:31:06 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
 22/12 20:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+22/12 20:46:12 INFO    === btc_veloce (BTC-EUR) ===
+22/12 20:46:12 INFO    Prezzo 43541.26 | medie 42584.64/42398.07 trend SU | notizie -0.16 su 99 (5 nuove, 5 da Claude) | 0.3s
+22/12 20:46:12 INFO       (-0.6 r1.0 claude) Bitcoin could fall to $US10,000, Bloomberg strategist says - Ticker News
+22/12 20:46:12 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
+22/12 20:46:12 INFO       (-0.5 r1.0 claude) Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView
+22/12 20:46:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
