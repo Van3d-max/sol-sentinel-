@@ -6371,3 +6371,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 04:01:21 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
 22/12 04:01:21 INFO       (-0.3 r1.0 claude) Ethereum Early Investor Dormant for Over 6 Years Moves 100,000 ETH (About 24.5 Billion Yen) to 20 Addresses - 
 22/12 04:01:21 INFO    -> ATTENDI: trend orario non rialzista
+22/12 05:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 05:01:19 INFO    Trend superiore (ONE_DAY): GIU
+22/12 05:01:19 INFO    Prezzo 1393.78 | medie 1388.74/1418.56 trend GIU | notizie +0.01 su 4 (0 nuove, 0 da Claude) | 0.3s
+22/12 05:01:19 INFO       (-0.3 r0.8 claude) BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities
+22/12 05:01:19 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+22/12 05:01:19 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+22/12 05:01:19 INFO    -> ATTENDI: trend orario non rialzista

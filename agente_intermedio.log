@@ -6264,3 +6264,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 04:01:18 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
 22/12 04:01:18 INFO       (+0.2 r0.9 claude) Solana speeds up quantum-safety timeline to February 2027 - Yahoo Finance
 22/12 04:01:18 INFO    -> ATTENDI: trend orario non rialzista
+22/12 05:01:18 INFO    === intermedio (SOL-EUR) ===
+22/12 05:01:18 INFO    Trend superiore (ONE_DAY): GIU
+22/12 05:01:18 INFO    Prezzo 54.0500 | medie 53.8885/55.0304 trend GIU | notizie +0.06 su 48 (0 nuove, 0 da Claude) | 0.3s
+22/12 05:01:18 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 05:01:18 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
+22/12 05:01:18 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+22/12 05:01:18 INFO    -> ATTENDI: trend orario non rialzista
