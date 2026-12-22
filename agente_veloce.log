@@ -29131,3 +29131,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 04:31:06 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
 22/12 04:31:06 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
 22/12 04:31:06 INFO    -> ATTENDI: obiettivo +1.28% sotto il minimo +2.20% (commissioni)
+22/12 04:46:01 INFO    === veloce (SOL-EUR) ===
+22/12 04:46:01 INFO    Prezzo 54.2200 | medie 54.2922/54.1210 trend SU | notizie +0.07 su 47 (0 nuove, 0 da Claude) | 0.3s
+22/12 04:46:01 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 04:46:01 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
+22/12 04:46:01 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+22/12 04:46:01 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)

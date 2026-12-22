@@ -21474,3 +21474,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 04:31:07 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
 22/12 04:31:07 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
 22/12 04:31:07 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
+22/12 04:46:01 INFO    === eth_veloce (ETH-EUR) ===
+22/12 04:46:02 INFO    Prezzo 1398.47 | medie 1407.00/1395.97 trend SU | notizie +0.08 su 3 (0 nuove, 0 da Claude) | 0.3s
+22/12 04:46:02 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+22/12 04:46:02 INFO       (+0.5 r0.9 claude) Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase
+22/12 04:46:02 INFO       (-0.5 r0.3 claude) Bitcoin slips below $46k after $900M in weekly ETF outflows
+22/12 04:46:02 INFO    -> ATTENDI: obiettivo +1.28% sotto il minimo +2.20% (commissioni)
