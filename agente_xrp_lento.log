@@ -5350,3 +5350,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 08:01:35 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
 22/12 08:01:35 INFO       (-0.4 r0.7 claude) XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet
 22/12 08:01:35 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 09:01:25 INFO    === xrp_lento (XRP-EUR) ===
+22/12 09:01:25 INFO    Prezzo 0.6989 | medie 0.71289/0.76905 trend GIU | notizie -0.15 su 47 (0 nuove, 0 da Claude) | 0.1s
+22/12 09:01:25 INFO       (-0.5 r1.0 claude) XRP Posts a -4.06% Move With Turnover at 0.82x Median in CMC Data - CoinMarketCap
+22/12 09:01:25 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
+22/12 09:01:25 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
+22/12 09:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

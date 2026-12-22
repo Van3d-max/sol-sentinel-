@@ -21664,3 +21664,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 08:45:56 INFO       (-0.6 r0.9 claude) Bitcoin slips back under $45,000 as ether drops 4.6% ahead of PCE data - TradingView
 22/12 08:45:56 INFO       (-0.6 r0.9 claude) Bitcoin slips under $45,000, ether down 4.6% before PCE - Cryptonews
 22/12 08:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 09:01:23 INFO    === btc_veloce (BTC-EUR) ===
+22/12 09:01:23 INFO    Prezzo 42531.06 | medie 42118.67/42257.75 trend GIU | notizie -0.02 su 19 (0 nuove, 0 da Claude) | 0.1s
+22/12 09:01:23 INFO       (+0.2 r0.8 claude) Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’
+22/12 09:01:23 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+22/12 09:01:23 INFO       (-0.1 r0.9 claude) Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys
+22/12 09:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
