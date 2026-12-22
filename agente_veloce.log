@@ -29548,3 +29548,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:15:56 INFO       rialzista: Il prezzo (57.63) è sopra la media mobile a 10 periodi (56.14) e quella a 30 (54.64), con un trend di breve e medio termine positivo, e un titolo di notizia cita rallentamento dei deflussi dagli ETF.
 22/12 22:15:56 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0.112) e due titoli negativi segnalano vendite forzate da parte di società di tesoreria in SOL, con una possibile capitolazione, un rischio di offerta che potrebbe limitare i rialzi.
 22/12 22:15:56 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale di trend è modesto, le notizie sono contrastanti con un sentiment quasi neutro e i rischi di vendita da parte delle treasury company non sono compensati da un'evidenza sufficientemente forte per giustificare l'ingresso.
+22/12 22:31:04 INFO    === veloce (SOL-EUR) ===
+22/12 22:31:04 INFO    Prezzo 57.4600 | medie 56.4889/54.8248 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+22/12 22:31:09 INFO       rialzista: Il prezzo (57,46) si trova sopra sia la media mobile a 10 periodi (56,49) sia quella a 30 (54,82), segnalando un trend di breve e medio periodo positivo.
+22/12 22:31:09 INFO       ribassista: Nessuna notizia di supporto (punteggio 0,0) e un'estensione di circa l'1,7% sopra la media a 10 periodi rendono il segnale tecnico fragile e facilmente invertibile.
+22/12 22:31:09 INFO    -> BLOCCATO DAL DIBATTITO: L'unico elemento a favore è un segnale tecnico basato sulle medie mobili, senza conferma da notizie o altri indicatori, quindi l'evidenza è troppo debole per giustificare l'ingresso.

@@ -20567,3 +20567,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:16:06 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
 22/12 22:16:06 INFO       (+0.0 r0.0 claude) NParks Investigating After Man, 48, & His Shiba Inu Allegedly Attacked by Two Unleashed Dogs in Dunearn Estate
 22/12 22:16:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+22/12 22:31:23 INFO    === shib_veloce (SHIB-EUR) ===
+22/12 22:31:23 INFO    Prezzo 3.1e-06 | medie 2.98778e-06/2.94143e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+22/12 22:31:23 INFO    -> ATTENDI: obiettivo +1.94% sotto il minimo +2.20% (commissioni)

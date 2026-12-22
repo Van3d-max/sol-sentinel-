@@ -21988,3 +21988,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 22:16:03 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
 22/12 22:16:03 INFO       (+0.4 r0.9 claude) Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals
 22/12 22:16:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+22/12 22:31:13 INFO    === btc_veloce (BTC-EUR) ===
+22/12 22:31:14 INFO    Prezzo 45511.14 | medie 44467.67/43179.52 trend SU | notizie +0.10 su 108 (12 nuove, 12 da Claude) | 0.2s
+22/12 22:31:14 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 22:31:14 INFO       (+0.5 r1.0 claude) Live updates: Bitcoin jolted higher after Anthropic research note on cryptography - CoinDesk
+22/12 22:31:14 INFO       (+0.6 r1.0 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - TradingView
+22/12 22:31:18 INFO       rialzista: Il prezzo (45.511) è sopra la media mobile a 10 giorni (44.468) e a 30 giorni (43.180), segnalando un trend rialzista, e il sentiment positivo sostenuto dal rialzo post-notizia potrebbe proseguire.
+22/12 22:31:18 INFO       ribassista: Il prezzo è circa il 5% sopra la media a 30 giorni e il rialzo nasce da un singolo evento (la ricerca di Anthropic) ripetuto su tre titoli, quindi il movimento potrebbe già riflettere la notizia e rivelarsi temporaneo.
+22/12 22:31:18 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il punteggio notizie (0,099) è quasi neutro, i titoli riportano un'unica notizia già scontata in un rialzo del 6%, e acquistare dopo uno spike esteso comporta un rischio di inversione non compensato dal trend.

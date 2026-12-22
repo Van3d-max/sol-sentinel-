@@ -21264,3 +21264,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:16:05 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 22/12 22:16:05 INFO       (+0.2 r0.8 claude) Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market? - Coinpaper
 22/12 22:16:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+22/12 22:31:19 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 22:31:19 INFO    Prezzo 0.7365 | medie 0.725478/0.706195 trend SU | notizie +0.02 su 54 (0 nuove, 0 da Claude) | 0.3s
+22/12 22:31:19 INFO       (+0.5 r0.9 claude) XRP ETF Price Forecast — XRP ($8.49), XRPR, XRPI $9.26 Upside Target on Late Rally and Zero-Outflow Streak - T
+22/12 22:31:19 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+22/12 22:31:19 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+22/12 22:31:23 INFO       rialzista: Il prezzo (0.7365) è sopra sia la media a 10 giorni (0.7255) sia quella a 30 giorni (0.7062), e i flussi indicati nelle notizie restano positivi, quindi il trend di breve periodo è rialzista.
+22/12 22:31:23 INFO       ribassista: Il sentiment delle notizie è sostanzialmente neutro (0.016), alcuni titoli sono in contrasto tra loro e segnalano rally che falliscono, mentre il prezzo è già esteso sopra le medie senza un segnale di conferma forte.
+22/12 22:31:23 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il trend è modesto, il sentiment è neutro, le notizie sono contraddittorie e di bassa affidabilità (target di prezzo incoerenti), quindi il rapporto rischio/rendimento non giustifica l'acquisto anche senza leva.
