@@ -5517,3 +5517,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 18:01:27 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
 22/12 18:01:27 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
 22/12 18:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 19:01:21 INFO    === eth_lento (ETH-EUR) ===
+22/12 19:01:21 INFO    Prezzo 1379.75 | medie 1361.54/1418.31 trend GIU | notizie +0.29 su 7 (0 nuove, 0 da Claude) | 0.1s
+22/12 19:01:21 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 19:01:21 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 19:01:21 INFO       (+0.4 r1.0 claude) Bitmine reaches 5% of Ether supply despite $11B in paper losses
+22/12 19:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista

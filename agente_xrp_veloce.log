@@ -21186,3 +21186,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 18:45:57 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
 22/12 18:45:57 INFO       (+0.3 r1.0 claude) Has XRP Actually Broken Its Long-Term Downtrend Against Bitcoin? - 24/7 Wall St.
 22/12 18:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 19:01:23 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 19:01:23 INFO    Prezzo 0.6938 | medie 0.689933/0.691495 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+22/12 19:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
