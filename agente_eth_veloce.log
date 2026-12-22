@@ -21720,3 +21720,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 14:45:55 INFO       (-0.4 r1.0 claude) BitMine Ends Ether Buying After Reaching 5.00% of Ethereum Supply - bloomingbit
 22/12 14:45:55 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
 22/12 14:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 15:01:24 INFO    === eth_veloce (ETH-EUR) ===
+22/12 15:01:25 INFO    Prezzo 1374.67 | medie 1372.38/1373.65 trend GIU | notizie +0.04 su 79 (2 nuove, 2 da Claude) | 0.3s
+22/12 15:01:25 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
+22/12 15:01:25 INFO       (-0.4 r1.0 claude) BitMine Ends Ether Buying After Reaching 5.00% of Ethereum Supply - bloomingbit
+22/12 15:01:25 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 15:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

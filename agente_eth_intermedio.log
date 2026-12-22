@@ -6441,3 +6441,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 14:01:43 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
 22/12 14:01:43 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What? - Decrypt
 22/12 14:01:43 INFO    -> ATTENDI: trend orario non rialzista
+22/12 15:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 15:01:25 INFO    Trend superiore (ONE_DAY): GIU
+22/12 15:01:25 INFO    Prezzo 1374.67 | medie 1379.69/1401.99 trend GIU | notizie +0.04 su 79 (2 nuove, 2 da Claude) | 0.4s
+22/12 15:01:25 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
+22/12 15:01:25 INFO       (-0.4 r1.0 claude) BitMine Ends Ether Buying After Reaching 5.00% of Ethereum Supply - bloomingbit
+22/12 15:01:25 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 15:01:25 INFO    -> ATTENDI: trend orario non rialzista

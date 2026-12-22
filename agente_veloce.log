@@ -29371,3 +29371,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 14:45:52 INFO       (+0.5 r0.9 claude) Solana (SOL) Signs Korean Telecom Stage Five for Stablecoin Payments - Cryptonews.net
 22/12 14:45:52 INFO       (+0.4 r0.9 claude) Solana Foundation Signs Tokenization Agreement With Vietnam’s Sovico Group - Cryptonews.net
 22/12 14:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 15:01:22 INFO    === veloce (SOL-EUR) ===
+22/12 15:01:23 INFO    Prezzo 53.7700 | medie 53.5322/53.6476 trend GIU | notizie +0.12 su 48 (1 nuove, 1 da Claude) | 0.3s
+22/12 15:01:23 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
+22/12 15:01:23 INFO       (+0.5 r0.9 claude) Solana (SOL) Signs Korean Telecom Stage Five for Stablecoin Payments - Cryptonews.net
+22/12 15:01:23 INFO       (+0.4 r0.9 claude) Solana Foundation Signs Tokenization Agreement With Vietnam’s Sovico Group - Cryptonews.net
+22/12 15:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
