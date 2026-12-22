@@ -21504,3 +21504,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 05:45:53 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
 22/12 05:45:53 INFO       (-0.3 r0.9 claude) Ethereum Contract Exploits: 2 Hits, $560K+ in 3 Days - shattered.io
 22/12 05:45:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+22/12 06:01:19 INFO    === eth_veloce (ETH-EUR) ===
+22/12 06:01:19 INFO    Prezzo 1363.92 | medie 1391.03/1394.21 trend GIU | notizie -0.10 su 78 (0 nuove, 0 da Claude) | 0.2s
+22/12 06:01:19 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+22/12 06:01:19 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
+22/12 06:01:19 INFO       (-0.3 r0.9 claude) Ethereum Contract Exploits: 2 Hits, $560K+ in 3 Days - shattered.io
+22/12 06:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

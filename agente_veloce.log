@@ -29160,3 +29160,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 05:45:53 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
 22/12 05:45:53 INFO       (+0.1 r0.7 claude) Solana Risk Rankings Put Blackrock, Vaneck Funds On Top - Mena FN
 22/12 05:45:53 INFO    -> ATTENDI: obiettivo +1.56% sotto il minimo +2.20% (commissioni)
+22/12 06:01:18 INFO    === veloce (SOL-EUR) ===
+22/12 06:01:18 INFO    Prezzo 53.0000 | medie 53.8967/53.9690 trend GIU | notizie +0.06 su 46 (1 nuove, 1 da Claude) | 0.3s
+22/12 06:01:18 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 06:01:18 INFO       (-0.3 r0.4 claude) Can Ripple, Cardano, and Solana break below their December lows? - FXStreet
+22/12 06:01:18 INFO       (+0.1 r0.7 claude) Solana Risk Rankings Put Blackrock, Vaneck Funds On Top - Mena FN
+22/12 06:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
