@@ -21096,3 +21096,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 14:31:16 INFO       (+0.3 r0.9 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - Cryptonews.net
 22/12 14:31:16 INFO       (-0.4 r1.0 claude) Why Is XRP’s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St.
 22/12 14:31:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 14:46:00 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 14:46:01 INFO    Prezzo 0.6929 | medie 0.6922/0.69531 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+22/12 14:46:01 INFO    -> ATTENDI: trend 15 minuti non rialzista

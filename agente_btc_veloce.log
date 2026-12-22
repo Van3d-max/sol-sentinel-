@@ -21802,3 +21802,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 14:31:14 INFO       (-0.5 r0.8 claude) Bitcoin’s lending market faces a $319 million liquidation cliff
 22/12 14:31:14 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
 22/12 14:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 14:45:59 INFO    === btc_veloce (BTC-EUR) ===
+22/12 14:45:59 INFO    Prezzo 42383.06 | medie 42270.95/42363.49 trend GIU | notizie -0.23 su 97 (14 nuove, 14 da Claude) | 0.3s
+22/12 14:45:59 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
+22/12 14:45:59 INFO       (-0.5 r1.0 claude) Bitcoin Price Near $45,100 As Worst Quarter Since 2022 Looms - Bitcoin Magazine
+22/12 14:45:59 INFO       (-0.6 r0.9 claude) Bitcoin heads for worst quarter since 2022 crypto winter on quantum fears - Quartz
+22/12 14:45:59 INFO    -> ATTENDI: trend 15 minuti non rialzista

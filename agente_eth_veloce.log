@@ -21714,3 +21714,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 14:31:13 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 22/12 14:31:13 INFO       (-0.2 r0.3 claude) Eclipse announces wind-down 2 years after mainnet launch
 22/12 14:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 14:45:55 INFO    === eth_veloce (ETH-EUR) ===
+22/12 14:45:55 INFO    Prezzo 1376.11 | medie 1371.87/1373.30 trend GIU | notizie +0.04 su 80 (5 nuove, 5 da Claude) | 0.4s
+22/12 14:45:55 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
+22/12 14:45:55 INFO       (-0.4 r1.0 claude) BitMine Ends Ether Buying After Reaching 5.00% of Ethereum Supply - bloomingbit
+22/12 14:45:55 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 14:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
