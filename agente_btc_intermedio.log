@@ -6423,3 +6423,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 17:45:52 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
 22/12 17:45:52 INFO       (-0.3 r0.9 claude) South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit
 22/12 17:45:52 INFO    -> ATTENDI: trend orario non rialzista
+22/12 18:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+22/12 18:45:57 INFO    Trend superiore (ONE_DAY): GIU
+22/12 18:45:57 INFO    Prezzo 42282.57 | medie 42282.48/42533.35 trend GIU | notizie -0.14 su 98 (4 nuove, 4 da Claude) | 0.2s
+22/12 18:45:57 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 18:45:57 INFO       (-0.7 r1.0 claude) Bitcoin Bears See More Pain Even After a 65% Plunge From Peak - Bloomberg.com
+22/12 18:45:57 INFO       (-0.3 r0.9 claude) Bitcoin puts would keep a $738 million edge ahead of $12B Christmas options expiry - Cryptonews.net
+22/12 18:45:57 INFO    -> ATTENDI: trend orario non rialzista
