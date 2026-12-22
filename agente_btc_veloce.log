@@ -21850,3 +21850,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 16:31:12 INFO       (-0.6 r0.9 claude) Bitcoin’s Historic Slump Could Get Much Worse in 2027 - Barron's
 22/12 16:31:12 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Lose $217M as December Outflows Approach $2B - Bitcoin News
 22/12 16:31:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+22/12 16:46:03 INFO    === btc_veloce (BTC-EUR) ===
+22/12 16:46:04 INFO    Prezzo 42434.55 | medie 42413.94/42351.07 trend SU | notizie -0.15 su 96 (2 nuove, 2 da Claude) | 0.3s
+22/12 16:46:04 INFO       (+0.4 r1.0 claude) Bitcoin Back Over $45k Despite Sinking Equities -- Market Talk - Moomoo
+22/12 16:46:04 INFO       (-0.6 r0.9 claude) Bitcoin’s Historic Slump Could Get Much Worse in 2027 - Barron's
+22/12 16:46:04 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Lose $217M as December Outflows Approach $2B - Bitcoin News
+22/12 16:46:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)
