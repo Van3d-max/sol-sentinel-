@@ -21660,3 +21660,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 12:16:04 INFO       (+0.5 r0.9 claude) BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over - AMBCrypto
 22/12 12:16:04 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 22/12 12:16:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+22/12 12:31:10 INFO    === eth_veloce (ETH-EUR) ===
+22/12 12:31:10 INFO    Prezzo 1373.40 | medie 1376.43/1370.92 trend SU | notizie +0.02 su 78 (2 nuove, 2 da Claude) | 0.3s
+22/12 12:31:10 INFO       (-0.4 r1.0 claude) Tom Lee’s Bitmine To Stop Buying Ethereum After Reaching Historic 5% of ETH Supply - CoinCodex
+22/12 12:31:10 INFO       (+0.5 r0.9 claude) BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over - AMBCrypto
+22/12 12:31:10 INFO       (+0.4 r0.8 claude) VanEck, $244 billion asset manager, unveils tokenized money market fund on Ethereum - CoinDesk
+22/12 12:31:10 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
