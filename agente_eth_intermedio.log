@@ -6434,3 +6434,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 13:01:27 INFO       (-0.4 r0.9 claude) Why is ETH falling despite spot ETF inflows? - FXStreet
 22/12 13:01:27 INFO       (-0.4 r1.0 claude) Tom Lee’s Bitmine To Stop Buying Ethereum After Reaching Historic 5% of ETH Supply - CoinCodex
 22/12 13:01:27 INFO    -> ATTENDI: trend orario non rialzista
+22/12 14:01:43 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 14:01:43 INFO    Trend superiore (ONE_DAY): GIU
+22/12 14:01:43 INFO    Prezzo 1374.74 | medie 1379.87/1403.66 trend GIU | notizie +0.04 su 79 (3 nuove, 3 da Claude) | 0.4s
+22/12 14:01:43 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
+22/12 14:01:43 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 14:01:43 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What? - Decrypt
+22/12 14:01:43 INFO    -> ATTENDI: trend orario non rialzista

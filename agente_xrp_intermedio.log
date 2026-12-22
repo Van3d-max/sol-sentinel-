@@ -6339,3 +6339,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 13:01:29 INFO       (-0.4 r1.0 claude) Why Is XRP’s Price Still Falling Despite ETF Outflows Slowing? - 24/7 Wall St.
 22/12 13:01:29 INFO       (-0.3 r0.9 claude) XRP price falls below $0.75 despite whale accumulation and Ripple’s Dubai regulatory boost - Crypto News
 22/12 13:01:29 INFO    -> ATTENDI: trend orario non rialzista
+22/12 14:01:46 INFO    === xrp_intermedio (XRP-EUR) ===
+22/12 14:01:47 INFO    Trend superiore (ONE_DAY): GIU
+22/12 14:01:47 INFO    Prezzo 0.6929 | medie 0.69938/0.712042 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+22/12 14:01:47 INFO    -> ATTENDI: trend orario non rialzista
