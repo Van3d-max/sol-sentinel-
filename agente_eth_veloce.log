@@ -21678,3 +21678,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 13:01:26 INFO       (-0.4 r0.9 claude) Why is ETH falling despite spot ETF inflows? - FXStreet
 22/12 13:01:26 INFO       (-0.4 r1.0 claude) Tom Lee’s Bitmine To Stop Buying Ethereum After Reaching Historic 5% of ETH Supply - CoinCodex
 22/12 13:01:27 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)
+22/12 13:16:14 INFO    === eth_veloce (ETH-EUR) ===
+22/12 13:16:14 INFO    Prezzo 1366.10 | medie 1373.44/1372.52 trend SU | notizie +0.07 su 78 (2 nuove, 2 da Claude) | 0.3s
+22/12 13:16:14 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 13:16:14 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What? - Decrypt
+22/12 13:16:14 INFO       (+0.4 r0.9 claude) Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga
+22/12 13:16:14 INFO    -> ATTENDI: obiettivo +1.33% sotto il minimo +2.20% (commissioni)

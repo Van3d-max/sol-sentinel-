@@ -29331,3 +29331,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 13:01:24 INFO       (+0.3 r0.9 claude) Solana expands tokenization efforts in Asia with Sovico Group agreement - Traders Union
 22/12 13:01:24 INFO       (+0.2 r0.7 claude) Sovico Group and Solana Foundation Explore Asset Tokenization in Vietnam - KuCoin
 22/12 13:01:24 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+22/12 13:16:12 INFO    === veloce (SOL-EUR) ===
+22/12 13:16:12 INFO    Prezzo 53.3300 | medie 53.6822/53.6433 trend SU | notizie +0.16 su 45 (1 nuove, 1 da Claude) | 0.3s
+22/12 13:16:12 INFO       (+0.6 r0.9 claude) Solana Foundation Partners with South Korean Telecom Stage Five to Embed Stablecoin Payments into Mobile Plans
+22/12 13:16:12 INFO       (+0.3 r0.9 claude) Solana processed a record 46.72 billion non-vote transactions in 2026 - Crypto Briefing
+22/12 13:16:12 INFO       (+0.3 r0.9 claude) Solana expands tokenization efforts in Asia with Sovico Group agreement - Traders Union
+22/12 13:16:12 INFO    -> ATTENDI: obiettivo +1.31% sotto il minimo +2.20% (commissioni)
