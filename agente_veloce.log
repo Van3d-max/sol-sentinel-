@@ -29072,3 +29072,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 02:01:17 INFO       (+0.2 r0.9 claude) Solana speeds up quantum-safety timeline to February 2027 - Yahoo Finance
 22/12 02:01:17 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
 22/12 02:01:17 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
+22/12 02:15:52 INFO    === veloce (SOL-EUR) ===
+22/12 02:15:53 INFO    Prezzo 53.7200 | medie 53.9611/53.9357 trend SU | notizie +0.10 su 48 (0 nuove, 0 da Claude) | 0.3s
+22/12 02:15:53 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 02:15:53 INFO       (+0.2 r0.9 claude) Solana speeds up quantum-safety timeline to February 2027 - Yahoo Finance
+22/12 02:15:53 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+22/12 02:15:53 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
