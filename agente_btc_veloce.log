@@ -21646,3 +21646,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 08:01:32 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Yahoo Finance
 22/12 08:01:32 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Investing.com
 22/12 08:01:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 08:15:54 INFO    === btc_veloce (BTC-EUR) ===
+22/12 08:15:55 INFO    Prezzo 42032.58 | medie 41975.67/42304.69 trend GIU | notizie -0.22 su 104 (1 nuove, 1 da Claude) | 0.2s
+22/12 08:15:55 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu
+22/12 08:15:55 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Yahoo Finance
+22/12 08:15:55 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Investing.com
+22/12 08:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
