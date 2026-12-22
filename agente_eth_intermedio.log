@@ -6462,3 +6462,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 17:01:28 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
 22/12 17:01:28 INFO       (+0.4 r0.9 claude) BitMine, Coinbase, BNY and Kraken Team Up to Make Ethereum Quantum-Safe - CoinGape
 22/12 17:01:28 INFO    -> ATTENDI: trend orario non rialzista
+22/12 18:01:27 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 18:01:27 INFO    Trend superiore (ONE_DAY): GIU
+22/12 18:01:27 INFO    Prezzo 1365.72 | medie 1378.73/1397.63 trend GIU | notizie +0.08 su 82 (4 nuove, 4 da Claude) | 0.5s
+22/12 18:01:27 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
+22/12 18:01:27 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
+22/12 18:01:27 INFO       (+0.3 r1.0 claude) BNY, Coinbase Join Bitmine Alliance to Ready Ethereum Validators for Quantum-Safe Keys - unchainedcrypto.com
+22/12 18:01:27 INFO    -> ATTENDI: trend orario non rialzista

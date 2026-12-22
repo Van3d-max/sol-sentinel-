@@ -6351,3 +6351,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 17:01:26 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
 22/12 17:01:26 INFO       (-0.4 r0.9 claude) Solana Price Prediction: Can SOL Break $60 as a Treasury Firm Sells? - Cryptonews.net
 22/12 17:01:26 INFO    -> ATTENDI: trend orario non rialzista
+22/12 18:01:23 INFO    === intermedio (SOL-EUR) ===
+22/12 18:01:24 INFO    Trend superiore (ONE_DAY): GIU
+22/12 18:01:24 INFO    Prezzo 53.2000 | medie 53.7165/54.3634 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.5s
+22/12 18:01:24 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
+22/12 18:01:24 INFO    -> ATTENDI: trend orario non rialzista
