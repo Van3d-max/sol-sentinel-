@@ -21732,3 +21732,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 15:15:54 INFO       (+0.4 r0.9 claude) Bitmine forms post-quantum alliance with Coinbase, BNY and Kraken for Ethereum custodians - PrimeXBT
 22/12 15:15:54 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
 22/12 15:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 15:31:08 INFO    === eth_veloce (ETH-EUR) ===
+22/12 15:31:08 INFO    Prezzo 1371.02 | medie 1373.20/1374.04 trend GIU | notizie +0.26 su 5 (0 nuove, 0 da Claude) | 0.3s
+22/12 15:31:08 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+22/12 15:31:08 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 15:31:08 INFO       (+0.1 r0.3 claude) Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains
+22/12 15:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
