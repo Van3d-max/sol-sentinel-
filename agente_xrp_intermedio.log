@@ -6264,3 +6264,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 01:01:21 INFO       (-0.4 r1.0 claude) Prediction: XRP Is Down 59% in 2026. What Could It Be Worth in 2027? - 24/7 Wall St.
 22/12 01:01:21 INFO       (-0.7 r0.9 claude) Ripple XRP Price Slides 5% As Crypto Market Burns Value - MarketForces Africa
 22/12 01:01:21 INFO    -> ATTENDI: trend orario non rialzista
+22/12 02:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+22/12 02:01:23 INFO    Trend superiore (ONE_DAY): GIU
+22/12 02:01:23 INFO    Prezzo 0.703 | medie 0.705615/0.72103 trend GIU | notizie -0.17 su 49 (1 nuove, 1 da Claude) | 0.3s
+22/12 02:01:23 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
+22/12 02:01:23 INFO       (-0.4 r1.0 claude) Prediction: XRP Is Down 59% in 2026. What Could It Be Worth in 2027? - 24/7 Wall St.
+22/12 02:01:23 INFO       (-0.7 r0.9 claude) Ripple XRP Price Slides 5% As Crypto Market Burns Value - MarketForces Africa
+22/12 02:01:23 INFO    -> ATTENDI: trend orario non rialzista
