@@ -21790,3 +21790,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 14:01:45 INFO       (-0.6 r0.9 claude) Bitcoin heads for worst quarter since 2022 crypto winter on quantum fears - Quartz
 22/12 14:01:45 INFO       (-0.4 r1.0 claude) Bitcoin’s Longest Bear Market Could Get Much Worse in 2027 - Barron's
 22/12 14:01:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 14:16:12 INFO    === btc_veloce (BTC-EUR) ===
+22/12 14:16:13 INFO    Prezzo 42402.41 | medie 42296.29/42383.34 trend GIU | notizie -0.28 su 21 (0 nuove, 0 da Claude) | 0.3s
+22/12 14:16:13 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 14:16:13 INFO       (-0.5 r0.8 claude) Bitcoin’s lending market faces a $319 million liquidation cliff
+22/12 14:16:13 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 14:16:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
