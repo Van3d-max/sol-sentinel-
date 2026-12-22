@@ -7499,3 +7499,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 03:01:16 INFO       (-0.1 r0.9 claude) Solana validators need 108,000 SOL in stake just to cover their voting fees
 22/12 03:01:16 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
 22/12 03:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 04:01:18 INFO    === lenta (SOL-EUR) ===
+22/12 04:01:18 INFO    Prezzo 54.3300 | medie 53.2630/58.2757 trend GIU | notizie +0.06 su 63 (0 nuove, 0 da Claude) | 0.1s
+22/12 04:01:18 INFO       (+0.5 r0.8 claude) BlackRock and VanEck funds secure AAA in Solana risk test - Cryptopolitan
+22/12 04:01:18 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Earn Top AAA Rating in Risk Assessment - BigGo Finance
+22/12 04:01:18 INFO       (+0.5 r0.8 claude) BlackRock, VanEck Solana Tokenized Funds Receive Top 'AAA' Rating - bloomingbit
+22/12 04:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

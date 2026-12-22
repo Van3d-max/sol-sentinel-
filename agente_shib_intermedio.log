@@ -6099,3 +6099,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 03:01:23 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
 22/12 03:01:23 INFO       (+0.0 r0.3 claude) $Shiba Inu (SHIB.CC)$ never misses. 🏀 - Moomoo
 22/12 03:01:23 INFO    -> ATTENDI: trend orario non rialzista
+22/12 04:01:24 INFO    === shib_intermedio (SHIB-EUR) ===
+22/12 04:01:24 INFO    Trend superiore (ONE_DAY): GIU
+22/12 04:01:24 INFO    Prezzo 2.91e-06 | medie 2.9185e-06/2.9828e-06 trend GIU | notizie +0.00 su 3 (0 nuove, 0 da Claude) | 0.4s
+22/12 04:01:24 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
+22/12 04:01:24 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
+22/12 04:01:24 INFO       (+0.0 r0.3 claude) $Shiba Inu (SHIB.CC)$ never misses. 🏀 - Moomoo
+22/12 04:01:24 INFO    -> ATTENDI: trend orario non rialzista
