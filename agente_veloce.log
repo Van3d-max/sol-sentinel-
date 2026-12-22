@@ -29553,3 +29553,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:31:09 INFO       rialzista: Il prezzo (57,46) si trova sopra sia la media mobile a 10 periodi (56,49) sia quella a 30 (54,82), segnalando un trend di breve e medio periodo positivo.
 22/12 22:31:09 INFO       ribassista: Nessuna notizia di supporto (punteggio 0,0) e un'estensione di circa l'1,7% sopra la media a 10 periodi rendono il segnale tecnico fragile e facilmente invertibile.
 22/12 22:31:09 INFO    -> BLOCCATO DAL DIBATTITO: L'unico elemento a favore è un segnale tecnico basato sulle medie mobili, senza conferma da notizie o altri indicatori, quindi l'evidenza è troppo debole per giustificare l'ingresso.
+22/12 22:45:48 INFO    === veloce (SOL-EUR) ===
+22/12 22:45:48 INFO    Prezzo 57.4300 | medie 56.7222/55.0224 trend SU | notizie +0.11 su 45 (1 nuove, 1 da Claude) | 0.2s
+22/12 22:45:48 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+22/12 22:45:48 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+22/12 22:45:48 INFO       (+0.1 r0.9 claude) Solana Price Prediction 2027: SOL Targets Quantum Resistance by February - Coinpaper
+22/12 22:45:51 INFO       rialzista: Il prezzo (57,43) è sopra la media mobile a 10 periodi (56,72) e a 30 periodi (55,02), e la volatilità giornaliera contenuta (ATR 0,53, circa 0,9%) rende il rischio di un acquisto spot relativamente limitato.
+22/12 22:45:51 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,106), i titoli sono contrastanti (un obiettivo rialzista promozionale contro la vendita di 4 milioni di dollari in SOL per debito superiore al tesoro) e il segnale di trend si basa su una distanza dalle medie di appena circa 1%.
+22/12 22:45:51 INFO    -> BLOCCATO DAL DIBATTITO: Il trend tecnico è positivo ma debole e le notizie sono neutre e contrastanti, quindi le prove non sono sufficienti a giustificare l'acquisto spot.

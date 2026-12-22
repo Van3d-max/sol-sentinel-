@@ -6451,3 +6451,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 21:46:09 INFO       (+0.5 r1.0 claude) Bitcoin Rallies After Anthropic Reseach on Quatum Threat - Bloomberg.com
 22/12 21:46:09 INFO       (+0.5 r0.9 claude) Why Is Bitcoin Up Today? BTC Tops $47,000 as Anthropic Posts Quantum Notes - Around Prague
 22/12 21:46:09 INFO    -> ATTENDI: trend orario non rialzista
+22/12 22:45:59 INFO    === btc_intermedio (BTC-EUR) ===
+22/12 22:45:59 INFO    Trend superiore (ONE_DAY): GIU
+22/12 22:45:59 INFO    Prezzo 45265.95 | medie 42539.09/42493.41 trend SU | notizie +0.04 su 106 (4 nuove, 4 da Claude) | 0.3s
+22/12 22:45:59 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 22:45:59 INFO       (+0.5 r1.0 claude) Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk
+22/12 22:45:59 INFO       (+0.5 r1.0 claude) Bitcoin rises 6% to $47,580 - Kitco
+22/12 22:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

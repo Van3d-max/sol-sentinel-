@@ -21272,3 +21272,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:31:23 INFO       rialzista: Il prezzo (0.7365) è sopra sia la media a 10 giorni (0.7255) sia quella a 30 giorni (0.7062), e i flussi indicati nelle notizie restano positivi, quindi il trend di breve periodo è rialzista.
 22/12 22:31:23 INFO       ribassista: Il sentiment delle notizie è sostanzialmente neutro (0.016), alcuni titoli sono in contrasto tra loro e segnalano rally che falliscono, mentre il prezzo è già esteso sopra le medie senza un segnale di conferma forte.
 22/12 22:31:23 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il trend è modesto, il sentiment è neutro, le notizie sono contraddittorie e di bassa affidabilità (target di prezzo incoerenti), quindi il rapporto rischio/rendimento non giustifica l'acquisto anche senza leva.
+22/12 22:46:00 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 22:46:01 INFO    Prezzo 0.7315 | medie 0.7276/0.708271 trend SU | notizie +0.02 su 53 (1 nuove, 1 da Claude) | 0.2s
+22/12 22:46:01 INFO       (+0.5 r0.9 claude) XRP ETF Price Forecast — XRP ($8.49), XRPR, XRPI $9.26 Upside Target on Late Rally and Zero-Outflow Streak - T
+22/12 22:46:01 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+22/12 22:46:01 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+22/12 22:46:04 INFO       rialzista: Il prezzo (0.7315) è sopra le medie mobili a 10 e 30 periodi (0.7276 e 0.7083), suggerendo un trend di breve-medio termine ancora positivo.
+22/12 22:46:04 INFO       ribassista: Il vantaggio rispetto alla media a 10 periodi è inferiore all'1% e l'ATR giornaliero di 0.0061 indica una volatilità che può facilmente annullarlo, mentre i titoli recenti sono in maggioranza negativi o incoerenti con il prezzo attuale (un titolo cita un target di $8.49 o $9.26).
+22/12 22:46:04 INFO    -> BLOCCATO DAL DIBATTITO: Le evidenze sono deboli: il punteggio delle notizie è quasi neutro (0.016), i titoli sono contrastanti e in parte inaffidabili, e il segnale tecnico è troppo marginale per giustificare l'ingresso.

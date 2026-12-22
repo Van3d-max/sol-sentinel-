@@ -21996,3 +21996,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 22:31:18 INFO       rialzista: Il prezzo (45.511) è sopra la media mobile a 10 giorni (44.468) e a 30 giorni (43.180), segnalando un trend rialzista, e il sentiment positivo sostenuto dal rialzo post-notizia potrebbe proseguire.
 22/12 22:31:18 INFO       ribassista: Il prezzo è circa il 5% sopra la media a 30 giorni e il rialzo nasce da un singolo evento (la ricerca di Anthropic) ripetuto su tre titoli, quindi il movimento potrebbe già riflettere la notizia e rivelarsi temporaneo.
 22/12 22:31:18 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il punteggio notizie (0,099) è quasi neutro, i titoli riportano un'unica notizia già scontata in un rialzo del 6%, e acquistare dopo uno spike esteso comporta un rischio di inversione non compensato dal trend.
+22/12 22:45:54 INFO    === btc_veloce (BTC-EUR) ===
+22/12 22:45:55 INFO    Prezzo 45268.59 | medie 44657.97/43330.13 trend SU | notizie +0.04 su 106 (4 nuove, 4 da Claude) | 0.2s
+22/12 22:45:55 INFO       (+0.7 r0.9 claude) Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge - Seeking Alpha
+22/12 22:45:55 INFO       (+0.5 r1.0 claude) Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk
+22/12 22:45:55 INFO       (+0.5 r1.0 claude) Bitcoin rises 6% to $47,580 - Kitco
+22/12 22:45:59 INFO       rialzista: Il prezzo (45.268,59) è sopra le medie mobili a 10 e 30 giorni, indicando un trend di breve e medio periodo positivo, e le notizie sono lievemente favorevoli.
+22/12 22:45:59 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,035), i titoli citati riportano prezzi di 47.580-48.000 dollari che non coincidono con il prezzo di mercato, e la volatilità giornaliera (ATR circa 0,95%) rende rischioso un acquisto spot senza conferme più solide.
+22/12 22:45:59 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole perché i titoli non sono coerenti con i dati di mercato e il sentiment è neutro, quindi il solo segnale di trend non giustifica un acquisto spot con questa volatilità.

@@ -21908,3 +21908,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 22:31:09 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 22/12 22:31:09 INFO       (+0.3 r0.9 claude) Coinbase, BNY and Kraken join Bitmine push to quantum-proof Ethereum - Cryptopolitan
 22/12 22:31:09 INFO    -> TIENI: trend su, notizie +0.12, stop 1437.25
+22/12 22:45:52 INFO    === eth_veloce (ETH-EUR) ===
+22/12 22:45:52 INFO    Prezzo 1452.11 | medie 1440.14/1403.81 trend SU | notizie +0.12 su 83 (0 nuove, 0 da Claude) | 0.2s
+22/12 22:45:52 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
+22/12 22:45:52 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+22/12 22:45:52 INFO       (+0.3 r0.9 claude) Coinbase, BNY and Kraken join Bitmine push to quantum-proof Ethereum - Cryptopolitan
+22/12 22:45:52 INFO    -> TIENI: trend su, notizie +0.12, stop 1437.25
