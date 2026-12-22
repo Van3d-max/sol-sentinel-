@@ -20928,3 +20928,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 06:45:54 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
 22/12 06:45:54 INFO       (-0.4 r1.0 claude) Prediction: XRP Is Down 59% in 2026. What Could It Be Worth in 2027? - 24/7 Wall St.
 22/12 06:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 07:01:28 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 07:01:28 INFO    Prezzo 0.6908 | medie 0.696633/0.701919 trend GIU | notizie -0.11 su 39 (1 nuove, 1 da Claude) | 0.3s
+22/12 07:01:28 INFO       (-0.4 r0.7 claude) XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet
+22/12 07:01:28 INFO       (+0.3 r0.8 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - CoinGape
+22/12 07:01:28 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
+22/12 07:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista

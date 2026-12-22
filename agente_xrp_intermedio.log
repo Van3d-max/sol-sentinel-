@@ -6296,3 +6296,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 06:01:31 INFO    Trend superiore (ONE_DAY): GIU
 22/12 06:01:31 INFO    Prezzo 0.6936 | medie 0.70285/0.718296 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 22/12 06:01:31 INFO    -> ATTENDI: trend orario non rialzista
+22/12 07:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+22/12 07:01:29 INFO    Trend superiore (ONE_DAY): GIU
+22/12 07:01:29 INFO    Prezzo 0.6908 | medie 0.70202/0.71747 trend GIU | notizie -0.11 su 39 (1 nuove, 1 da Claude) | 0.5s
+22/12 07:01:29 INFO       (-0.4 r0.7 claude) XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet
+22/12 07:01:29 INFO       (+0.3 r0.8 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - CoinGape
+22/12 07:01:29 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
+22/12 07:01:29 INFO    -> ATTENDI: trend orario non rialzista
