@@ -21814,3 +21814,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 15:01:26 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
 22/12 15:01:26 INFO       (-0.5 r0.8 claude) Bitcoin’s lending market faces a $319 million liquidation cliff
 22/12 15:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 15:15:57 INFO    === btc_veloce (BTC-EUR) ===
+22/12 15:15:57 INFO    Prezzo 42435.58 | medie 42298.31/42373.46 trend GIU | notizie -0.25 su 97 (10 nuove, 10 da Claude) | 0.2s
+22/12 15:15:57 INFO       (-0.6 r0.9 claude) Bitcoin ETFs Lose $217M as December Outflows Approach $2B - Bitcoin News
+22/12 15:15:57 INFO       (-0.5 r1.0 claude) Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022
+22/12 15:15:57 INFO       (-0.5 r0.9 claude) Bitcoin Price Prediction: Historical Patterns Suggest Near-Term Bottom at $40K for BTC - FXEmpire
+22/12 15:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
