@@ -22028,3 +22028,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 23:31:12 INFO       rialzista: Il prezzo (44.966,94) sta sopra la media mobile a 30 giorni (43.787,95), quindi il trend di medio periodo resta positivo, e il sentiment medio delle notizie è leggermente positivo (0,091).
 22/12 23:31:12 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (45.096,62), i titoli rialzisti sul balzo del 6% legato ad Anthropic sono poco affidabili e in conflitto con l'avviso ribassista di Wintermute su un possibile calo sotto i 40.000 $, e con un ATR di circa 422 il rischio giornaliero è significativo.
 22/12 23:31:12 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli e contrastanti: i segnali di trend sono misti, il sentiment è quasi neutro, la notizia che giustifica il rialzo è dubbia e non verificata, e il rischio di una mossa avversa non è adeguatamente giustificato per un acquisto spot.
+22/12 23:45:52 INFO    === btc_veloce (BTC-EUR) ===
+22/12 23:45:52 INFO    Prezzo 44788.27 | medie 45107.52/43909.23 trend SU | notizie +0.07 su 101 (1 nuove, 1 da Claude) | 0.2s
+22/12 23:45:52 INFO       (+0.5 r1.0 claude) Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune
+22/12 23:45:52 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 23:45:52 INFO       (+0.5 r1.0 claude) Bitcoin News Today: BTC Surges 7% After Anthropic Publishes Quantum Research - Coinpaper
+22/12 23:45:55 INFO       rialzista: Il prezzo supera la media mobile a 30 giorni (43.909) e il sentiment medio delle notizie è leggermente positivo (0,07), con titoli che parlano di forti rialzi.
+22/12 23:45:55 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (45.107), il titolo di Wintermute indica un possibile calo sotto i 40.000 dollari e i rialzi riportati sono attribuiti a notizie su Anthropic che non sembrano collegate al prezzo del Bitcoin e sono riportate con cifre incoerenti (6% contro 7%).
+22/12 23:45:55 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli e contraddittorie: il segnale di trend è misto, il sentiment è quasi neutro, le notizie rialziste sembrano poco affidabili e il rischio di ribasso indicato da un analista è concreto, quindi non si giustifica un acquisto spot.

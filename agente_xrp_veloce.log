@@ -21304,3 +21304,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:31:16 INFO       rialzista: Il prezzo (0,7286) resta sopra la media mobile a 30 periodi (0,7145), indicando un trend di fondo ancora positivo, e il volume di notizie è leggermente positivo.
 22/12 23:31:16 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0,7322), i rally recenti hanno ripetutamente fallito e le notizie sono miste o di scarsa affidabilità, con un punteggio quasi neutro (0,016).
 22/12 23:31:16 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli e contrastanti: il segnale tecnico è misto, il sentiment è quasi neutro e alcune fonti sono promozionali, quindi non giustifica un acquisto spot a questo livello di rischio.
+22/12 23:45:56 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 23:45:56 INFO    Prezzo 0.727 | medie 0.732267/0.716267 trend SU | notizie +0.02 su 49 (0 nuove, 0 da Claude) | 0.2s
+22/12 23:45:56 INFO       (+0.5 r0.9 claude) XRP ETF Price Forecast — XRP ($8.49), XRPR, XRPI $9.26 Upside Target on Late Rally and Zero-Outflow Streak - T
+22/12 23:45:56 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+22/12 23:45:56 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+22/12 23:45:59 INFO       rialzista: Il prezzo (0.727) è sopra la media mobile a 30 periodi (0.7163), quindi il trend di medio termine resta positivo e lo slancio dei rialzi recenti potrebbe continuare.
+22/12 23:45:59 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0.7323), i rialzi recenti stentano a mantenersi e il sentiment è neutro-negativo, con previsioni di mercato orientate al ribasso.
+22/12 23:45:59 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il segnale di notizie è quasi neutro (0.016), i titoli sono contrastanti e uno di essi cita un prezzo di 8.49 incoerente con quello di mercato, mentre il prezzo sotto la media a 10 periodi e la volatilità giornaliera di circa lo 0.8% non giustificano un ingresso spot.
