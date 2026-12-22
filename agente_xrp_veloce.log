@@ -20934,3 +20934,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:01:28 INFO       (+0.3 r0.8 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - CoinGape
 22/12 07:01:28 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
 22/12 07:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 07:16:01 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 07:16:01 INFO    Prezzo 0.6901 | medie 0.695022/0.701333 trend GIU | notizie -0.10 su 37 (1 nuove, 1 da Claude) | 0.3s
+22/12 07:16:01 INFO       (-0.4 r0.7 claude) XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet
+22/12 07:16:01 INFO       (+0.3 r0.8 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - CoinGape
+22/12 07:16:01 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
+22/12 07:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -21622,3 +21622,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 07:01:26 INFO       (-0.4 r0.9 claude) Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring - Yahoo Finance
 22/12 07:01:26 INFO       (-0.4 r0.9 claude) Yesterday, Spot Bitcoin ETFs Post $217 Million Net Outflow; Grayscale BTC Mini Trust Leads Inflows - TradingVi
 22/12 07:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 07:15:59 INFO    === btc_veloce (BTC-EUR) ===
+22/12 07:16:00 INFO    Prezzo 41868.10 | medie 42044.72/42379.47 trend GIU | notizie -0.22 su 103 (7 nuove, 7 da Claude) | 0.4s
+22/12 07:16:00 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Yahoo Finance
+22/12 07:16:00 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Investing.com
+22/12 07:16:00 INFO       (-0.6 r1.0 claude) Bitcoin Struggles Near $45K as Institutional Demand Weakens: Is Another Drop Coming? - Coinpedia
+22/12 07:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
