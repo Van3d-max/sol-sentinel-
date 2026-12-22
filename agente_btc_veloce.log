@@ -21484,3 +21484,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 01:15:51 INFO       (+0.7 r1.0 claude) Strategy Triples Weekly Bitcoin Buys to 1,500 BTC After $629.5M Stock Sale - Briefs Finance
 22/12 01:15:51 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
 22/12 01:15:51 INFO    -> ATTENDI: notizia shock: Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benz
+22/12 01:31:29 INFO    === btc_veloce (BTC-EUR) ===
+22/12 01:31:29 INFO    Prezzo 41919.14 | medie 42003.98/41954.97 trend SU | notizie -0.02 su 18 (0 nuove, 0 da Claude) | 0.3s
+22/12 01:31:29 INFO       (+0.2 r0.8 claude) Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’
+22/12 01:31:29 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+22/12 01:31:29 INFO       (-0.3 r0.8 claude) Former Bitcoin Core Dev Responds to Google’s Cryptography Warning
+22/12 01:31:29 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
