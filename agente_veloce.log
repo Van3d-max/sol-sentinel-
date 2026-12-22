@@ -29237,3 +29237,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 09:01:22 INFO       (+0.3 r0.9 claude) Solana Foundation partners with Stage Five for stablecoin payments, Web3 plans - Crypto Briefing
 22/12 09:01:22 INFO       (-0.4 r0.9 claude) Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News
 22/12 09:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 09:15:54 INFO    === veloce (SOL-EUR) ===
+22/12 09:15:54 INFO    Prezzo 53.7400 | medie 53.3644/53.5076 trend GIU | notizie +0.03 su 47 (1 nuove, 1 da Claude) | 0.5s
+22/12 09:15:54 INFO       (-0.6 r0.9 claude) Will Solana avoid deeper losses amid strong downside momentum and sellers dominating the trend? - Traders Unio
+22/12 09:15:54 INFO       (+0.3 r0.9 claude) Solana Foundation, Sovico Group sign letter to explore asset tokenization - Crypto Briefing
+22/12 09:15:54 INFO       (+0.3 r0.9 claude) Solana Foundation partners with Stage Five for stablecoin payments, Web3 plans - Crypto Briefing
+22/12 09:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
