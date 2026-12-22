@@ -5499,3 +5499,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 15:01:25 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
 22/12 15:01:25 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What? - Decrypt
 22/12 15:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 16:01:22 INFO    === eth_lento (ETH-EUR) ===
+22/12 16:01:22 INFO    Prezzo 1377.72 | medie 1361.54/1418.31 trend GIU | notizie +0.03 su 92 (1 nuove, 1 da Claude) | 0.1s
+22/12 16:01:22 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
+22/12 16:01:22 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
+22/12 16:01:22 INFO       (-0.5 r1.0 claude) Ethereum’s $1,449.64 support faces pressure as fear hits 12 - Cryptonews.net
+22/12 16:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

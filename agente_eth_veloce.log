@@ -21744,3 +21744,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 15:45:58 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
 22/12 15:45:58 INFO       (+0.4 r0.9 claude) Bitmine forms post-quantum alliance with Coinbase, BNY and Kraken for Ethereum custodians - PrimeXBT
 22/12 15:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 16:01:21 INFO    === eth_veloce (ETH-EUR) ===
+22/12 16:01:22 INFO    Prezzo 1377.72 | medie 1374.87/1374.11 trend SU | notizie +0.06 su 82 (1 nuove, 1 da Claude) | 0.3s
+22/12 16:01:22 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - Coinpaper
+22/12 16:01:22 INFO       (+0.5 r0.9 claude) Massive Alliance Formed for Ethereum! Coinbase, Kraken, and BitMine Join Forces! - Cryptonews.net
+22/12 16:01:22 INFO       (+0.4 r0.9 claude) Bitmine forms post-quantum alliance with Coinbase, BNY and Kraken for Ethereum custodians - PrimeXBT
+22/12 16:01:22 INFO    -> ATTENDI: obiettivo +1.44% sotto il minimo +2.20% (commissioni)

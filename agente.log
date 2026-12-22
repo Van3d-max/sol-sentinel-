@@ -7569,3 +7569,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 15:01:23 INFO       (+0.5 r0.9 claude) Solana (SOL) Signs Korean Telecom Stage Five for Stablecoin Payments - Cryptonews.net
 22/12 15:01:23 INFO       (+0.6 r0.9 claude) Solana Foundation Partners with South Korean Telecom Stage Five to Embed Stablecoin Payments into Mobile Plans
 22/12 15:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 16:01:20 INFO    === lenta (SOL-EUR) ===
+22/12 16:01:20 INFO    Prezzo 53.8700 | medie 53.2630/58.2757 trend GIU | notizie +0.02 su 1 (0 nuove, 0 da Claude) | 0.2s
+22/12 16:01:20 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
+22/12 16:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
