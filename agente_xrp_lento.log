@@ -5365,3 +5365,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 11:01:39 INFO       (-0.6 r0.9 claude) XRP Price Prediction: Confirmed Liquidity Sweep at $0.80 Sets Stage for XRP’s Next Leg Down - FXEmpire
 22/12 11:01:39 INFO       (+0.3 r0.9 claude) XRP News Today: Can Dubai’s New Rules Give Ripple an Edge Over Tether? - Coinpedia
 22/12 11:01:39 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 12:01:33 INFO    === xrp_lento (XRP-EUR) ===
+22/12 12:01:33 INFO    Prezzo 0.6952 | medie 0.71289/0.76905 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+22/12 12:01:33 INFO    -> ATTENDI: trend giornaliero non rialzista

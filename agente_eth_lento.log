@@ -5475,3 +5475,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 11:01:37 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
 22/12 11:01:37 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
 22/12 11:01:37 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 12:01:29 INFO    === eth_lento (ETH-EUR) ===
+22/12 12:01:29 INFO    Prezzo 1373.15 | medie 1361.54/1418.31 trend GIU | notizie -0.02 su 85 (2 nuove, 2 da Claude) | 0.2s
+22/12 12:01:29 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 12:01:29 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
+22/12 12:01:29 INFO       (+0.5 r1.0 claude) Ethereum Rebounds 15% but Binance Holdings Surge 34%… Futures Open Interest Alone Climbs 20% - BigGo Finance
+22/12 12:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista

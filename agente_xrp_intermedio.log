@@ -6328,3 +6328,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 11:01:39 INFO       (+0.3 r0.9 claude) XRP News Today: Can Dubai’s New Rules Give Ripple an Edge Over Tether? - Coinpedia
 22/12 11:01:39 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
 22/12 11:01:39 INFO    -> ATTENDI: trend orario non rialzista
+22/12 12:01:32 INFO    === xrp_intermedio (XRP-EUR) ===
+22/12 12:01:33 INFO    Trend superiore (ONE_DAY): GIU
+22/12 12:01:33 INFO    Prezzo 0.6952 | medie 0.700515/0.713768 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+22/12 12:01:33 INFO    -> ATTENDI: trend orario non rialzista

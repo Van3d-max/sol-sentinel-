@@ -5428,3 +5428,9 @@
 22/12 11:01:37 INFO       (+0.3 r0.9 claude) Bitcoin rebounds above $45K as Asian stocks slide on US chip bill
 22/12 11:01:37 INFO       (-0.4 r0.6 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 22/12 11:01:37 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 12:01:32 INFO    === btc_lento (BTC-EUR) ===
+22/12 12:01:32 INFO    Prezzo 42302.05 | medie 42742.20/47535.96 trend GIU | notizie -0.24 su 112 (3 nuove, 3 da Claude) | 0.2s
+22/12 12:01:32 INFO       (-0.7 r1.0 claude) Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits
+22/12 12:01:32 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 12:01:32 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
+22/12 12:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista

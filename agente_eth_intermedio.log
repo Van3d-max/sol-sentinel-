@@ -6420,3 +6420,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 11:01:36 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
 22/12 11:01:36 INFO       (-0.4 r1.0 claude) Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds
 22/12 11:01:36 INFO    -> ATTENDI: trend orario non rialzista
+22/12 12:01:28 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 12:01:29 INFO    Trend superiore (ONE_DAY): GIU
+22/12 12:01:29 INFO    Prezzo 1373.15 | medie 1381.28/1406.99 trend GIU | notizie -0.03 su 78 (2 nuove, 2 da Claude) | 0.5s
+22/12 12:01:29 INFO       (-0.4 r1.0 claude) Tom Lee’s Bitmine To Stop Buying Ethereum After Reaching Historic 5% of ETH Supply - CoinCodex
+22/12 12:01:29 INFO       (+0.5 r0.9 claude) BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over - AMBCrypto
+22/12 12:01:29 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 12:01:29 INFO    -> ATTENDI: trend orario non rialzista
