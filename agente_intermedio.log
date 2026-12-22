@@ -6284,3 +6284,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:01:20 INFO       (-0.1 r0.9 claude) Solana validators need 108,000 SOL in stake just to cover their voting fees
 22/12 07:01:20 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
 22/12 07:01:20 INFO    -> ATTENDI: trend orario non rialzista
+22/12 08:01:26 INFO    === intermedio (SOL-EUR) ===
+22/12 08:01:26 INFO    Trend superiore (ONE_DAY): GIU
+22/12 08:01:26 INFO    Prezzo 53.3000 | medie 53.7440/54.8810 trend GIU | notizie -0.12 su 49 (0 nuove, 0 da Claude) | 0.3s
+22/12 08:01:26 INFO       (-0.6 r0.9 claude) Will Solana avoid deeper losses amid strong downside momentum and sellers dominating the trend? - Traders Unio
+22/12 08:01:26 INFO       (-0.4 r0.9 claude) Solana whale moves $30.9 million worth of SOL to four exchanges - Crypto News
+22/12 08:01:26 INFO       (-0.3 r0.9 claude) Solana (SOL) Just Minted Over 500,000 New Tokens in One Week - Cryptonews.net
+22/12 08:01:26 INFO    -> ATTENDI: trend orario non rialzista

@@ -6392,3 +6392,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:01:24 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
 22/12 07:01:24 INFO       (-0.3 r0.9 claude) Ethereum Contract Exploits: 2 Hits, $560K+ in 3 Days - shattered.io
 22/12 07:01:24 INFO    -> ATTENDI: trend orario non rialzista
+22/12 08:01:28 INFO    === eth_intermedio (ETH-EUR) ===
+22/12 08:01:29 INFO    Trend superiore (ONE_DAY): GIU
+22/12 08:01:29 INFO    Prezzo 1357.81 | medie 1383.58/1413.31 trend GIU | notizie -0.10 su 74 (3 nuove, 3 da Claude) | 0.4s
+22/12 08:01:29 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
+22/12 08:01:29 INFO       (-0.4 r1.0 claude) Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds
+22/12 08:01:29 INFO       (+0.3 r0.8 claude) Bitcoin ETFs shed $216.6m as Ethereum funds see third day of inflows - Crypto News
+22/12 08:01:29 INFO    -> ATTENDI: trend orario non rialzista

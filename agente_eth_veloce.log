@@ -21552,3 +21552,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:45:54 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
 22/12 07:45:54 INFO       (+0.3 r0.7 claude) Bitcoin ETFs shed $216.6m as Ethereum inflows continue - Crypto News
 22/12 07:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 08:01:28 INFO    === eth_veloce (ETH-EUR) ===
+22/12 08:01:28 INFO    Prezzo 1357.81 | medie 1361.64/1383.13 trend GIU | notizie -0.10 su 74 (3 nuove, 3 da Claude) | 0.2s
+22/12 08:01:28 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
+22/12 08:01:28 INFO       (-0.4 r1.0 claude) Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds
+22/12 08:01:28 INFO       (+0.3 r0.8 claude) Bitcoin ETFs shed $216.6m as Ethereum funds see third day of inflows - Crypto News
+22/12 08:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -5451,3 +5451,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:01:24 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
 22/12 07:01:24 INFO       (-1.0 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance
 22/12 07:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 08:01:29 INFO    === eth_lento (ETH-EUR) ===
+22/12 08:01:29 INFO    Prezzo 1357.81 | medie 1361.54/1418.31 trend GIU | notizie -0.04 su 84 (3 nuove, 3 da Claude) | 0.1s
+22/12 08:01:29 INFO       (-0.6 r1.0 claude) Tom Lee confirms BitMine will stop buying Ethereum - Crypto News
+22/12 08:01:29 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+22/12 08:01:29 INFO       (-0.4 r1.0 claude) Ethereum Reverses From 1540 Resistance, 1340 Back in Focus – 21 December 2026 - FinanceFeeds
+22/12 08:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista

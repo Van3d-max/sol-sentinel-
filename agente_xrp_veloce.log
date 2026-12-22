@@ -20952,3 +20952,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:45:55 INFO       (-0.4 r0.7 claude) XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet
 22/12 07:45:55 INFO       (+0.3 r0.8 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - CoinGape
 22/12 07:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 08:01:34 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 08:01:35 INFO    Prezzo 0.6939 | medie 0.692844/0.699652 trend GIU | notizie -0.14 su 36 (1 nuove, 1 da Claude) | 0.2s
+22/12 08:01:35 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
+22/12 08:01:35 INFO       (-0.4 r0.7 claude) XRP and XLM outlook: Could Ripple and Stellar head for a new lower leg? - FXStreet
+22/12 08:01:35 INFO       (+0.3 r0.8 claude) XRP Price Outlook Ahead of Ripple’s RLUSD Regulatory Boost in Dubai - CoinGape
+22/12 08:01:35 INFO    -> ATTENDI: trend 15 minuti non rialzista

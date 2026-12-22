@@ -6124,3 +6124,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 07:01:30 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
 22/12 07:01:30 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
 22/12 07:01:30 INFO    -> ATTENDI: trend orario non rialzista
+22/12 08:01:37 INFO    === shib_intermedio (SHIB-EUR) ===
+22/12 08:01:37 INFO    Trend superiore (ONE_DAY): GIU
+22/12 08:01:37 INFO    Prezzo 2.9e-06 | medie 2.91e-06/2.972e-06 trend GIU | notizie -0.26 su 4 (1 nuove, 1 da Claude) | 0.3s
+22/12 08:01:37 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+22/12 08:01:37 INFO       (+0.0 r0.9 claude) How Much Shiba Inu Would Have to Be Burned for SHIB to Reach 1 Cent? - 24/7 Wall St.
+22/12 08:01:37 INFO       (+0.0 r0.0 claude) Family Offers Reward as Search Intensifies for Missing Shiba Inu in Boca Raton - The Boca Raton Tribune
+22/12 08:01:37 INFO    -> ATTENDI: trend orario non rialzista

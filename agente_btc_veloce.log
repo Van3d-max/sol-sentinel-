@@ -21640,3 +21640,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 07:45:54 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
 22/12 07:45:54 INFO       (-0.1 r0.9 claude) Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys
 22/12 07:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 08:01:31 INFO    === btc_veloce (BTC-EUR) ===
+22/12 08:01:32 INFO    Prezzo 41985.74 | medie 41967.61/42330.40 trend GIU | notizie -0.22 su 101 (4 nuove, 4 da Claude) | 0.2s
+22/12 08:01:32 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $45,000 as the ETF Exodus Continues - www.trendingtopics.eu
+22/12 08:01:32 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Yahoo Finance
+22/12 08:01:32 INFO       (-0.7 r1.0 claude) Bitcoin slides below $45,000 as ETF outflows continue - Investing.com
+22/12 08:01:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
