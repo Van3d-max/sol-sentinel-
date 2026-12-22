@@ -21135,3 +21135,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 16:15:59 INFO       (+0.3 r1.0 claude) Has XRP Actually Broken Its Long-Term Downtrend Against Bitcoin? - 24/7 Wall St.
 22/12 16:15:59 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet
 22/12 16:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 16:31:14 INFO    === xrp_veloce (XRP-EUR) ===
+22/12 16:31:14 INFO    Prezzo 0.6919 | medie 0.692911/0.693548 trend GIU | notizie -0.09 su 51 (1 nuove, 1 da Claude) | 0.3s
+22/12 16:31:14 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
+22/12 16:31:14 INFO       (+0.3 r1.0 claude) Has XRP Actually Broken Its Long-Term Downtrend Against Bitcoin? - 24/7 Wall St.
+22/12 16:31:14 INFO       (-0.5 r1.0 claude) Ripple Price Forecast: XRP risks deeper losses despite growing derivatives demand - FXStreet
+22/12 16:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
