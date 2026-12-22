@@ -21390,3 +21390,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 01:01:18 INFO       (-1.0 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance
 22/12 01:01:18 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
 22/12 01:01:18 INFO    -> ATTENDI: notizia shock: [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Down
+22/12 01:15:48 INFO    === eth_veloce (ETH-EUR) ===
+22/12 01:15:49 INFO    Prezzo 1384.60 | medie 1385.85/1381.74 trend SU | notizie -0.07 su 76 (2 nuove, 2 da Claude) | 0.2s
+22/12 01:15:49 INFO       (-0.7 r1.0 claude) [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Downside Pressure - bloomingbit
+22/12 01:15:49 INFO       (-0.6 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - FXEmpire
+22/12 01:15:49 INFO       (-1.0 r1.0 claude) Ethereum Price Prediction: Downtrend May Resume as Selling Pressure Ramps Up at $1,500 - Yahoo Finance
+22/12 01:15:49 INFO    -> ATTENDI: notizia shock: [Analysis] Ethereum Spot, Futures Markets Both Weaken, Adding to Short-Term Down

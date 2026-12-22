@@ -21478,3 +21478,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 01:01:20 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
 22/12 01:01:20 INFO       (-0.5 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - TradingView
 22/12 01:01:20 INFO    -> ATTENDI: notizia shock: Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benz
+22/12 01:15:51 INFO    === btc_veloce (BTC-EUR) ===
+22/12 01:15:51 INFO    Prezzo 41962.03 | medie 42011.58/41950.16 trend SU | notizie -0.14 su 105 (2 nuove, 2 da Claude) | 0.2s
+22/12 01:15:51 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen - Businesskorea
+22/12 01:15:51 INFO       (+0.7 r1.0 claude) Strategy Triples Weekly Bitcoin Buys to 1,500 BTC After $629.5M Stock Sale - Briefs Finance
+22/12 01:15:51 INFO       (-0.7 r1.0 claude) Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benzinga
+22/12 01:15:51 INFO    -> ATTENDI: notizia shock: Bitcoin on Track for Nearly 50% Drop in 2026 as ETFs, Strategy Buys Stall - Benz
