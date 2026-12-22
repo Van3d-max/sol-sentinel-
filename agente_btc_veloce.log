@@ -21742,3 +21742,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 12:01:32 INFO       (-0.7 r1.0 claude) Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M - Stocktwits
 22/12 12:01:32 INFO       (-0.5 r1.0 claude) South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo
 22/12 12:01:32 INFO    -> ATTENDI: notizia shock: South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 12:16:05 INFO    === btc_veloce (BTC-EUR) ===
+22/12 12:16:06 INFO    Prezzo 42377.85 | medie 42454.38/42326.59 trend SU | notizie -0.25 su 19 (1 nuove, 1 da Claude) | 0.2s
+22/12 12:16:06 INFO       (-0.7 r0.9 claude) South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+22/12 12:16:06 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 12:16:06 INFO       (+0.3 r0.9 claude) Bitcoin rebounds above $45K as Asian stocks slide on US chip bill
+22/12 12:16:06 INFO    -> ATTENDI: notizia shock: South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
