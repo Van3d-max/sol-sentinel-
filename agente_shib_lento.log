@@ -5189,3 +5189,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 09:01:25 INFO    === shib_lento (SHIB-EUR) ===
 22/12 09:01:25 INFO    Prezzo 2.92e-06 | medie 2.97e-06/3.09733e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 22/12 09:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 10:01:28 INFO    === shib_lento (SHIB-EUR) ===
+22/12 10:01:28 INFO    Prezzo 2.92e-06 | medie 2.97e-06/3.09733e-06 trend GIU | notizie -0.20 su 10 (0 nuove, 0 da Claude) | 0.1s
+22/12 10:01:28 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+22/12 10:01:28 INFO       (-0.3 r1.0 claude) Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames - Cryptonews.net
+22/12 10:01:28 INFO       (-0.3 r0.9 claude) Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
+22/12 10:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista

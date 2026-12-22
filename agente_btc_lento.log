@@ -5416,3 +5416,9 @@
 22/12 09:01:24 INFO       (-0.7 r1.0 claude) Bitcoin Price Falls Below $45,000 as Weekend Rally Fades
 22/12 09:01:24 INFO       (+0.6 r0.9 claude) Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase
 22/12 09:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+22/12 10:01:26 INFO    === btc_lento (BTC-EUR) ===
+22/12 10:01:26 INFO    Prezzo 42300.62 | medie 42742.20/47535.96 trend GIU | notizie -0.16 su 24 (1 nuove, 1 da Claude) | 0.2s
+22/12 10:01:26 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 10:01:26 INFO       (-0.4 r0.6 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 10:01:26 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
+22/12 10:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista

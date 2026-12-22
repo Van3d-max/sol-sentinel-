@@ -6317,3 +6317,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 09:01:25 INFO       (+0.3 r0.9 claude) XRP's Quiet Consolidation Could Precede 300–400% Surge Against Bitcoin, Analyst Says - BigGo Finance
 22/12 09:01:25 INFO       (-0.5 r0.6 claude) Altcoin Check: XRP, ADA, SOL Pressure Key Supports - TradingPedia
 22/12 09:01:25 INFO    -> ATTENDI: trend orario non rialzista
+22/12 10:01:26 INFO    === xrp_intermedio (XRP-EUR) ===
+22/12 10:01:27 INFO    Trend superiore (ONE_DAY): GIU
+22/12 10:01:27 INFO    Prezzo 0.6968 | medie 0.70063/0.715232 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+22/12 10:01:27 INFO    -> ATTENDI: trend orario non rialzista

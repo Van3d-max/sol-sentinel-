@@ -21688,3 +21688,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 09:45:59 INFO       (+0.2 r0.8 claude) Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’
 22/12 09:45:59 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
 22/12 09:45:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+22/12 10:01:25 INFO    === btc_veloce (BTC-EUR) ===
+22/12 10:01:26 INFO    Prezzo 42300.62 | medie 42318.58/42186.65 trend SU | notizie -0.30 su 21 (1 nuove, 1 da Claude) | 0.2s
+22/12 10:01:26 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce
+22/12 10:01:26 INFO       (-0.4 r0.6 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+22/12 10:01:26 INFO       (+0.2 r0.8 claude) Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’
+22/12 10:01:26 INFO    -> ATTENDI: notizie sotto la soglia (-0.30)
