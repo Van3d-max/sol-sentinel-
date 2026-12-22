@@ -21598,3 +21598,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 06:01:27 INFO       (-0.8 r1.0 claude) Bitcoin falls toward $45K as Iran vows to break US naval blockade
 22/12 06:01:27 INFO       (-0.1 r0.9 claude) Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys
 22/12 06:01:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+22/12 06:15:53 INFO    === btc_veloce (BTC-EUR) ===
+22/12 06:15:53 INFO    Prezzo 41989.07 | medie 42395.58/42385.13 trend SU | notizie -0.09 su 104 (2 nuove, 2 da Claude) | 0.2s
+22/12 06:15:53 INFO       (-0.5 r0.9 claude) Korea's Biggest Bitcoin Treasury Firm Is Dumping Its BTC, and Its Stock Is Soaring - BeInCrypto
+22/12 06:15:53 INFO       (+0.3 r0.9 claude) 210k Capital raises $55.9M for Bitcoin-focused fund - Dealroom
+22/12 06:15:53 INFO       (-0.6 r1.0 claude) Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen - Businesskorea
+22/12 06:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
