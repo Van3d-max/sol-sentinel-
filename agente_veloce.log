@@ -29483,3 +29483,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 19:45:50 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
 22/12 19:45:50 INFO       (-0.4 r0.9 claude) Solana Price Prediction: Can SOL Break $60 as a Treasury Firm Sells? - Cryptonews.net
 22/12 19:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 20:01:15 INFO    === veloce (SOL-EUR) ===
+22/12 20:01:16 INFO    Prezzo 54.2100 | medie 53.5856/53.5857 trend GIU | notizie +0.06 su 46 (0 nuove, 0 da Claude) | 0.4s
+22/12 20:01:16 INFO       (-0.7 r1.0 claude) Solana Whale Offloads 540,000 SOL to Four Exchanges as Spot ETF Outflows Resume - BigGo Finance
+22/12 20:01:16 INFO       (-0.6 r0.9 claude) Matthew Sigel says the first Solana treasury company has capitulated - Crypto Briefing
+22/12 20:01:16 INFO       (-0.4 r0.9 claude) Solana Price Prediction: Can SOL Break $60 as a Treasury Firm Sells? - Cryptonews.net
+22/12 20:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista

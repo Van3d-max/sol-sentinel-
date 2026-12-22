@@ -21928,3 +21928,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 22/12 19:45:52 INFO       (-0.5 r1.0 claude) Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView
 22/12 19:45:52 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
 22/12 19:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+22/12 20:01:20 INFO    === btc_veloce (BTC-EUR) ===
+22/12 20:01:20 INFO    Prezzo 42444.74 | medie 42225.84/42290.22 trend GIU | notizie -0.17 su 95 (2 nuove, 2 da Claude) | 0.3s
+22/12 20:01:20 INFO       (-0.6 r1.0 claude) Bitcoin could fall to $US10,000, Bloomberg strategist says - Ticker News
+22/12 20:01:20 INFO       (-0.5 r1.0 claude) Bitcoin Price Could Drop Below $40,000. Sunday May Decide It - TradingView
+22/12 20:01:20 INFO       (-0.6 r0.9 claude) Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News
+22/12 20:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
