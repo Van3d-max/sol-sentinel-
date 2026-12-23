@@ -29726,3 +29726,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 05:45:49 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
 23/12 05:45:49 INFO       (+0.4 r0.8 claude) Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit
 23/12 05:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 06:01:21 INFO    === veloce (SOL-EUR) ===
+23/12 06:01:21 INFO    Prezzo 54.6300 | medie 54.7156/54.8214 trend GIU | notizie +0.11 su 49 (3 nuove, 3 da Claude) | 0.2s
+23/12 06:01:21 INFO       (+0.3 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto
+23/12 06:01:21 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
+23/12 06:01:21 INFO       (+0.4 r0.8 claude) Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit
+23/12 06:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista

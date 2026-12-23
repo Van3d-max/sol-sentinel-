@@ -20738,3 +20738,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 05:45:53 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
 23/12 05:45:53 INFO       (+0.0 r0.9 claude) Shiba Inu price Today at 9:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 23/12 05:45:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+23/12 06:01:27 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 06:01:27 INFO    Prezzo 2.97e-06 | medie 3.01889e-06/2.96619e-06 trend SU | notizie -0.01 su 4 (0 nuove, 0 da Claude) | 0.2s
+23/12 06:01:27 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
+23/12 06:01:27 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+23/12 06:01:27 INFO       (+0.0 r0.9 claude) Shiba Inu price Today at 9:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+23/12 06:01:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

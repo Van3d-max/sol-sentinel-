@@ -7639,3 +7639,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 05:01:19 INFO    Prezzo 54.7800 | medie 53.6000/58.0073 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
 23/12 05:01:19 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
 23/12 05:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 06:01:22 INFO    === lenta (SOL-EUR) ===
+23/12 06:01:22 INFO    Prezzo 54.6300 | medie 53.6000/58.0073 trend GIU | notizie +0.10 su 75 (3 nuove, 3 da Claude) | 0.1s
+23/12 06:01:22 INFO       (+0.3 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto
+23/12 06:01:22 INFO       (+0.4 r0.8 claude) Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit
+23/12 06:01:22 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
+23/12 06:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

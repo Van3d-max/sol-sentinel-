@@ -22083,3 +22083,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 05:45:51 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 23/12 05:45:51 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million - CryptoSlate
 23/12 05:45:51 INFO    -> ATTENDI: obiettivo +1.69% sotto il minimo +2.20% (commissioni)
+23/12 06:01:24 INFO    === eth_veloce (ETH-EUR) ===
+23/12 06:01:24 INFO    Prezzo 1424.40 | medie 1423.47/1421.62 trend SU | notizie +0.10 su 79 (2 nuove, 2 da Claude) | 0.1s
+23/12 06:01:24 INFO       (-0.3 r0.9 claude) 3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - Yahoo Finance
+23/12 06:01:24 INFO       (+0.3 r1.0 claude) Ethereum (ETHUSD) Regains Its Positive Momentum – Analysis –23-12-2026 - Economies.com
+23/12 06:01:24 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 06:01:24 INFO    -> ATTENDI: obiettivo +1.61% sotto il minimo +2.20% (commissioni)
