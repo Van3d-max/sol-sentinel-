@@ -29922,3 +29922,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 14:31:08 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
 23/12 14:31:08 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
 23/12 14:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 14:45:50 INFO    === veloce (SOL-EUR) ===
+23/12 14:45:50 INFO    Prezzo 54.7000 | medie 55.0800/55.1671 trend GIU | notizie +0.05 su 49 (0 nuove, 0 da Claude) | 0.4s
+23/12 14:45:50 INFO       (+0.4 r0.7 claude) BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds
+23/12 14:45:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 14:45:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
+23/12 14:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
