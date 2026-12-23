@@ -22276,3 +22276,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 09:15:56 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
 23/12 09:15:56 INFO       (+0.5 r0.9 claude) ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitc
 23/12 09:15:56 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+23/12 09:31:10 INFO    === btc_veloce (BTC-EUR) ===
+23/12 09:31:10 INFO    Prezzo 44085.56 | medie 44267.46/44196.88 trend SU | notizie +0.10 su 106 (4 nuove, 4 da Claude) | 0.2s
+23/12 09:31:10 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Price Up Today? BTC Jumps 5% as Short Sellers Lose $198 Million - Coinpedia
+23/12 09:31:10 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
+23/12 09:31:10 INFO       (+0.4 r0.9 claude) Bitcoin Rallies After Anthropic Research on Quantum Threat - Yahoo Finance
+23/12 09:31:10 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)

@@ -22167,3 +22167,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 09:15:55 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
 23/12 09:15:55 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
 23/12 09:15:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+23/12 09:31:07 INFO    === eth_veloce (ETH-EUR) ===
+23/12 09:31:08 INFO    Prezzo 1421.21 | medie 1425.40/1425.02 trend SU | notizie +0.01 su 81 (1 nuove, 1 da Claude) | 0.2s
+23/12 09:31:08 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 09:31:08 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 09:31:08 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
+23/12 09:31:08 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
