@@ -22156,3 +22156,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 04:16:02 INFO       (+0.5 r0.9 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Says BT
 23/12 04:16:02 INFO       (+0.5 r0.9 claude) Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Yahoo Finance
 23/12 04:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 04:31:18 INFO    === btc_veloce (BTC-EUR) ===
+23/12 04:31:18 INFO    Prezzo 44100.00 | medie 44012.28/44245.79 trend GIU | notizie +0.18 su 108 (2 nuove, 2 da Claude) | 0.4s
+23/12 04:31:18 INFO       (+0.6 r1.0 claude) On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Financ
+23/12 04:31:18 INFO       (+0.5 r0.8 claude) Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News
+23/12 04:31:18 INFO       (+0.8 r1.0 claude) Bitcoin surges, closing in on $49k and heading for its best day since February - Investing.com
+23/12 04:31:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
