@@ -5306,3 +5306,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 07:01:30 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
 23/12 07:01:30 INFO       (-0.3 r0.9 claude) Are Shiba Inu (SHIB) Millionaires Selling? - Cryptonews.net
 23/12 07:01:30 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 08:01:40 INFO    === shib_lento (SHIB-EUR) ===
+23/12 08:01:40 INFO    Prezzo 2.98e-06 | medie 2.977e-06/3.09e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+23/12 08:01:40 INFO    -> ATTENDI: trend giornaliero non rialzista

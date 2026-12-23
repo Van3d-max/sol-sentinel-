@@ -6560,3 +6560,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 07:01:26 INFO       (+0.3 r0.7 claude) BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY - Yahoo Fin
 23/12 07:01:26 INFO       (+0.2 r1.0 claude) Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat - blo
 23/12 07:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 08:01:34 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 08:01:34 INFO    Trend superiore (ONE_DAY): GIU
+23/12 08:01:34 INFO    Prezzo 1429.93 | medie 1408.46/1395.33 trend SU | notizie -0.01 su 80 (1 nuove, 1 da Claude) | 0.2s
+23/12 08:01:34 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 08:01:34 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
+23/12 08:01:34 INFO       (+0.2 r1.0 claude) Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat - blo
+23/12 08:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

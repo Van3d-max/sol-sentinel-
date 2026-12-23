@@ -22131,3 +22131,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 07:45:50 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
 23/12 07:45:50 INFO       (+0.2 r1.0 claude) Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat - blo
 23/12 07:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+23/12 08:01:34 INFO    === eth_veloce (ETH-EUR) ===
+23/12 08:01:34 INFO    Prezzo 1429.93 | medie 1426.26/1424.31 trend SU | notizie -0.01 su 80 (1 nuove, 1 da Claude) | 0.2s
+23/12 08:01:34 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 08:01:34 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
+23/12 08:01:34 INFO       (+0.2 r1.0 claude) Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat - blo
+23/12 08:01:34 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

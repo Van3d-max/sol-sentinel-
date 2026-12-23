@@ -5548,3 +5548,9 @@
 23/12 07:01:27 INFO       (-0.4 r0.7 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 23/12 07:01:27 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
 23/12 07:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 08:01:38 INFO    === btc_lento (BTC-EUR) ===
+23/12 08:01:38 INFO    Prezzo 44372.42 | medie 42805.11/47170.41 trend GIU | notizie +0.11 su 118 (8 nuove, 8 da Claude) | 0.1s
+23/12 08:01:38 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Price Up Today? BTC Jumps 5% as Short Sellers Lose $198 Million - Coinpedia
+23/12 08:01:38 INFO       (+0.6 r0.9 claude) BTCUSD: Bitcoin Surges Past $49,000 as Anthropic Offers Hope Against Quantum Threat - TradingView
+23/12 08:01:38 INFO       (-0.6 r0.9 claude) Bitcoin ETF Outflows in the U.S. Reach $14 Billion Since October 2025 - ForkLog
+23/12 08:01:38 INFO    -> ATTENDI: trend giornaliero non rialzista

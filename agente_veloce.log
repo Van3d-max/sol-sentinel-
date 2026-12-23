@@ -29765,3 +29765,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 07:45:49 INFO       (-0.3 r0.8 claude) FTX moves $14.8m in Solana to Wintermute as December transfers top $30m - Crypto News
 23/12 07:45:49 INFO       (+0.2 r0.7 claude) Sovico and Solana explore Vietnam asset tokenisation - grafa.com
 23/12 07:45:49 INFO    -> ATTENDI: obiettivo +1.62% sotto il minimo +2.20% (commissioni)
+23/12 08:01:32 INFO    === veloce (SOL-EUR) ===
+23/12 08:01:32 INFO    Prezzo 55.4300 | medie 54.9344/54.8238 trend SU | notizie +0.06 su 46 (0 nuove, 0 da Claude) | 0.1s
+23/12 08:01:32 INFO       (-0.3 r0.8 claude) FTX moves $14.8m in Solana to Wintermute as December transfers top $30m - Crypto News
+23/12 08:01:32 INFO       (+0.3 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto
+23/12 08:01:32 INFO       (+0.2 r0.7 claude) Sovico and Solana explore Vietnam asset tokenisation - grafa.com
+23/12 08:01:32 INFO    -> ATTENDI: obiettivo +1.56% sotto il minimo +2.20% (commissioni)
