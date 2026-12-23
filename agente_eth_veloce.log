@@ -22239,3 +22239,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 12:15:57 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
 23/12 12:15:57 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
 23/12 12:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 12:31:14 INFO    === eth_veloce (ETH-EUR) ===
+23/12 12:31:14 INFO    Prezzo 1428.45 | medie 1420.87/1422.91 trend GIU | notizie +0.06 su 3 (0 nuove, 0 da Claude) | 0.1s
+23/12 12:31:14 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 12:31:14 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+23/12 12:31:14 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
+23/12 12:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista

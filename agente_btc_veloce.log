@@ -22348,3 +22348,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 12:15:59 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
 23/12 12:15:59 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
 23/12 12:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 12:31:17 INFO    === btc_veloce (BTC-EUR) ===
+23/12 12:31:17 INFO    Prezzo 44335.72 | medie 44185.88/44217.22 trend GIU | notizie +0.05 su 104 (7 nuove, 7 da Claude) | 0.2s
+23/12 12:31:17 INFO       (+0.6 r0.9 claude) Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - The Independent
+23/12 12:31:17 INFO       (+0.6 r0.8 claude) Anthropic’s quantum notes trigger a classic Bitcoin short squeeze to $49,500 - FXStreet
+23/12 12:31:17 INFO       (-0.4 r1.0 claude) Bitcoin short squeeze faded as spot sellers took the lead
+23/12 12:31:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
