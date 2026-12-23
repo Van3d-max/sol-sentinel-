@@ -22258,3 +22258,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 08:30:15 INFO       (+0.5 r0.9 claude) ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitc
 23/12 08:30:15 INFO       (+0.4 r1.0 claude) Bitcoin surpasses $47K as battered crypto market finds footing - Anadolu Ajansı
 23/12 08:30:15 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+23/12 08:45:55 INFO    === btc_veloce (BTC-EUR) ===
+23/12 08:45:55 INFO    Prezzo 44192.20 | medie 44271.16/44165.15 trend SU | notizie +0.14 su 107 (1 nuove, 1 da Claude) | 0.2s
+23/12 08:45:55 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Price Up Today? BTC Jumps 5% as Short Sellers Lose $198 Million - Coinpedia
+23/12 08:45:55 INFO       (+0.5 r0.9 claude) ETF Alert | ChinaAMC Bitcoin ETF (03042) Gains Over 5% Amid Rising Interest in Quantum Security Research; Bitc
+23/12 08:45:55 INFO       (+0.4 r1.0 claude) Bitcoin surpasses $47K as battered crypto market finds footing - Anadolu Ajansı
+23/12 08:45:55 INFO    -> ATTENDI: obiettivo +1.23% sotto il minimo +2.20% (commissioni)
