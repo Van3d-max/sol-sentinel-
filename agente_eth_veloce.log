@@ -21987,3 +21987,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 01:46:05 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million - CryptoSlate
 23/12 01:46:05 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
 23/12 01:46:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 02:01:13 INFO    === eth_veloce (ETH-EUR) ===
+23/12 02:01:13 INFO    Prezzo 1425.47 | medie 1429.77/1439.06 trend GIU | notizie +0.26 su 6 (0 nuove, 0 da Claude) | 0.3s
+23/12 02:01:13 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 02:01:13 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+23/12 02:01:13 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
+23/12 02:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
