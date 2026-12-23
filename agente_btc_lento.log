@@ -5584,3 +5584,9 @@
 23/12 13:01:29 INFO       (+0.7 r0.9 claude) Bitcoin Jumps After New Anthropic Research Eases Fears About Perils of Quantum Computing - International Busin
 23/12 13:01:29 INFO       (+0.6 r0.9 claude) Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - The Independent
 23/12 13:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 14:01:25 INFO    === btc_lento (BTC-EUR) ===
+23/12 14:01:25 INFO    Prezzo 43910.86 | medie 42805.11/47170.41 trend GIU | notizie -0.10 su 27 (0 nuove, 0 da Claude) | 0.2s
+23/12 14:01:25 INFO       (-0.4 r1.0 claude) Bitcoin short squeeze faded as spot sellers took the lead
+23/12 14:01:25 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
+23/12 14:01:25 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
+23/12 14:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
