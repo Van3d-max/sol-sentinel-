@@ -21549,3 +21549,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 10:31:13 INFO    Prezzo 0.7222 | medie 0.721289/0.7196 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 23/12 10:31:13 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
 23/12 10:31:13 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)
+23/12 10:45:54 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 10:45:54 INFO    Prezzo 0.7182 | medie 0.720989/0.719905 trend SU | notizie -0.03 su 39 (2 nuove, 2 da Claude) | 0.2s
+23/12 10:45:54 INFO       (-0.4 r0.3 claude) Why are BTC, ETH and XRP giving back gains after Anthropic’s quantum-security research? - FXStreet
+23/12 10:45:54 INFO       (+0.5 r0.3 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Be
+23/12 10:45:54 INFO       (-0.1 r0.3 claude) Bitcoin Pulls Back After 6% Bounce; ETH, XRP Hold - TradingPedia
+23/12 10:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
