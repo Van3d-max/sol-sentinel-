@@ -22228,3 +22228,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 07:16:14 INFO       (-0.6 r0.9 claude) Bitcoin ETF Outflows in the U.S. Reach $14 Billion Since October 2025 - ForkLog
 23/12 07:16:14 INFO       (+0.7 r0.7 claude) Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia
 23/12 07:16:14 INFO    -> ATTENDI: obiettivo +1.40% sotto il minimo +2.20% (commissioni)
+23/12 07:31:50 INFO    === btc_veloce (BTC-EUR) ===
+23/12 07:31:50 INFO    Prezzo 44306.72 | medie 44150.51/44097.77 trend SU | notizie -0.04 su 20 (0 nuove, 0 da Claude) | 0.3s
+23/12 07:31:50 INFO       (-0.4 r0.7 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 07:31:50 INFO       (+0.5 r0.9 claude) Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses
+23/12 07:31:50 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
+23/12 07:31:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
