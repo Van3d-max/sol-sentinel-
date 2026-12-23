@@ -29609,3 +29609,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:15:57 INFO       rialzista: Il prezzo (56,28) è sopra la media a 30 giorni (55,99), che suggerisce un trend di medio periodo ancora positivo, e la volatilità giornaliera contenuta (ATR 0,49, circa lo 0,9%) rende il rischio per posizione spot relativamente basso.
 23/12 00:15:57 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (57,01), segnale di debolezza a breve termine, il punteggio delle notizie è quasi neutro (0,117) e i titoli sono contrastanti, con un'uscita di fondi da parte di SOL Strategies e previsioni di rialzo basate su fonti poco affidabili.
 23/12 00:15:57 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto la media a 10 giorni, il sentiment è quasi neutro e le notizie sono contrastanti o di qualità dubbia, quindi non ci sono prove sufficienti per un acquisto spot.
+23/12 00:31:24 INFO    === veloce (SOL-EUR) ===
+23/12 00:31:24 INFO    Prezzo 55.8800 | medie 56.8067/56.0995 trend SU | notizie +0.11 su 46 (1 nuove, 1 da Claude) | 0.3s
+23/12 00:31:24 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+23/12 00:31:24 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+23/12 00:31:24 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+23/12 00:31:28 INFO       rialzista: Il prezzo di 55,88 $ è vicino alle medie mobili e le notizie complessive sono leggermente positive, con un possibile recupero verso l'area dei 56-57 $ se i deflussi dagli ETF continuano a rallentare.
+23/12 00:31:28 INFO       ribassista: Il prezzo è sotto sia la media a 10 giorni (56,81) sia quella a 30 giorni (56,10), la tendenza di breve periodo è debole e la vendita di 4 M$ di SOL da parte di SOL Strategies segnala pressione di vendita.
+23/12 00:31:28 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo sta sotto entrambe le medie mobili, il punteggio delle notizie è quasi neutro (0,107), i titoli sono contrastanti e uno di essi è stale o incoerente (BTC a 49.000 $ non concilia con i dati attuali), quindi il rischio non è giustificato da prove sufficienti.

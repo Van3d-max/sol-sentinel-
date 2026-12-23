@@ -22052,3 +22052,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 00:16:03 INFO       rialzista: Il prezzo (44.652) resta sopra la media a 30 giorni (44.146) e i titoli sulle ricerche di Anthropic sulla crittografia post-quantistica hanno spinto il sentiment positivo.
 23/12 00:16:03 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (45.121), i deflussi dagli ETF spot per 14 miliardi di dollari pesano sul sentiment e il punteggio delle notizie è quasi neutro (0,105).
 23/12 00:16:03 INFO    -> BLOCCATO DAL DIBATTITO: Segnali contrastanti, con prezzo tra le due medie mobili, notizie quasi neutre e deflussi dagli ETF, non giustificano un acquisto spot senza un trend chiaro.
+23/12 00:31:29 INFO    === btc_veloce (BTC-EUR) ===
+23/12 00:31:30 INFO    Prezzo 44434.78 | medie 45008.35/44251.47 trend SU | notizie +0.12 su 107 (1 nuove, 1 da Claude) | 0.4s
+23/12 00:31:30 INFO       (-0.6 r0.9 claude) US Spot Bitcoin ETFs Lose $14B; 1.15M BTC Held - Briefs Finance
+23/12 00:31:30 INFO       (+0.6 r0.9 claude) Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC
+23/12 00:31:30 INFO       (+0.5 r1.0 claude) Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune
+23/12 00:31:33 INFO       rialzista: Il prezzo sta sopra la media mobile a 30 giorni (44.251) e i titoli sulla ricerca di Anthropic sulla crittografia post-quantistica hanno spinto il sentiment positivo.
+23/12 00:31:33 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (45.008), i deflussi dagli ETF spot per 14 miliardi di dollari indicano pressione di vendita e il punteggio delle notizie (0,116) è quasi neutro.
+23/12 00:31:33 INFO    -> BLOCCATO DAL DIBATTITO: Segnali contrastanti (prezzo sotto la media a 10 giorni, forti deflussi dagli ETF e sentiment quasi neutro) non giustificano un acquisto spot senza una conferma di trend, quindi il rischio è troppo alto rispetto alle prove disponibili.
