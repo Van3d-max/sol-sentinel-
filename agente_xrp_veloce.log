@@ -21389,3 +21389,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 03:16:01 INFO    === xrp_veloce (XRP-EUR) ===
 23/12 03:16:01 INFO    Prezzo 0.7158 | medie 0.716011/0.723524 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 23/12 03:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 03:31:06 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 03:31:06 INFO    Prezzo 0.7114 | medie 0.715133/0.722138 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+23/12 03:31:06 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
+23/12 03:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
