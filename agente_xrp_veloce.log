@@ -21318,3 +21318,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:01:38 INFO       rialzista: Il prezzo (0,7275) resta sopra la media mobile a 30 periodi (0,7179), quindi il trend di medio termine rimane intatto e un rimbalzo verso la media a 10 periodi (0,7324) è plausibile.
 23/12 00:01:38 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0,7324) e il notiziario è neutro (punteggio 0,0), quindi non c'è nessun catalizzatore che giustifichi un ingresso long.
 23/12 00:01:38 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono contrastanti (prezzo sotto la media a 10 periodi ma sopra quella a 30) e le notizie sono neutre, quindi le prove sono troppo deboli per giustificare un acquisto spot con un ATR giornaliero dello 0,77%.
+23/12 00:16:05 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 00:16:05 INFO    Prezzo 0.7266 | medie 0.731789/0.71959 trend SU | notizie -0.00 su 49 (2 nuove, 2 da Claude) | 0.3s
+23/12 00:16:05 INFO       (+0.5 r0.9 claude) XRP ETF Price Forecast — XRP ($8.49), XRPR, XRPI $9.26 Upside Target on Late Rally and Zero-Outflow Streak - T
+23/12 00:16:05 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+23/12 00:16:05 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+23/12 00:16:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

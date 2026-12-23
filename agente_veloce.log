@@ -29601,3 +29601,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:01:27 INFO       rialzista: Il prezzo sta sopra la media mobile a 30 periodi (56,39 contro 55,85) e il punteggio delle notizie è leggermente positivo (+0,117), con segnali di afflusso e rally del mercato crypto.
 23/12 00:01:27 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (57,09), il segnale a breve termine è debole, le notizie sono contrastanti e la vendita di SOL da parte di SOL Strategies segnala pressione di vendita.
 23/12 00:01:27 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli e contrastanti: il prezzo è sotto la media a 10 giorni, il sentiment è solo leggermente positivo, i titoli sono in parte promozionali o non specifici e non c'è un catalizzatore chiaro che giustifichi l'ingresso.
+23/12 00:15:53 INFO    === veloce (SOL-EUR) ===
+23/12 00:15:53 INFO    Prezzo 56.2800 | medie 57.0133/55.9867 trend SU | notizie +0.12 su 45 (1 nuove, 1 da Claude) | 0.3s
+23/12 00:15:53 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+23/12 00:15:53 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+23/12 00:15:53 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+23/12 00:15:57 INFO       rialzista: Il prezzo (56,28) è sopra la media a 30 giorni (55,99), che suggerisce un trend di medio periodo ancora positivo, e la volatilità giornaliera contenuta (ATR 0,49, circa lo 0,9%) rende il rischio per posizione spot relativamente basso.
+23/12 00:15:57 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (57,01), segnale di debolezza a breve termine, il punteggio delle notizie è quasi neutro (0,117) e i titoli sono contrastanti, con un'uscita di fondi da parte di SOL Strategies e previsioni di rialzo basate su fonti poco affidabili.
+23/12 00:15:57 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto la media a 10 giorni, il sentiment è quasi neutro e le notizie sono contrastanti o di qualità dubbia, quindi non ci sono prove sufficienti per un acquisto spot.
