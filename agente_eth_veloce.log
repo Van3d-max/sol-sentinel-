@@ -22287,3 +22287,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 14:15:55 INFO       (+0.3 r1.0 claude) Bitmine, Coinbase, Kraken and BNY Form Alliance to Protect Ethereum From Quantum Attacks - FinanceFeeds
 23/12 14:15:55 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
 23/12 14:15:55 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+23/12 14:31:10 INFO    === eth_veloce (ETH-EUR) ===
+23/12 14:31:10 INFO    Prezzo 1402.33 | medie 1418.65/1419.62 trend GIU | notizie +0.02 su 75 (2 nuove, 2 da Claude) | 0.3s
+23/12 14:31:10 INFO       (-0.3 r0.9 claude) Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT
+23/12 14:31:10 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
+23/12 14:31:10 INFO       (-0.5 r0.6 claude) Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals - FinanceFeeds
+23/12 14:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
