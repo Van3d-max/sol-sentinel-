@@ -22288,3 +22288,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 09:45:57 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
 23/12 09:45:57 INFO       (+0.4 r0.9 claude) Bitcoin Rallies After Anthropic Research on Quantum Threat - Yahoo Finance
 23/12 09:45:57 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
+23/12 10:01:20 INFO    === btc_veloce (BTC-EUR) ===
+23/12 10:01:20 INFO    Prezzo 44028.64 | medie 44214.16/44190.76 trend SU | notizie -0.14 su 21 (0 nuove, 0 da Claude) | 0.2s
+23/12 10:01:20 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
+23/12 10:01:20 INFO       (-0.1 r0.9 claude) Bitcoin pares gains after rallying to $49K on Anthropic quantum review
+23/12 10:01:20 INFO       (-0.4 r0.7 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 10:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)

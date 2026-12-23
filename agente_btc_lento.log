@@ -5560,3 +5560,9 @@
 23/12 09:01:24 INFO       (-0.4 r0.7 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 23/12 09:01:24 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
 23/12 09:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 10:01:20 INFO    === btc_lento (BTC-EUR) ===
+23/12 10:01:20 INFO    Prezzo 44028.64 | medie 42805.11/47170.41 trend GIU | notizie -0.11 su 27 (0 nuove, 0 da Claude) | 0.1s
+23/12 10:01:20 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
+23/12 10:01:20 INFO       (+0.5 r0.9 claude) Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses
+23/12 10:01:20 INFO       (-0.4 r0.7 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 10:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista

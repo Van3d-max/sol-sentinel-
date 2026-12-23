@@ -5607,3 +5607,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 09:01:24 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
 23/12 09:01:24 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
 23/12 09:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 10:01:20 INFO    === eth_lento (ETH-EUR) ===
+23/12 10:01:20 INFO    Prezzo 1418.09 | medie 1370.60/1414.08 trend GIU | notizie +0.25 su 7 (0 nuove, 0 da Claude) | 0.1s
+23/12 10:01:20 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 10:01:20 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+23/12 10:01:20 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+23/12 10:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista

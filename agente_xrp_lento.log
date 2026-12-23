@@ -5479,3 +5479,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 09:01:26 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 23/12 09:01:26 INFO       (+0.3 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock - Trad
 23/12 09:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 10:01:21 INFO    === xrp_lento (XRP-EUR) ===
+23/12 10:01:21 INFO    Prezzo 0.7175 | medie 0.71349/0.765113 trend GIU | notizie -0.03 su 56 (0 nuove, 0 da Claude) | 0.1s
+23/12 10:01:21 INFO       (-0.6 r1.0 claude) XRP (XRP) Weekly Forecast: Downtrend Resumes After Liquidity Sweep at 80 Cents - FXEmpire
+23/12 10:01:21 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+23/12 10:01:21 INFO       (+0.3 r1.0 claude) XRP Price Forecast — XRP-USD ($0.7423) $0.83 Upside Target on 97M Whale Buying and Jan. 1 Escrow Unlock - Trad
+23/12 10:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
