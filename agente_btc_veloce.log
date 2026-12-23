@@ -22312,3 +22312,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 10:45:52 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
 23/12 10:45:52 INFO       (+0.4 r0.9 claude) Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat - Yahoo Finance
 23/12 10:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 11:01:27 INFO    === btc_veloce (BTC-EUR) ===
+23/12 11:01:28 INFO    Prezzo 44161.96 | medie 44174.78/44210.50 trend GIU | notizie +0.06 su 104 (3 nuove, 3 da Claude) | 0.2s
+23/12 11:01:28 INFO       (-0.4 r1.0 claude) Bitcoin Recovery Looks Tough Without Sustained ETF Inflows -- Market Talk - Moomoo
+23/12 11:01:28 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
+23/12 11:01:28 INFO       (+0.4 r0.9 claude) Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat - Yahoo Finance
+23/12 11:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
