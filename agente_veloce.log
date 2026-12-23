@@ -29777,3 +29777,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:15:50 INFO       (+0.3 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto
 23/12 08:15:50 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
 23/12 08:15:50 INFO    -> ATTENDI: obiettivo +1.51% sotto il minimo +2.20% (commissioni)
+23/12 08:30:11 INFO    === veloce (SOL-EUR) ===
+23/12 08:30:11 INFO    Prezzo 55.3700 | medie 55.0911/54.8595 trend SU | notizie +0.04 su 43 (0 nuove, 0 da Claude) | 0.2s
+23/12 08:30:11 INFO       (-0.3 r0.8 claude) FTX moves $14.8m in Solana to Wintermute as December transfers top $30m - Crypto News
+23/12 08:30:11 INFO       (+0.3 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto
+23/12 08:30:11 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
+23/12 08:30:11 INFO    -> ATTENDI: obiettivo +1.51% sotto il minimo +2.20% (commissioni)

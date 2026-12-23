@@ -22143,3 +22143,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:15:53 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
 23/12 08:15:53 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
 23/12 08:15:53 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+23/12 08:30:13 INFO    === eth_veloce (ETH-EUR) ===
+23/12 08:30:13 INFO    Prezzo 1425.50 | medie 1426.77/1424.25 trend SU | notizie +0.05 su 82 (1 nuove, 1 da Claude) | 0.1s
+23/12 08:30:13 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 08:30:13 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
+23/12 08:30:13 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
+23/12 08:30:13 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
