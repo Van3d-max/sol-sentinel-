@@ -22311,3 +22311,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:15:54 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
 23/12 15:15:54 INFO       (-0.5 r0.6 claude) Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals - FinanceFeeds
 23/12 15:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 15:31:11 INFO    === eth_veloce (ETH-EUR) ===
+23/12 15:31:11 INFO    Prezzo 1398.23 | medie 1407.35/1415.60 trend GIU | notizie +0.02 su 73 (3 nuove, 3 da Claude) | 0.2s
+23/12 15:31:11 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
+23/12 15:31:11 INFO       (-0.3 r0.9 claude) Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT
+23/12 15:31:11 INFO       (+0.3 r0.6 claude) Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027 - Yahoo Finance
+23/12 15:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
