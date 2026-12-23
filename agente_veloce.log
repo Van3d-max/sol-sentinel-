@@ -29747,3 +29747,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 06:45:52 INFO       (-0.3 r0.8 claude) FTX moves $14.8m in Solana to Wintermute as December transfers top $30m - Crypto News
 23/12 06:45:52 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
 23/12 06:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 07:01:21 INFO    === veloce (SOL-EUR) ===
+23/12 07:01:21 INFO    Prezzo 54.9200 | medie 54.7222/54.7305 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+23/12 07:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista

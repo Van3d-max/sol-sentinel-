@@ -6425,3 +6425,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 06:01:22 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
 23/12 06:01:22 INFO       (+0.4 r0.8 claude) Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit
 23/12 06:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 07:01:21 INFO    === intermedio (SOL-EUR) ===
+23/12 07:01:22 INFO    Trend superiore (ONE_DAY): GIU
+23/12 07:01:22 INFO    Prezzo 54.9200 | medie 54.7220/54.2636 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.5s
+23/12 07:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
