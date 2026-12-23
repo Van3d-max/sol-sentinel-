@@ -22041,3 +22041,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 04:01:44 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
 23/12 04:01:44 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 23/12 04:01:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 04:16:01 INFO    === eth_veloce (ETH-EUR) ===
+23/12 04:16:01 INFO    Prezzo 1416.54 | medie 1418.07/1427.48 trend GIU | notizie +0.15 su 75 (0 nuove, 0 da Claude) | 0.1s
+23/12 04:16:01 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 04:16:01 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million - CryptoSlate
+23/12 04:16:01 INFO       (+0.4 r0.9 claude) Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance - Bitcoin News
+23/12 04:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista

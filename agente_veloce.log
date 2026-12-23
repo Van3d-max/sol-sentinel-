@@ -29687,3 +29687,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 04:01:33 INFO    === veloce (SOL-EUR) ===
 23/12 04:01:34 INFO    Prezzo 54.6200 | medie 54.7089/55.5124 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 23/12 04:01:34 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 04:16:00 INFO    === veloce (SOL-EUR) ===
+23/12 04:16:00 INFO    Prezzo 54.5500 | medie 54.6722/55.3729 trend GIU | notizie +0.13 su 49 (0 nuove, 0 da Claude) | 0.2s
+23/12 04:16:00 INFO       (+0.4 r0.8 claude) Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA - bloomingbit
+23/12 04:16:00 INFO       (+0.4 r0.8 claude) Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds - Bitcoin News
+23/12 04:16:00 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+23/12 04:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
