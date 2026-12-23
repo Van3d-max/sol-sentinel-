@@ -21541,3 +21541,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 10:01:21 INFO       (-0.1 r0.3 claude) Bitcoin Pulls Back After 6% Bounce; ETH, XRP Hold - TradingPedia
 23/12 10:01:21 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 23/12 10:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+23/12 10:16:01 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 10:16:01 INFO    Prezzo 0.7213 | medie 0.721544/0.719276 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+23/12 10:16:01 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
+23/12 10:16:01 INFO    -> ATTENDI: obiettivo +1.15% sotto il minimo +2.20% (commissioni)
