@@ -21694,3 +21694,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 17:15:57 INFO       (-0.3 r0.9 claude) XRP Open Interest Drops 55% on Binance: What Is Going On? - Benzinga
 23/12 17:15:57 INFO       (-0.3 r1.0 claude) Ripple Price Analysis: XRP Consolidation Drags On as Buyers Fail to Take Control - CryptoPotato
 23/12 17:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 17:31:10 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 17:31:10 INFO    Prezzo 0.7142 | medie 0.713056/0.713171 trend GIU | notizie -0.02 su 37 (4 nuove, 4 da Claude) | 0.2s
+23/12 17:31:10 INFO       (+0.4 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato
+23/12 17:31:10 INFO       (-0.3 r0.9 claude) XRP Open Interest Drops 55% on Binance: What Is Going On? - Benzinga
+23/12 17:31:10 INFO       (-0.3 r1.0 claude) Ripple Price Analysis: XRP Consolidation Drags On as Buyers Fail to Take Control - CryptoPotato
+23/12 17:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista

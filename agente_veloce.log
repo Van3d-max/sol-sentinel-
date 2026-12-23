@@ -29988,3 +29988,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 17:15:50 INFO       (+0.4 r0.7 claude) BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds
 23/12 17:15:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
 23/12 17:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 17:31:03 INFO    === veloce (SOL-EUR) ===
+23/12 17:31:03 INFO    Prezzo 55.0900 | medie 54.8444/54.9686 trend GIU | notizie -0.04 su 43 (1 nuove, 1 da Claude) | 0.2s
+23/12 17:31:03 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
+23/12 17:31:03 INFO       (+0.4 r0.7 claude) BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds
+23/12 17:31:03 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 17:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista

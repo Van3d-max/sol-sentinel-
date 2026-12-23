@@ -22468,3 +22468,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 17:15:54 INFO       (-0.5 r0.9 claude) Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ - TradingView
 23/12 17:15:54 INFO       (-0.4 r0.9 claude) Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report
 23/12 17:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 17:31:08 INFO    === btc_veloce (BTC-EUR) ===
+23/12 17:31:08 INFO    Prezzo 43946.90 | medie 43720.76/43866.69 trend GIU | notizie -0.09 su 100 (4 nuove, 4 da Claude) | 0.2s
+23/12 17:31:08 INFO       (-0.6 r0.9 claude) Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News
+23/12 17:31:08 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update - Moomoo
+23/12 17:31:08 INFO       (-0.5 r0.9 claude) China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain - Yahoo Finance
+23/12 17:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
