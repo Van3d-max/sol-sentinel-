@@ -6514,3 +6514,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 06:45:57 INFO       (+0.6 r1.0 claude) On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Financ
 23/12 06:45:57 INFO       (+0.3 r1.0 claude) Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch - Cryptonews.net
 23/12 06:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 07:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+23/12 07:45:52 INFO    Trend superiore (ONE_DAY): GIU
+23/12 07:45:52 INFO    Prezzo 44321.72 | medie 43455.34/42727.84 trend SU | notizie +0.12 su 107 (3 nuove, 3 da Claude) | 0.2s
+23/12 07:45:52 INFO       (+0.6 r0.9 claude) BTCUSD: Bitcoin Surges Past $49,000 as Anthropic Offers Hope Against Quantum Threat - TradingView
+23/12 07:45:52 INFO       (-0.6 r0.9 claude) Bitcoin ETF Outflows in the U.S. Reach $14 Billion Since October 2025 - ForkLog
+23/12 07:45:52 INFO       (+0.7 r0.7 claude) Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia
+23/12 07:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

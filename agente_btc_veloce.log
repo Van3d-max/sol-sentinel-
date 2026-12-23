@@ -22234,3 +22234,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 07:31:50 INFO       (+0.5 r0.9 claude) Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses
 23/12 07:31:50 INFO       (-0.5 r0.8 claude) South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale
 23/12 07:31:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+23/12 07:45:52 INFO    === btc_veloce (BTC-EUR) ===
+23/12 07:45:52 INFO    Prezzo 44321.72 | medie 44196.40/44130.36 trend SU | notizie +0.12 su 107 (3 nuove, 3 da Claude) | 0.1s
+23/12 07:45:52 INFO       (+0.6 r0.9 claude) BTCUSD: Bitcoin Surges Past $49,000 as Anthropic Offers Hope Against Quantum Threat - TradingView
+23/12 07:45:52 INFO       (-0.6 r0.9 claude) Bitcoin ETF Outflows in the U.S. Reach $14 Billion Since October 2025 - ForkLog
+23/12 07:45:52 INFO       (+0.7 r0.7 claude) Crypto Market Rebounds as Bitcoin Jumps 6% and Zcash Surges 30%: What’s Driving the Rally? - Coinpedia
+23/12 07:45:52 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)

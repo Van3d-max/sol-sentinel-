@@ -29759,3 +29759,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 07:31:31 INFO    === veloce (SOL-EUR) ===
 23/12 07:31:31 INFO    Prezzo 55.2200 | medie 54.7589/54.7433 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 23/12 07:31:31 INFO    -> ATTENDI: obiettivo +1.59% sotto il minimo +2.20% (commissioni)
+23/12 07:45:49 INFO    === veloce (SOL-EUR) ===
+23/12 07:45:49 INFO    Prezzo 55.2600 | medie 54.8489/54.7871 trend SU | notizie +0.07 su 48 (1 nuove, 1 da Claude) | 0.2s
+23/12 07:45:49 INFO       (+0.4 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - Cryptonews.net
+23/12 07:45:49 INFO       (-0.3 r0.8 claude) FTX moves $14.8m in Solana to Wintermute as December transfers top $30m - Crypto News
+23/12 07:45:49 INFO       (+0.2 r0.7 claude) Sovico and Solana explore Vietnam asset tokenisation - grafa.com
+23/12 07:45:49 INFO    -> ATTENDI: obiettivo +1.62% sotto il minimo +2.20% (commissioni)
