@@ -6337,3 +6337,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 17:01:29 INFO       (-0.3 r0.9 claude) Shiba Inu: Shibarium Explorer Still Down: Connectivity Error or Temporary Outage? - Cryptonews.net
 23/12 17:01:29 INFO       (+0.4 r0.9 claude) Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone - TradingView
 23/12 17:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 18:01:29 INFO    === shib_intermedio (SHIB-EUR) ===
+23/12 18:01:29 INFO    Trend superiore (ONE_DAY): GIU
+23/12 18:01:29 INFO    Prezzo 2.96e-06 | medie 2.983e-06/2.9386e-06 trend SU | notizie +0.09 su 6 (0 nuove, 0 da Claude) | 0.4s
+23/12 18:01:29 INFO       (+0.3 r0.9 claude) Shibarium Clears First Fee-Free SHIB Payment via x402 as Shiba Inu Courts AI Agents - BigGo Finance
+23/12 18:01:29 INFO       (-0.3 r0.9 claude) Shiba Inu: Shibarium Explorer Still Down: Connectivity Error or Temporary Outage? - Cryptonews.net
+23/12 18:01:29 INFO       (+0.4 r0.9 claude) Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone - TradingView
+23/12 18:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

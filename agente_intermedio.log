@@ -6497,3 +6497,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 17:01:22 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
 23/12 17:01:22 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
 23/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 18:01:20 INFO    === intermedio (SOL-EUR) ===
+23/12 18:01:21 INFO    Trend superiore (ONE_DAY): GIU
+23/12 18:01:21 INFO    Prezzo 55.3800 | medie 55.2370/54.4222 trend SU | notizie -0.04 su 42 (1 nuove, 1 da Claude) | 0.4s
+23/12 18:01:21 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
+23/12 18:01:21 INFO       (+0.4 r0.7 claude) BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds
+23/12 18:01:21 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 18:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

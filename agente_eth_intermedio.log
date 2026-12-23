@@ -6629,3 +6629,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 17:01:22 INFO       (-0.4 r0.9 claude) Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Be
 23/12 17:01:22 INFO       (+0.3 r1.0 claude) Ethereum price gains nearly 8% in a week, but $1,600 stays out of reach - Crypto News
 23/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 18:01:24 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 18:01:24 INFO    Trend superiore (ONE_DAY): GIU
+23/12 18:01:24 INFO    Prezzo 1417.66 | medie 1422.80/1398.86 trend SU | notizie +0.04 su 74 (3 nuove, 3 da Claude) | 0.4s
+23/12 18:01:24 INFO       (+0.4 r0.9 claude) Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash - TipRanks
+23/12 18:01:24 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
+23/12 18:01:24 INFO       (-0.4 r0.9 claude) Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Be
+23/12 18:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
