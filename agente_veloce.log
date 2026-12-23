@@ -29886,3 +29886,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 13:01:23 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
 23/12 13:01:23 INFO       (+0.3 r0.5 claude) SBI Equity Strategy Token Moves to Solana - Cryptonews.net
 23/12 13:01:23 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
+23/12 13:16:10 INFO    === veloce (SOL-EUR) ===
+23/12 13:16:11 INFO    Prezzo 55.2300 | medie 55.2956/55.2557 trend SU | notizie +0.07 su 50 (0 nuove, 0 da Claude) | 0.4s
+23/12 13:16:11 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
+23/12 13:16:11 INFO       (+0.3 r0.5 claude) SBI Equity Strategy Token Moves to Solana - Cryptonews.net
+23/12 13:16:11 INFO       (+0.2 r0.7 claude) Key facts: Solana link planned; GetStake shifts rent onchain; Stage Five signs Korea MoU - TradingView
+23/12 13:16:11 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
