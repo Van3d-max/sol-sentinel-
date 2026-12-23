@@ -6431,3 +6431,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 04:02:00 INFO    Prezzo 0.7131 | medie 0.705635/0.705846 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 23/12 04:02:00 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
 23/12 04:02:00 INFO    -> ATTENDI: trend orario non rialzista
+23/12 05:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+23/12 05:01:24 INFO    Trend superiore (ONE_DAY): GIU
+23/12 05:01:24 INFO    Prezzo 0.7164 | medie 0.706605/0.705864 trend SU | notizie -0.01 su 46 (0 nuove, 0 da Claude) | 0.4s
+23/12 05:01:24 INFO       (+0.5 r0.3 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Be
+23/12 05:01:24 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+23/12 05:01:24 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+23/12 05:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
