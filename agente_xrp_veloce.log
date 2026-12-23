@@ -21727,3 +21727,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 18:46:15 INFO    === xrp_veloce (XRP-EUR) ===
 23/12 18:46:15 INFO    Prezzo 0.7229 | medie 0.717544/0.713681 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 23/12 18:46:15 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+23/12 19:01:27 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 19:01:27 INFO    Prezzo 0.7227 | medie 0.718489/0.714262 trend SU | notizie +0.04 su 40 (1 nuove, 1 da Claude) | 0.3s
+23/12 19:01:27 INFO       (+0.4 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato
+23/12 19:01:27 INFO       (+0.3 r0.9 claude) XRP Price Forecast — XRP-USD ($0.7637) $0.83 Upside Target on Q1 Quantum Vote and Stalled ETF Outflows - Tradi
+23/12 19:01:27 INFO       (-0.3 r0.9 claude) XRP Open Interest Drops 55% on Binance: What Is Going On? - Benzinga
+23/12 19:01:27 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)

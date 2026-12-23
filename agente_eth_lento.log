@@ -5661,3 +5661,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 18:01:24 INFO       (+0.4 r0.9 claude) Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash - TipRanks
 23/12 18:01:24 INFO       (-0.4 r0.9 claude) Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Be
 23/12 18:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 19:01:24 INFO    === eth_lento (ETH-EUR) ===
+23/12 19:01:24 INFO    Prezzo 1416.79 | medie 1370.60/1414.08 trend GIU | notizie +0.04 su 86 (1 nuove, 1 da Claude) | 0.1s
+23/12 19:01:24 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
+23/12 19:01:24 INFO       (+0.4 r0.9 claude) Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash - TipRanks
+23/12 19:01:24 INFO       (-0.4 r0.9 claude) Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Be
+23/12 19:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista

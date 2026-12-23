@@ -5526,3 +5526,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 18:01:28 INFO       (+0.4 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato
 23/12 18:01:28 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
 23/12 18:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 19:01:27 INFO    === xrp_lento (XRP-EUR) ===
+23/12 19:01:27 INFO    Prezzo 0.7227 | medie 0.71349/0.765113 trend GIU | notizie -0.00 su 63 (1 nuove, 1 da Claude) | 0.1s
+23/12 19:01:27 INFO       (+0.4 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato
+23/12 19:01:27 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
+23/12 19:01:27 INFO       (+0.3 r0.9 claude) XRP Price Forecast — XRP-USD ($0.7637) $0.83 Upside Target on Q1 Quantum Vote and Stalled ETF Outflows - Tradi
+23/12 19:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
