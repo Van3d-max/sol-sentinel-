@@ -21020,3 +21020,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 19:15:58 INFO       (-0.3 r0.9 claude) Shiba Inu: Shibarium Explorer Still Down: Connectivity Error or Temporary Outage? - Cryptonews.net
 23/12 19:15:58 INFO       (+0.4 r0.9 claude) Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone - TradingView
 23/12 19:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 19:31:15 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 19:31:15 INFO    Prezzo 2.97e-06 | medie 2.96222e-06/2.98286e-06 trend GIU | notizie -0.13 su 8 (2 nuove, 2 da Claude) | 0.2s
+23/12 19:31:15 INFO       (-0.3 r1.0 claude) Shiba Inu exchange reserves topped 85 trillion SHIB, about 14.4% of circulating supply, as trading volumes rem
+23/12 19:31:15 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Reserves Surpass 85 Trillion SHIB - Cointribune
+23/12 19:31:15 INFO       (+0.3 r0.9 claude) Shibarium Clears First Fee-Free SHIB Payment via x402 as Shiba Inu Courts AI Agents - BigGo Finance
+23/12 19:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista

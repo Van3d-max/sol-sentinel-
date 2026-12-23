@@ -22405,3 +22405,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 19:15:52 INFO       (+0.4 r0.9 claude) Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash - TipRanks
 23/12 19:15:52 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
 23/12 19:15:52 INFO    -> ATTENDI: obiettivo +1.31% sotto il minimo +2.20% (commissioni)
+23/12 19:31:11 INFO    === eth_veloce (ETH-EUR) ===
+23/12 19:31:11 INFO    Prezzo 1419.31 | medie 1416.21/1409.15 trend SU | notizie +0.05 su 2 (0 nuove, 0 da Claude) | 0.2s
+23/12 19:31:11 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+23/12 19:31:11 INFO       (+0.0 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+23/12 19:31:11 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)

@@ -30036,3 +30036,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 19:15:50 INFO       (+0.4 r0.7 claude) BlackRock’s BUIDL and VanEck’s VBILL Among Three Solana Fund Tokens Rated AAA - FinanceFeeds
 23/12 19:15:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
 23/12 19:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+23/12 19:31:10 INFO    === veloce (SOL-EUR) ===
+23/12 19:31:10 INFO    Prezzo 55.5800 | medie 55.5167/55.1162 trend SU | notizie -0.05 su 4 (0 nuove, 0 da Claude) | 0.2s
+23/12 19:31:10 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 19:31:10 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+23/12 19:31:10 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+23/12 19:31:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
