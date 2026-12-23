@@ -6391,3 +6391,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:01:23 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
 22/12 23:01:23 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
 22/12 23:01:23 INFO    -> ATTENDI: trend orario non rialzista
+23/12 00:01:27 INFO    === intermedio (SOL-EUR) ===
+23/12 00:01:28 INFO    Trend superiore (ONE_DAY): GIU
+23/12 00:01:28 INFO    Prezzo 56.4200 | medie 54.2205/54.3018 trend GIU | notizie +0.12 su 46 (0 nuove, 0 da Claude) | 0.4s
+23/12 00:01:28 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+23/12 00:01:28 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+23/12 00:01:28 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
+23/12 00:01:28 INFO    -> ATTENDI: trend orario non rialzista

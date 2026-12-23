@@ -21312,3 +21312,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 22/12 23:45:59 INFO       rialzista: Il prezzo (0.727) è sopra la media mobile a 30 periodi (0.7163), quindi il trend di medio termine resta positivo e lo slancio dei rialzi recenti potrebbe continuare.
 22/12 23:45:59 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0.7323), i rialzi recenti stentano a mantenersi e il sentiment è neutro-negativo, con previsioni di mercato orientate al ribasso.
 22/12 23:45:59 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il segnale di notizie è quasi neutro (0.016), i titoli sono contrastanti e uno di essi cita un prezzo di 8.49 incoerente con quello di mercato, mentre il prezzo sotto la media a 10 periodi e la volatilità giornaliera di circa lo 0.8% non giustificano un ingresso spot.
+23/12 00:01:35 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 00:01:36 INFO    Prezzo 0.7275 | medie 0.732411/0.717929 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+23/12 00:01:36 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
+23/12 00:01:38 INFO       rialzista: Il prezzo (0,7275) resta sopra la media mobile a 30 periodi (0,7179), quindi il trend di medio termine rimane intatto e un rimbalzo verso la media a 10 periodi (0,7324) è plausibile.
+23/12 00:01:38 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0,7324) e il notiziario è neutro (punteggio 0,0), quindi non c'è nessun catalizzatore che giustifichi un ingresso long.
+23/12 00:01:38 INFO    -> BLOCCATO DAL DIBATTITO: I segnali tecnici sono contrastanti (prezzo sotto la media a 10 periodi ma sopra quella a 30) e le notizie sono neutre, quindi le prove sono troppo deboli per giustificare un acquisto spot con un ATR giornaliero dello 0,77%.
