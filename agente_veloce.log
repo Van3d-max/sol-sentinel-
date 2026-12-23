@@ -29636,3 +29636,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 01:15:47 INFO       (-0.2 r0.6 claude) Solana Lender Lavarage Vows Full Payouts to Outside Stakers After $260K Drain - BigGo Finance
 23/12 01:15:47 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
 23/12 01:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 01:31:03 INFO    === veloce (SOL-EUR) ===
+23/12 01:31:03 INFO    Prezzo 55.2700 | medie 55.9544/56.3829 trend GIU | notizie +0.08 su 46 (0 nuove, 0 da Claude) | 0.3s
+23/12 01:31:03 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+23/12 01:31:03 INFO       (-0.2 r0.6 claude) Solana Lender Lavarage Vows Full Payouts to Outside Stakers After $260K Drain - BigGo Finance
+23/12 01:31:03 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+23/12 01:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
