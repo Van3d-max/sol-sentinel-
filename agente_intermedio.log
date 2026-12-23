@@ -6525,3 +6525,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 21:01:15 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
 23/12 21:01:15 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
 23/12 21:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 22:01:18 INFO    === intermedio (SOL-EUR) ===
+23/12 22:01:18 INFO    Trend superiore (ONE_DAY): GIU
+23/12 22:01:18 INFO    Prezzo 55.1800 | medie 55.1050/54.5770 trend SU | notizie +0.06 su 45 (2 nuove, 2 da Claude) | 0.3s
+23/12 22:01:18 INFO       (+0.3 r0.9 claude) Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS
+23/12 22:01:18 INFO       (+0.3 r0.8 claude) Anthropic Cites Solana’s Quantumglow Design in Latest Research - Cryptonews.net
+23/12 22:01:18 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
+23/12 22:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

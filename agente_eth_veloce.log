@@ -22463,3 +22463,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 21:45:51 INFO       (-0.4 r1.0 claude) Genesis Creditor Ships 29,850 Ethereum (ETH) to Coinbase Prime - Cryptonews.net
 23/12 21:45:51 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
 23/12 21:45:51 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
+23/12 22:01:21 INFO    === eth_veloce (ETH-EUR) ===
+23/12 22:01:21 INFO    Prezzo 1425.06 | medie 1420.94/1417.57 trend SU | notizie +0.07 su 81 (4 nuove, 4 da Claude) | 0.2s
+23/12 22:01:21 INFO       (-0.4 r1.0 claude) 3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - Cryptonews.net
+23/12 22:01:21 INFO       (-0.4 r1.0 claude) Genesis Creditor Ships 29,850 Ethereum (ETH) to Coinbase Prime - Cryptonews.net
+23/12 22:01:21 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
+23/12 22:01:21 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
