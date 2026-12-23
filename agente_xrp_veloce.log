@@ -21437,3 +21437,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 05:31:12 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
 23/12 05:31:12 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 23/12 05:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 05:45:52 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 05:45:52 INFO    Prezzo 0.7142 | medie 0.714778/0.715695 trend GIU | notizie -0.01 su 44 (0 nuove, 0 da Claude) | 0.2s
+23/12 05:45:52 INFO       (+0.5 r0.3 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Be
+23/12 05:45:52 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
+23/12 05:45:52 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+23/12 05:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
