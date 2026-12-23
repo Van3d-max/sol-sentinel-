@@ -6595,3 +6595,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 12:01:24 INFO       (+0.4 r0.8 claude) Bitmine: A Speculative Buy On An Ethereum Recovery - Seeking Alpha
 23/12 12:01:24 INFO       (-0.5 r1.0 claude) 3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - BeInCrypto
 23/12 12:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 13:01:26 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 13:01:27 INFO    Trend superiore (ONE_DAY): GIU
+23/12 13:01:27 INFO    Prezzo 1424.92 | medie 1420.57/1396.83 trend SU | notizie +0.05 su 80 (3 nuove, 3 da Claude) | 0.3s
+23/12 13:01:27 INFO       (+0.3 r1.0 claude) Bitmine, Coinbase, Kraken and BNY Form Alliance to Protect Ethereum From Quantum Attacks - FinanceFeeds
+23/12 13:01:27 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
+23/12 13:01:27 INFO       (-0.5 r0.6 claude) Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals - FinanceFeeds
+23/12 13:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

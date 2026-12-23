@@ -6462,3 +6462,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 12:01:21 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
 23/12 12:01:21 INFO       (+0.3 r0.7 claude) Circle estimates show faster USDC Gateway deposit confirmations on Solana than on Base - PrimeXBT
 23/12 12:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 13:01:23 INFO    === intermedio (SOL-EUR) ===
+23/12 13:01:24 INFO    Trend superiore (ONE_DAY): GIU
+23/12 13:01:24 INFO    Prezzo 55.3200 | medie 55.2035/54.3182 trend SU | notizie +0.03 su 50 (2 nuove, 2 da Claude) | 0.3s
+23/12 13:01:24 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 13:01:24 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
+23/12 13:01:24 INFO       (+0.3 r0.5 claude) SBI Equity Strategy Token Moves to Solana - Cryptonews.net
+23/12 13:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

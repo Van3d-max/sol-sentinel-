@@ -22360,3 +22360,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 12:46:00 INFO       (+0.8 r0.9 claude) Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - Yahoo Finance
 23/12 12:46:00 INFO       (+0.6 r0.9 claude) Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - The Independent
 23/12 12:46:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 13:01:29 INFO    === btc_veloce (BTC-EUR) ===
+23/12 13:01:29 INFO    Prezzo 44208.98 | medie 44204.20/44208.42 trend GIU | notizie +0.05 su 104 (4 nuove, 4 da Claude) | 0.2s
+23/12 13:01:29 INFO       (+0.7 r0.9 claude) Bitcoin Jumps After New Anthropic Research Eases Fears About Perils of Quantum Computing - International Busin
+23/12 13:01:29 INFO       (+0.8 r0.9 claude) Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - Yahoo Finance
+23/12 13:01:29 INFO       (+0.6 r0.9 claude) Bitcoin price surges after Anthropic offers post-quantum upgrade for crypto - The Independent
+23/12 13:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista

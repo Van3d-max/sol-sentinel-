@@ -6483,3 +6483,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 12:01:28 INFO       (-0.5 r0.4 claude) Crypto Today: BTC, ETH and XRP pull back following Anthropic’s AI quantum-security research - FXStreet
 23/12 12:01:28 INFO       (-0.1 r1.0 claude) XRP Price Prediction 2027: Can XRP Recover to $1.50 After a 59% Decline? - Coinpedia
 23/12 12:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 13:01:31 INFO    === xrp_intermedio (XRP-EUR) ===
+23/12 13:01:31 INFO    Trend superiore (ONE_DAY): GIU
+23/12 13:01:31 INFO    Prezzo 0.717 | medie 0.71635/0.706262 trend SU | notizie -0.05 su 35 (1 nuove, 1 da Claude) | 0.3s
+23/12 13:01:31 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
+23/12 13:01:31 INFO       (+0.3 r0.9 claude) XRP ETF News: 2X Long and Short Daily ETFs to Go Effective Today - Coinpedia
+23/12 13:01:31 INFO       (-0.3 r1.0 claude) Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto
+23/12 13:01:31 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
