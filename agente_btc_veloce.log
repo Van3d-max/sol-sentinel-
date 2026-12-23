@@ -22068,3 +22068,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 00:46:15 INFO       rialzista: Il prezzo (44.465) resta sopra la media a 30 giorni (44.355), quindi il trend di medio periodo tiene, e le notizie sulla ricerca post-quantistica di Anthropic hanno sostenuto il titolo con rialzi fino al 6%.
 23/12 00:46:15 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (44.902), i deflussi di 14 miliardi di dollari dagli ETF spot sono un segnale negativo, e il punteggio di sentiment (0,126) è debole e contraddittorio.
 23/12 00:46:15 INFO    -> BLOCCATO DAL DIBATTITO: I segnali sono contrastanti (momentum di breve negativo, flussi ETF in uscita, sentiment debole e basato su notizie volatili) e non giustificano l'esposizione in spot, con un ATR di circa 389 dollari (0,9% al giorno) che rende il rischio non trascurabile senza un vantaggio chiaro.
+23/12 01:01:24 INFO    === btc_veloce (BTC-EUR) ===
+23/12 01:01:25 INFO    Prezzo 44348.91 | medie 44807.44/44452.58 trend SU | notizie +0.12 su 106 (2 nuove, 2 da Claude) | 0.5s
+23/12 01:01:25 INFO       (-0.6 r0.9 claude) US Spot Bitcoin ETFs Lose $14B; 1.15M BTC Held - Briefs Finance
+23/12 01:01:25 INFO       (+0.6 r0.9 claude) Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC
+23/12 01:01:25 INFO       (+0.5 r1.0 claude) Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes - Startup Fortune
+23/12 01:01:28 INFO       rialzista: Il prezzo è vicino ai minimi recenti e le notizie sulla ricerca post-quantistica di Anthropic hanno già riportato interesse e fiducia nel BTC, con possibile rimbalzo verso le medie mobili.
+23/12 01:01:28 INFO       ribassista: Il prezzo sta sotto entrambe le medie mobili (10 e 30 periodi), gli ETF spot hanno registrato deflussi per 14 miliardi di dollari e il sentiment delle notizie è quasi neutro (0,117), quindi il trend resta debole.
+23/12 01:01:28 INFO    -> BLOCCATO DAL DIBATTITO: Il prezzo chiude sotto entrambe le medie mobili, i deflussi dagli ETF sono significativi e il segnale delle notizie è contrastante e poco affidabile, quindi le prove a favore di un acquisto spot sono insufficienti per assumere il rischio.

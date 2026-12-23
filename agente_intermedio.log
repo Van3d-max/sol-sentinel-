@@ -6398,3 +6398,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:01:28 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
 23/12 00:01:28 INFO       (+0.4 r0.3 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
 23/12 00:01:28 INFO    -> ATTENDI: trend orario non rialzista
+23/12 01:01:19 INFO    === intermedio (SOL-EUR) ===
+23/12 01:01:21 INFO    Trend superiore (ONE_DAY): GIU
+23/12 01:01:21 INFO    Prezzo 55.4300 | medie 54.2905/54.3120 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 1.9s
+23/12 01:01:21 INFO    -> ATTENDI: trend orario non rialzista

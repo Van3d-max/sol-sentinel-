@@ -5553,3 +5553,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:01:29 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
 23/12 00:01:29 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
 23/12 00:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 01:01:22 INFO    === eth_lento (ETH-EUR) ===
+23/12 01:01:22 INFO    Prezzo 1426.92 | medie 1370.60/1414.08 trend GIU | notizie +0.19 su 7 (0 nuove, 0 da Claude) | 0.1s
+23/12 01:01:22 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+23/12 01:01:22 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+23/12 01:01:22 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
+23/12 01:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

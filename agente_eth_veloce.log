@@ -21963,3 +21963,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:46:09 INFO       (+0.6 r1.0 claude) Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply - Yahoo Finance
 23/12 00:46:09 INFO       (+0.6 r0.4 claude) Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally - Coinpaper
 23/12 00:46:09 INFO    -> ATTENDI: pausa dopo l'ultima uscita
+23/12 01:01:21 INFO    === eth_veloce (ETH-EUR) ===
+23/12 01:01:21 INFO    Prezzo 1426.92 | medie 1442.58/1434.12 trend SU | notizie +0.03 su 5 (0 nuove, 0 da Claude) | 0.2s
+23/12 01:01:21 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+23/12 01:01:21 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
+23/12 01:01:21 INFO       (+0.6 r0.9 claude) Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+23/12 01:01:21 INFO    -> ATTENDI: pausa dopo l'ultima uscita

@@ -29625,3 +29625,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 00:46:07 INFO       rialzista: Il prezzo di 55,7 è vicino alle medie mobili e i flussi in uscita dagli ETF su SOL sembrano rallentare, il che potrebbe favorire un recupero verso i target di rialzo citati nelle notizie.
 23/12 00:46:07 INFO       ribassista: Il prezzo è sotto sia la media a 10 giorni (56,63) sia quella a 30 giorni (56,20), le notizie sono miste e negative (un drenaggio di 260K su un lender e la vendita di 4M di SOL da parte di SOL Strategies), e il punteggio complessivo è quasi neutro.
 23/12 00:46:07 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto entrambe le medie mobili, il sentiment è quasi neutro con notizie negative rilevanti e la volatilità giornaliera (ATR 0,49, circa lo 0,9%) non offre un rapporto rischio/rendimento chiaro per un acquisto spot.
+23/12 01:01:15 INFO    === veloce (SOL-EUR) ===
+23/12 01:01:15 INFO    Prezzo 55.4300 | medie 56.4289/56.2771 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.5s
+23/12 01:01:19 INFO       rialzista: Il prezzo di 55,43 è sotto entrambe le medie mobili, quindi potrebbe trattarsi di un ritracciamento temporaneo in cui acquistare a sconto rispetto alla media a 10 giorni di 56,43.
+23/12 01:01:19 INFO       ribassista: Il prezzo è sotto la media a 10 giorni e quella a 30 giorni, con un punteggio delle notizie pari a zero e nessun titolo a sostegno, quindi il trend di breve periodo resta debole.
+23/12 01:01:19 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore dell'acquisto sono deboli: il prezzo è sotto entrambe le medie mobili, non ci sono notizie di supporto e il dato di volatilità non giustifica un ingresso con questo quadro.
