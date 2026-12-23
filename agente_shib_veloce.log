@@ -21047,3 +21047,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 20:31:21 INFO       (-0.3 r1.0 claude) Shiba Inu exchange reserves topped 85 trillion SHIB, about 14.4% of circulating supply, as trading volumes rem
 23/12 20:31:21 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Reserves Surpass 85 Trillion SHIB - Cointribune
 23/12 20:31:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 20:46:03 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 20:46:03 INFO    Prezzo 2.97e-06 | medie 2.96222e-06/2.98286e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+23/12 20:46:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
