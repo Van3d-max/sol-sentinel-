@@ -5596,3 +5596,9 @@
 23/12 15:01:28 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
 23/12 15:01:28 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
 23/12 15:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 15:59:07 INFO    === btc_lento (BTC-EUR) ===
+23/12 15:59:08 INFO    Prezzo 43625.96 | medie 42805.11/47170.41 trend GIU | notizie -0.09 su 28 (0 nuove, 0 da Claude) | 0.2s
+23/12 15:59:08 INFO       (-0.4 r1.0 claude) Bitcoin short squeeze faded as spot sellers took the lead
+23/12 15:59:08 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
+23/12 15:59:08 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
+23/12 15:59:08 INFO    -> ATTENDI: trend giornaliero non rialzista

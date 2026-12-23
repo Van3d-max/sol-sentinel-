@@ -6616,3 +6616,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:01:26 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
 23/12 15:01:26 INFO       (+0.3 r0.6 claude) Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027 - Investing.com
 23/12 15:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 15:59:00 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 15:59:01 INFO    Trend superiore (ONE_DAY): GIU
+23/12 15:59:01 INFO    Prezzo 1404.15 | medie 1424.20/1397.41 trend SU | notizie +0.11 su 2 (0 nuove, 0 da Claude) | 0.4s
+23/12 15:59:01 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+23/12 15:59:01 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 15:59:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

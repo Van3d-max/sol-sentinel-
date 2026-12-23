@@ -7696,3 +7696,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:01:24 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
 23/12 15:01:24 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
 23/12 15:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 15:58:50 INFO    === lenta (SOL-EUR) ===
+23/12 15:58:50 INFO    Prezzo 54.6900 | medie 53.6000/58.0073 trend GIU | notizie -0.07 su 4 (1 nuove, 1 da Claude) | 0.1s
+23/12 15:58:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 15:58:50 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
+23/12 15:58:50 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+23/12 15:58:50 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -20948,3 +20948,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:45:58 INFO       (-0.3 r0.9 claude) Shiba Inu: Shibarium Explorer Still Down: Connectivity Error or Temporary Outage? - Cryptonews.net
 23/12 15:45:58 INFO       (+0.3 r0.9 claude) Shiba Inu’s Shibarium Clears First Gasless SHIB Payment for AI Agents via x402 - TradingView
 23/12 15:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 15:59:27 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 15:59:27 INFO    Prezzo 2.95e-06 | medie 2.98111e-06/2.98667e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+23/12 15:59:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
