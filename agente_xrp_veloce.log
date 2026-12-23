@@ -21785,3 +21785,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 21:14:16 INFO       (+0.2 r1.0 claude) XRP's 2027 Bull Case Rests on Liquidity and $7 Target, Analyst Says - BigGo Finance
 23/12 21:14:16 INFO       (+0.4 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato
 23/12 21:14:16 INFO    -> ATTENDI: obiettivo +1.13% sotto il minimo +2.20% (commissioni)
+23/12 21:31:14 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 21:31:14 INFO    Prezzo 0.7204 | medie 0.722222/0.719852 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
+23/12 21:31:14 INFO       (+0.0 r1.0 claude) XRP has $52 million in Christmas options and just $206,000 for New Year’s Day
+23/12 21:31:14 INFO    -> ATTENDI: obiettivo +1.19% sotto il minimo +2.20% (commissioni)
