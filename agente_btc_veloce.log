@@ -22486,3 +22486,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 18:01:26 INFO       (-0.4 r0.9 claude) Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report
 23/12 18:01:26 INFO       (-0.3 r0.7 claude) China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs
 23/12 18:01:26 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+23/12 18:15:55 INFO    === btc_veloce (BTC-EUR) ===
+23/12 18:15:55 INFO    Prezzo 43888.42 | medie 43864.48/43817.31 trend SU | notizie -0.16 su 106 (9 nuove, 9 da Claude) | 0.2s
+23/12 18:15:55 INFO       (-0.6 r0.9 claude) Bitcoin down 60% from its record high, faces a historic back-to-back annual loss - MarketWatch
+23/12 18:15:55 INFO       (-0.6 r0.9 claude) Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News
+23/12 18:15:55 INFO       (-0.5 r1.0 claude) Bitcoin trades near $47K as US inflation fuels rate hike expectations - TradingView
+23/12 18:15:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
