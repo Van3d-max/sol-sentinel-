@@ -21471,3 +21471,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 07:01:28 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 23/12 07:01:28 INFO       (+0.2 r0.8 claude) Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market? - Coinpaper
 23/12 07:01:28 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+23/12 07:16:15 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 07:16:15 INFO    Prezzo 0.7177 | medie 0.715833/0.714938 trend SU | notizie +0.01 su 39 (1 nuove, 1 da Claude) | 0.1s
+23/12 07:16:15 INFO       (+0.5 r0.3 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Be
+23/12 07:16:15 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+23/12 07:16:15 INFO       (+0.2 r0.8 claude) Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market? - Coinpaper
+23/12 07:16:15 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
