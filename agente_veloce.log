@@ -29793,3 +29793,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 09:01:21 INFO    Prezzo 55.1500 | medie 55.1911/54.9243 trend SU | notizie +0.16 su 1 (1 nuove, 1 da Claude) | 0.2s
 23/12 09:01:21 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
 23/12 09:01:21 INFO    -> ATTENDI: obiettivo +1.46% sotto il minimo +2.20% (commissioni)
+23/12 09:15:53 INFO    === veloce (SOL-EUR) ===
+23/12 09:15:53 INFO    Prezzo 55.2400 | medie 55.2422/54.9590 trend SU | notizie +0.13 su 46 (2 nuove, 2 da Claude) | 0.3s
+23/12 09:15:53 INFO       (+0.3 r0.7 claude) Circle estimates show faster USDC Gateway deposit confirmations on Solana than on Base - PrimeXBT
+23/12 09:15:53 INFO       (+0.3 r0.7 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments - CryptoSlate
+23/12 09:15:53 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
+23/12 09:15:53 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)
