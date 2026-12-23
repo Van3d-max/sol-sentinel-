@@ -22281,3 +22281,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 14:01:24 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
 23/12 14:01:24 INFO       (-0.5 r0.6 claude) Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals - FinanceFeeds
 23/12 14:01:24 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+23/12 14:15:55 INFO    === eth_veloce (ETH-EUR) ===
+23/12 14:15:55 INFO    Prezzo 1414.64 | medie 1420.64/1420.45 trend SU | notizie +0.03 su 75 (1 nuove, 1 da Claude) | 0.1s
+23/12 14:15:55 INFO       (-0.3 r0.9 claude) Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT
+23/12 14:15:55 INFO       (+0.3 r1.0 claude) Bitmine, Coinbase, Kraken and BNY Form Alliance to Protect Ethereum From Quantum Attacks - FinanceFeeds
+23/12 14:15:55 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
+23/12 14:15:55 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
