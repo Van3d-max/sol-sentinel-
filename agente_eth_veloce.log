@@ -22328,3 +22328,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:59:00 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 23/12 15:59:00 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 23/12 15:59:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 16:15:56 INFO    === eth_veloce (ETH-EUR) ===
+23/12 16:15:56 INFO    Prezzo 1405.16 | medie 1403.17/1413.23 trend GIU | notizie +0.02 su 74 (4 nuove, 4 da Claude) | 0.5s
+23/12 16:15:56 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
+23/12 16:15:56 INFO       (-0.3 r0.9 claude) Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT
+23/12 16:15:56 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
+23/12 16:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
