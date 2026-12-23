@@ -20659,3 +20659,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 02:16:38 INFO       rialzista: Il prezzo di SHIB è molto basso (2,99e-06), quindi un piccolo movimento in valore assoluto può tradursi in un guadagno percentuale rilevante se il trend si confermasse.
 23/12 02:16:38 INFO       ribassista: I dati sono incompleti: medie mobili, ATR e punteggio notizie sono tutti a zero e non ci sono titoli recenti, quindi non esiste alcuna base per valutare direzione, volatilità o rischio.
 23/12 02:16:38 INFO    -> BLOCCATO DAL DIBATTITO: Con medie mobili, ATR e punteggio notizie pari a zero e senza titoli recenti, il segnale non è affidabile e il rischio non può essere quantificato, quindi l'acquisto spot di SHIB va respinto.
+23/12 02:31:10 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 02:31:10 INFO    Prezzo 2.99e-06 | medie 3.03e-06/2.95952e-06 trend SU | notizie -0.01 su 5 (0 nuove, 0 da Claude) | 0.1s
+23/12 02:31:10 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
+23/12 02:31:10 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
+23/12 02:31:10 INFO       (+0.0 r0.9 claude) Shiba Inu price Today at 9:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+23/12 02:31:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
