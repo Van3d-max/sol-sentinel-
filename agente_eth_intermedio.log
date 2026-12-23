@@ -6567,3 +6567,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:01:34 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
 23/12 08:01:34 INFO       (+0.2 r1.0 claude) Ethereum Backs EIP-8558 ‘PQ Orbit,’ Giving Top 1% of Validators Finality Power to Counter Quantum Threat - blo
 23/12 08:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 09:01:23 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 09:01:24 INFO    Trend superiore (ONE_DAY): GIU
+23/12 09:01:24 INFO    Prezzo 1421.73 | medie 1411.07/1395.37 trend SU | notizie +0.00 su 80 (1 nuove, 1 da Claude) | 0.4s
+23/12 09:01:24 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 09:01:24 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 09:01:24 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
+23/12 09:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

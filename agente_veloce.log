@@ -29789,3 +29789,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:45:52 INFO       (+0.3 r0.9 claude) Solana targets Asia with key deals – Can SOL turn RWA growth into gains? - AMBCrypto
 23/12 08:45:52 INFO       (-0.3 r0.9 claude) SOL Strategies Sells 70,000 Solana (SOL) for $4M to Pay Down Debt - Cryptonews.net
 23/12 08:45:52 INFO    -> ATTENDI: obiettivo +1.50% sotto il minimo +2.20% (commissioni)
+23/12 09:01:21 INFO    === veloce (SOL-EUR) ===
+23/12 09:01:21 INFO    Prezzo 55.1500 | medie 55.1911/54.9243 trend SU | notizie +0.16 su 1 (1 nuove, 1 da Claude) | 0.2s
+23/12 09:01:21 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
+23/12 09:01:21 INFO    -> ATTENDI: obiettivo +1.46% sotto il minimo +2.20% (commissioni)

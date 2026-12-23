@@ -5601,3 +5601,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:01:34 INFO       (-0.4 r1.0 claude) Ethereum Price Prediction 2027: Could ETH Fall Another 22% Before February? - CryptoRank
 23/12 08:01:34 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 23/12 08:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 09:01:24 INFO    === eth_lento (ETH-EUR) ===
+23/12 09:01:24 INFO    Prezzo 1421.73 | medie 1370.60/1414.08 trend GIU | notizie +0.05 su 92 (1 nuove, 1 da Claude) | 0.1s
+23/12 09:01:24 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 09:01:24 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 09:01:24 INFO       (+0.5 r1.0 claude) Why Is Ethereum Price Up Today? - Coinpedia
+23/12 09:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista

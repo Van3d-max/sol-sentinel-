@@ -21511,3 +21511,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:45:56 INFO       (-0.1 r0.3 claude) Bitcoin Pulls Back After 6% Bounce; ETH, XRP Hold - TradingPedia
 23/12 08:45:56 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
 23/12 08:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+23/12 09:01:25 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 09:01:25 INFO    Prezzo 0.7198 | medie 0.721244/0.718019 trend SU | notizie -0.00 su 37 (0 nuove, 0 da Claude) | 0.2s
+23/12 09:01:25 INFO       (+0.5 r0.3 claude) Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects ‘Brand New’ Bull Market in 2027: Scaramucci Sa - Be
+23/12 09:01:25 INFO       (-0.1 r0.3 claude) Bitcoin Pulls Back After 6% Bounce; ETH, XRP Hold - TradingPedia
+23/12 09:01:25 INFO       (-0.3 r1.0 claude) Why Do XRP’s Recent Rallies Keep Failing? - 24/7 Wall St.
+23/12 09:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

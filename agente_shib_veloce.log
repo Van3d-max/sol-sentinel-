@@ -20798,3 +20798,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 08:45:57 INFO    === shib_veloce (SHIB-EUR) ===
 23/12 08:45:57 INFO    Prezzo 3e-06 | medie 2.98333e-06/2.99143e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 23/12 08:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 09:01:27 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 09:01:27 INFO    Prezzo 3e-06 | medie 2.98333e-06/2.99143e-06 trend GIU | notizie +0.16 su 4 (1 nuove, 1 da Claude) | 0.2s
+23/12 09:01:27 INFO       (+0.3 r0.9 claude) Shiba Inu (SHIB) Price Prediction: SHIB rebounds 3.23% as low-volume recovery meets December catalyst chatter 
+23/12 09:01:27 INFO       (-0.1 r0.9 claude) If Shiba Inu’s Ecosystem Grows, Does SHIB Actually Benefit? - 24/7 Wall St.
+23/12 09:01:27 INFO       (+0.0 r0.6 claude) Dogecoin vs Shiba Inu | Blockworks Intel - Blockworks
+23/12 09:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
