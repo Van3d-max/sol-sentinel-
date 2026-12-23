@@ -21670,3 +21670,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 16:16:03 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
 23/12 16:16:03 INFO       (+0.3 r0.9 claude) XRP News Today: XRP Holders Can Now Trade 47 Tokenized Stocks - Coinpaper
 23/12 16:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 16:31:18 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 16:31:19 INFO    Prezzo 0.7124 | medie 0.7108/0.713548 trend GIU | notizie -0.08 su 34 (1 nuove, 1 da Claude) | 0.3s
+23/12 16:31:19 INFO       (-0.3 r1.0 claude) Ripple Price Analysis: XRP Consolidation Drags On as Buyers Fail to Take Control - CryptoPotato
+23/12 16:31:19 INFO       (-0.6 r1.0 claude) XRP falls 19% in a month as sellers take the lead on Binance - PrimeXBT
+23/12 16:31:19 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
+23/12 16:31:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

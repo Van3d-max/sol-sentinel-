@@ -22334,3 +22334,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 16:15:56 INFO       (-0.3 r0.9 claude) Ethereum Rallies Stall Below $1,590 Three Times in Four Days - PrimeXBT
 23/12 16:15:56 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
 23/12 16:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 16:31:14 INFO    === eth_veloce (ETH-EUR) ===
+23/12 16:31:14 INFO    Prezzo 1405.96 | medie 1402.47/1412.69 trend GIU | notizie +0.10 su 2 (0 nuove, 0 da Claude) | 0.3s
+23/12 16:31:14 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+23/12 16:31:14 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
+23/12 16:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
