@@ -5602,3 +5602,9 @@
 23/12 15:59:08 INFO       (-0.5 r0.8 claude) China takes another swing at Bitcoin mining, this time targets rig production
 23/12 15:59:08 INFO       (+0.5 r0.6 claude) Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
 23/12 15:59:08 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 17:01:25 INFO    === btc_lento (BTC-EUR) ===
+23/12 17:01:25 INFO    Prezzo 43791.67 | medie 42805.11/47170.41 trend GIU | notizie -0.04 su 117 (3 nuove, 3 da Claude) | 0.2s
+23/12 17:01:25 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes - CoinDesk
+23/12 17:01:25 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update - Moomoo
+23/12 17:01:25 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Price Up Today? BTC Jumps 5% as Short Sellers Lose $198 Million - Coinpedia
+23/12 17:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

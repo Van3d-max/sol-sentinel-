@@ -5514,3 +5514,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:59:18 INFO    === xrp_lento (XRP-EUR) ===
 23/12 15:59:18 INFO    Prezzo 0.7131 | medie 0.71349/0.765113 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 23/12 15:59:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 17:01:28 INFO    === xrp_lento (XRP-EUR) ===
+23/12 17:01:28 INFO    Prezzo 0.7135 | medie 0.71349/0.765113 trend GIU | notizie -0.05 su 59 (2 nuove, 2 da Claude) | 0.1s
+23/12 17:01:28 INFO       (-0.6 r1.0 claude) XRP falls 19% in a month as sellers take the lead on Binance - PrimeXBT
+23/12 17:01:28 INFO       (+0.4 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoPotato
+23/12 17:01:28 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
+23/12 17:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -6622,3 +6622,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 15:59:01 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 23/12 15:59:01 INFO       (+0.5 r0.9 claude) BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 23/12 15:59:01 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 17:01:22 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 17:01:22 INFO    Trend superiore (ONE_DAY): GIU
+23/12 17:01:22 INFO    Prezzo 1407.36 | medie 1424.38/1398.19 trend SU | notizie +0.02 su 74 (0 nuove, 0 da Claude) | 0.3s
+23/12 17:01:22 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
+23/12 17:01:22 INFO       (-0.4 r0.9 claude) Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Be
+23/12 17:01:22 INFO       (+0.3 r1.0 claude) Ethereum price gains nearly 8% in a week, but $1,600 stays out of reach - Crypto News
+23/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
