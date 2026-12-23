@@ -6577,3 +6577,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 15:45:55 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update - Moomoo
 23/12 15:45:55 INFO       (-0.6 r0.9 claude) Bitcoin ETFs are on track for their first year of net outflows - Yahoo Finance
 23/12 15:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 16:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+23/12 16:45:56 INFO    Trend superiore (ONE_DAY): GIU
+23/12 16:45:56 INFO    Prezzo 43810.74 | medie 44241.60/43018.36 trend SU | notizie -0.05 su 100 (2 nuove, 2 da Claude) | 0.4s
+23/12 16:45:56 INFO       (-0.7 r1.0 claude) Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes - CoinDesk
+23/12 16:45:56 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $47,000 After Stronger-Than-Expected U.S. Inflation Data -- Update - Moomoo
+23/12 16:45:56 INFO       (-0.5 r0.9 claude) Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ - TradingView
+23/12 16:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
