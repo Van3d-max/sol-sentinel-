@@ -6598,3 +6598,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 18:46:14 INFO       (-0.6 r0.9 claude) Bitcoin down 60% from its record high, faces a historic back-to-back annual loss - MarketWatch
 23/12 18:46:14 INFO       (-0.6 r0.9 claude) Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News
 23/12 18:46:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 19:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+23/12 19:45:55 INFO    Trend superiore (ONE_DAY): GIU
+23/12 19:45:55 INFO    Prezzo 44091.57 | medie 44108.32/43122.35 trend SU | notizie -0.18 su 104 (0 nuove, 0 da Claude) | 0.3s
+23/12 19:45:55 INFO       (-0.6 r0.9 claude) Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data
+23/12 19:45:55 INFO       (-0.5 r1.0 claude) Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 - Seeking Alpha
+23/12 19:45:55 INFO       (-0.6 r0.9 claude) Bitcoin down 60% from its record high, faces a historic back-to-back annual loss - MarketWatch
+23/12 19:45:55 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
