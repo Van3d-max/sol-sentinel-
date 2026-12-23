@@ -6643,3 +6643,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 19:01:24 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
 23/12 19:01:24 INFO       (-0.4 r0.9 claude) Eric Trump Said 'You Can Thank Me Later' Hours After $186M Ethereum Payout to Trump-Linked Wallets, ProPu - Be
 23/12 19:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 20:01:17 INFO    === eth_intermedio (ETH-EUR) ===
+23/12 20:01:17 INFO    Trend superiore (ONE_DAY): GIU
+23/12 20:01:17 INFO    Prezzo 1421.17 | medie 1419.25/1400.17 trend SU | notizie +0.08 su 74 (2 nuove, 2 da Claude) | 0.3s
+23/12 20:01:17 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
+23/12 20:01:17 INFO       (+0.4 r0.9 claude) Ethereum Outperforms Bitcoin as U.S. Spot Fund Flows Diverge and Lending Apps Withstand Crash - TipRanks
+23/12 20:01:17 INFO       (-0.5 r0.9 claude) Ethereum (ETH) Weekly Forecast: High Inflation Should Push ETH Back to $1.2K - FXEmpire
+23/12 20:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
