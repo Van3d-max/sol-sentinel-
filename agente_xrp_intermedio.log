@@ -6495,3 +6495,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 14:01:26 INFO    Prezzo 0.7105 | medie 0.717425/0.706284 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 23/12 14:01:26 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
 23/12 14:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 15:01:29 INFO    === xrp_intermedio (XRP-EUR) ===
+23/12 15:01:29 INFO    Trend superiore (ONE_DAY): GIU
+23/12 15:01:29 INFO    Prezzo 0.7127 | medie 0.71827/0.706388 trend SU | notizie -0.07 su 32 (0 nuove, 0 da Claude) | 0.3s
+23/12 15:01:29 INFO       (-0.6 r1.0 claude) XRP falls 19% in a month as sellers take the lead on Binance - PrimeXBT
+23/12 15:01:29 INFO       (-0.5 r1.0 claude) XRP price news: What next as Ripple-linked token falls 19% in a month - CoinDesk
+23/12 15:01:29 INFO       (+0.3 r0.9 claude) XRP News Today: XRP Holders Can Now Trade 47 Tokenized Stocks - Coinpaper
+23/12 15:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

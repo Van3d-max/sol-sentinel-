@@ -29928,3 +29928,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 14:45:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
 23/12 14:45:50 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price - CryptoSlate
 23/12 14:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 15:01:23 INFO    === veloce (SOL-EUR) ===
+23/12 15:01:23 INFO    Prezzo 55.0200 | medie 55.0033/55.1519 trend GIU | notizie -0.08 su 3 (0 nuove, 0 da Claude) | 0.2s
+23/12 15:01:23 INFO       (-0.6 r0.8 claude) SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+23/12 15:01:23 INFO       (+0.3 r0.6 claude) Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
+23/12 15:01:23 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+23/12 15:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
