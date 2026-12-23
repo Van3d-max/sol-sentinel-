@@ -22198,3 +22198,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 06:01:26 INFO       (+0.5 r0.9 claude) Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Investing.com
 23/12 06:01:26 INFO       (+0.5 r0.8 claude) Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News
 23/12 06:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 06:15:55 INFO    === btc_veloce (BTC-EUR) ===
+23/12 06:15:55 INFO    Prezzo 44096.85 | medie 44099.13/44069.81 trend SU | notizie +0.16 su 107 (3 nuove, 3 da Claude) | 0.2s
+23/12 06:15:55 INFO       (+0.6 r1.0 claude) On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry - Yahoo Financ
+23/12 06:15:55 INFO       (+0.3 r1.0 claude) Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch - Cryptonews.net
+23/12 06:15:55 INFO       (+0.5 r0.9 claude) Bitcoin rallies above $49,000 as Anthropic research eases quantum fears - Investing.com
+23/12 06:15:55 INFO    -> ATTENDI: obiettivo +1.57% sotto il minimo +2.20% (commissioni)
