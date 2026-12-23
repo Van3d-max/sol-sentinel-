@@ -6426,3 +6426,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 03:01:34 INFO       (-0.3 r0.9 claude) XRP Price Forecast: Prediction Markets Turn Bearish on a $2 Recovery in 2027 - Coinpaper
 23/12 03:01:34 INFO       (+0.1 r0.8 claude) Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market? - Cryptonews.net
 23/12 03:01:34 INFO    -> ATTENDI: trend orario non rialzista
+23/12 04:02:00 INFO    === xrp_intermedio (XRP-EUR) ===
+23/12 04:02:00 INFO    Trend superiore (ONE_DAY): GIU
+23/12 04:02:00 INFO    Prezzo 0.7131 | medie 0.705635/0.705846 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
+23/12 04:02:00 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
+23/12 04:02:00 INFO    -> ATTENDI: trend orario non rialzista

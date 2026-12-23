@@ -6410,3 +6410,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 03:01:31 INFO    Trend superiore (ONE_DAY): GIU
 23/12 03:01:31 INFO    Prezzo 55.1500 | medie 54.4950/54.3032 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.5s
 23/12 03:01:31 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+23/12 04:01:34 INFO    === intermedio (SOL-EUR) ===
+23/12 04:01:34 INFO    Trend superiore (ONE_DAY): GIU
+23/12 04:01:34 INFO    Prezzo 54.6200 | medie 54.5590/54.2894 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+23/12 04:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

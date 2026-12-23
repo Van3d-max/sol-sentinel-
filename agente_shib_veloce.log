@@ -20694,3 +20694,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 03:45:58 INFO       (-0.6 r0.6 claude) Bitcoin Coils in Descending Triangle Awaiting Breakout, Shiba Inu Weighed Down by 85 Trillion Token Sell Press
 23/12 03:45:58 INFO       (+0.0 r0.9 claude) Shiba Inu price Today at 9:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 23/12 03:45:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+23/12 04:02:10 INFO    === shib_veloce (SHIB-EUR) ===
+23/12 04:02:10 INFO    Prezzo 2.97e-06 | medie 3.02444e-06/2.96286e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+23/12 04:02:13 INFO       rialzista: Il prezzo di SHIB (2,97e-06) potrebbe risalire se il sentiment di mercato per le memecoin migliorasse, anche se i dati disponibili non lo dimostrano.
+23/12 04:02:13 INFO       ribassista: Con medie mobili, ATR e punteggio notizie tutti a zero e nessuna notizia disponibile, non c'è alcuna base dati per stimare rischio o direzione, e SHIB è un asset molto volatile e speculativo.
+23/12 04:02:13 INFO    -> BLOCCATO DAL DIBATTITO: I dati di mercato sono incompleti (media10, media30, ATR e punteggio notizie pari a zero, nessun titolo disponibile), quindi l'evidenza è insufficiente per valutare il rischio di un acquisto spot su un asset altamente volatile.

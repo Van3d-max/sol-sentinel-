@@ -7631,3 +7631,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 03:01:31 INFO    Prezzo 55.1500 | medie 53.6000/58.0073 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
 23/12 03:01:31 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
 23/12 03:01:31 INFO    -> ATTENDI: trend giornaliero non rialzista
+23/12 04:01:34 INFO    === lenta (SOL-EUR) ===
+23/12 04:01:34 INFO    Prezzo 54.6200 | medie 53.6000/58.0073 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
+23/12 04:01:34 INFO       (+0.1 r0.8 claude) BlackRock, VanEck funds rank highest in Solana token risk assessment
+23/12 04:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista
