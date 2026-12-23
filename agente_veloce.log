@@ -29630,3 +29630,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 01:01:19 INFO       rialzista: Il prezzo di 55,43 è sotto entrambe le medie mobili, quindi potrebbe trattarsi di un ritracciamento temporaneo in cui acquistare a sconto rispetto alla media a 10 giorni di 56,43.
 23/12 01:01:19 INFO       ribassista: Il prezzo è sotto la media a 10 giorni e quella a 30 giorni, con un punteggio delle notizie pari a zero e nessun titolo a sostegno, quindi il trend di breve periodo resta debole.
 23/12 01:01:19 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore dell'acquisto sono deboli: il prezzo è sotto entrambe le medie mobili, non ci sono notizie di supporto e il dato di volatilità non giustifica un ingresso con questo quadro.
+23/12 01:15:47 INFO    === veloce (SOL-EUR) ===
+23/12 01:15:47 INFO    Prezzo 55.2600 | medie 56.1589/56.3314 trend GIU | notizie +0.08 su 47 (0 nuove, 0 da Claude) | 0.2s
+23/12 01:15:47 INFO       (+0.4 r1.0 claude) Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix - Tr
+23/12 01:15:47 INFO       (-0.2 r0.6 claude) Solana Lender Lavarage Vows Full Payouts to Outside Stakers After $260K Drain - BigGo Finance
+23/12 01:15:47 INFO       (-0.4 r0.7 claude) SOL Strategies sells $4M in SOL as debt exceeds treasury holdings - Protos | Informed crypto news
+23/12 01:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
