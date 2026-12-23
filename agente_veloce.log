@@ -30072,3 +30072,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 20:45:57 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
 23/12 20:45:57 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
 23/12 20:45:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+23/12 21:01:14 INFO    === veloce (SOL-EUR) ===
+23/12 21:01:14 INFO    Prezzo 55.5300 | medie 55.5989/55.3552 trend SU | notizie -0.07 su 43 (1 nuove, 1 da Claude) | 0.2s
+23/12 21:01:14 INFO       (-0.3 r0.9 claude) Solana remains below all three daily averages as RSI improves to 45.5 - Cryptonews.net
+23/12 21:01:14 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
+23/12 21:01:14 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
+23/12 21:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
