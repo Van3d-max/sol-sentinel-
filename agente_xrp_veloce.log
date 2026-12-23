@@ -21569,3 +21569,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 11:31:07 INFO    Prezzo 0.7159 | medie 0.719356/0.720114 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 23/12 11:31:07 INFO       (+0.0 r0.6 claude) Flare’s 148 million XRP vault reveals why backing and liquidity are different
 23/12 11:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 11:46:00 INFO    === xrp_veloce (XRP-EUR) ===
+23/12 11:46:00 INFO    Prezzo 0.7159 | medie 0.718933/0.720029 trend GIU | notizie -0.03 su 36 (2 nuove, 2 da Claude) | 0.2s
+23/12 11:46:00 INFO       (-0.3 r1.0 claude) Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto
+23/12 11:46:00 INFO       (-0.5 r0.4 claude) Crypto Today: BTC, ETH and XRP pull back following Anthropic’s AI quantum-security research - FXStreet
+23/12 11:46:00 INFO       (+0.2 r1.0 claude) One of XRP Ledger's Burn Metrics Surges 1,953% - TradingView
+23/12 11:46:00 INFO    -> ATTENDI: trend 15 minuti non rialzista

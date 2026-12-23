@@ -22221,3 +22221,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 11:31:06 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
 23/12 11:31:06 INFO       (-0.1 r0.4 claude) Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down
 23/12 11:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 11:45:56 INFO    === eth_veloce (ETH-EUR) ===
+23/12 11:45:57 INFO    Prezzo 1419.86 | medie 1419.76/1422.86 trend GIU | notizie -0.05 su 78 (1 nuove, 1 da Claude) | 0.2s
+23/12 11:45:57 INFO       (-0.4 r1.0 claude) Why is Ethereum poised for extended correction below $1,500? - FXStreet
+23/12 11:45:57 INFO       (-0.5 r1.0 claude) 3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - BeInCrypto
+23/12 11:45:57 INFO       (-0.6 r0.9 claude) Ross Gerber Goes Bearish on Ethereum After Tom Lee’s BitMine Stops Buying: ‘Nothing to Hold ETH Up Any Longer’
+23/12 11:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
