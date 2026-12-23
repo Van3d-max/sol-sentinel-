@@ -30114,3 +30114,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 22:31:04 INFO       (+0.3 r0.8 claude) Anthropic Cites Solana’s Quantumglow Design in Latest Research - Cryptonews.net
 23/12 22:31:04 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
 23/12 22:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+23/12 22:45:50 INFO    === veloce (SOL-EUR) ===
+23/12 22:45:50 INFO    Prezzo 55.2300 | medie 55.3089/55.4576 trend GIU | notizie +0.06 su 43 (1 nuove, 1 da Claude) | 0.2s
+23/12 22:45:50 INFO       (+0.3 r0.9 claude) Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS
+23/12 22:45:50 INFO       (+0.3 r0.8 claude) Anthropic Cites Solana’s Quantumglow Design in Latest Research - Cryptonews.net
+23/12 22:45:50 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
+23/12 22:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
