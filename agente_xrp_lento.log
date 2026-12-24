@@ -5658,3 +5658,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 18:01:25 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
 24/12 18:01:25 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
 24/12 18:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 19:01:19 INFO    === xrp_lento (XRP-EUR) ===
+24/12 19:01:19 INFO    Prezzo 0.7494 | medie 0.71319/0.76058 trend GIU | notizie +0.01 su 68 (0 nuove, 0 da Claude) | 0.1s
+24/12 19:01:19 INFO       (+0.5 r1.0 claude) Why Is XRP Price Up Today? - Coinpedia
+24/12 19:01:19 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.8137) $0.8947 Upside Target on 7.4% Breakout and Q1 Quantum Vote - TradingNEW
+24/12 19:01:19 INFO       (-0.5 r0.6 claude) Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’ - www.thestreet.com
+24/12 19:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

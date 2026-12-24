@@ -23080,3 +23080,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 18:45:53 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
 24/12 18:45:53 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
 24/12 18:45:53 INFO    -> ATTENDI: notizia shock: Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
+24/12 19:01:16 INFO    === btc_veloce (BTC-EUR) ===
+24/12 19:01:16 INFO    Prezzo 45330.00 | medie 46036.87/45972.83 trend SU | notizie +0.11 su 14 (0 nuove, 0 da Claude) | 0.2s
+24/12 19:01:16 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+24/12 19:01:16 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
+24/12 19:01:16 INFO       (-0.2 r0.7 claude) UK Bitcoin holders could face trading and withdrawal delays after Dec. 31
+24/12 19:01:16 INFO    -> ATTENDI: obiettivo +2.03% sotto il minimo +2.20% (commissioni)

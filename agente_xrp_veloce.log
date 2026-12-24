@@ -22305,3 +22305,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 18:45:58 INFO       rialzista: Il prezzo (0.7499) è vicino alle medie mobili e la volatilità giornaliera contenuta (ATR 0.0062) limita le perdite potenziali, mentre le notizie recenti hanno un sentiment leggermente positivo.
 24/12 18:45:58 INFO       ribassista: Il prezzo è sotto entrambe le medie mobili (10 e 30 giorni), il punteggio delle notizie è quasi neutro (0.029), i titoli sono in gran parte promozionali e una notizia negativa sul collasso di una società legata a XRP pesa sul sentiment.
 24/12 18:45:58 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto le medie, il sentiment delle notizie è neutro e i titoli positivi sono di scarsa affidabilità, quindi non c'è un vantaggio sufficiente per giustificare l'acquisto spot.
+24/12 19:01:16 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 19:01:16 INFO    Prezzo 0.7494 | medie 0.757878/0.757 trend SU | notizie +0.03 su 61 (0 nuove, 0 da Claude) | 0.2s
+24/12 19:01:16 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.8137) $0.8947 Upside Target on 7.4% Breakout and Q1 Quantum Vote - TradingNEW
+24/12 19:01:16 INFO       (+0.5 r1.0 claude) Why Is XRP Price Up Today? - Coinpedia
+24/12 19:01:16 INFO       (-0.5 r0.6 claude) Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’ - www.thestreet.com
+24/12 19:01:19 INFO       rialzista: Il prezzo (0,7494) è sotto entrambe le medie mobili, ma i titoli recenti sono in maggioranza positivi e un eventuale rimbalzo verso la media a 10 giorni (0,7579) darebbe un guadagno contenuto.
+24/12 19:01:19 INFO       ribassista: Il prezzo è sotto le medie a 10 e 30 giorni, il sentiment delle notizie è quasi neutro (0,029), un titolo è negativo e i titoli rialzisti citano quotazioni (0,8137) incoerenti con il prezzo attuale, quindi il segnale è debole.
+24/12 19:01:19 INFO    -> BLOCCATO DAL DIBATTITO: Il trend è sotto le medie, il sentiment è neutro, le notizie sono contraddittorie e incoerenti con il prezzo di mercato, e l'ATR di 0,0061 (circa lo 0,8% al giorno) non giustifica un ingresso spot con evidenze così deboli.

@@ -6665,3 +6665,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 18:01:18 INFO       (-0.6 r0.9 claude) SOL Strategies Slashes Solana Holdings by 35% as Falling Prices Deepen Losses - CoinCodex
 24/12 18:01:18 INFO       (-0.3 r0.9 claude) Can Solana sustain gains with U.S. ETF outflows signaling reduced institutional support? - Traders Union
 24/12 18:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 19:01:12 INFO    === intermedio (SOL-EUR) ===
+24/12 19:01:12 INFO    Trend superiore (ONE_DAY): GIU
+24/12 19:01:12 INFO    Prezzo 56.1900 | medie 56.1540/55.5782 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+24/12 19:01:12 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
+24/12 19:01:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
