@@ -30621,3 +30621,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 20:31:25 INFO       (+0.2 r1.0 claude) Solana analyst identifies a $30–$50 accumulatio... - Pluang
 24/12 20:31:25 INFO       (-0.4 r0.8 claude) SOL Strategies Sells 35% of its Solana Holdings to Repay Debt - Yahoo Finance
 24/12 20:31:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 20:45:48 INFO    === veloce (SOL-EUR) ===
+24/12 20:45:49 INFO    Prezzo 56.1700 | medie 55.9844/56.7052 trend GIU | notizie -0.07 su 47 (0 nuove, 0 da Claude) | 0.2s
+24/12 20:45:49 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
+24/12 20:45:49 INFO       (+0.2 r1.0 claude) Solana analyst identifies a $30–$50 accumulatio... - Pluang
+24/12 20:45:49 INFO       (-0.4 r0.8 claude) SOL Strategies Sells 35% of its Solana Holdings to Repay Debt - Yahoo Finance
+24/12 20:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
