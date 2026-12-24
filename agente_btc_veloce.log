@@ -22972,3 +22972,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 14:16:19 INFO       (+0.4 r0.9 claude) Bitcoin’s Thursday Rise Lifts Coinbase, Strategy and Robinhood Shares - PrimeXBT
 24/12 14:16:19 INFO       (+0.4 r1.0 claude) Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
 24/12 14:16:19 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
+24/12 14:31:13 INFO    === btc_veloce (BTC-EUR) ===
+24/12 14:31:13 INFO    Prezzo 45078.83 | medie 45336.33/45227.21 trend SU | notizie +0.10 su 88 (4 nuove, 4 da Claude) | 0.3s
+24/12 14:31:13 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 14:31:13 INFO       (+0.4 r0.9 claude) Bitcoin’s Thursday Rise Lifts Coinbase, Strategy and Robinhood Shares - PrimeXBT
+24/12 14:31:13 INFO       (+0.4 r1.0 claude) Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
+24/12 14:31:13 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
