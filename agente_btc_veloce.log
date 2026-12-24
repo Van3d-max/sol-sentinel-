@@ -22918,3 +22918,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 12:01:22 INFO       (-0.4 r1.0 claude) Bitcoin on pace for first-ever back-to-back annual declines - CNBC
 24/12 12:01:22 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
 24/12 12:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+24/12 12:15:58 INFO    === btc_veloce (BTC-EUR) ===
+24/12 12:15:58 INFO    Prezzo 45112.89 | medie 45152.19/45019.55 trend SU | notizie +0.01 su 83 (3 nuove, 3 da Claude) | 0.2s
+24/12 12:15:58 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 12:15:58 INFO       (+0.5 r1.0 claude) Bitcoin climbs above $48,000 as quantum-security optimism supports crypto - Investing.com
+24/12 12:15:58 INFO       (-0.4 r1.0 claude) Bitcoin on pace for first-ever back-to-back annual declines - CNBC
+24/12 12:15:58 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)

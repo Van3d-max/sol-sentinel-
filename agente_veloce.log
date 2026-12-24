@@ -30431,3 +30431,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:01:18 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
 24/12 12:01:18 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
 24/12 12:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+24/12 12:15:54 INFO    === veloce (SOL-EUR) ===
+24/12 12:15:54 INFO    Prezzo 56.6100 | medie 56.5478/56.3757 trend SU | notizie -0.13 su 39 (2 nuove, 2 da Claude) | 0.3s
+24/12 12:15:54 INFO       (-0.5 r0.9 claude) Key facts: Solana SOL Strategies sold SOL; Virgo tokens due Jan. 12; upgrade moved to 2027 - TradingView
+24/12 12:15:54 INFO       (+0.6 r0.9 claude) Solana logged 100 million daily transactions on 86 days in 2026, up from none in 2025 - PrimeXBT
+24/12 12:15:54 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
+24/12 12:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
