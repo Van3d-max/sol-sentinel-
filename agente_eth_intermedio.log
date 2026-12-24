@@ -6747,3 +6747,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 10:01:21 INFO       (+0.4 r0.5 claude) Sberbank opens Bitcoin and Ethereum trading through its online banking service - PrimeXBT
 24/12 10:01:21 INFO       (+0.4 r0.5 claude) Russia’s largest bank Sberbank launches Bitcoin, Ethereum trading - Crypto News
 24/12 10:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 11:01:23 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 11:01:23 INFO    Trend superiore (ONE_DAY): GIU
+24/12 11:01:23 INFO    Prezzo 1462.77 | medie 1432.95/1417.39 trend SU | notizie +0.00 su 79 (1 nuove, 1 da Claude) | 0.3s
+24/12 11:01:23 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
+24/12 11:01:23 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
+24/12 11:01:23 INFO       (+0.4 r0.5 claude) Sberbank opens Bitcoin and Ethereum trading through its online banking service - PrimeXBT
+24/12 11:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

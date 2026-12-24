@@ -22888,3 +22888,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 10:46:14 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
 24/12 10:46:14 INFO       (-0.3 r1.0 claude) VanEck’s Matt Sigel Doubts Many Institutions Are Buying Bitcoin’s Bottom - PrimeXBT
 24/12 10:46:14 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
+24/12 11:01:26 INFO    === btc_veloce (BTC-EUR) ===
+24/12 11:01:26 INFO    Prezzo 45044.08 | medie 45124.18/44906.85 trend SU | notizie +0.02 su 88 (4 nuove, 4 da Claude) | 0.2s
+24/12 11:01:26 INFO       (+0.5 r1.0 claude) Bitcoin climbs above $48,000 as quantum-security optimism supports crypto - Investing.com
+24/12 11:01:26 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 11:01:26 INFO       (-0.3 r1.0 claude) VanEck’s Matt Sigel Doubts Many Institutions Are Buying Bitcoin’s Bottom - PrimeXBT
+24/12 11:01:26 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
