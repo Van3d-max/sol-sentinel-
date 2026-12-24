@@ -6745,3 +6745,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 15:45:56 INFO       (+0.5 r0.9 claude) Bitcoin Rises as AI Stocks, Softer Oil Lift Risk - Briefs Finance
 24/12 15:45:56 INFO       (-0.5 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool
 24/12 15:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 16:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+24/12 16:45:58 INFO    Trend superiore (ONE_DAY): GIU
+24/12 16:45:58 INFO    Prezzo 46492.57 | medie 44674.72/44161.64 trend SU | notizie +0.04 su 89 (7 nuove, 7 da Claude) | 0.3s
+24/12 16:45:58 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 16:45:58 INFO       (-0.6 r0.9 claude) China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk? - Benzinga
+24/12 16:45:58 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
+24/12 16:45:58 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
