@@ -23104,3 +23104,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 19:45:49 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
 24/12 19:45:49 INFO       (+0.4 r1.0 claude) Live updates: Bitcoin makes Christmas push for $50,000 - CoinDesk
 24/12 19:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 20:01:22 INFO    === btc_veloce (BTC-EUR) ===
+24/12 20:01:22 INFO    Prezzo 45063.57 | medie 45482.32/45951.13 trend GIU | notizie +0.03 su 92 (1 nuove, 1 da Claude) | 0.1s
+24/12 20:01:22 INFO       (-0.7 r1.0 claude) Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
+24/12 20:01:22 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 20:01:22 INFO       (+0.4 r1.0 claude) Live updates: Bitcoin makes Christmas push for $50,000 - CoinDesk
+24/12 20:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

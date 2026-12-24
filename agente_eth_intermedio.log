@@ -6810,3 +6810,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 19:01:15 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
 24/12 19:01:15 INFO       (+0.3 r0.9 claude) Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? - Coinpaper
 24/12 19:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 20:01:20 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 20:01:20 INFO    Trend superiore (ONE_DAY): GIU
+24/12 20:01:20 INFO    Prezzo 1428.83 | medie 1452.74/1433.48 trend SU | notizie +0.01 su 61 (0 nuove, 0 da Claude) | 0.3s
+24/12 20:01:20 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
+24/12 20:01:20 INFO       (-0.4 r1.0 claude) About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net
+24/12 20:01:20 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
+24/12 20:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

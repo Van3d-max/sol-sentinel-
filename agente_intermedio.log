@@ -6670,3 +6670,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 19:01:12 INFO    Prezzo 56.1900 | medie 56.1540/55.5782 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 24/12 19:01:12 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 24/12 19:01:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 20:01:19 INFO    === intermedio (SOL-EUR) ===
+24/12 20:01:19 INFO    Trend superiore (ONE_DAY): GIU
+24/12 20:01:19 INFO    Prezzo 55.7100 | medie 56.1750/55.6314 trend SU | notizie -0.05 su 47 (1 nuove, 1 da Claude) | 0.3s
+24/12 20:01:19 INFO       (+0.2 r1.0 claude) Solana analyst identifies a $30–$50 accumulatio... - Pluang
+24/12 20:01:19 INFO       (-0.4 r0.8 claude) SOL Strategies Sells 35% of its Solana Holdings to Repay Debt - Yahoo Finance
+24/12 20:01:19 INFO       (-0.6 r0.9 claude) SOL Strategies Slashes Solana Holdings by 35% as Falling Prices Deepen Losses - CoinCodex
+24/12 20:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
