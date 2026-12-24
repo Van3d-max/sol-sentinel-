@@ -6553,3 +6553,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 01:01:25 INFO       (+0.3 r0.9 claude) Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS
 24/12 01:01:25 INFO       (+0.3 r0.8 claude) Anthropic Cites Solana’s Quantumglow Design in Latest Research - Cryptonews.net
 24/12 01:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 02:01:14 INFO    === intermedio (SOL-EUR) ===
+24/12 02:01:14 INFO    Trend superiore (ONE_DAY): GIU
+24/12 02:01:14 INFO    Prezzo 55.2500 | medie 55.1935/54.6904 trend SU | notizie -0.00 su 3 (0 nuove, 0 da Claude) | 0.3s
+24/12 02:01:14 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+24/12 02:01:14 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+24/12 02:01:14 INFO       (+0.0 r0.7 claude) Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled
+24/12 02:01:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

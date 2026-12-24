@@ -22559,3 +22559,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 01:45:46 INFO       (-0.4 r1.0 claude) 3 Warning Signs for Ethereum as a Brutal 2026 Comes to an End - Cryptonews.net
 24/12 01:45:46 INFO       (-0.4 r1.0 claude) Genesis Creditor Ships 29,850 Ethereum (ETH) to Coinbase Prime - Cryptonews.net
 24/12 01:45:46 INFO    -> ATTENDI: notizia shock: Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Ma
+24/12 02:01:15 INFO    === eth_veloce (ETH-EUR) ===
+24/12 02:01:15 INFO    Prezzo 1432.25 | medie 1430.51/1427.18 trend SU | notizie +0.06 su 4 (0 nuove, 0 da Claude) | 0.2s
+24/12 02:01:15 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
+24/12 02:01:15 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+24/12 02:01:15 INFO       (+0.0 r0.9 claude) The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats
+24/12 02:01:15 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
