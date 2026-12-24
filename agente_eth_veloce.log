@@ -22817,3 +22817,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:31:12 INFO       (+0.2 r0.9 claude) Ethereum plans to suspend a key staking penalty in its January 26 upgrade
 24/12 12:31:12 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
 24/12 12:31:12 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+24/12 12:45:56 INFO    === eth_veloce (ETH-EUR) ===
+24/12 12:45:57 INFO    Prezzo 1463.60 | medie 1463.33/1464.11 trend GIU | notizie +0.02 su 76 (2 nuove, 2 da Claude) | 0.3s
+24/12 12:45:57 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 12:45:57 INFO       (-0.4 r0.6 claude) 8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - 
+24/12 12:45:57 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 12:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
