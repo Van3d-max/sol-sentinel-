@@ -22739,3 +22739,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 09:15:55 INFO       (+0.4 r0.5 claude) Russia’s largest bank Sberbank launches Bitcoin, Ethereum trading - Crypto News
 24/12 09:15:55 INFO       (-0.2 r1.0 claude) Ethereum supply hits record 122.33 million ETH as fee burns trail issuance - PrimeXBT
 24/12 09:15:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+24/12 09:31:11 INFO    === eth_veloce (ETH-EUR) ===
+24/12 09:31:11 INFO    Prezzo 1472.22 | medie 1461.00/1449.16 trend SU | notizie -0.01 su 77 (1 nuove, 1 da Claude) | 0.2s
+24/12 09:31:11 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
+24/12 09:31:11 INFO       (+0.4 r0.5 claude) Sberbank opens Bitcoin and Ethereum trading through its online banking service - PrimeXBT
+24/12 09:31:11 INFO       (+0.4 r0.5 claude) Russia’s largest bank Sberbank launches Bitcoin, Ethereum trading - Crypto News
+24/12 09:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
