@@ -23044,3 +23044,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 17:16:03 INFO       (+0.5 r0.9 claude) Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha
 24/12 17:16:03 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
 24/12 17:16:03 INFO    -> ATTENDI: notizia shock: Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 17:31:07 INFO    === btc_veloce (BTC-EUR) ===
+24/12 17:31:08 INFO    Prezzo 46436.68 | medie 46325.14/45834.39 trend SU | notizie +0.02 su 95 (3 nuove, 3 da Claude) | 0.2s
+24/12 17:31:08 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 17:31:08 INFO       (+0.5 r0.9 claude) Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha
+24/12 17:31:08 INFO       (-0.6 r0.9 claude) China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk? - Benzinga
+24/12 17:31:08 INFO    -> ATTENDI: notizia shock: Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
