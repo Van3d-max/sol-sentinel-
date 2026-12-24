@@ -5691,3 +5691,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 23:01:21 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 23/12 23:01:21 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
 23/12 23:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 00:01:20 INFO    === eth_lento (ETH-EUR) ===
+24/12 00:01:21 INFO    Prezzo 1429.16 | medie 1377.14/1409.47 trend GIU | notizie +0.11 su 7 (0 nuove, 0 da Claude) | 0.1s
+24/12 00:01:21 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
+24/12 00:01:21 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+24/12 00:01:21 INFO       (+0.5 r0.9 claude) Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?
+24/12 00:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -6539,3 +6539,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 23:01:19 INFO       (+0.3 r0.8 claude) Anthropic Cites Solana’s Quantumglow Design in Latest Research - Cryptonews.net
 23/12 23:01:19 INFO       (-0.4 r0.6 claude) Jed McCaleb's Stellar (XLM) Dethrones Solana for Top-3 Spot in Global RWA Market - Cryptonews.net
 23/12 23:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 00:01:19 INFO    === intermedio (SOL-EUR) ===
+24/12 00:01:19 INFO    Trend superiore (ONE_DAY): GIU
+24/12 00:01:19 INFO    Prezzo 55.4700 | medie 55.1500/54.6480 trend SU | notizie -0.03 su 41 (0 nuove, 0 da Claude) | 0.3s
+24/12 00:01:19 INFO       (-0.5 r0.9 claude) FTX Estate Moves Another 250,000 Solana to Wintermute, On-Chain Data Shows - BigGo Finance
+24/12 00:01:19 INFO       (+0.3 r0.9 claude) Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS
+24/12 00:01:19 INFO       (+0.3 r0.8 claude) Anthropic Cites Solana’s Quantumglow Design in Latest Research - Cryptonews.net
+24/12 00:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

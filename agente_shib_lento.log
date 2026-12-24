@@ -5390,3 +5390,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 23:01:24 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - Yahoo Finance
 23/12 23:01:24 INFO       (+0.4 r0.9 claude) Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone - TradingView
 23/12 23:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 00:01:25 INFO    === shib_lento (SHIB-EUR) ===
+24/12 00:01:25 INFO    Prezzo 2.97e-06 | medie 2.973e-06/3.07767e-06 trend GIU | notizie +0.06 su 12 (0 nuove, 0 da Claude) | 0.1s
+24/12 00:01:25 INFO       (+0.3 r0.9 claude) Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone - Cryptonews.net
+24/12 00:01:25 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Reserves Surpass 85 Trillion SHIB - Cointribune
+24/12 00:01:25 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - Yahoo Finance
+24/12 00:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

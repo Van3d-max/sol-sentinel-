@@ -5550,3 +5550,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 23/12 23:01:23 INFO    Prezzo 0.7224 | medie 0.71349/0.765113 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
 23/12 23:01:23 INFO       (+0.0 r1.0 claude) XRP has $52 million in Christmas options and just $206,000 for New Year’s Day
 23/12 23:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 00:01:24 INFO    === xrp_lento (XRP-EUR) ===
+24/12 00:01:24 INFO    Prezzo 0.7257 | medie 0.71319/0.76058 trend GIU | notizie -0.01 su 64 (2 nuove, 2 da Claude) | 0.1s
+24/12 00:01:24 INFO       (-0.6 r1.0 claude) XRP Falls 19% in 30 Days as Binance Spot Trading Volume Drops 41% - FinanceFeeds
+24/12 00:01:24 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 - FXEmpire
+24/12 00:01:24 INFO       (-0.3 r1.0 claude) Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto
+24/12 00:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
