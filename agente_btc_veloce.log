@@ -23062,3 +23062,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 18:01:20 INFO       (-0.2 r0.7 claude) UK Bitcoin holders could face trading and withdrawal delays after Dec. 31
 24/12 18:01:20 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
 24/12 18:01:20 INFO    -> ATTENDI: obiettivo +1.85% sotto il minimo +2.20% (commissioni)
+24/12 18:15:54 INFO    === btc_veloce (BTC-EUR) ===
+24/12 18:15:54 INFO    Prezzo 45923.05 | medie 46346.55/45965.01 trend SU | notizie -0.01 su 93 (4 nuove, 4 da Claude) | 0.1s
+24/12 18:15:54 INFO       (-0.7 r1.0 claude) Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
+24/12 18:15:54 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 18:15:54 INFO       (+0.5 r0.9 claude) Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha
+24/12 18:15:54 INFO    -> ATTENDI: notizia shock: Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
