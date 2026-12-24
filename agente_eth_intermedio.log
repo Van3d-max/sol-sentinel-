@@ -6719,3 +6719,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 06:01:24 INFO       (-0.3 r1.0 claude) Ethereum Foundation Shrinks as Security Fears and Big Holders Reshape 2026 - Briefs Finance
 24/12 06:01:24 INFO       (+0.2 r1.0 claude) Ethereum Staking Deposits Rise Despite Fewer Validators, With 1.53 Million ETH Awaiting Consolidation - bloomi
 24/12 06:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 07:01:18 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 07:01:19 INFO    Trend superiore (ONE_DAY): GIU
+24/12 07:01:19 INFO    Prezzo 1441.10 | medie 1423.04/1409.49 trend SU | notizie +0.01 su 77 (0 nuove, 0 da Claude) | 0.4s
+24/12 07:01:19 INFO       (+0.4 r0.9 claude) Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Newswav
+24/12 07:01:19 INFO       (-0.3 r1.0 claude) Ethereum Foundation Shrinks as Security Fears and Big Holders Reshape 2026 - Briefs Finance
+24/12 07:01:19 INFO       (-0.3 r0.7 claude) Tom Lee defends $188M BitMine pay package as Ethereum losses hit $11B - Crypto News
+24/12 07:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
