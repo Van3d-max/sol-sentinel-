@@ -22780,3 +22780,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 06:16:03 INFO       (-0.5 r0.8 claude) Companies That Spent Two Years Buying Bitcoin Became Sellers -- Market Talk - Moomoo
 24/12 06:16:03 INFO       (-0.4 r1.0 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals
 24/12 06:16:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+24/12 06:31:09 INFO    === btc_veloce (BTC-EUR) ===
+24/12 06:31:09 INFO    Prezzo 44751.20 | medie 44390.58/44213.14 trend SU | notizie -0.18 su 93 (3 nuove, 3 da Claude) | 0.2s
+24/12 06:31:09 INFO       (-0.6 r0.9 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals - CryptoSlate
+24/12 06:31:09 INFO       (-0.5 r0.9 claude) Bitcoin’s Santa Rally Faces A Hurdle – Coinbase Premium Turns Negative Again As Traders Dump At A Loss - Yahoo
+24/12 06:31:09 INFO       (-0.5 r0.8 claude) Companies That Spent Two Years Buying Bitcoin Became Sellers -- Market Talk - Moomoo
+24/12 06:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
