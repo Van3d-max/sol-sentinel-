@@ -22571,3 +22571,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 02:15:51 INFO       (-0.4 r1.0 claude) Genesis Creditor Ships 29,850 Ethereum (ETH) to Coinbase Prime - Cryptonews.net
 24/12 02:15:51 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
 24/12 02:15:51 INFO    -> ATTENDI: notizia shock: Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Ma
+24/12 02:31:06 INFO    === eth_veloce (ETH-EUR) ===
+24/12 02:31:06 INFO    Prezzo 1432.77 | medie 1431.61/1428.41 trend SU | notizie +0.04 su 81 (0 nuove, 0 da Claude) | 0.1s
+24/12 02:31:06 INFO       (-0.7 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash - 深潮TechFlow
+24/12 02:31:06 INFO       (-0.4 r1.0 claude) Genesis Creditor Ships 29,850 Ethereum (ETH) to Coinbase Prime - Cryptonews.net
+24/12 02:31:06 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
+24/12 02:31:06 INFO    -> ATTENDI: notizia shock: Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Ma
