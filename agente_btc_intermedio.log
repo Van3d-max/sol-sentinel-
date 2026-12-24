@@ -6633,3 +6633,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 23/12 23:45:49 INFO       (-0.6 r0.9 claude) Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News
 23/12 23:45:49 INFO       (-0.6 r1.0 claude) Bitcoin Near $47K as US Inflation Stokes Rate-hike Odds - Briefs Finance
 23/12 23:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 00:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+24/12 00:45:54 INFO    Trend superiore (ONE_DAY): GIU
+24/12 00:45:54 INFO    Prezzo 43995.45 | medie 44043.88/43341.50 trend SU | notizie -0.13 su 93 (1 nuove, 1 da Claude) | 0.4s
+24/12 00:45:54 INFO       (-0.6 r0.9 claude) Heavy Outflows Hit US Spot Bitcoin ETFs as Ether Sees Mixed Flows - Briefs Finance
+24/12 00:45:54 INFO       (-0.6 r0.9 claude) Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News
+24/12 00:45:54 INFO       (-0.6 r1.0 claude) Bitcoin Near $47K as US Inflation Stokes Rate-hike Odds - Briefs Finance
+24/12 00:45:54 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
