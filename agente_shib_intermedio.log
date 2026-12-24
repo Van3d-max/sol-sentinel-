@@ -6391,3 +6391,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 02:01:20 INFO    Trend superiore (ONE_DAY): GIU
 24/12 02:01:20 INFO    Prezzo 2.98e-06 | medie 2.9785e-06/2.9466e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 24/12 02:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 03:01:27 INFO    === shib_intermedio (SHIB-EUR) ===
+24/12 03:01:27 INFO    Trend superiore (ONE_DAY): GIU
+24/12 03:01:27 INFO    Prezzo 2.98e-06 | medie 2.979e-06/2.9482e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+24/12 03:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

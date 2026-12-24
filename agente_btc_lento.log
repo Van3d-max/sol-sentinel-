@@ -5662,3 +5662,9 @@
 24/12 02:01:16 INFO       (-0.5 r0.8 claude) The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors
 24/12 02:01:16 INFO       (-0.5 r0.9 claude) Bitcoin trades near $47K as US inflation fuels rate hike expectations
 24/12 02:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 03:01:25 INFO    === btc_lento (BTC-EUR) ===
+24/12 03:01:25 INFO    Prezzo 44091.53 | medie 42795.95/46767.75 trend GIU | notizie -0.12 su 117 (3 nuove, 3 da Claude) | 0.2s
+24/12 03:01:25 INFO       (-0.6 r0.9 claude) Heavy Outflows Hit US Spot Bitcoin ETFs as Ether Sees Mixed Flows - Briefs Finance
+24/12 03:01:25 INFO       (-0.6 r0.9 claude) Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4% - Bitcoin News
+24/12 03:01:25 INFO       (-0.6 r0.9 claude) Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data
+24/12 03:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
