@@ -22253,3 +22253,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 17:01:26 INFO       rialzista: Il prezzo (0.7642) è sopra la media mobile a 10 periodi (0.763) e a 30 periodi (0.7498), segno di un leggero momentum rialzista, e il RLUSD in crescita del 116% suggerisce un ecosistema Ripple in espansione.
 24/12 17:01:26 INFO       ribassista: Il punteggio delle notizie è praticamente neutro (0.001), l'RSI settimanale è vicino all'ipervenduto senza conferme di inversione e il vantaggio sulle medie è minimo, quindi il segnale è debole.
 24/12 17:01:26 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è troppo debole: il prezzo supera le medie di appena lo 0,1-2%, le notizie sono neutre e contrastanti, e con ATR giornaliero di 0,006 il margine di rischio/rendimento non giustifica l'ingresso.
+24/12 17:16:04 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 17:16:04 INFO    Prezzo 0.76 | medie 0.763444/0.750895 trend SU | notizie +0.07 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 17:16:04 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 17:16:04 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
+24/12 17:16:07 INFO       rialzista: Il prezzo (0,76) resta sopra la media mobile a 30 periodi (0,7509), quindi il trend di medio periodo è ancora positivo, e le notizie sono nel complesso favorevoli.
+24/12 17:16:07 INFO       ribassista: Il prezzo è sotto la media a 10 periodi (0,7634), il punteggio delle notizie è appena positivo (0,069) e i titoli non offrono un catalizzatore concreto, con una volatilità giornaliera (ATR 0,006) che non giustifica un ingresso a rischio.
+24/12 17:16:07 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il prezzo è sotto la media a 10 periodi, il sentiment è quasi neutro e i titoli non costituiscono un catalizzatore sufficiente per giustificare un acquisto spot.

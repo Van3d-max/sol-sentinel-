@@ -23038,3 +23038,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 17:01:22 INFO       (-0.6 r0.9 claude) China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk? - Benzinga
 24/12 17:01:22 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
 24/12 17:01:22 INFO    -> ATTENDI: obiettivo +1.91% sotto il minimo +2.20% (commissioni)
+24/12 17:16:03 INFO    === btc_veloce (BTC-EUR) ===
+24/12 17:16:03 INFO    Prezzo 46478.43 | medie 46342.64/45775.83 trend SU | notizie +0.03 su 94 (7 nuove, 7 da Claude) | 0.2s
+24/12 17:16:03 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 17:16:03 INFO       (+0.5 r0.9 claude) Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha
+24/12 17:16:03 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 17:16:03 INFO    -> ATTENDI: notizia shock: Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
