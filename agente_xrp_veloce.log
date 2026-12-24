@@ -22215,3 +22215,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 15:46:02 INFO       rialzista: Il prezzo (0,7619) è sopra la media mobile a 10 periodi (0,7519) e a 30 periodi (0,7436), segnalando un trend di breve periodo positivo, e alcuni titoli sono favorevoli, come lo stablecoin da 3 miliardi di Ripple che potrebbe ottenere un'esenzione dal GENIUS Act.
 24/12 15:46:02 INFO       ribassista: Il punteggio delle notizie è praticamente neutro (0,009), i titoli sono contrastanti e il vantaggio sulle medie è modesto (circa +1,3% sulla media a 10 periodi), quindi il segnale non è abbastanza forte da giustificare l'ingresso.
 24/12 15:46:02 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore dell'acquisto sono deboli: il trend è solo leggermente positivo, il sentiment delle notizie è neutro e i titoli sono contrastanti, quindi non si giustifica un'esposizione spot senza un segnale più chiaro.
+24/12 16:01:19 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 16:01:19 INFO    Prezzo 0.7636 | medie 0.754656/0.744876 trend SU | notizie +0.08 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 16:01:19 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 16:01:19 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
+24/12 16:01:23 INFO       rialzista: Il prezzo (0.7636) si trova sopra sia la media a 10 periodi (0.7547) sia quella a 30 (0.7449), con la media breve sopra quella lunga, e le notizie restano leggermente positive, quindi il trend può proseguire.
+24/12 16:01:23 INFO       ribassista: Il punteggio notizie è quasi neutro (0.083), i titoli riguardano piani a lungo termine e un possibile esenzione normativa non immediata, mentre la distanza dalle medie è ridotta e non è definito alcuno stop-loss.
+24/12 16:01:23 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il trend è modesto, le notizie sono quasi neutre e il rischio non è contenuto da uno stop-loss, quindi l'operazione non è giustificata.

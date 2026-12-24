@@ -5787,3 +5787,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 15:01:22 INFO       (-0.5 r0.9 claude) U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ET
 24/12 15:01:22 INFO       (+0.3 r0.9 claude) Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX
 24/12 15:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 16:01:18 INFO    === eth_lento (ETH-EUR) ===
+24/12 16:01:18 INFO    Prezzo 1473.91 | medie 1377.14/1409.47 trend GIU | notizie +0.03 su 90 (0 nuove, 0 da Claude) | 0.1s
+24/12 16:01:18 INFO       (+0.5 r1.0 claude) Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague
+24/12 16:01:18 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 16:01:18 INFO       (-0.5 r0.9 claude) U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ET
+24/12 16:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

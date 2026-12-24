@@ -23008,3 +23008,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 15:45:55 INFO       (+0.5 r0.9 claude) Bitcoin Rises as AI Stocks, Softer Oil Lift Risk - Briefs Finance
 24/12 15:45:55 INFO       (-0.5 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool
 24/12 15:45:55 INFO    -> ATTENDI: obiettivo +1.92% sotto il minimo +2.20% (commissioni)
+24/12 16:01:18 INFO    === btc_veloce (BTC-EUR) ===
+24/12 16:01:19 INFO    Prezzo 46184.19 | medie 45761.28/45466.36 trend SU | notizie +0.04 su 15 (0 nuove, 0 da Claude) | 0.3s
+24/12 16:01:19 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 16:01:19 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
+24/12 16:01:19 INFO       (+0.1 r0.9 claude) Bitcoin miners could earn nearly 6% more BTC on the same power bill
+24/12 16:01:19 INFO    -> ATTENDI: obiettivo +1.98% sotto il minimo +2.20% (commissioni)
