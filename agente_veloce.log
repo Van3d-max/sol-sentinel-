@@ -30643,3 +30643,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 21:31:04 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
 24/12 21:31:04 INFO       (+0.2 r1.0 claude) Solana analyst identifies a $30–$50 accumulatio... - Pluang
 24/12 21:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 21:45:47 INFO    === veloce (SOL-EUR) ===
+24/12 21:45:48 INFO    Prezzo 56.3400 | medie 56.0944/56.4905 trend GIU | notizie +0.02 su 46 (1 nuove, 1 da Claude) | 0.2s
+24/12 21:45:48 INFO       (+0.3 r1.0 claude) Solana Price Eyes $98.1 Breakout While Holding $52.0 Support - Cryptonews.net
+24/12 21:45:48 INFO       (+0.3 r0.9 claude) Solana Price Forecast — SOL-USD ($61.76) $68.40 Upside Target on Short Squeeze and February Quantum Upgrade - 
+24/12 21:45:48 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
+24/12 21:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
