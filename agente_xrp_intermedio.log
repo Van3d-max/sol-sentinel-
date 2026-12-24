@@ -6651,3 +6651,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 14:01:23 INFO       (+0.4 r0.6 claude) Ripple's $3 Billion Stablecoin Could Get a 1-Year GENIUS Act Exemption - Benzinga
 24/12 14:01:23 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
 24/12 14:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 15:01:24 INFO    === xrp_intermedio (XRP-EUR) ===
+24/12 15:01:24 INFO    Trend superiore (ONE_DAY): GIU
+24/12 15:01:24 INFO    Prezzo 0.757 | medie 0.732095/0.720508 trend SU | notizie +0.09 su 2 (0 nuove, 0 da Claude) | 0.3s
+24/12 15:01:24 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 15:01:24 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
+24/12 15:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

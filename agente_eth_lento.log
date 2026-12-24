@@ -5781,3 +5781,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 14:01:21 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
 24/12 14:01:21 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 24/12 14:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 15:01:22 INFO    === eth_lento (ETH-EUR) ===
+24/12 15:01:22 INFO    Prezzo 1470.49 | medie 1377.14/1409.47 trend GIU | notizie +0.01 su 89 (1 nuove, 1 da Claude) | 0.1s
+24/12 15:01:22 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 15:01:22 INFO       (-0.5 r0.9 claude) U.S. Spot Ethereum ETFs Post Second Straight Day of Net Outflows; 62 Billion Won Withdrawn from BlackRock's ET
+24/12 15:01:22 INFO       (+0.3 r0.9 claude) Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX
+24/12 15:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

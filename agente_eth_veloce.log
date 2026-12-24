@@ -22871,3 +22871,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 14:46:07 INFO       (-0.2 r0.9 claude) AI | Ethereum’s Quantum-Safe Plan Could Concentrate Network Power Among Largest ETH Stakers - BitKE
 24/12 14:46:07 INFO       (-0.2 r1.0 claude) Can Ethereum close above $1,551.76 with its daily trend still bearish? - Cryptonews.net
 24/12 14:46:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 15:01:21 INFO    === eth_veloce (ETH-EUR) ===
+24/12 15:01:22 INFO    Prezzo 1470.49 | medie 1465.67/1465.30 trend SU | notizie -0.01 su 71 (1 nuove, 1 da Claude) | 0.2s
+24/12 15:01:22 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 15:01:22 INFO       (-0.2 r0.9 claude) AI | Ethereum’s Quantum-Safe Plan Could Concentrate Network Power Among Largest ETH Stakers - BitKE
+24/12 15:01:22 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 15:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
