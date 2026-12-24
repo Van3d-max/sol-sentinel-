@@ -22158,3 +22158,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 13:31:18 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
 24/12 13:31:18 INFO       (-0.2 r0.9 claude) Key facts: XRP ETF date may shift; Q4 lost $39 million; Ripple tested quantum signatures - TradingView
 24/12 13:31:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 13:45:59 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 13:45:59 INFO    Prezzo 0.7414 | medie 0.737967/0.738443 trend GIU | notizie +0.03 su 53 (2 nuove, 2 da Claude) | 0.2s
+24/12 13:45:59 INFO       (+0.5 r1.0 claude) Why is XRP rising? - FXStreet
+24/12 13:45:59 INFO       (+0.4 r0.6 claude) Ripple's $3 Billion Stablecoin Could Get a 1-Year GENIUS Act Exemption - Benzinga
+24/12 13:45:59 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
+24/12 13:45:59 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -6724,3 +6724,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 12:45:59 INFO       (+0.4 r1.0 claude) Bitcoin climbs back above $48,000 after post-PCE dip as altcoins turn green - PrimeXBT
 24/12 12:45:59 INFO       (+0.5 r1.0 claude) Bitcoin climbs above $48,000 as quantum-security optimism supports crypto - Investing.com
 24/12 12:45:59 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 13:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+24/12 13:45:57 INFO    Trend superiore (ONE_DAY): GIU
+24/12 13:45:57 INFO    Prezzo 45513.28 | medie 44410.32/43951.04 trend SU | notizie +0.04 su 86 (2 nuove, 2 da Claude) | 0.2s
+24/12 13:45:57 INFO       (+0.4 r1.0 claude) Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
+24/12 13:45:57 INFO       (+0.4 r0.9 claude) Russia's Sberbank Opens Bitcoin Trading in Its Banking App - Bitbo
+24/12 13:45:57 INFO       (+0.3 r1.0 claude) Bitcoin Rises Above $48,000 in Thin Holiday Trading --- Update - Moomoo
+24/12 13:45:57 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

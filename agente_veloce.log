@@ -30463,3 +30463,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 13:31:12 INFO    Prezzo 56.6000 | medie 56.5878/56.5457 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 24/12 13:31:12 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
 24/12 13:31:12 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+24/12 13:45:54 INFO    === veloce (SOL-EUR) ===
+24/12 13:45:54 INFO    Prezzo 56.7600 | medie 56.6078/56.5652 trend SU | notizie -0.16 su 43 (3 nuove, 3 da Claude) | 0.2s
+24/12 13:45:54 INFO       (-0.6 r0.8 claude) SOL Strategies sells $9.5M in Solana to pay down debt as prices slide - Dealroom
+24/12 13:45:54 INFO       (-0.6 r0.8 claude) SOL Strategies Sells 35% of Solana Holdings - ForkLog
+24/12 13:45:54 INFO       (-0.5 r0.9 claude) Key facts: Solana SOL Strategies sold SOL; Virgo tokens due Jan. 12; upgrade moved to 2027 - TradingView
+24/12 13:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)

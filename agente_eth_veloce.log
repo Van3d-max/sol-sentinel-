@@ -22841,3 +22841,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 13:31:13 INFO       (+0.2 r0.9 claude) Ethereum plans to suspend a key staking penalty in its January 26 upgrade
 24/12 13:31:13 INFO       (+0.0 r0.9 claude) The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats
 24/12 13:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 13:45:55 INFO    === eth_veloce (ETH-EUR) ===
+24/12 13:45:55 INFO    Prezzo 1469.16 | medie 1464.28/1466.08 trend GIU | notizie +0.01 su 76 (2 nuove, 2 da Claude) | 0.2s
+24/12 13:45:55 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 13:45:55 INFO       (-0.2 r1.0 claude) Can Ethereum close above $1,551.76 with its daily trend still bearish? - Cryptonews.net
+24/12 13:45:55 INFO       (+0.3 r0.9 claude) Bitmine Launches Ethereum Quantum Security Alliance: What It Means for ETH - WEEX
+24/12 13:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
