@@ -22846,3 +22846,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 09:01:29 INFO       (-0.6 r0.9 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals - CryptoSlate
 24/12 09:01:29 INFO       (-0.4 r0.7 claude) Gold vs Bitcoin: Ratio Breakout Favours Gold Over Bitcoin - FXEmpire
 24/12 09:01:29 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+24/12 09:15:57 INFO    === btc_veloce (BTC-EUR) ===
+24/12 09:15:57 INFO    Prezzo 45056.82 | medie 44851.78/44596.25 trend SU | notizie -0.06 su 96 (2 nuove, 2 da Claude) | 0.2s
+24/12 09:15:57 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 09:15:57 INFO       (+0.5 r1.0 claude) Bitcoin Rises Above $47,000 Ahead of Holiday Trading - marketscreener.com
+24/12 09:15:57 INFO       (-0.6 r0.9 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals - CryptoSlate
+24/12 09:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
