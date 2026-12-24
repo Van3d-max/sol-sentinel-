@@ -7871,3 +7871,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 21:01:12 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
 24/12 21:01:12 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 24/12 21:01:12 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 22:01:13 INFO    === lenta (SOL-EUR) ===
+24/12 22:01:13 INFO    Prezzo 56.3800 | medie 53.8140/57.6550 trend GIU | notizie -0.06 su 69 (0 nuove, 0 da Claude) | 0.2s
+24/12 22:01:13 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
+24/12 22:01:13 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
+24/12 22:01:13 INFO       (+0.3 r1.0 claude) Solana Price Eyes $98.1 Breakout While Holding $52.0 Support - Cryptonews.net
+24/12 22:01:13 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -30649,3 +30649,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 21:45:48 INFO       (+0.3 r0.9 claude) Solana Price Forecast — SOL-USD ($61.76) $68.40 Upside Target on Short Squeeze and February Quantum Upgrade - 
 24/12 21:45:48 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
 24/12 21:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 22:01:12 INFO    === veloce (SOL-EUR) ===
+24/12 22:01:12 INFO    Prezzo 56.3800 | medie 56.1556/56.4381 trend GIU | notizie +0.01 su 45 (0 nuove, 0 da Claude) | 0.3s
+24/12 22:01:12 INFO       (+0.3 r1.0 claude) Solana Price Eyes $98.1 Breakout While Holding $52.0 Support - Cryptonews.net
+24/12 22:01:12 INFO       (+0.3 r0.9 claude) Solana Price Forecast — SOL-USD ($61.76) $68.40 Upside Target on Short Squeeze and February Quantum Upgrade - 
+24/12 22:01:12 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
+24/12 22:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
