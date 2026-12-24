@@ -22199,3 +22199,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 15:15:56 INFO       (+0.4 r0.6 claude) Ripple's $3 Billion Stablecoin Could Get a 1-Year GENIUS Act Exemption - Benzinga
 24/12 15:15:56 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
 24/12 15:15:56 INFO    -> ATTENDI: obiettivo +2.03% sotto il minimo +2.20% (commissioni)
+24/12 15:30:33 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 15:30:33 INFO    Prezzo 0.7642 | medie 0.749444/0.742433 trend SU | notizie +0.03 su 55 (0 nuove, 0 da Claude) | 0.2s
+24/12 15:30:33 INFO       (+0.5 r1.0 claude) Why is XRP rising? - FXStreet
+24/12 15:30:33 INFO       (+0.4 r0.6 claude) Ripple's $3 Billion Stablecoin Could Get a 1-Year GENIUS Act Exemption - Benzinga
+24/12 15:30:33 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
+24/12 15:30:36 INFO       rialzista: Il prezzo (0.7642) è sopra la media a 10 giorni (0.7494) e quella a 30 giorni (0.7424), indicando un trend di breve-medio periodo positivo, e il titolo sull'aumento del prezzo e lo stablecoin di Ripple suggeriscono un possibile interesse rialzista.
+24/12 15:30:36 INFO       ribassista: Il punteggio notizie è quasi neutro (0.032), il titolo negativo parla di un possibile calo trimestrale e la distanza dalla media a 30 giorni è modesta, quindi il rialzo potrebbe non avere forza sufficiente per consolidarsi.
+24/12 15:30:36 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole e contrastante: il trend è positivo ma moderato, le notizie sono neutre con titoli in conflitto e non c'è un catalizzatore chiaro che giustifichi l'ingresso ora.

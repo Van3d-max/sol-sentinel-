@@ -22996,3 +22996,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 15:15:55 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
 24/12 15:15:55 INFO       (+0.4 r0.9 claude) Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? - Yahoo Finance
 24/12 15:15:55 INFO    -> ATTENDI: obiettivo +1.69% sotto il minimo +2.20% (commissioni)
+24/12 15:30:32 INFO    === btc_veloce (BTC-EUR) ===
+24/12 15:30:32 INFO    Prezzo 46100.94 | medie 45624.17/45382.02 trend SU | notizie +0.10 su 89 (2 nuove, 2 da Claude) | 0.2s
+24/12 15:30:32 INFO       (+0.5 r0.9 claude) Bitcoin Rises as AI Stocks, Softer Oil Lift Risk - Briefs Finance
+24/12 15:30:32 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027? - TradingView
+24/12 15:30:32 INFO       (-0.4 r0.9 claude) Bitcoin ETFs lost $6.5 billion in November as Coinbase expects them to lead demand in 2027 - PrimeXBT
+24/12 15:30:32 INFO    -> ATTENDI: obiettivo +1.93% sotto il minimo +2.20% (commissioni)
