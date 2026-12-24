@@ -23158,3 +23158,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 22:01:16 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
 24/12 22:01:16 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks - Cryptonews.net
 24/12 22:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 22:15:47 INFO    === btc_veloce (BTC-EUR) ===
+24/12 22:15:47 INFO    Prezzo 45585.97 | medie 45302.99/45538.14 trend GIU | notizie +0.03 su 90 (0 nuove, 0 da Claude) | 0.4s
+24/12 22:15:47 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
+24/12 22:15:47 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
+24/12 22:15:47 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks - Cryptonews.net
+24/12 22:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
