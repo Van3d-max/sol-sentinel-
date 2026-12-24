@@ -6789,3 +6789,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 16:01:18 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
 24/12 16:01:18 INFO       (-0.2 r0.9 claude) AI | Ethereum’s Quantum-Safe Plan Could Concentrate Network Power Among Largest ETH Stakers - BitKE
 24/12 16:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 17:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 17:01:19 INFO    Trend superiore (ONE_DAY): GIU
+24/12 17:01:19 INFO    Prezzo 1474.67 | medie 1449.20/1428.92 trend SU | notizie +0.04 su 68 (0 nuove, 0 da Claude) | 0.2s
+24/12 17:01:19 INFO       (+0.5 r1.0 claude) Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague
+24/12 17:01:19 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 17:01:19 INFO       (-0.2 r0.9 claude) AI | Ethereum’s Quantum-Safe Plan Could Concentrate Network Power Among Largest ETH Stakers - BitKE
+24/12 17:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

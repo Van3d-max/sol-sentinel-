@@ -5746,3 +5746,9 @@
 24/12 16:01:19 INFO       (-0.4 r1.0 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals
 24/12 16:01:19 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
 24/12 16:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 17:01:22 INFO    === btc_lento (BTC-EUR) ===
+24/12 17:01:22 INFO    Prezzo 46402.69 | medie 42795.95/46767.75 trend GIU | notizie +0.04 su 117 (4 nuove, 4 da Claude) | 0.2s
+24/12 17:01:22 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 17:01:22 INFO       (-0.6 r0.9 claude) China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk? - Benzinga
+24/12 17:01:22 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
+24/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
