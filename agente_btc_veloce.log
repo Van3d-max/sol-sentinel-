@@ -22876,3 +22876,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 10:15:55 INFO       (-0.3 r1.0 claude) VanEck’s Matt Sigel Doubts Many Institutions Are Buying Bitcoin’s Bottom - PrimeXBT
 24/12 10:15:55 INFO       (+0.5 r1.0 claude) Bitcoin Rises Above $47,000 Ahead of Holiday Trading - marketscreener.com
 24/12 10:15:55 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+24/12 10:31:14 INFO    === btc_veloce (BTC-EUR) ===
+24/12 10:31:14 INFO    Prezzo 45216.36 | medie 45082.92/44837.32 trend SU | notizie -0.02 su 89 (1 nuove, 1 da Claude) | 0.3s
+24/12 10:31:14 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 10:31:14 INFO       (-0.3 r1.0 claude) VanEck’s Matt Sigel Doubts Many Institutions Are Buying Bitcoin’s Bottom - PrimeXBT
+24/12 10:31:14 INFO       (+0.5 r1.0 claude) Bitcoin Rises Above $47,000 Ahead of Holiday Trading - marketscreener.com
+24/12 10:31:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
