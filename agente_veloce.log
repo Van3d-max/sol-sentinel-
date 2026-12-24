@@ -30275,3 +30275,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 05:16:00 INFO       (+0.1 r0.8 claude) Top 10 Wallets Hold 97% of Solana Tokenized Treasuries as Market Grows 2.8-Fold - bloomingbit
 24/12 05:16:00 INFO       (+0.3 r0.9 claude) Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS
 24/12 05:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 05:31:05 INFO    === veloce (SOL-EUR) ===
+24/12 05:31:05 INFO    Prezzo 55.6200 | medie 55.3167/55.3033 trend SU | notizie -0.00 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 05:31:05 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+24/12 05:31:05 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+24/12 05:31:05 INFO    -> ATTENDI: obiettivo +0.93% sotto il minimo +2.20% (commissioni)

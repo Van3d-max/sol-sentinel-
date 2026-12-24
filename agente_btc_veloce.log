@@ -22756,3 +22756,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 05:16:03 INFO       (-0.3 r0.9 claude) A Trader Just Placed a $11K Bet Against Bitcoin Reaching $50,000 in December - Moomoo
 24/12 05:16:03 INFO       (-0.4 r0.8 claude) Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows - investingLive
 24/12 05:16:03 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+24/12 05:31:08 INFO    === btc_veloce (BTC-EUR) ===
+24/12 05:31:08 INFO    Prezzo 44448.72 | medie 44128.56/44104.52 trend SU | notizie -0.09 su 20 (0 nuove, 0 da Claude) | 0.2s
+24/12 05:31:08 INFO       (-0.6 r0.9 claude) Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data
+24/12 05:31:08 INFO       (-0.5 r0.8 claude) The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors
+24/12 05:31:08 INFO       (-0.5 r0.9 claude) Bitcoin trades near $47K as US inflation fuels rate hike expectations
+24/12 05:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
