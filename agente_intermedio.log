@@ -6631,3 +6631,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 13:01:20 INFO    Prezzo 56.8500 | medie 55.7050/55.1864 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 24/12 13:01:20 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
 24/12 13:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 14:01:20 INFO    === intermedio (SOL-EUR) ===
+24/12 14:01:20 INFO    Trend superiore (ONE_DAY): GIU
+24/12 14:01:20 INFO    Prezzo 56.4900 | medie 55.7665/55.2446 trend SU | notizie -0.20 su 43 (1 nuove, 1 da Claude) | 0.4s
+24/12 14:01:20 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
+24/12 14:01:20 INFO       (-0.6 r0.8 claude) SOL Strategies sells $9.5M in Solana to pay down debt as prices slide - Dealroom
+24/12 14:01:20 INFO       (-0.5 r0.8 claude) SOL Strategies Sells 162K SOL, Cuts Treasury 35% for Debt - FinanceFeeds
+24/12 14:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

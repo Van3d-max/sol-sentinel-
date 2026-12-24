@@ -21410,3 +21410,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 13:45:59 INFO    === shib_veloce (SHIB-EUR) ===
 24/12 13:45:59 INFO    Prezzo 3.01e-06 | medie 3.01667e-06/3.00381e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 24/12 13:45:59 INFO    -> ATTENDI: obiettivo +0.57% sotto il minimo +2.20% (commissioni)
+24/12 14:01:24 INFO    === shib_veloce (SHIB-EUR) ===
+24/12 14:01:24 INFO    Prezzo 3.01e-06 | medie 3.01667e-06/3.00381e-06 trend SU | notizie +0.04 su 10 (0 nuove, 0 da Claude) | 0.3s
+24/12 14:01:24 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
+24/12 14:01:24 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - Yahoo Finance
+24/12 14:01:24 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Reserves Surpass 85 Trillion SHIB - Cointribune
+24/12 14:01:24 INFO    -> ATTENDI: obiettivo +0.57% sotto il minimo +2.20% (commissioni)

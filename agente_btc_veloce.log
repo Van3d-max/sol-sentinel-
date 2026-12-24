@@ -22960,3 +22960,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 13:45:57 INFO       (+0.4 r0.9 claude) Russia's Sberbank Opens Bitcoin Trading in Its Banking App - Bitbo
 24/12 13:45:57 INFO       (+0.3 r1.0 claude) Bitcoin Rises Above $48,000 in Thin Holiday Trading --- Update - Moomoo
 24/12 13:45:57 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
+24/12 14:01:22 INFO    === btc_veloce (BTC-EUR) ===
+24/12 14:01:22 INFO    Prezzo 45349.99 | medie 45312.55/45205.69 trend SU | notizie +0.01 su 18 (0 nuove, 0 da Claude) | 0.2s
+24/12 14:01:22 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 14:01:22 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
+24/12 14:01:22 INFO       (+0.3 r0.5 claude) Russia’s largest bank Sberbank rolls out crypto trading
+24/12 14:01:22 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
