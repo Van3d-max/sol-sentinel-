@@ -6705,3 +6705,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 04:01:18 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
 24/12 04:01:18 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 24/12 04:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 05:01:29 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 05:01:29 INFO    Trend superiore (ONE_DAY): GIU
+24/12 05:01:29 INFO    Prezzo 1432.59 | medie 1420.76/1407.85 trend SU | notizie +0.01 su 79 (1 nuove, 1 da Claude) | 0.2s
+24/12 05:01:29 INFO       (-0.5 r0.9 claude) Ethereum Foundation Shrinks Amid Security Fears - Briefs Finance
+24/12 05:01:29 INFO       (+0.4 r0.9 claude) Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Newswav
+24/12 05:01:29 INFO       (-0.3 r1.0 claude) Lean Ethereum: Roadmap, War Mode & ETF Outflows - Briefs Finance
+24/12 05:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
