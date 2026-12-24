@@ -5474,3 +5474,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 17:01:28 INFO       (-0.3 r1.0 claude) Shiba Inu Exchange Reserves Surpass 85 Trillion SHIB - Cointribune
 24/12 17:01:28 INFO       (+0.4 r0.9 claude) Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone - TradingView
 24/12 17:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 18:01:26 INFO    === shib_lento (SHIB-EUR) ===
+24/12 18:01:26 INFO    Prezzo 3.03e-06 | medie 2.973e-06/3.07767e-06 trend GIU | notizie -0.03 su 13 (0 nuove, 0 da Claude) | 0.1s
+24/12 18:01:26 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+24/12 18:01:26 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
+24/12 18:01:26 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+24/12 18:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista

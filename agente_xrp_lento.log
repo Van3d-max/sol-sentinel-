@@ -5653,3 +5653,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 17:01:27 INFO       (-0.3 r1.0 claude) XRP’s Weekly RSI Is Near Oversold. Can the Price Keep Falling? - 24/7 Wall St.
 24/12 17:01:27 INFO       (+0.3 r0.8 claude) Ripple's RLUSD Supply Jumps 116% in 2026 as Tether, Circle Shrink - Benzinga
 24/12 17:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 18:01:25 INFO    === xrp_lento (XRP-EUR) ===
+24/12 18:01:25 INFO    Prezzo 0.762 | medie 0.71319/0.76058 trend GIU | notizie +0.12 su 2 (0 nuove, 0 da Claude) | 0.1s
+24/12 18:01:25 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 18:01:25 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
+24/12 18:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

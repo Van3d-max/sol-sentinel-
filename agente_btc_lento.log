@@ -5752,3 +5752,9 @@
 24/12 17:01:22 INFO       (-0.6 r0.9 claude) China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk? - Benzinga
 24/12 17:01:22 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
 24/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 18:01:20 INFO    === btc_lento (BTC-EUR) ===
+24/12 18:01:20 INFO    Prezzo 46241.67 | medie 42795.95/46767.75 trend GIU | notizie +0.01 su 27 (0 nuove, 0 da Claude) | 0.2s
+24/12 18:01:20 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+24/12 18:01:20 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 18:01:20 INFO       (-0.4 r1.0 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals
+24/12 18:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista

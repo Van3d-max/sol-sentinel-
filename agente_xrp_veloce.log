@@ -22275,3 +22275,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 17:45:54 INFO       rialzista: Il prezzo (0,7581) resta sopra la media a 30 giorni (0,7528) e l'RSI settimanale vicino all'ipervenduto potrebbe favorire un rimbalzo, oltre alla crescita di RLUSD.
 24/12 17:45:54 INFO       ribassista: Il prezzo è sotto la media a 10 giorni (0,7615), il punteggio delle notizie è praticamente neutro (0,01) e i segnali tecnici e fondamentali non convergono su una direzione chiara.
 24/12 17:45:54 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore dell'acquisto sono deboli e contrastanti: il prezzo è tra le due medie mobili, le notizie sono neutre e non c'è un segnale di trend sufficientemente forte per giustificare l'esposizione.
+24/12 18:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 18:01:21 INFO    Prezzo 0.762 | medie 0.761578/0.754086 trend SU | notizie +0.06 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 18:01:21 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 18:01:21 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
+24/12 18:01:24 INFO       rialzista: Il prezzo (0.762) è sopra sia la media a 10 giorni (0.7616) sia quella a 30 giorni (0.7541), e le notizie sulla sicurezza quantistica e sul possibile esenzione GENIUS Act per l'emittente di RLUSD suggeriscono un sentiment leggermente positivo.
+24/12 18:01:24 INFO       ribassista: Il margine sopra le medie è minimo (circa 0,1% sulla media a 10 giorni), il punteggio delle notizie (0,061) è quasi neutro e i titoli sono di impatto limitato, quindi il segnale di trend è debole e facilmente reversibile.
+24/12 18:01:24 INFO    -> BLOCCATO DAL DIBATTITO: Le prove a favore sono troppo deboli: il prezzo supera le medie di pochissimo, il punteggio delle notizie è quasi neutro e non emerge un vantaggio chiaro che giustifichi l'ingresso.

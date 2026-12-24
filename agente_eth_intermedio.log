@@ -6796,3 +6796,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 17:01:19 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
 24/12 17:01:19 INFO       (-0.2 r0.9 claude) AI | Ethereum’s Quantum-Safe Plan Could Concentrate Network Power Among Largest ETH Stakers - BitKE
 24/12 17:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 18:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 18:01:20 INFO    Trend superiore (ONE_DAY): GIU
+24/12 18:01:20 INFO    Prezzo 1466.35 | medie 1451.52/1430.71 trend SU | notizie +0.01 su 66 (1 nuove, 1 da Claude) | 0.3s
+24/12 18:01:20 INFO       (-0.4 r1.0 claude) About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net
+24/12 18:01:20 INFO       (+0.5 r1.0 claude) Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague
+24/12 18:01:20 INFO       (+0.3 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,593) $1,698 Upside Target on $1,602 Breakout Test and 36.4% Staked - Tra
+24/12 18:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
