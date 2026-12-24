@@ -22781,3 +22781,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 11:01:23 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
 24/12 11:01:23 INFO       (+0.4 r0.5 claude) Sberbank opens Bitcoin and Ethereum trading through its online banking service - PrimeXBT
 24/12 11:01:23 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+24/12 11:15:53 INFO    === eth_veloce (ETH-EUR) ===
+24/12 11:15:53 INFO    Prezzo 1463.11 | medie 1468.17/1459.35 trend SU | notizie +0.02 su 79 (1 nuove, 1 da Claude) | 0.2s
+24/12 11:15:53 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 11:15:53 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
+24/12 11:15:53 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
+24/12 11:15:53 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
