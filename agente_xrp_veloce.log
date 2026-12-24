@@ -21889,3 +21889,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 02:01:18 INFO       (-0.6 r1.0 claude) XRP Falls 19% in 30 Days as Binance Spot Trading Volume Drops 41% - FinanceFeeds
 24/12 02:01:18 INFO       (+0.2 r0.9 claude) XRP Ledger Speeds Up Quantum Resistance Plans as US Lawmakers Urge Action - Bitcoin News
 24/12 02:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+24/12 02:15:55 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 02:15:55 INFO    Prezzo 0.7253 | medie 0.724778/0.724219 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
+24/12 02:15:55 INFO       (+0.0 r1.0 claude) XRP has $52 million in Christmas options and just $206,000 for New Year’s Day
+24/12 02:15:55 INFO    -> ATTENDI: obiettivo +0.92% sotto il minimo +2.20% (commissioni)

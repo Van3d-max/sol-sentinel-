@@ -22565,3 +22565,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 02:01:15 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 24/12 02:01:15 INFO       (+0.0 r0.9 claude) The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats
 24/12 02:01:15 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
+24/12 02:15:51 INFO    === eth_veloce (ETH-EUR) ===
+24/12 02:15:51 INFO    Prezzo 1435.33 | medie 1431.25/1427.67 trend SU | notizie +0.03 su 82 (2 nuove, 2 da Claude) | 0.2s
+24/12 02:15:51 INFO       (-0.7 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash - 深潮TechFlow
+24/12 02:15:51 INFO       (-0.4 r1.0 claude) Genesis Creditor Ships 29,850 Ethereum (ETH) to Coinbase Prime - Cryptonews.net
+24/12 02:15:51 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
+24/12 02:15:51 INFO    -> ATTENDI: notizia shock: Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Ma
