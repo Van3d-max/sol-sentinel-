@@ -23128,3 +23128,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 20:45:52 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks - Cryptonews.net
 24/12 20:45:52 INFO       (-0.7 r1.0 claude) Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
 24/12 20:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 21:01:14 INFO    === btc_veloce (BTC-EUR) ===
+24/12 21:01:14 INFO    Prezzo 45356.90 | medie 45217.29/45771.72 trend GIU | notizie +0.07 su 14 (0 nuove, 0 da Claude) | 0.3s
+24/12 21:01:14 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+24/12 21:01:14 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
+24/12 21:01:14 INFO       (-0.2 r0.7 claude) UK Bitcoin holders could face trading and withdrawal delays after Dec. 31
+24/12 21:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
