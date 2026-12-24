@@ -22811,3 +22811,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:15:56 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
 24/12 12:15:56 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
 24/12 12:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+24/12 12:31:12 INFO    === eth_veloce (ETH-EUR) ===
+24/12 12:31:12 INFO    Prezzo 1462.65 | medie 1463.72/1463.43 trend SU | notizie +0.08 su 5 (1 nuove, 1 da Claude) | 0.3s
+24/12 12:31:12 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
+24/12 12:31:12 INFO       (+0.2 r0.9 claude) Ethereum plans to suspend a key staking penalty in its January 26 upgrade
+24/12 12:31:12 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
+24/12 12:31:12 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)

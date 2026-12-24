@@ -22129,3 +22129,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:16:00 INFO       (-0.2 r0.9 claude) Key facts: XRP ETF date may shift; Q4 lost $39 million; Ripple tested quantum signatures - TradingView
 24/12 12:16:00 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
 24/12 12:16:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 12:31:14 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 12:31:15 INFO    Prezzo 0.7366 | medie 0.737167/0.738595 trend GIU | notizie -0.01 su 47 (0 nuove, 0 da Claude) | 0.3s
+24/12 12:31:15 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
+24/12 12:31:15 INFO       (-0.2 r0.9 claude) Key facts: XRP ETF date may shift; Q4 lost $39 million; Ripple tested quantum signatures - TradingView
+24/12 12:31:15 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 12:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista

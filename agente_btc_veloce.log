@@ -22924,3 +22924,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 12:15:58 INFO       (+0.5 r1.0 claude) Bitcoin climbs above $48,000 as quantum-security optimism supports crypto - Investing.com
 24/12 12:15:58 INFO       (-0.4 r1.0 claude) Bitcoin on pace for first-ever back-to-back annual declines - CNBC
 24/12 12:15:58 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
+24/12 12:31:14 INFO    === btc_veloce (BTC-EUR) ===
+24/12 12:31:14 INFO    Prezzo 45204.96 | medie 45156.29/45045.49 trend SU | notizie +0.03 su 85 (3 nuove, 3 da Claude) | 0.3s
+24/12 12:31:14 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 12:31:14 INFO       (+0.4 r1.0 claude) Bitcoin climbs back above $48,000 after post-PCE dip as altcoins turn green - PrimeXBT
+24/12 12:31:14 INFO       (+0.5 r1.0 claude) Bitcoin climbs above $48,000 as quantum-security optimism supports crypto - Investing.com
+24/12 12:31:14 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
