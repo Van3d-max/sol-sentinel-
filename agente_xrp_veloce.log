@@ -22069,3 +22069,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 09:45:56 INFO       (+0.2 r0.9 claude) Ripple and XRP Ledger Foundation Successfully Test Quantum-Resistant Digital Signatures - FinanceFeeds
 24/12 09:45:56 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
 24/12 09:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+24/12 10:01:23 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 10:01:23 INFO    Prezzo 0.738 | medie 0.740322/0.7374 trend SU | notizie -0.00 su 50 (0 nuove, 0 da Claude) | 0.3s
+24/12 10:01:23 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 - FXEmpire
+24/12 10:01:23 INFO       (+0.2 r0.9 claude) Ripple and XRP Ledger Foundation Successfully Test Quantum-Resistant Digital Signatures - FinanceFeeds
+24/12 10:01:23 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
+24/12 10:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
