@@ -23020,3 +23020,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 16:15:52 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
 24/12 16:15:52 INFO       (+0.5 r0.9 claude) Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve - Cryptonews.net
 24/12 16:15:52 INFO    -> ATTENDI: obiettivo +1.99% sotto il minimo +2.20% (commissioni)
+24/12 16:31:08 INFO    === btc_veloce (BTC-EUR) ===
+24/12 16:31:08 INFO    Prezzo 46448.39 | medie 45992.77/45590.58 trend SU | notizie +0.02 su 89 (3 nuove, 3 da Claude) | 0.2s
+24/12 16:31:08 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 16:31:08 INFO       (-0.6 r0.9 claude) China, Russia Target Bitcoin Mining: Is 30% Of Global Hashrate at Risk? - Benzinga
+24/12 16:31:08 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
+24/12 16:31:08 INFO    -> ATTENDI: obiettivo +1.99% sotto il minimo +2.20% (commissioni)
