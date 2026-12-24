@@ -21614,3 +21614,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 23:01:39 INFO    === shib_veloce (SHIB-EUR) ===
 24/12 23:01:39 INFO    Prezzo 3.01e-06 | medie 3.01556e-06/3.02333e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 24/12 23:01:39 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 23:16:03 INFO    === shib_veloce (SHIB-EUR) ===
+24/12 23:16:03 INFO    Prezzo 3.01e-06 | medie 3.01556e-06/3.02333e-06 trend GIU | notizie -0.11 su 8 (0 nuove, 0 da Claude) | 0.3s
+24/12 23:16:03 INFO       (-0.7 r0.9 claude) Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash - Cryptonews.net
+24/12 23:16:03 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+24/12 23:16:03 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+24/12 23:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
