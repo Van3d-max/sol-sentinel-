@@ -22361,3 +22361,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 21:01:15 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
 24/12 21:01:15 INFO       (+0.5 r1.0 claude) Why Is XRP Price Up Today? - Coinpedia
 24/12 21:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 21:15:56 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 21:15:56 INFO    Prezzo 0.7461 | medie 0.744256/0.752543 trend GIU | notizie +0.02 su 66 (1 nuove, 1 da Claude) | 0.3s
+24/12 21:15:56 INFO       (+0.3 r0.9 claude) XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto
+24/12 21:15:56 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.8137) $0.8947 Upside Target on 7.4% Breakout and Q1 Quantum Vote - TradingNEW
+24/12 21:15:56 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+24/12 21:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
