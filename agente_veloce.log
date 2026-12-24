@@ -30315,3 +30315,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 07:01:17 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
 24/12 07:01:17 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
 24/12 07:01:17 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
+24/12 07:16:05 INFO    === veloce (SOL-EUR) ===
+24/12 07:16:06 INFO    Prezzo 55.7600 | medie 55.6956/55.4557 trend SU | notizie -0.14 su 36 (1 nuove, 1 da Claude) | 0.2s
+24/12 07:16:06 INFO       (-0.4 r0.8 claude) SOL Strategies Sells About 35% of Solana Holdings in Fourth Quarter, Sharply Cutting Position - bloomingbit
+24/12 07:16:06 INFO       (-0.4 r0.8 claude) SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid - CoinDesk
+24/12 07:16:06 INFO       (-0.5 r0.9 claude) FTX Estate Moves Another 250,000 Solana to Wintermute, On-Chain Data Shows - BigGo Finance
+24/12 07:16:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
