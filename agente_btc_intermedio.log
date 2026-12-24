@@ -6738,3 +6738,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 14:46:09 INFO       (+0.4 r0.9 claude) Bitcoin’s Thursday Rise Lifts Coinbase, Strategy and Robinhood Shares - PrimeXBT
 24/12 14:46:09 INFO       (+0.4 r1.0 claude) Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
 24/12 14:46:09 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 15:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+24/12 15:45:56 INFO    Trend superiore (ONE_DAY): GIU
+24/12 15:45:56 INFO    Prezzo 46028.44 | medie 44573.76/44083.05 trend SU | notizie +0.09 su 88 (4 nuove, 4 da Claude) | 0.4s
+24/12 15:45:56 INFO       (+0.5 r0.9 claude) Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve - Cryptonews.net
+24/12 15:45:56 INFO       (+0.5 r0.9 claude) Bitcoin Rises as AI Stocks, Softer Oil Lift Risk - Briefs Finance
+24/12 15:45:56 INFO       (-0.5 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool
+24/12 15:45:56 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

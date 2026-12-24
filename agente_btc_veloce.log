@@ -23002,3 +23002,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 15:30:32 INFO       (-0.5 r0.9 claude) Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027? - TradingView
 24/12 15:30:32 INFO       (-0.4 r0.9 claude) Bitcoin ETFs lost $6.5 billion in November as Coinbase expects them to lead demand in 2027 - PrimeXBT
 24/12 15:30:32 INFO    -> ATTENDI: obiettivo +1.93% sotto il minimo +2.20% (commissioni)
+24/12 15:45:55 INFO    === btc_veloce (BTC-EUR) ===
+24/12 15:45:55 INFO    Prezzo 46028.44 | medie 45692.46/45423.26 trend SU | notizie +0.09 su 88 (4 nuove, 4 da Claude) | 0.5s
+24/12 15:45:55 INFO       (+0.5 r0.9 claude) Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve - Cryptonews.net
+24/12 15:45:55 INFO       (+0.5 r0.9 claude) Bitcoin Rises as AI Stocks, Softer Oil Lift Risk - Briefs Finance
+24/12 15:45:55 INFO       (-0.5 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool
+24/12 15:45:55 INFO    -> ATTENDI: obiettivo +1.92% sotto il minimo +2.20% (commissioni)
