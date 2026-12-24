@@ -23054,3 +23054,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 22:31:03 INFO       (-0.2 r1.0 claude) Ethereum added nearly 1 million ETH. How much did that dilute holders?
 24/12 22:31:03 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
 24/12 22:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 22:46:28 INFO    === eth_veloce (ETH-EUR) ===
+24/12 22:46:29 INFO    Prezzo 1451.31 | medie 1448.68/1446.89 trend SU | notizie +0.06 su 59 (5 nuove, 5 da Claude) | 0.2s
+24/12 22:46:29 INFO       (+0.5 r0.4 claude) Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Crypto Briefing
+24/12 22:46:29 INFO       (+0.4 r0.4 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+24/12 22:46:29 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
+24/12 22:46:29 INFO    -> ATTENDI: obiettivo +1.75% sotto il minimo +2.20% (commissioni)
