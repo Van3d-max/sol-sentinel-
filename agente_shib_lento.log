@@ -5504,3 +5504,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 22:01:19 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
 24/12 22:01:19 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
 24/12 22:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 23:01:40 INFO    === shib_lento (SHIB-EUR) ===
+24/12 23:01:40 INFO    Prezzo 3.01e-06 | medie 2.973e-06/3.07767e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+24/12 23:01:40 INFO    -> ATTENDI: trend giornaliero non rialzista

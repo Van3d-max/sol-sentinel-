@@ -6702,3 +6702,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 22:01:18 INFO    Prezzo 0.7451 | medie 0.74294/0.729188 trend SU | notizie -0.14 su 1 (0 nuove, 0 da Claude) | 0.4s
 24/12 22:01:18 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
 24/12 22:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 23:01:38 INFO    === xrp_intermedio (XRP-EUR) ===
+24/12 23:01:38 INFO    Trend superiore (ONE_DAY): GIU
+24/12 23:01:38 INFO    Prezzo 0.7563 | medie 0.74441/0.729934 trend SU | notizie -0.12 su 1 (0 nuove, 0 da Claude) | 0.5s
+24/12 23:01:38 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
+24/12 23:01:38 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
