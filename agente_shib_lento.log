@@ -5435,3 +5435,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 08:01:30 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - Yahoo Finance
 24/12 08:01:30 INFO       (+0.3 r0.9 claude) Shibarium Clears First Fee-Free SHIB Payment via x402 as Shiba Inu Courts AI Agents - BigGo Finance
 24/12 08:01:30 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 09:01:32 INFO    === shib_lento (SHIB-EUR) ===
+24/12 09:01:32 INFO    Prezzo 3.02e-06 | medie 2.973e-06/3.07767e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+24/12 09:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista

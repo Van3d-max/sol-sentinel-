@@ -30355,3 +30355,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 08:45:53 INFO       (-0.6 r0.8 claude) SOL Strategies sells 35% of its Solana holdings as debt pressures mount - Crypto News
 24/12 08:45:53 INFO       (+0.3 r1.0 claude) Solana transactions hit 100 million a day 86 times in 2026, up from zero - Crypto News
 24/12 08:45:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
+24/12 09:01:25 INFO    === veloce (SOL-EUR) ===
+24/12 09:01:25 INFO    Prezzo 56.3700 | medie 56.0356/55.7448 trend SU | notizie -0.00 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 09:01:25 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+24/12 09:01:25 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+24/12 09:01:25 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)

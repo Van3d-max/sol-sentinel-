@@ -6733,3 +6733,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 08:01:25 INFO       (-0.2 r1.0 claude) Ethereum supply hits 122.33 million as fee burns lag new issuance - Crypto News
 24/12 08:01:25 INFO       (+0.4 r0.9 claude) Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Newswav
 24/12 08:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 09:01:27 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 09:01:27 INFO    Trend superiore (ONE_DAY): GIU
+24/12 09:01:27 INFO    Prezzo 1467.92 | medie 1426.78/1413.34 trend SU | notizie -0.01 su 78 (2 nuove, 2 da Claude) | 0.3s
+24/12 09:01:27 INFO       (+0.4 r0.5 claude) Russia’s largest bank Sberbank launches Bitcoin, Ethereum trading - Crypto News
+24/12 09:01:27 INFO       (-0.2 r1.0 claude) Ethereum supply hits record 122.33 million ETH as fee burns trail issuance - PrimeXBT
+24/12 09:01:27 INFO       (-0.3 r1.0 claude) Ethereum’s circulating supply hits a new high as lower fees shrink ETH burns - Crypto Briefing
+24/12 09:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
