@@ -22619,3 +22619,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 04:15:49 INFO       (-0.7 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash - 深潮TechFlow
 24/12 04:15:49 INFO       (+0.2 r0.9 claude) Ethereum plans to suspend a key staking penalty in its January 26 upgrade
 24/12 04:15:49 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
+24/12 04:31:08 INFO    === eth_veloce (ETH-EUR) ===
+24/12 04:31:08 INFO    Prezzo 1432.99 | medie 1431.79/1430.87 trend SU | notizie +0.04 su 80 (1 nuove, 1 da Claude) | 0.2s
+24/12 04:31:08 INFO       (+0.4 r0.9 claude) Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Blockhead
+24/12 04:31:08 INFO       (-0.3 r1.0 claude) Lean Ethereum: Roadmap, War Mode & ETF Outflows - Briefs Finance
+24/12 04:31:08 INFO       (-0.7 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash - 深潮TechFlow
+24/12 04:31:08 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
