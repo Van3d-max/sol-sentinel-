@@ -30475,3 +30475,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 14:01:20 INFO       (-0.6 r0.8 claude) SOL Strategies sells $9.5M in Solana to pay down debt as prices slide - Dealroom
 24/12 14:01:20 INFO       (-0.5 r0.8 claude) SOL Strategies Sells 162K SOL, Cuts Treasury 35% for Debt - FinanceFeeds
 24/12 14:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
+24/12 14:16:14 INFO    === veloce (SOL-EUR) ===
+24/12 14:16:14 INFO    Prezzo 56.6700 | medie 56.6233/56.5810 trend SU | notizie -0.18 su 45 (2 nuove, 2 da Claude) | 0.3s
+24/12 14:16:14 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
+24/12 14:16:14 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
+24/12 14:16:14 INFO       (-0.6 r0.8 claude) SOL Strategies sells $9.5M in Solana to pay down debt as prices slide - Dealroom
+24/12 14:16:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)

@@ -22966,3 +22966,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 14:01:22 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
 24/12 14:01:22 INFO       (+0.3 r0.5 claude) Russia’s largest bank Sberbank rolls out crypto trading
 24/12 14:01:22 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
+24/12 14:16:19 INFO    === btc_veloce (BTC-EUR) ===
+24/12 14:16:19 INFO    Prezzo 45420.29 | medie 45333.93/45221.99 trend SU | notizie +0.11 su 90 (10 nuove, 10 da Claude) | 0.6s
+24/12 14:16:19 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 14:16:19 INFO       (+0.4 r0.9 claude) Bitcoin’s Thursday Rise Lifts Coinbase, Strategy and Robinhood Shares - PrimeXBT
+24/12 14:16:19 INFO       (+0.4 r1.0 claude) Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
+24/12 14:16:19 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
