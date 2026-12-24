@@ -22793,3 +22793,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 11:31:12 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
 24/12 11:31:12 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
 24/12 11:31:12 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
+24/12 11:45:57 INFO    === eth_veloce (ETH-EUR) ===
+24/12 11:45:57 INFO    Prezzo 1460.17 | medie 1466.27/1460.80 trend SU | notizie -0.01 su 81 (1 nuove, 1 da Claude) | 0.3s
+24/12 11:45:57 INFO       (-0.4 r0.6 claude) 8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - 
+24/12 11:45:57 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 11:45:57 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
+24/12 11:45:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
