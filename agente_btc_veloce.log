@@ -22714,3 +22714,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 03:31:05 INFO       (-0.4 r0.8 claude) Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows - investingLive
 24/12 03:31:05 INFO       (-0.4 r0.6 claude) Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal - Benz
 24/12 03:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+24/12 03:45:58 INFO    === btc_veloce (BTC-EUR) ===
+24/12 03:45:58 INFO    Prezzo 43999.39 | medie 44080.14/44067.67 trend SU | notizie -0.11 su 94 (1 nuove, 1 da Claude) | 0.3s
+24/12 03:45:58 INFO       (-0.3 r0.9 claude) A Trader Just Placed a $11K Bet Against Bitcoin Reaching $50,000 in December - Moomoo
+24/12 03:45:58 INFO       (-0.4 r0.8 claude) Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows - investingLive
+24/12 03:45:58 INFO       (-0.4 r0.6 claude) Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal - Benz
+24/12 03:45:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
