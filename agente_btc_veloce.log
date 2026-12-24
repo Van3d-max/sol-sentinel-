@@ -22768,3 +22768,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 05:45:53 INFO       (-0.4 r0.8 claude) China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers - Bitcoin News
 24/12 05:45:53 INFO       (-0.3 r0.9 claude) A Trader Just Placed a $11K Bet Against Bitcoin Reaching $50,000 in December - Moomoo
 24/12 05:45:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+24/12 06:01:24 INFO    === btc_veloce (BTC-EUR) ===
+24/12 06:01:24 INFO    Prezzo 44557.34 | medie 44252.08/44152.34 trend SU | notizie -0.21 su 20 (0 nuove, 0 da Claude) | 0.2s
+24/12 06:01:24 INFO       (-0.4 r1.0 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals
+24/12 06:01:24 INFO       (-0.6 r0.9 claude) Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data
+24/12 06:01:24 INFO       (-0.5 r0.8 claude) The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors
+24/12 06:01:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.21)

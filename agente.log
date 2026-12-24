@@ -7780,3 +7780,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 05:01:28 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
 24/12 05:01:28 INFO       (+0.3 r0.9 claude) Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS
 24/12 05:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 06:01:21 INFO    === lenta (SOL-EUR) ===
+24/12 06:01:21 INFO    Prezzo 55.7100 | medie 53.8140/57.6550 trend GIU | notizie -0.03 su 64 (0 nuove, 0 da Claude) | 0.1s
+24/12 06:01:21 INFO       (-0.4 r0.8 claude) SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid - CoinDesk
+24/12 06:01:21 INFO       (-0.5 r0.9 claude) FTX Estate Moves Another 250,000 Solana to Wintermute, On-Chain Data Shows - BigGo Finance
+24/12 06:01:21 INFO       (-0.6 r0.9 claude) Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL - PrimeXBT
+24/12 06:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
