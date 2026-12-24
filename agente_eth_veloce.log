@@ -22787,3 +22787,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 11:15:53 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
 24/12 11:15:53 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
 24/12 11:15:53 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+24/12 11:31:12 INFO    === eth_veloce (ETH-EUR) ===
+24/12 11:31:12 INFO    Prezzo 1462.01 | medie 1467.37/1460.14 trend SU | notizie +0.02 su 81 (2 nuove, 2 da Claude) | 0.2s
+24/12 11:31:12 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 11:31:12 INFO       (-0.4 r0.6 claude) Hyperliquid whale bets over $90M against Ethereum, Nasdaq and Anthropic - Crypto News
+24/12 11:31:12 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
+24/12 11:31:12 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
