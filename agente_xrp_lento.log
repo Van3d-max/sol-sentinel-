@@ -5626,3 +5626,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:01:24 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 - FXEmpire
 24/12 12:01:24 INFO       (-0.6 r1.0 claude) XRP Falls 19% in 30 Days as Binance Spot Trading Volume Drops 41% - FinanceFeeds
 24/12 12:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 13:01:25 INFO    === xrp_lento (XRP-EUR) ===
+24/12 13:01:25 INFO    Prezzo 0.7391 | medie 0.71319/0.76058 trend GIU | notizie +0.14 su 2 (0 nuove, 0 da Claude) | 0.1s
+24/12 13:01:25 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 13:01:25 INFO       (+0.2 r0.6 claude) Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption
+24/12 13:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

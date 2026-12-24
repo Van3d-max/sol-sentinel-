@@ -22823,3 +22823,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:45:57 INFO       (-0.4 r0.6 claude) 8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - 
 24/12 12:45:57 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
 24/12 12:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 13:01:22 INFO    === eth_veloce (ETH-EUR) ===
+24/12 13:01:22 INFO    Prezzo 1471.87 | medie 1463.21/1464.86 trend GIU | notizie +0.02 su 75 (1 nuove, 1 da Claude) | 0.5s
+24/12 13:01:22 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 13:01:22 INFO       (-0.4 r0.6 claude) 8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - 
+24/12 13:01:22 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 13:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

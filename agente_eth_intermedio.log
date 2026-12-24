@@ -6761,3 +6761,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 12:01:20 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
 24/12 12:01:20 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 24/12 12:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 13:01:22 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 13:01:23 INFO    Trend superiore (ONE_DAY): GIU
+24/12 13:01:23 INFO    Prezzo 1471.87 | medie 1438.80/1420.97 trend SU | notizie +0.02 su 75 (1 nuove, 1 da Claude) | 0.4s
+24/12 13:01:23 INFO       (+0.5 r0.6 claude) Russia’s Largest Bank, Sberbank, Launches Bitcoin and Ethereum Trading! USDT Next! - Cryptonews.net
+24/12 13:01:23 INFO       (-0.4 r0.6 claude) 8 Cryptocurrency ETFs Are Being Shut Down in the US! Bitcoin, Ethereum, and These Altcoins Are On The List! - 
+24/12 13:01:23 INFO       (+0.3 r0.6 claude) Russia’s Sberbank Launches Bitcoin and Ethereum Trading in Its Banking App - Coinpedia
+24/12 13:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

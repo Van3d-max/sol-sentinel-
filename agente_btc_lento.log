@@ -5722,3 +5722,9 @@
 24/12 12:01:22 INFO       (-0.4 r1.0 claude) Bitcoin on pace for first-ever back-to-back annual declines - CNBC
 24/12 12:01:22 INFO       (+0.5 r1.0 claude) Bitcoin Rises Above $47,000 Ahead of Holiday Trading - marketscreener.com
 24/12 12:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 13:01:23 INFO    === btc_lento (BTC-EUR) ===
+24/12 13:01:24 INFO    Prezzo 45470.93 | medie 42795.95/46767.75 trend GIU | notizie -0.06 su 25 (0 nuove, 0 da Claude) | 0.4s
+24/12 13:01:24 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 13:01:24 INFO       (-0.4 r1.0 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals
+24/12 13:01:24 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
+24/12 13:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
