@@ -23014,3 +23014,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 16:01:19 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
 24/12 16:01:19 INFO       (+0.1 r0.9 claude) Bitcoin miners could earn nearly 6% more BTC on the same power bill
 24/12 16:01:19 INFO    -> ATTENDI: obiettivo +1.98% sotto il minimo +2.20% (commissioni)
+24/12 16:15:52 INFO    === btc_veloce (BTC-EUR) ===
+24/12 16:15:52 INFO    Prezzo 46440.62 | medie 45882.71/45530.78 trend SU | notizie +0.05 su 89 (9 nuove, 9 da Claude) | 0.3s
+24/12 16:15:52 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 16:15:52 INFO       (-0.6 r0.8 claude) Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
+24/12 16:15:52 INFO       (+0.5 r0.9 claude) Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve - Cryptonews.net
+24/12 16:15:52 INFO    -> ATTENDI: obiettivo +1.99% sotto il minimo +2.20% (commissioni)
