@@ -5739,3 +5739,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 07:01:19 INFO       (-0.7 r0.6 claude) Bitcoin and Ethereum ETF Outflows Hit Record Levels as Funds Move from Crypto Market to Cash - 深潮TechFlow
 24/12 07:01:19 INFO       (-0.3 r1.0 claude) Ethereum Foundation Shrinks as Security Fears and Big Holders Reshape 2026 - Briefs Finance
 24/12 07:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 08:01:25 INFO    === eth_lento (ETH-EUR) ===
+24/12 08:01:25 INFO    Prezzo 1454.53 | medie 1377.14/1409.47 trend GIU | notizie +0.01 su 90 (1 nuove, 1 da Claude) | 0.1s
+24/12 08:01:25 INFO       (+0.4 r0.9 claude) Bitmine Forms Ethereum Post-Quantum Alliance With Coinbase, BitGo, BNY - Newswav
+24/12 08:01:25 INFO       (-0.3 r1.0 claude) Ethereum’s circulating supply hits a new high as lower fees shrink ETH burns - Crypto Briefing
+24/12 08:01:25 INFO       (-0.3 r1.0 claude) Ethereum Foundation Shrinks as Security Fears and Big Holders Reshape 2026 - Briefs Finance
+24/12 08:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

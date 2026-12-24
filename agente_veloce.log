@@ -30332,3 +30332,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 07:45:48 INFO       (-0.4 r0.8 claude) SOL Strategies Sells About 35% of Solana Holdings in Fourth Quarter, Sharply Cutting Position - bloomingbit
 24/12 07:45:48 INFO       (-0.4 r0.8 claude) SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid - CoinDesk
 24/12 07:45:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.22)
+24/12 08:01:23 INFO    === veloce (SOL-EUR) ===
+24/12 08:01:23 INFO    Prezzo 55.9500 | medie 55.8133/55.5357 trend SU | notizie -0.00 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 08:01:23 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+24/12 08:01:23 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+24/12 08:01:23 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
