@@ -30577,3 +30577,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 18:31:09 INFO    Prezzo 56.5100 | medie 57.1878/57.0957 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 24/12 18:31:09 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 24/12 18:31:09 INFO    -> ATTENDI: obiettivo +1.97% sotto il minimo +2.20% (commissioni)
+24/12 18:45:50 INFO    === veloce (SOL-EUR) ===
+24/12 18:45:50 INFO    Prezzo 56.2100 | medie 57.0522/57.0790 trend GIU | notizie -0.07 su 49 (0 nuove, 0 da Claude) | 0.2s
+24/12 18:45:50 INFO       (-0.4 r0.8 claude) SOL Strategies Sells 35% of its Solana Holdings to Repay Debt - Yahoo Finance
+24/12 18:45:50 INFO       (-0.6 r0.9 claude) SOL Strategies Slashes Solana Holdings by 35% as Falling Prices Deepen Losses - CoinCodex
+24/12 18:45:50 INFO       (+0.4 r0.6 claude) XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT
+24/12 18:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista

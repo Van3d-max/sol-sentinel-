@@ -22961,3 +22961,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 18:31:10 INFO       (+0.5 r1.0 claude) Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague
 24/12 18:31:10 INFO       (+0.3 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,593) $1,698 Upside Target on $1,602 Breakout Test and 36.4% Staked - Tra
 24/12 18:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 18:45:52 INFO    === eth_veloce (ETH-EUR) ===
+24/12 18:45:52 INFO    Prezzo 1442.02 | medie 1467.10/1470.28 trend GIU | notizie +0.01 su 66 (1 nuove, 1 da Claude) | 0.2s
+24/12 18:45:52 INFO       (-0.4 r1.0 claude) About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net
+24/12 18:45:52 INFO       (+0.3 r0.9 claude) Ethereum Price Prediction: Could $1.33 Billion in Options Push ETH Toward $1,770? - Coinpaper
+24/12 18:45:52 INFO       (+0.5 r1.0 claude) Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague
+24/12 18:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

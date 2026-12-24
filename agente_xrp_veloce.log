@@ -22297,3 +22297,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 18:31:17 INFO       rialzista: Il prezzo è appena sotto le medie mobili a 10 e 30 giorni e le notizie positive (sicurezza quantistica anticipata e possibile esenzione GENIUS Act per l'emittente di RLUSD) potrebbero favorire un recupero verso 0,7604.
 24/12 18:31:17 INFO       ribassista: Il prezzo 0,7547 è sotto entrambe le medie (0,7604 e 0,7561), segnale di debolezza di breve periodo, e con un punteggio notizie di appena 0,057 il sentiment è praticamente neutro.
 24/12 18:31:17 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole (prezzo sotto le medie e punteggio notizie quasi nullo) e l'ATR giornaliero di 0,0061 (circa lo 0,8%) non offre un vantaggio chiaro per un acquisto spot senza leva.
+24/12 18:45:55 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 18:45:55 INFO    Prezzo 0.7499 | medie 0.759067/0.756605 trend SU | notizie +0.03 su 61 (2 nuove, 2 da Claude) | 0.2s
+24/12 18:45:55 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.8137) $0.8947 Upside Target on 7.4% Breakout and Q1 Quantum Vote - TradingNEW
+24/12 18:45:55 INFO       (+0.5 r1.0 claude) Why Is XRP Price Up Today? - Coinpedia
+24/12 18:45:55 INFO       (-0.5 r0.6 claude) Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’ - www.thestreet.com
+24/12 18:45:58 INFO       rialzista: Il prezzo (0.7499) è vicino alle medie mobili e la volatilità giornaliera contenuta (ATR 0.0062) limita le perdite potenziali, mentre le notizie recenti hanno un sentiment leggermente positivo.
+24/12 18:45:58 INFO       ribassista: Il prezzo è sotto entrambe le medie mobili (10 e 30 giorni), il punteggio delle notizie è quasi neutro (0.029), i titoli sono in gran parte promozionali e una notizia negativa sul collasso di una società legata a XRP pesa sul sentiment.
+24/12 18:45:58 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è sotto le medie, il sentiment delle notizie è neutro e i titoli positivi sono di scarsa affidabilità, quindi non c'è un vantaggio sufficiente per giustificare l'acquisto spot.
