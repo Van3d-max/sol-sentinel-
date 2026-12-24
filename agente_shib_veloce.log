@@ -21374,3 +21374,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 11:46:01 INFO    === shib_veloce (SHIB-EUR) ===
 24/12 11:46:01 INFO    Prezzo 3.01e-06 | medie 3.01778e-06/2.99952e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 24/12 11:46:01 INFO    -> ATTENDI: obiettivo +0.71% sotto il minimo +2.20% (commissioni)
+24/12 12:01:24 INFO    === shib_veloce (SHIB-EUR) ===
+24/12 12:01:24 INFO    Prezzo 3.01e-06 | medie 3.01778e-06/3.00095e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+24/12 12:01:24 INFO    -> ATTENDI: obiettivo +0.66% sotto il minimo +2.20% (commissioni)

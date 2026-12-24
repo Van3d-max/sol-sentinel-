@@ -6631,3 +6631,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 11:01:27 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year - CryptoSlate
 24/12 11:01:27 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 - FXEmpire
 24/12 11:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 12:01:24 INFO    === xrp_intermedio (XRP-EUR) ===
+24/12 12:01:24 INFO    Trend superiore (ONE_DAY): GIU
+24/12 12:01:24 INFO    Prezzo 0.7368 | medie 0.72809/0.717566 trend SU | notizie +0.01 su 48 (1 nuove, 1 da Claude) | 0.3s
+24/12 12:01:24 INFO       (-0.4 r1.0 claude) XRP Needs a 15% Rally in One Week to Avoid Its Worst Q4 Ever - BeInCrypto
+24/12 12:01:24 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year
+24/12 12:01:24 INFO       (+0.2 r0.9 claude) Ripple brings forward XRP’s quantum security plans by a year - CryptoSlate
+24/12 12:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

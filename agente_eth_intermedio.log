@@ -6754,3 +6754,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 11:01:23 INFO       (+0.2 r0.8 claude) Ethereum: BitMine Joins Forces with Coinbase, Kraken and BNY to Tackle Quantum Threats - Cointribune
 24/12 11:01:23 INFO       (+0.4 r0.5 claude) Sberbank opens Bitcoin and Ethereum trading through its online banking service - PrimeXBT
 24/12 11:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+24/12 12:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+24/12 12:01:20 INFO    Trend superiore (ONE_DAY): GIU
+24/12 12:01:20 INFO    Prezzo 1460.47 | medie 1435.78/1419.25 trend SU | notizie +0.05 su 5 (0 nuove, 0 da Claude) | 0.2s
+24/12 12:01:20 INFO       (+0.2 r0.9 claude) Ethereum plans to suspend a key staking penalty in its January 26 upgrade
+24/12 12:01:20 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
+24/12 12:01:20 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+24/12 12:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

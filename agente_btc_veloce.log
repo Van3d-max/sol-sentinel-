@@ -22912,3 +22912,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 11:45:58 INFO       (-0.2 r1.0 claude) Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears
 24/12 11:45:58 INFO       (-0.4 r1.0 claude) Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals
 24/12 11:45:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+24/12 12:01:21 INFO    === btc_veloce (BTC-EUR) ===
+24/12 12:01:22 INFO    Prezzo 45122.43 | medie 45151.98/44990.92 trend SU | notizie -0.00 su 85 (4 nuove, 4 da Claude) | 0.3s
+24/12 12:01:22 INFO       (+0.5 r1.0 claude) Bitcoin climbs above $48,000 as quantum-security optimism supports crypto - Investing.com
+24/12 12:01:22 INFO       (-0.4 r1.0 claude) Bitcoin on pace for first-ever back-to-back annual declines - CNBC
+24/12 12:01:22 INFO       (+0.5 r0.8 claude) Bitcoin, Asian stocks find Christmas cheer in US-China trade truce
+24/12 12:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
