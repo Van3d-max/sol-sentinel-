@@ -23086,3 +23086,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 19:01:16 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
 24/12 19:01:16 INFO       (-0.2 r0.7 claude) UK Bitcoin holders could face trading and withdrawal delays after Dec. 31
 24/12 19:01:16 INFO    -> ATTENDI: obiettivo +2.03% sotto il minimo +2.20% (commissioni)
+24/12 19:15:50 INFO    === btc_veloce (BTC-EUR) ===
+24/12 19:15:51 INFO    Prezzo 45209.40 | medie 45895.81/45965.33 trend GIU | notizie +0.01 su 93 (2 nuove, 2 da Claude) | 0.2s
+24/12 19:15:51 INFO       (-0.7 r1.0 claude) Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
+24/12 19:15:51 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 19:15:51 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
+24/12 19:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

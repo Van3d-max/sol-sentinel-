@@ -22313,3 +22313,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 19:01:19 INFO       rialzista: Il prezzo (0,7494) è sotto entrambe le medie mobili, ma i titoli recenti sono in maggioranza positivi e un eventuale rimbalzo verso la media a 10 giorni (0,7579) darebbe un guadagno contenuto.
 24/12 19:01:19 INFO       ribassista: Il prezzo è sotto le medie a 10 e 30 giorni, il sentiment delle notizie è quasi neutro (0,029), un titolo è negativo e i titoli rialzisti citano quotazioni (0,8137) incoerenti con il prezzo attuale, quindi il segnale è debole.
 24/12 19:01:19 INFO    -> BLOCCATO DAL DIBATTITO: Il trend è sotto le medie, il sentiment è neutro, le notizie sono contraddittorie e incoerenti con il prezzo di mercato, e l'ATR di 0,0061 (circa lo 0,8% al giorno) non giustifica un ingresso spot con evidenze così deboli.
+24/12 19:15:52 INFO    === xrp_veloce (XRP-EUR) ===
+24/12 19:15:52 INFO    Prezzo 0.747 | medie 0.756/0.757271 trend GIU | notizie +0.01 su 63 (4 nuove, 4 da Claude) | 0.2s
+24/12 19:15:52 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.8137) $0.8947 Upside Target on 7.4% Breakout and Q1 Quantum Vote - TradingNEW
+24/12 19:15:52 INFO       (+0.5 r1.0 claude) Why Is XRP Price Up Today? - Coinpedia
+24/12 19:15:52 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
+24/12 19:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -21527,3 +21527,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 19:01:20 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
 24/12 19:01:20 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
 24/12 19:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+24/12 19:15:53 INFO    === shib_veloce (SHIB-EUR) ===
+24/12 19:15:53 INFO    Prezzo 3.02e-06 | medie 3.04222e-06/3.03e-06 trend SU | notizie -0.08 su 9 (0 nuove, 0 da Claude) | 0.2s
+24/12 19:15:53 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+24/12 19:15:53 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+24/12 19:15:53 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
+24/12 19:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
