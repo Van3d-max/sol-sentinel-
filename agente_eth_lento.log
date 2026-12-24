@@ -5715,3 +5715,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 03:01:23 INFO       (+0.5 r1.0 claude) Ethereum Rallies 10% in a Week as 3 Major Catalysts Align for 2027 - Benzinga
 24/12 03:01:23 INFO       (-0.5 r0.6 claude) Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses - CNBC
 24/12 03:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 04:01:18 INFO    === eth_lento (ETH-EUR) ===
+24/12 04:01:18 INFO    Prezzo 1429.98 | medie 1377.14/1409.47 trend GIU | notizie +0.13 su 7 (0 nuove, 0 da Claude) | 0.1s
+24/12 04:01:18 INFO       (+0.2 r0.9 claude) Ethereum plans to suspend a key staking penalty in its January 26 upgrade
+24/12 04:01:18 INFO       (+0.2 r0.9 claude) Ethereum has 20% more ETH waiting to move between validators than to exit staking
+24/12 04:01:18 INFO       (+0.2 r1.0 claude) Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+24/12 04:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

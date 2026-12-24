@@ -5574,3 +5574,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 03:01:26 INFO       (-0.6 r1.0 claude) XRP Falls 19% in 30 Days as Binance Spot Trading Volume Drops 41% - FinanceFeeds
 24/12 03:01:26 INFO       (-0.3 r1.0 claude) Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December? - BeInCrypto
 24/12 03:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+24/12 04:01:22 INFO    === xrp_lento (XRP-EUR) ===
+24/12 04:01:22 INFO    Prezzo 0.7296 | medie 0.71319/0.76058 trend GIU | notizie -0.02 su 65 (3 nuove, 3 da Claude) | 0.1s
+24/12 04:01:22 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bearish Outlook Persists After Rejected Climb Above $0.80 - FXEmpire
+24/12 04:01:22 INFO       (-0.6 r1.0 claude) XRP Falls 19% in 30 Days as Binance Spot Trading Volume Drops 41% - FinanceFeeds
+24/12 04:01:22 INFO       (+0.3 r0.9 claude) XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans - CryptoRank
+24/12 04:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
