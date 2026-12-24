@@ -23098,3 +23098,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 19:31:06 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
 24/12 19:31:06 INFO       (+0.6 r1.0 claude) Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com
 24/12 19:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 19:45:49 INFO    === btc_veloce (BTC-EUR) ===
+24/12 19:45:49 INFO    Prezzo 45163.25 | medie 45623.45/45957.44 trend GIU | notizie +0.01 su 92 (3 nuove, 3 da Claude) | 0.2s
+24/12 19:45:49 INFO       (-0.7 r1.0 claude) Quantum Fears Push Bitcoin Below $41K; Anthropic Lift - Briefs Finance
+24/12 19:45:49 INFO       (-0.7 r1.0 claude) Bitcoin faces $40,000 retest after $902M in ETF outflows - Crypto News
+24/12 19:45:49 INFO       (+0.4 r1.0 claude) Live updates: Bitcoin makes Christmas push for $50,000 - CoinDesk
+24/12 19:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista

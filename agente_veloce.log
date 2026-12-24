@@ -30597,3 +30597,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 19:31:04 INFO       (-0.6 r0.9 claude) SOL Strategies Slashes Solana Holdings by 35% as Falling Prices Deepen Losses - CoinCodex
 24/12 19:31:04 INFO       (+0.4 r0.6 claude) XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT
 24/12 19:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 19:45:45 INFO    === veloce (SOL-EUR) ===
+24/12 19:45:45 INFO    Prezzo 55.8400 | medie 56.4356/56.9586 trend GIU | notizie -0.09 su 47 (0 nuove, 0 da Claude) | 0.2s
+24/12 19:45:45 INFO       (-0.4 r0.8 claude) SOL Strategies Sells 35% of its Solana Holdings to Repay Debt - Yahoo Finance
+24/12 19:45:45 INFO       (-0.6 r0.9 claude) SOL Strategies Slashes Solana Holdings by 35% as Falling Prices Deepen Losses - CoinCodex
+24/12 19:45:45 INFO       (+0.4 r0.6 claude) XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground - PrimeXBT
+24/12 19:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
