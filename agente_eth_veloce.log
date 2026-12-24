@@ -23026,3 +23026,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 21:15:53 INFO       (-0.4 r1.0 claude) About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net
 24/12 21:15:53 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
 24/12 21:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 21:31:04 INFO    === eth_veloce (ETH-EUR) ===
+24/12 21:31:04 INFO    Prezzo 1444.04 | medie 1438.18/1452.32 trend GIU | notizie -0.09 su 2 (0 nuove, 0 da Claude) | 0.2s
+24/12 21:31:04 INFO       (-0.2 r1.0 claude) Ethereum added nearly 1 million ETH. How much did that dilute holders?
+24/12 21:31:04 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
+24/12 21:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
