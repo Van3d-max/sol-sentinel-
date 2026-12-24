@@ -23003,3 +23003,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 20:15:50 INFO       (-0.4 r1.0 claude) About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net
 24/12 20:15:50 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
 24/12 20:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+24/12 20:31:26 INFO    === eth_veloce (ETH-EUR) ===
+24/12 20:31:26 INFO    Prezzo 1436.27 | medie 1437.97/1458.87 trend GIU | notizie +0.02 su 59 (0 nuove, 0 da Claude) | 0.3s
+24/12 20:31:26 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
+24/12 20:31:26 INFO       (-0.4 r1.0 claude) About 1.6M staked ETH worth $2.34B sits in exit queue, CryptoQuant says - Cryptonews.net
+24/12 20:31:26 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
+24/12 20:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
