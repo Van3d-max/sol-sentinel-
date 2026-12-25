@@ -23114,3 +23114,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 01:01:28 INFO       (+0.4 r0.4 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
 25/12 01:01:28 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
 25/12 01:01:28 INFO    -> ATTENDI: obiettivo +1.40% sotto il minimo +2.20% (commissioni)
+25/12 01:15:48 INFO    === eth_veloce (ETH-EUR) ===
+25/12 01:15:48 INFO    Prezzo 1462.03 | medie 1457.57/1451.31 trend SU | notizie +0.06 su 56 (0 nuove, 0 da Claude) | 0.2s
+25/12 01:15:48 INFO       (+0.5 r0.4 claude) Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Crypto Briefing
+25/12 01:15:48 INFO       (+0.4 r0.4 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 01:15:48 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
+25/12 01:15:48 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)

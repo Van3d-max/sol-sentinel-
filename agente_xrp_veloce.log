@@ -22447,3 +22447,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 01:01:30 INFO       (+0.3 r0.9 claude) XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token - TradingNEWS
 25/12 01:01:30 INFO       (+0.3 r0.9 claude) XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto
 25/12 01:01:30 INFO    -> ATTENDI: obiettivo +1.60% sotto il minimo +2.20% (commissioni)
+25/12 01:15:51 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 01:15:52 INFO    Prezzo 0.7607 | medie 0.757622/0.752086 trend SU | notizie +0.05 su 58 (2 nuove, 2 da Claude) | 0.2s
+25/12 01:15:52 INFO       (+0.2 r0.8 claude) XRP Ledger Foundation documents controls for institutions - grafa.com
+25/12 01:15:52 INFO       (+0.3 r0.9 claude) XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token - TradingNEWS
+25/12 01:15:52 INFO       (+0.3 r0.9 claude) XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto
+25/12 01:15:52 INFO    -> ATTENDI: obiettivo +1.58% sotto il minimo +2.20% (commissioni)
