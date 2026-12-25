@@ -6871,3 +6871,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 09:46:03 INFO       (+0.6 r1.0 claude) Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance
 25/12 09:46:03 INFO       (+0.5 r0.9 claude) Bitcoin jumped above $50 000 for the first time in two weeks - Українські Національні Новини (УНН)
 25/12 09:46:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 10:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 10:45:52 INFO    Trend superiore (ONE_DAY): GIU
+25/12 10:45:52 INFO    Prezzo 47268.11 | medie 46084.92/45022.72 trend SU | notizie +0.16 su 90 (0 nuove, 0 da Claude) | 0.3s
+25/12 10:45:52 INFO       (+0.6 r1.0 claude) Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
+25/12 10:45:52 INFO       (-0.6 r0.9 claude) Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView
+25/12 10:45:52 INFO       (+0.4 r1.0 claude) Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu
+25/12 10:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

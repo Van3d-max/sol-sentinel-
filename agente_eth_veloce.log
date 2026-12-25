@@ -23342,3 +23342,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 10:31:25 INFO       (-0.2 r1.0 claude) Ethereum added nearly 1 million ETH. How much did that dilute holders?
 25/12 10:31:25 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
 25/12 10:31:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+25/12 10:45:50 INFO    === eth_veloce (ETH-EUR) ===
+25/12 10:45:51 INFO    Prezzo 1512.49 | medie 1493.71/1480.41 trend SU | notizie +0.05 su 37 (3 nuove, 3 da Claude) | 0.3s
+25/12 10:45:51 INFO       (-0.6 r1.0 claude) CryptoQuant Estimates Ethereum Staking Exit Queue at 1.6 Million ETH - WEEX
+25/12 10:45:51 INFO       (-0.3 r0.8 claude) Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem - Bitcoinist.com
+25/12 10:45:51 INFO       (+0.2 r0.4 claude) SBI and Startale to Launch JPYSC Stablecoin on Ethereum From January 6, 2027 - CoinGape
+25/12 10:45:51 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)
