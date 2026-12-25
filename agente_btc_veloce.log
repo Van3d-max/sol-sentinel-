@@ -23446,3 +23446,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 10:01:18 INFO       (+0.6 r1.0 claude) Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
 25/12 10:01:18 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation
 25/12 10:01:18 INFO    -> ATTENDI: obiettivo +1.39% sotto il minimo +2.20% (commissioni)
+25/12 10:15:55 INFO    === btc_veloce (BTC-EUR) ===
+25/12 10:15:55 INFO    Prezzo 47063.42 | medie 46770.56/46566.05 trend SU | notizie +0.18 su 87 (2 nuove, 2 da Claude) | 0.2s
+25/12 10:15:55 INFO       (+0.6 r1.0 claude) Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
+25/12 10:15:55 INFO       (-0.6 r0.9 claude) Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView
+25/12 10:15:55 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation
+25/12 10:15:55 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)
