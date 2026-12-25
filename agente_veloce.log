@@ -30915,3 +30915,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 09:31:04 INFO    Prezzo 57.8900 | medie 57.7022/57.6262 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 25/12 09:31:04 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 25/12 09:31:04 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
+25/12 09:46:00 INFO    === veloce (SOL-EUR) ===
+25/12 09:46:01 INFO    Prezzo 58.2200 | medie 57.7889/57.6643 trend SU | notizie +0.06 su 45 (0 nuove, 0 da Claude) | 0.2s
+25/12 09:46:01 INFO       (-0.5 r0.9 claude) Kyle Samani Wallets Send 1.56M Solana (SOL) to Trading Desks - Cryptonews.net
+25/12 09:46:01 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
+25/12 09:46:01 INFO       (+0.2 r0.9 claude) U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang
+25/12 09:46:01 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
