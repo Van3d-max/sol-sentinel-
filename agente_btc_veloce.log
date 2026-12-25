@@ -23404,3 +23404,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 08:15:51 INFO       (+0.6 r1.0 claude) Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - BeInCrypto
 25/12 08:15:51 INFO       (+0.5 r0.9 claude) Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com
 25/12 08:15:51 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)
+25/12 08:31:05 INFO    === btc_veloce (BTC-EUR) ===
+25/12 08:31:05 INFO    Prezzo 46575.67 | medie 46428.97/46309.34 trend SU | notizie +0.01 su 12 (0 nuove, 0 da Claude) | 0.3s
+25/12 08:31:05 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+25/12 08:31:05 INFO       (-0.2 r0.4 claude) Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules
+25/12 08:31:05 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
+25/12 08:31:05 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)
