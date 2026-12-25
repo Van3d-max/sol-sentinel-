@@ -21995,3 +21995,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 16:01:20 INFO    === shib_veloce (SHIB-EUR) ===
 25/12 16:01:20 INFO    Prezzo 2.99e-06 | medie 3.02667e-06/3.04286e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 25/12 16:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 16:16:09 INFO    === shib_veloce (SHIB-EUR) ===
+25/12 16:16:09 INFO    Prezzo 2.99e-06 | medie 3.01778e-06/3.04048e-06 trend GIU | notizie -0.20 su 8 (0 nuove, 0 da Claude) | 0.1s
+25/12 16:16:09 INFO       (-0.5 r0.9 claude) Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened? - TradingView
+25/12 16:16:09 INFO       (-0.3 r0.9 claude) Shiba Inu outlook mixed with MACD in sell territory and flat exchange netflows: weekly analysis - Traders Unio
+25/12 16:16:09 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+25/12 16:16:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
