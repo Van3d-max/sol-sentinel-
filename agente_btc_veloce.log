@@ -23476,3 +23476,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 11:15:53 INFO       (+0.6 r0.9 claude) Why Is Bitcoin Going Up? ETFs Draw $281.7M - Bitcoin Foundation
 25/12 11:15:53 INFO       (+0.4 r1.0 claude) Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu
 25/12 11:15:53 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)
+25/12 11:31:06 INFO    === btc_veloce (BTC-EUR) ===
+25/12 11:31:06 INFO    Prezzo 46974.49 | medie 47033.95/46725.07 trend SU | notizie +0.25 su 13 (0 nuove, 0 da Claude) | 0.2s
+25/12 11:31:06 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+25/12 11:31:06 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
+25/12 11:31:06 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+25/12 11:31:06 INFO    -> ATTENDI: obiettivo +1.40% sotto il minimo +2.20% (commissioni)
