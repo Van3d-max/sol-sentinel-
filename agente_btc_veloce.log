@@ -23212,3 +23212,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 00:15:49 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
 25/12 00:15:49 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
 25/12 00:15:49 INFO    -> ATTENDI: obiettivo +1.64% sotto il minimo +2.20% (commissioni)
+25/12 00:31:06 INFO    === btc_veloce (BTC-EUR) ===
+25/12 00:31:06 INFO    Prezzo 45923.80 | medie 45933.52/45554.30 trend SU | notizie +0.02 su 12 (0 nuove, 0 da Claude) | 0.2s
+25/12 00:31:06 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+25/12 00:31:06 INFO       (-0.2 r0.4 claude) Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules
+25/12 00:31:06 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
+25/12 00:31:06 INFO    -> ATTENDI: obiettivo +1.60% sotto il minimo +2.20% (commissioni)
