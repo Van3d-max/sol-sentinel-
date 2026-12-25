@@ -23332,3 +23332,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 05:15:55 INFO       (+0.5 r0.9 claude) Christmas Eve Rally Sees Bitcoin Reclaim $50,000, Gold Climb 1% - TalkMarkets - Howl.link
 25/12 05:15:55 INFO       (-0.1 r1.0 claude) Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com
 25/12 05:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 05:31:07 INFO    === btc_veloce (BTC-EUR) ===
+25/12 05:31:07 INFO    Prezzo 46498.99 | medie 46145.71/46144.26 trend SU | notizie +0.08 su 81 (1 nuove, 1 da Claude) | 0.3s
+25/12 05:31:07 INFO       (+0.5 r0.9 claude) Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight - Cryptonews.net
+25/12 05:31:07 INFO       (-0.1 r1.0 claude) Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com
+25/12 05:31:07 INFO       (+0.5 r0.8 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 05:31:07 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
