@@ -6885,3 +6885,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 11:46:07 INFO       (+0.6 r1.0 claude) Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
 25/12 11:46:07 INFO       (+0.4 r1.0 claude) Bitcoin Price Breaks Above $50,000 on Christmas Day for First Time Since December 10 - FinanceFeeds
 25/12 11:46:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 12:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 12:45:48 INFO    Trend superiore (ONE_DAY): GIU
+25/12 12:45:48 INFO    Prezzo 47040.17 | medie 46201.21/45140.10 trend SU | notizie +0.15 su 84 (3 nuove, 3 da Claude) | 0.4s
+25/12 12:45:48 INFO       (-0.6 r0.8 claude) China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News
+25/12 12:45:48 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
+25/12 12:45:48 INFO       (+0.6 r1.0 claude) Bitcoin jumps above $50,000 as oil slides and tech stocks bounce - Cryptonews.net
+25/12 12:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -30987,3 +30987,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 12:31:09 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
 25/12 12:31:09 INFO       (-0.2 r0.4 claude) Avalanche Records $159 Million in Net Asset Inflows, Surpassing Solana - Kriptofoni
 25/12 12:31:09 INFO    -> ATTENDI: obiettivo +1.13% sotto il minimo +2.20% (commissioni)
+25/12 12:45:44 INFO    === veloce (SOL-EUR) ===
+25/12 12:45:45 INFO    Prezzo 58.2300 | medie 58.2844/58.0414 trend SU | notizie +0.10 su 39 (0 nuove, 0 da Claude) | 0.4s
+25/12 12:45:45 INFO       (+0.3 r0.9 claude) Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni
+25/12 12:45:45 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
+25/12 12:45:45 INFO       (-0.2 r0.4 claude) Avalanche Records $159 Million in Net Asset Inflows, Surpassing Solana - Kriptofoni
+25/12 12:45:45 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
