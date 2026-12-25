@@ -22703,3 +22703,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 12:15:55 INFO       (-0.6 r1.0 claude) XRP Faces A Deeper Crisis As Trading Activity Plummets On Binance - Cointribune
 25/12 12:15:55 INFO       (+0.2 r1.0 claude) Ripple Seeks March Vote on Quantum-Resistant XRP Upgrade, Accelerating Timeline - bloomingbit
 25/12 12:15:55 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)
+25/12 12:31:13 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 12:31:13 INFO    Prezzo 0.7763 | medie 0.773567/0.768767 trend SU | notizie +0.05 su 40 (0 nuove, 0 da Claude) | 0.2s
+25/12 12:31:13 INFO       (+0.4 r1.0 claude) Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView
+25/12 12:31:13 INFO       (-0.6 r1.0 claude) XRP Faces A Deeper Crisis As Trading Activity Plummets On Binance - Cointribune
+25/12 12:31:13 INFO       (+0.2 r1.0 claude) Ripple Seeks March Vote on Quantum-Resistant XRP Upgrade, Accelerating Timeline - bloomingbit
+25/12 12:31:13 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
