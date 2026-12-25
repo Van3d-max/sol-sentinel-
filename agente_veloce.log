@@ -31167,3 +31167,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 20:15:46 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
 25/12 20:15:46 INFO       (+0.4 r0.5 claude) XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomingbit
 25/12 20:15:46 INFO    -> ATTENDI: obiettivo +0.95% sotto il minimo +2.20% (commissioni)
+25/12 20:31:04 INFO    === veloce (SOL-EUR) ===
+25/12 20:31:04 INFO    Prezzo 56.9200 | medie 57.0589/57.0129 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+25/12 20:31:04 INFO    -> ATTENDI: obiettivo +0.96% sotto il minimo +2.20% (commissioni)
