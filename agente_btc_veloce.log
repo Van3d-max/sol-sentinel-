@@ -23278,3 +23278,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 03:01:18 INFO       (+0.5 r0.8 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
 25/12 03:01:18 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
 25/12 03:01:18 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
+25/12 03:15:59 INFO    === btc_veloce (BTC-EUR) ===
+25/12 03:15:59 INFO    Prezzo 46044.41 | medie 46181.80/46037.98 trend SU | notizie +0.07 su 78 (0 nuove, 0 da Claude) | 0.2s
+25/12 03:15:59 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Up Today? Dip Buyers and a Short Squeeze Push BTC Toward $50,000 - Around Prague
+25/12 03:15:59 INFO       (+0.5 r0.8 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 03:15:59 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
+25/12 03:16:00 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)

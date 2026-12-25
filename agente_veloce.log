@@ -30769,3 +30769,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 03:01:16 INFO    Prezzo 57.2500 | medie 57.3822/57.1757 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 25/12 03:01:16 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 25/12 03:01:16 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
+25/12 03:15:57 INFO    === veloce (SOL-EUR) ===
+25/12 03:15:58 INFO    Prezzo 57.2400 | medie 57.3822/57.2162 trend SU | notizie +0.07 su 47 (0 nuove, 0 da Claude) | 0.2s
+25/12 03:15:58 INFO       (+0.3 r0.9 claude) Solana Surpasses 32 Billion Non-Vote Transactions in 2026 - Cryptonews.net
+25/12 03:15:58 INFO       (+0.3 r0.9 claude) Solana Price Forecast — SOL-USD ($61.76) $68.40 Upside Target on Short Squeeze and February Quantum Upgrade - 
+25/12 03:15:58 INFO       (+0.4 r0.5 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 03:15:58 INFO    -> ATTENDI: obiettivo +1.29% sotto il minimo +2.20% (commissioni)
