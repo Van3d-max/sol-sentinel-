@@ -31053,3 +31053,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 15:14:27 INFO       (-0.4 r0.8 claude) Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News
 25/12 15:14:27 INFO       (+0.3 r0.9 claude) Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni
 25/12 15:14:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 15:31:05 INFO    === veloce (SOL-EUR) ===
+25/12 15:31:05 INFO    Prezzo 56.9600 | medie 57.3522/57.8452 trend GIU | notizie -0.08 su 30 (1 nuove, 1 da Claude) | 0.3s
+25/12 15:31:05 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
+25/12 15:31:05 INFO       (-0.4 r0.8 claude) Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News
+25/12 15:31:05 INFO       (+0.3 r0.9 claude) Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni
+25/12 15:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista

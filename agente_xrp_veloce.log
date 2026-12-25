@@ -22769,3 +22769,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 15:14:33 INFO       (-0.3 r0.9 claude) Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - Benzinga
 25/12 15:14:33 INFO       (+0.4 r1.0 claude) Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView
 25/12 15:14:33 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 15:31:11 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 15:31:11 INFO    Prezzo 0.7572 | medie 0.763222/0.76889 trend GIU | notizie +0.05 su 39 (2 nuove, 2 da Claude) | 0.2s
+25/12 15:31:11 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
+25/12 15:31:11 INFO       (-0.3 r0.9 claude) Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - Benzinga
+25/12 15:31:11 INFO       (+0.4 r1.0 claude) Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView
+25/12 15:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
