@@ -6836,3 +6836,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 04:45:51 INFO       (+0.5 r0.8 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
 25/12 04:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
 25/12 04:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 05:46:06 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 05:46:07 INFO    Trend superiore (ONE_DAY): GIU
+25/12 05:46:07 INFO    Prezzo 46457.27 | medie 45725.49/44773.33 trend SU | notizie +0.02 su 11 (0 nuove, 0 da Claude) | 0.4s
+25/12 05:46:07 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+25/12 05:46:07 INFO       (-0.2 r0.4 claude) Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules
+25/12 05:46:07 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
+25/12 05:46:07 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
