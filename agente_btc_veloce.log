@@ -23578,3 +23578,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 15:31:09 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus - CryptoSlate
 25/12 15:31:09 INFO       (+0.5 r1.0 claude) Bitcoin Price Forecast: BTC Reclaims $50,000 As Selling Pressure Wanes - TalkMarkets - Howl.link
 25/12 15:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 15:45:54 INFO    === btc_veloce (BTC-EUR) ===
+25/12 15:45:54 INFO    Prezzo 46006.83 | medie 46296.27/46660.92 trend GIU | notizie +0.10 su 87 (2 nuove, 2 da Claude) | 0.3s
+25/12 15:45:54 INFO       (+0.5 r1.0 claude) Bitcoin Reclaims $50,000 as Crypto Market Recovery Continues - Caspian Post
+25/12 15:45:54 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+25/12 15:45:54 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus - CryptoSlate
+25/12 15:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
