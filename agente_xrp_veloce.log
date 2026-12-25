@@ -22809,3 +22809,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 17:01:26 INFO       (+0.2 r0.9 claude) Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - Cryptonews.net
 25/12 17:01:26 INFO       (-0.3 r0.9 claude) Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - TradingView
 25/12 17:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 17:15:55 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 17:15:55 INFO    Prezzo 0.7588 | medie 0.757956/0.763929 trend GIU | notizie +0.03 su 37 (2 nuove, 2 da Claude) | 0.3s
+25/12 17:15:55 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
+25/12 17:15:55 INFO       (+0.2 r0.9 claude) Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - Cryptonews.net
+25/12 17:15:55 INFO       (-0.3 r0.9 claude) Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - TradingView
+25/12 17:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
