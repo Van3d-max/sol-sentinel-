@@ -23180,3 +23180,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 03:45:49 INFO       (+0.2 r0.7 claude) Ethereum Vault Launches, Enhancing Transparency for Users - Cryptonews.net
 25/12 03:45:49 INFO       (+0.1 r0.9 claude) Ethereum Izar Upgrade Advances With PQ Orbit Quantum Safe Consensus Plan for ETH Blockchain Network - Crowdfun
 25/12 03:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+25/12 04:01:15 INFO    === eth_veloce (ETH-EUR) ===
+25/12 04:01:15 INFO    Prezzo 1462.44 | medie 1462.76/1459.94 trend SU | notizie -0.03 su 47 (0 nuove, 0 da Claude) | 0.2s
+25/12 04:01:15 INFO       (-0.6 r1.0 claude) CryptoQuant Estimates Ethereum Staking Exit Queue at 1.6 Million ETH - WEEX
+25/12 04:01:15 INFO       (+0.2 r0.7 claude) Ethereum Vault Launches, Enhancing Transparency for Users - Cryptonews.net
+25/12 04:01:15 INFO       (+0.1 r0.9 claude) Ethereum Izar Upgrade Advances With PQ Orbit Quantum Safe Consensus Plan for ETH Blockchain Network - Crowdfun
+25/12 04:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

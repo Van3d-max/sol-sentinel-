@@ -7907,3 +7907,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 03:01:16 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
 25/12 03:01:16 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 25/12 03:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 04:01:15 INFO    === lenta (SOL-EUR) ===
+25/12 04:01:15 INFO    Prezzo 57.4400 | medie 54.3340/57.4450 trend GIU | notizie +0.00 su 3 (0 nuove, 0 da Claude) | 0.1s
+25/12 04:01:15 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+25/12 04:01:15 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+25/12 04:01:15 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
+25/12 04:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista
