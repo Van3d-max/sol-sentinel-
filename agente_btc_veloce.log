@@ -23482,3 +23482,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 11:31:06 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
 25/12 11:31:06 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
 25/12 11:31:06 INFO    -> ATTENDI: obiettivo +1.40% sotto il minimo +2.20% (commissioni)
+25/12 11:46:06 INFO    === btc_veloce (BTC-EUR) ===
+25/12 11:46:06 INFO    Prezzo 47025.14 | medie 47060.27/46751.57 trend SU | notizie +0.14 su 87 (4 nuove, 4 da Claude) | 0.3s
+25/12 11:46:06 INFO       (-0.6 r1.0 claude) Bitcoin falls 46.1% in Q4 2026, its worst quarter since mid-2022 - Cryptonews.net
+25/12 11:46:06 INFO       (+0.6 r1.0 claude) Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
+25/12 11:46:06 INFO       (+0.4 r1.0 claude) Bitcoin Price Breaks Above $50,000 on Christmas Day for First Time Since December 10 - FinanceFeeds
+25/12 11:46:06 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)
