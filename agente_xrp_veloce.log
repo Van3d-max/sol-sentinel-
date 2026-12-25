@@ -22927,3 +22927,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 22:31:11 INFO       (-0.3 r1.0 claude) Ripple can withdraw 1 billion XRP from escrow o... - Pluang
 25/12 22:31:11 INFO       (-0.2 r0.6 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - TradingView
 25/12 22:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+25/12 22:45:48 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 22:45:49 INFO    Prezzo 0.7633 | medie 0.763356/0.761819 trend SU | notizie -0.02 su 37 (0 nuove, 0 da Claude) | 0.2s
+25/12 22:45:49 INFO       (-0.2 r0.8 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - Benzinga
+25/12 22:45:49 INFO       (-0.3 r1.0 claude) Ripple can withdraw 1 billion XRP from escrow o... - Pluang
+25/12 22:45:49 INFO       (-0.2 r0.6 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - TradingView
+25/12 22:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)

@@ -23619,3 +23619,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 22:31:06 INFO       (+0.5 r0.9 claude) Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net
 25/12 22:31:06 INFO       (-0.4 r0.8 claude) Launchnodes Security Breach: Lido’s Ethereum Staking Pool - Cryptonews.net
 25/12 22:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+25/12 22:45:46 INFO    === eth_veloce (ETH-EUR) ===
+25/12 22:45:46 INFO    Prezzo 1483.03 | medie 1482.17/1476.71 trend SU | notizie -0.09 su 41 (1 nuove, 1 da Claude) | 0.2s
+25/12 22:45:46 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
+25/12 22:45:46 INFO       (+0.5 r0.9 claude) Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net
+25/12 22:45:46 INFO       (-0.4 r0.8 claude) Launchnodes Security Breach: Lido’s Ethereum Staking Pool - Cryptonews.net
+25/12 22:45:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
