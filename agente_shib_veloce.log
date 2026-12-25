@@ -21728,3 +21728,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 04:01:18 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
 25/12 04:01:18 INFO       (+0.1 r0.9 claude) - Yes, start $Shiba Inu (SHIB.CC)$ season. 🐕 - Moomoo
 25/12 04:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 04:16:00 INFO    === shib_veloce (SHIB-EUR) ===
+25/12 04:16:01 INFO    Prezzo 3.02e-06 | medie 3.01333e-06/3.02095e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+25/12 04:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
