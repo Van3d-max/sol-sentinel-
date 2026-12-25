@@ -31170,3 +31170,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 20:31:04 INFO    === veloce (SOL-EUR) ===
 25/12 20:31:04 INFO    Prezzo 56.9200 | medie 57.0589/57.0129 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 25/12 20:31:04 INFO    -> ATTENDI: obiettivo +0.96% sotto il minimo +2.20% (commissioni)
+25/12 20:45:45 INFO    === veloce (SOL-EUR) ===
+25/12 20:45:46 INFO    Prezzo 57.0000 | medie 57.0400/57.0143 trend SU | notizie +0.07 su 33 (1 nuove, 1 da Claude) | 0.2s
+25/12 20:45:46 INFO       (+0.3 r1.0 claude) Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade - Cryptonews.net
+25/12 20:45:46 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+25/12 20:45:46 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
+25/12 20:45:46 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
