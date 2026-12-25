@@ -23524,3 +23524,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 13:15:56 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
 25/12 13:15:56 INFO       (-0.6 r1.0 claude) Bitcoin falls 46.1% in Q4 2026, its worst quarter since mid-2022 - Cryptonews.net
 25/12 13:15:56 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)
+25/12 13:31:09 INFO    === btc_veloce (BTC-EUR) ===
+25/12 13:31:09 INFO    Prezzo 46364.79 | medie 46885.47/46899.21 trend GIU | notizie +0.21 su 11 (0 nuove, 0 da Claude) | 0.3s
+25/12 13:31:09 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+25/12 13:31:09 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
+25/12 13:31:09 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+25/12 13:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
