@@ -6710,3 +6710,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 01:01:28 INFO       (+0.4 r0.5 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
 25/12 01:01:28 INFO       (-0.2 r0.9 claude) Solana ETFs trail XRP by $360 million despite an earlier start - Cryptopolitan
 25/12 01:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 02:01:13 INFO    === intermedio (SOL-EUR) ===
+25/12 02:01:13 INFO    Trend superiore (ONE_DAY): GIU
+25/12 02:01:13 INFO    Prezzo 57.5000 | medie 56.6485/55.7648 trend SU | notizie +0.06 su 47 (3 nuove, 3 da Claude) | 0.3s
+25/12 02:01:13 INFO       (+0.3 r0.9 claude) Solana Surpasses 32 Billion Non-Vote Transactions in 2026 - Cryptonews.net
+25/12 02:01:13 INFO       (+0.3 r0.9 claude) Solana Price Forecast — SOL-USD ($61.76) $68.40 Upside Target on Short Squeeze and February Quantum Upgrade - 
+25/12 02:01:13 INFO       (+0.4 r0.5 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 02:01:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

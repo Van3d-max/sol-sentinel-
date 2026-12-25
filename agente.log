@@ -7895,3 +7895,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 01:01:28 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
 25/12 01:01:28 INFO       (-0.6 r0.9 claude) SOL Strategies Slashes Solana Holdings by 35% as Falling Prices Deepen Losses - CoinCodex
 25/12 01:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 02:01:13 INFO    === lenta (SOL-EUR) ===
+25/12 02:01:13 INFO    Prezzo 57.5000 | medie 54.3340/57.4450 trend GIU | notizie -0.04 su 71 (3 nuove, 3 da Claude) | 0.1s
+25/12 02:01:13 INFO       (+0.3 r0.9 claude) Solana Surpasses 32 Billion Non-Vote Transactions in 2026 - Cryptonews.net
+25/12 02:01:13 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
+25/12 02:01:13 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
+25/12 02:01:13 INFO    -> ATTENDI: trend giornaliero non rialzista
