@@ -5871,3 +5871,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 05:01:25 INFO       (+0.5 r0.9 claude) Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life - 
 25/12 05:01:25 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
 25/12 05:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 06:01:15 INFO    === eth_lento (ETH-EUR) ===
+25/12 06:01:15 INFO    Prezzo 1470.28 | medie 1394.04/1407.04 trend GIU | notizie +0.01 su 62 (0 nuove, 0 da Claude) | 0.1s
+25/12 06:01:15 INFO       (-0.6 r1.0 claude) CryptoQuant Estimates Ethereum Staking Exit Queue at 1.6 Million ETH - WEEX
+25/12 06:01:15 INFO       (+0.5 r0.9 claude) Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life - 
+25/12 06:01:15 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
+25/12 06:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista

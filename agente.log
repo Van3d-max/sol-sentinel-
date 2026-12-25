@@ -7919,3 +7919,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 05:01:24 INFO       (-0.6 r0.9 claude) SOL Strategies Dumps 35% of Its Solana Holdings to Repay Debt - Coinpedia
 25/12 05:01:24 INFO       (-0.6 r0.8 claude) SOL Strategies Offloads 35% of Solana Treasury to Service Mounting Debt - BigGo Finance
 25/12 05:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 06:01:14 INFO    === lenta (SOL-EUR) ===
+25/12 06:01:14 INFO    Prezzo 57.6900 | medie 54.3340/57.4450 trend GIU | notizie +0.00 su 3 (0 nuove, 0 da Claude) | 0.1s
+25/12 06:01:14 INFO       (+0.1 r0.4 claude) Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room
+25/12 06:01:14 INFO       (-0.1 r0.1 claude) Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t In
+25/12 06:01:14 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
+25/12 06:01:14 INFO    -> ATTENDI: trend giornaliero non rialzista

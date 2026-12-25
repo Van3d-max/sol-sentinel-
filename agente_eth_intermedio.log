@@ -6879,3 +6879,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 05:01:25 INFO       (+0.1 r0.9 claude) Ethereum Izar Upgrade Advances With PQ Orbit Quantum Safe Consensus Plan for ETH Blockchain Network - Crowdfun
 25/12 05:01:25 INFO       (+0.2 r0.5 claude) Sberbank Launches Ruble-to-Bitcoin and Ethereum Exchange - ForkLog
 25/12 05:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 06:01:15 INFO    === eth_intermedio (ETH-EUR) ===
+25/12 06:01:15 INFO    Trend superiore (ONE_DAY): GIU
+25/12 06:01:15 INFO    Prezzo 1470.28 | medie 1460.08/1440.42 trend SU | notizie -0.03 su 42 (0 nuove, 0 da Claude) | 0.4s
+25/12 06:01:15 INFO       (-0.6 r1.0 claude) CryptoQuant Estimates Ethereum Staking Exit Queue at 1.6 Million ETH - WEEX
+25/12 06:01:15 INFO       (+0.1 r0.9 claude) Ethereum Izar Upgrade Advances With PQ Orbit Quantum Safe Consensus Plan for ETH Blockchain Network - Crowdfun
+25/12 06:01:15 INFO       (+0.2 r0.5 claude) Sberbank Launches Ruble-to-Bitcoin and Ethereum Exchange - ForkLog
+25/12 06:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
