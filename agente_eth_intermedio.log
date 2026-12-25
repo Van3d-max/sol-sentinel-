@@ -6893,3 +6893,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 07:01:17 INFO       (-0.2 r1.0 claude) Ethereum added nearly 1 million ETH. How much did that dilute holders?
 25/12 07:01:17 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
 25/12 07:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 08:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+25/12 08:01:19 INFO    Trend superiore (ONE_DAY): GIU
+25/12 08:01:19 INFO    Prezzo 1472.20 | medie 1460.89/1442.28 trend SU | notizie +0.03 su 42 (0 nuove, 0 da Claude) | 0.2s
+25/12 08:01:19 INFO       (-0.6 r1.0 claude) CryptoQuant Estimates Ethereum Staking Exit Queue at 1.6 Million ETH - WEEX
+25/12 08:01:19 INFO       (+0.3 r1.0 claude) Ethereum price forecast: Consolidation points to possible bullish breakout above $1,663 - Traders Union
+25/12 08:01:19 INFO       (-0.3 r0.8 claude) Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem - Bitcoinist.com
+25/12 08:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

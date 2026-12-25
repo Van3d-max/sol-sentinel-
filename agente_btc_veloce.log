@@ -23392,3 +23392,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 07:45:47 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk
 25/12 07:45:47 INFO       (+0.5 r0.9 claude) Why is Bitcoin price up today? - Crypto News
 25/12 07:45:47 INFO    -> ATTENDI: obiettivo +1.13% sotto il minimo +2.20% (commissioni)
+25/12 08:01:20 INFO    === btc_veloce (BTC-EUR) ===
+25/12 08:01:20 INFO    Prezzo 46456.74 | medie 46418.82/46270.47 trend SU | notizie +0.15 su 83 (1 nuove, 1 da Claude) | 0.1s
+25/12 08:01:20 INFO       (+0.5 r0.9 claude) Bitcoin nears $50k as crypto extends Christmas rebound - Investing.com
+25/12 08:01:20 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk
+25/12 08:01:20 INFO       (+0.5 r0.9 claude) Why is Bitcoin price up today? - Crypto News
+25/12 08:01:20 INFO    -> ATTENDI: obiettivo +1.35% sotto il minimo +2.20% (commissioni)
