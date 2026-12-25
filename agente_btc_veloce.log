@@ -23710,3 +23710,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 21:01:23 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
 25/12 21:01:23 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
 25/12 21:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 21:16:03 INFO    === btc_veloce (BTC-EUR) ===
+25/12 21:16:04 INFO    Prezzo 46270.15 | medie 46218.51/46231.01 trend GIU | notizie +0.05 su 10 (0 nuove, 0 da Claude) | 0.3s
+25/12 21:16:04 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+25/12 21:16:04 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
+25/12 21:16:04 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+25/12 21:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -31182,3 +31182,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 21:01:20 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
 25/12 21:01:20 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
 25/12 21:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 21:16:02 INFO    === veloce (SOL-EUR) ===
+25/12 21:16:02 INFO    Prezzo 56.9900 | medie 56.9978/57.0171 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+25/12 21:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
