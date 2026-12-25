@@ -23410,3 +23410,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 08:31:05 INFO       (-0.2 r0.4 claude) Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules
 25/12 08:31:05 INFO       (+0.2 r0.7 claude) Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027
 25/12 08:31:05 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)
+25/12 08:45:55 INFO    === btc_veloce (BTC-EUR) ===
+25/12 08:45:55 INFO    Prezzo 46586.07 | medie 46440.19/46336.87 trend SU | notizie +0.17 su 84 (10 nuove, 10 da Claude) | 0.2s
+25/12 08:45:55 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation
+25/12 08:45:55 INFO       (+0.6 r1.0 claude) Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance
+25/12 08:45:55 INFO       (-0.6 r0.9 claude) Key facts: Strategy sold shares; JPMorgan stake fell; 855,000 bitcoin about $22B below cost - TradingView
+25/12 08:45:55 INFO    -> ATTENDI: obiettivo +1.34% sotto il minimo +2.20% (commissioni)

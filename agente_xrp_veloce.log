@@ -22619,3 +22619,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 08:31:06 INFO    Prezzo 0.7641 | medie 0.763289/0.761148 trend SU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.3s
 25/12 08:31:06 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
 25/12 08:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+25/12 08:45:57 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 08:45:58 INFO    Prezzo 0.7657 | medie 0.763333/0.761595 trend SU | notizie -0.06 su 39 (3 nuove, 3 da Claude) | 0.3s
+25/12 08:45:58 INFO       (-0.6 r1.0 claude) XRP Faces A Deeper Crisis As Trading Activity Plummets On Binance - Cointribune
+25/12 08:45:58 INFO       (-0.3 r0.5 claude) XRP News Today: Ripple-Linked Evernode Shuts Down After Hack Drains 2,000+ Accounts - Coinpedia
+25/12 08:45:58 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 08:45:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
