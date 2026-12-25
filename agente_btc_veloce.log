@@ -23356,3 +23356,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 06:16:10 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows - Crypto News
 25/12 06:16:10 INFO       (-0.1 r1.0 claude) Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com
 25/12 06:16:10 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
+25/12 06:31:17 INFO    === btc_veloce (BTC-EUR) ===
+25/12 06:31:17 INFO    Prezzo 46505.38 | medie 46302.81/46214.07 trend SU | notizie +0.18 su 79 (4 nuove, 4 da Claude) | 0.3s
+25/12 06:31:17 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk
+25/12 06:31:17 INFO       (+0.5 r0.9 claude) Why is Bitcoin price up today? - Crypto News
+25/12 06:31:17 INFO       (+0.5 r0.9 claude) Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight - Cryptonews.net
+25/12 06:31:17 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
