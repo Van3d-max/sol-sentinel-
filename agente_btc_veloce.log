@@ -23596,3 +23596,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 16:16:07 INFO       (+0.5 r1.0 claude) Bitcoin Reclaims $50,000 as Crypto Market Recovery Continues - Caspian Post
 25/12 16:16:07 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
 25/12 16:16:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 16:31:04 INFO    === btc_veloce (BTC-EUR) ===
+25/12 16:31:04 INFO    Prezzo 46261.66 | medie 46204.72/46538.47 trend GIU | notizie +0.10 su 12 (0 nuove, 0 da Claude) | 0.2s
+25/12 16:31:04 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+25/12 16:31:04 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
+25/12 16:31:04 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+25/12 16:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
