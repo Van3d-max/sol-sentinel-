@@ -22921,3 +22921,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 22:15:56 INFO    Prezzo 0.7681 | medie 0.762656/0.761324 trend SU | notizie -0.06 su 1 (1 nuove, 1 da Claude) | 0.3s
 25/12 22:15:56 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 25/12 22:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+25/12 22:31:11 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 22:31:11 INFO    Prezzo 0.7648 | medie 0.763011/0.761567 trend SU | notizie -0.02 su 37 (2 nuove, 2 da Claude) | 0.2s
+25/12 22:31:11 INFO       (-0.2 r0.8 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - Benzinga
+25/12 22:31:11 INFO       (-0.3 r1.0 claude) Ripple can withdraw 1 billion XRP from escrow o... - Pluang
+25/12 22:31:11 INFO       (-0.2 r0.6 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - TradingView
+25/12 22:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
