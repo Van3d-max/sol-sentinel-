@@ -22635,3 +22635,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 09:15:56 INFO       (-0.3 r0.5 claude) XRP News Today: Ripple-Linked Evernode Shuts Down After Hack Drains 2,000+ Accounts - Coinpedia
 25/12 09:15:56 INFO       (+0.1 r0.9 claude) XRP Ledger cleanup amendment draws 94% validator support before December 31 - PrimeXBT
 25/12 09:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+25/12 09:31:06 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 09:31:06 INFO    Prezzo 0.7661 | medie 0.763833/0.762714 trend SU | notizie -0.03 su 38 (0 nuove, 0 da Claude) | 0.2s
+25/12 09:31:06 INFO       (-0.6 r1.0 claude) XRP Faces A Deeper Crisis As Trading Activity Plummets On Binance - Cointribune
+25/12 09:31:06 INFO       (-0.3 r0.5 claude) XRP News Today: Ripple-Linked Evernode Shuts Down After Hack Drains 2,000+ Accounts - Coinpedia
+25/12 09:31:06 INFO       (+0.1 r0.9 claude) XRP Ledger cleanup amendment draws 94% validator support before December 31 - PrimeXBT
+25/12 09:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

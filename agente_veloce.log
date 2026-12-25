@@ -30911,3 +30911,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 09:15:51 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
 25/12 09:15:51 INFO       (+0.2 r0.9 claude) U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang
 25/12 09:15:51 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+25/12 09:31:03 INFO    === veloce (SOL-EUR) ===
+25/12 09:31:04 INFO    Prezzo 57.8900 | medie 57.7022/57.6262 trend SU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
+25/12 09:31:04 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
+25/12 09:31:04 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
