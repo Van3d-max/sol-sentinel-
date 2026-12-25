@@ -22747,3 +22747,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 14:15:56 INFO       (+0.2 r0.9 claude) XRP Price Outlook as Ripple Accelerates Quantum Security Upgrade - CoinGape
 25/12 14:15:56 INFO       (-0.6 r1.0 claude) XRP Faces A Deeper Crisis As Trading Activity Plummets On Binance - Cointribune
 25/12 14:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 14:31:08 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 14:31:08 INFO    Prezzo 0.7692 | medie 0.768833/0.770395 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
+25/12 14:31:08 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
+25/12 14:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
