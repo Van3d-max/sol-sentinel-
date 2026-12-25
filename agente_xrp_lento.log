@@ -5786,3 +5786,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 18:01:18 INFO       (+0.4 r1.0 claude) Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView
 25/12 18:01:18 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
 25/12 18:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 19:01:27 INFO    === xrp_lento (XRP-EUR) ===
+25/12 19:01:27 INFO    Prezzo 0.7623 | medie 0.71954/0.757757 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+25/12 19:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista

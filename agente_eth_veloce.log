@@ -23534,3 +23534,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 18:45:51 INFO       (-0.4 r1.0 claude) Why Are Validators Unstaking Ethereum, and What Could It Mean for the Price? - 24/7 Wall St.
 25/12 18:45:51 INFO       (-0.4 r0.8 claude) Launchnodes exits all Ethereum validators from Lido as a precaution after infrastructure compromise - Cryptone
 25/12 18:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 19:01:23 INFO    === eth_veloce (ETH-EUR) ===
+25/12 19:01:23 INFO    Prezzo 1474.79 | medie 1471.62/1473.33 trend GIU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+25/12 19:01:23 INFO       (-0.1 r0.8 claude) Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation
+25/12 19:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista

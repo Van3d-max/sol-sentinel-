@@ -6638,3 +6638,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 18:01:19 INFO       (+0.3 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - Cryptonews.net
 25/12 18:01:19 INFO       (-0.3 r0.9 claude) Shiba Inu outlook mixed with MACD in sell territory and flat exchange netflows: weekly analysis - Traders Unio
 25/12 18:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 19:01:28 INFO    === shib_intermedio (SHIB-EUR) ===
+25/12 19:01:28 INFO    Trend superiore (ONE_DAY): GIU
+25/12 19:01:28 INFO    Prezzo 2.99e-06 | medie 3.018e-06/3.0044e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+25/12 19:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

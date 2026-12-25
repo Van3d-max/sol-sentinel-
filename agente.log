@@ -7995,3 +7995,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 18:01:15 INFO    Prezzo 56.9500 | medie 54.3340/57.4450 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
 25/12 18:01:15 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 25/12 18:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 19:01:22 INFO    === lenta (SOL-EUR) ===
+25/12 19:01:22 INFO    Prezzo 57.1300 | medie 54.3340/57.4450 trend GIU | notizie +0.03 su 61 (0 nuove, 0 da Claude) | 0.1s
+25/12 19:01:22 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+25/12 19:01:22 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
+25/12 19:01:22 INFO       (-0.4 r0.8 claude) Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News
+25/12 19:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
