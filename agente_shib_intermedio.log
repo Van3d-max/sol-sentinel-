@@ -6546,3 +6546,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 04:01:19 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
 25/12 04:01:19 INFO       (+0.1 r0.9 claude) - Yes, start $Shiba Inu (SHIB.CC)$ season. 🐕 - Moomoo
 25/12 04:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 05:01:29 INFO    === shib_intermedio (SHIB-EUR) ===
+25/12 05:01:29 INFO    Trend superiore (ONE_DAY): GIU
+25/12 05:01:29 INFO    Prezzo 3.02e-06 | medie 3.0155e-06/2.9954e-06 trend SU | notizie +0.01 su 6 (0 nuove, 0 da Claude) | 0.4s
+25/12 05:01:29 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+25/12 05:01:29 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
+25/12 05:01:29 INFO       (+0.1 r0.9 claude) - Yes, start $Shiba Inu (SHIB.CC)$ season. 🐕 - Moomoo
+25/12 05:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -22535,3 +22535,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 04:45:52 INFO       (+0.5 r0.9 claude) XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank
 25/12 04:45:52 INFO       (+0.2 r0.8 claude) XRP Ledger Foundation documents controls for institutions - grafa.com
 25/12 04:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 05:01:27 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 05:01:28 INFO    Prezzo 0.757 | medie 0.757222/0.758486 trend GIU | notizie +0.11 su 54 (1 nuove, 1 da Claude) | 0.3s
+25/12 05:01:28 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 05:01:28 INFO       (+0.5 r0.9 claude) XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank
+25/12 05:01:28 INFO       (+0.2 r0.8 claude) XRP Ledger Foundation documents controls for institutions - grafa.com
+25/12 05:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
