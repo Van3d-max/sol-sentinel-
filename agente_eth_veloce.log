@@ -23324,3 +23324,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 09:46:01 INFO       (-0.3 r0.8 claude) Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem - Bitcoinist.com
 25/12 09:46:01 INFO       (+0.4 r0.4 claude) Crypto on Christmas: Bitcoin (BTC) Nears $50K as Ethereum (ETH) and XRP Extend Recovery - Brave New Coin
 25/12 09:46:01 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
+25/12 10:01:15 INFO    === eth_veloce (ETH-EUR) ===
+25/12 10:01:16 INFO    Prezzo 1493.01 | medie 1484.45/1475.12 trend SU | notizie +0.01 su 39 (1 nuove, 1 da Claude) | 0.2s
+25/12 10:01:16 INFO       (-0.6 r1.0 claude) CryptoQuant Estimates Ethereum Staking Exit Queue at 1.6 Million ETH - WEEX
+25/12 10:01:16 INFO       (-0.3 r0.8 claude) Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem - Bitcoinist.com
+25/12 10:01:16 INFO       (+0.4 r0.4 claude) Crypto on Christmas: Bitcoin (BTC) Nears $50K as Ethereum (ETH) and XRP Extend Recovery - Brave New Coin
+25/12 10:01:16 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
