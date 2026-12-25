@@ -23584,3 +23584,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 15:45:54 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
 25/12 15:45:54 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus - CryptoSlate
 25/12 15:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 16:01:18 INFO    === btc_veloce (BTC-EUR) ===
+25/12 16:01:18 INFO    Prezzo 46182.10 | medie 46279.24/46614.28 trend GIU | notizie +0.21 su 12 (0 nuove, 0 da Claude) | 0.2s
+25/12 16:01:18 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+25/12 16:01:18 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+25/12 16:01:18 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
+25/12 16:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista

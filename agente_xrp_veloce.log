@@ -22781,3 +22781,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 15:45:56 INFO       (-0.3 r0.9 claude) Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - TradingView
 25/12 15:45:56 INFO       (-0.3 r0.9 claude) Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana? - Benzinga
 25/12 15:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 16:01:19 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 16:01:19 INFO    Prezzo 0.7574 | medie 0.761833/0.767233 trend GIU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.2s
+25/12 16:01:19 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
+25/12 16:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
