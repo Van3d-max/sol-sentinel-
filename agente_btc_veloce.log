@@ -23716,3 +23716,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 21:16:04 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
 25/12 21:16:04 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
 25/12 21:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 21:31:35 INFO    === btc_veloce (BTC-EUR) ===
+25/12 21:31:36 INFO    Prezzo 46449.26 | medie 46253.64/46246.32 trend SU | notizie +0.05 su 10 (0 nuove, 0 da Claude) | 0.4s
+25/12 21:31:36 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+25/12 21:31:36 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
+25/12 21:31:36 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+25/12 21:31:36 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
