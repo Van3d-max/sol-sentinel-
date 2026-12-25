@@ -6847,3 +6847,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 22:01:19 INFO    Trend superiore (ONE_DAY): GIU
 25/12 22:01:19 INFO    Prezzo 0.7641 | medie 0.76372/0.750154 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 25/12 22:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 23:01:18 INFO    === xrp_intermedio (XRP-EUR) ===
+25/12 23:01:18 INFO    Trend superiore (ONE_DAY): GIU
+25/12 23:01:18 INFO    Prezzo 0.7643 | medie 0.76398/0.750968 trend SU | notizie -0.02 su 36 (0 nuove, 0 da Claude) | 0.2s
+25/12 23:01:18 INFO       (-0.2 r0.8 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - Benzinga
+25/12 23:01:18 INFO       (-0.3 r1.0 claude) Ripple can withdraw 1 billion XRP from escrow o... - Pluang
+25/12 23:01:18 INFO       (-0.2 r0.6 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - TradingView
+25/12 23:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
