@@ -6921,3 +6921,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 11:01:19 INFO       (-0.2 r1.0 claude) Ethereum added nearly 1 million ETH. How much did that dilute holders?
 25/12 11:01:19 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
 25/12 11:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 12:01:16 INFO    === eth_intermedio (ETH-EUR) ===
+25/12 12:01:16 INFO    Trend superiore (ONE_DAY): GIU
+25/12 12:01:16 INFO    Prezzo 1505.23 | medie 1466.81/1448.16 trend SU | notizie +0.25 su 41 (2 nuove, 2 da Claude) | 0.3s
+25/12 12:01:16 INFO       (+0.6 r1.0 claude) Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoRank
+25/12 12:01:16 INFO       (+0.5 r0.9 claude) Ethereum ICO whale buys $30m worth of ETH after November selloff - Crypto News
+25/12 12:01:16 INFO       (+0.6 r0.9 claude) Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoPotato
+25/12 12:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

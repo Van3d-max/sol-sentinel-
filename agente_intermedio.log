@@ -6772,3 +6772,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 11:01:18 INFO       (-0.5 r0.9 claude) Kyle Samani Wallets Send 1.56M Solana (SOL) to Trading Desks - Cryptonews.net
 25/12 11:01:18 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
 25/12 11:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 12:01:14 INFO    === intermedio (SOL-EUR) ===
+25/12 12:01:14 INFO    Trend superiore (ONE_DAY): GIU
+25/12 12:01:14 INFO    Prezzo 58.3100 | medie 57.2810/56.3092 trend SU | notizie +0.11 su 39 (1 nuove, 1 da Claude) | 0.3s
+25/12 12:01:14 INFO       (+0.3 r0.9 claude) Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni
+25/12 12:01:14 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
+25/12 12:01:14 INFO       (-0.2 r0.4 claude) Avalanche Records $159 Million in Net Asset Inflows, Surpassing Solana - Kriptofoni
+25/12 12:01:14 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
