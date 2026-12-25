@@ -8013,3 +8013,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 21:01:20 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
 25/12 21:01:20 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
 25/12 21:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 22:01:15 INFO    === lenta (SOL-EUR) ===
+25/12 22:01:15 INFO    Prezzo 57.2000 | medie 54.3340/57.4450 trend GIU | notizie +0.01 su 64 (3 nuove, 3 da Claude) | 0.1s
+25/12 22:01:15 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
+25/12 22:01:15 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+25/12 22:01:15 INFO       (+0.2 r1.0 claude) Solana: Post-quantum mainnet launches - Feb 2027 - TradingView
+25/12 22:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista

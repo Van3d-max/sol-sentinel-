@@ -23602,3 +23602,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 21:45:51 INFO       (-0.4 r0.8 claude) Launchnodes Security Breach: Lido’s Ethereum Staking Pool - Cryptonews.net
 25/12 21:45:51 INFO       (-0.2 r0.9 claude) How High Must Ethereum Rise for BitMine to Recover Its $11 Billion Loss? - Coinpaper
 25/12 21:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+25/12 22:01:16 INFO    === eth_veloce (ETH-EUR) ===
+25/12 22:01:17 INFO    Prezzo 1482.70 | medie 1476.71/1474.05 trend SU | notizie -0.24 su 2 (1 nuove, 1 da Claude) | 0.2s
+25/12 22:01:17 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
+25/12 22:01:17 INFO       (-0.1 r0.8 claude) Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation
+25/12 22:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.24)

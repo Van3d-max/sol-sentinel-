@@ -6988,3 +6988,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 21:01:21 INFO       (-0.4 r0.8 claude) Launchnodes Security Breach: Lido’s Ethereum Staking Pool - Cryptonews.net
 25/12 21:01:21 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K? - CryptoRank
 25/12 21:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 22:01:17 INFO    === eth_intermedio (ETH-EUR) ===
+25/12 22:01:17 INFO    Trend superiore (ONE_DAY): GIU
+25/12 22:01:17 INFO    Prezzo 1482.70 | medie 1478.69/1461.07 trend SU | notizie -0.24 su 2 (1 nuove, 1 da Claude) | 0.3s
+25/12 22:01:17 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
+25/12 22:01:17 INFO       (-0.1 r0.8 claude) Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation
+25/12 22:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
