@@ -5866,3 +5866,9 @@
 25/12 12:01:17 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
 25/12 12:01:17 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
 25/12 12:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 13:01:29 INFO    === btc_lento (BTC-EUR) ===
+25/12 13:01:29 INFO    Prezzo 46680.94 | medie 43137.29/46482.39 trend GIU | notizie +0.13 su 105 (4 nuove, 4 da Claude) | 0.2s
+25/12 13:01:29 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
+25/12 13:01:29 INFO       (-0.6 r1.0 claude) Bitcoin falls 46.1% in Q4 2026, its worst quarter since mid-2022 - Cryptonews.net
+25/12 13:01:29 INFO       (-0.6 r0.8 claude) China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News
+25/12 13:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
