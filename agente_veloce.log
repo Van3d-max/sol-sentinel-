@@ -31224,3 +31224,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 23:01:15 INFO       (+0.2 r1.0 claude) Solana: Post-quantum mainnet launches - Feb 2027 - TradingView
 25/12 23:01:15 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
 25/12 23:01:15 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+25/12 23:15:46 INFO    === veloce (SOL-EUR) ===
+25/12 23:15:46 INFO    Prezzo 57.4800 | medie 57.3233/57.1629 trend SU | notizie -0.00 su 29 (0 nuove, 0 da Claude) | 0.2s
+25/12 23:15:46 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
+25/12 23:15:46 INFO       (+0.2 r1.0 claude) Solana: Post-quantum mainnet launches - Feb 2027 - TradingView
+25/12 23:15:46 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+25/12 23:15:46 INFO    -> ATTENDI: obiettivo +1.31% sotto il minimo +2.20% (commissioni)
