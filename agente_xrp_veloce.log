@@ -22529,3 +22529,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 04:31:28 INFO       (+0.2 r0.8 claude) XRP Ledger Foundation documents controls for institutions - grafa.com
 25/12 04:31:28 INFO       (+0.3 r0.9 claude) XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token - TradingNEWS
 25/12 04:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 04:45:52 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 04:45:52 INFO    Prezzo 0.7579 | medie 0.757756/0.7586 trend GIU | notizie +0.11 su 54 (1 nuove, 1 da Claude) | 0.2s
+25/12 04:45:52 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 04:45:52 INFO       (+0.5 r0.9 claude) XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank
+25/12 04:45:52 INFO       (+0.2 r0.8 claude) XRP Ledger Foundation documents controls for institutions - grafa.com
+25/12 04:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

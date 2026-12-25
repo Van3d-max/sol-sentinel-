@@ -6829,3 +6829,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 03:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
 25/12 03:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
 25/12 03:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 04:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 04:45:51 INFO    Trend superiore (ONE_DAY): GIU
+25/12 04:45:51 INFO    Prezzo 46075.46 | medie 45671.60/44738.09 trend SU | notizie +0.06 su 80 (0 nuove, 0 da Claude) | 0.2s
+25/12 04:45:51 INFO       (+0.5 r0.9 claude) Christmas Eve Rally Sees Bitcoin Reclaim $50,000, Gold Climb 1% - TalkMarkets - Howl.link
+25/12 04:45:51 INFO       (+0.5 r0.8 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 04:45:51 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
+25/12 04:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
