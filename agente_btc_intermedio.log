@@ -6927,3 +6927,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 17:45:53 INFO       (+0.5 r1.0 claude) Bitcoin reclaims $50,000 on Christmas Day as short liquidations mount - PrimeXBT
 25/12 17:45:53 INFO       (+0.5 r1.0 claude) Bitcoin Reclaims $50,000 as Crypto Market Recovery Continues - Caspian Post
 25/12 17:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 18:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 18:45:52 INFO    Trend superiore (ONE_DAY): GIU
+25/12 18:45:52 INFO    Prezzo 46290.35 | medie 46426.02/45435.33 trend SU | notizie -0.02 su 81 (1 nuove, 1 da Claude) | 0.4s
+25/12 18:45:52 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Globe and Mail
+25/12 18:45:52 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
+25/12 18:45:52 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
+25/12 18:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

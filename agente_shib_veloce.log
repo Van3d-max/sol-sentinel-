@@ -22049,3 +22049,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 18:31:11 INFO    === shib_veloce (SHIB-EUR) ===
 25/12 18:31:11 INFO    Prezzo 2.99e-06 | medie 2.99333e-06/3.02857e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 25/12 18:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 18:45:56 INFO    === shib_veloce (SHIB-EUR) ===
+25/12 18:45:56 INFO    Prezzo 2.99e-06 | medie 2.99333e-06/3.02857e-06 trend GIU | notizie -0.05 su 9 (2 nuove, 2 da Claude) | 0.3s
+25/12 18:45:56 INFO       (-0.4 r0.8 claude) Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened? - Cryptonews.net
+25/12 18:45:56 INFO       (+0.3 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - Cryptonews.net
+25/12 18:45:56 INFO       (-0.1 r1.0 claude) How Much Would Shiba Inu Need to Rise to Erase Its 2026 Losses? - 24/7 Wall St.
+25/12 18:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
