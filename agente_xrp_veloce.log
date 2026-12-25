@@ -22581,3 +22581,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 06:45:53 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
 25/12 06:45:53 INFO       (+0.5 r0.9 claude) XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank
 25/12 06:45:53 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
+25/12 07:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 07:01:21 INFO    Prezzo 0.7634 | medie 0.762656/0.760552 trend SU | notizie +0.12 su 43 (1 nuove, 1 da Claude) | 0.3s
+25/12 07:01:21 INFO       (+0.2 r0.9 claude) XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto
+25/12 07:01:21 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 07:01:21 INFO       (+0.5 r0.9 claude) XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank
+25/12 07:01:21 INFO    -> ATTENDI: obiettivo +0.98% sotto il minimo +2.20% (commissioni)

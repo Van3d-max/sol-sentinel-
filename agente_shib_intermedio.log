@@ -6557,3 +6557,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 06:01:19 INFO    Trend superiore (ONE_DAY): GIU
 25/12 06:01:19 INFO    Prezzo 3.04e-06 | medie 3.0155e-06/2.9954e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 25/12 06:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 07:01:22 INFO    === shib_intermedio (SHIB-EUR) ===
+25/12 07:01:22 INFO    Trend superiore (ONE_DAY): GIU
+25/12 07:01:22 INFO    Prezzo 3.04e-06 | medie 3.017e-06/2.998e-06 trend SU | notizie -0.02 su 6 (0 nuove, 0 da Claude) | 0.2s
+25/12 07:01:22 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+25/12 07:01:22 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+25/12 07:01:22 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
+25/12 07:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

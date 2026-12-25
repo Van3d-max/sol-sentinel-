@@ -5877,3 +5877,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 06:01:15 INFO       (+0.5 r0.9 claude) Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life - 
 25/12 06:01:15 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
 25/12 06:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 07:01:17 INFO    === eth_lento (ETH-EUR) ===
+25/12 07:01:17 INFO    Prezzo 1469.67 | medie 1394.04/1407.04 trend GIU | notizie -0.07 su 6 (0 nuove, 0 da Claude) | 0.0s
+25/12 07:01:17 INFO       (-0.2 r1.0 claude) Ethereum added nearly 1 million ETH. How much did that dilute holders?
+25/12 07:01:17 INFO       (-0.1 r0.8 claude) Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation
+25/12 07:01:17 INFO       (+0.2 r0.2 claude) Russia’s largest bank Sberbank rolls out crypto trading
+25/12 07:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista
