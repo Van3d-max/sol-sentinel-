@@ -23550,3 +23550,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 19:31:06 INFO       (-0.4 r1.0 claude) Why Are Validators Unstaking Ethereum, and What Could It Mean for the Price? - 24/7 Wall St.
 25/12 19:31:06 INFO       (-0.4 r0.8 claude) Launchnodes exits all Ethereum validators from Lido as a precaution after infrastructure compromise - Cryptone
 25/12 19:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 19:45:51 INFO    === eth_veloce (ETH-EUR) ===
+25/12 19:45:51 INFO    Prezzo 1474.13 | medie 1472.25/1471.48 trend SU | notizie -0.02 su 42 (0 nuove, 0 da Claude) | 0.2s
+25/12 19:45:51 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K? - CryptoRank
+25/12 19:45:51 INFO       (-0.4 r1.0 claude) Why Are Validators Unstaking Ethereum, and What Could It Mean for the Price? - 24/7 Wall St.
+25/12 19:45:51 INFO       (-0.4 r0.8 claude) Launchnodes exits all Ethereum validators from Lido as a precaution after infrastructure compromise - Cryptone
+25/12 19:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)

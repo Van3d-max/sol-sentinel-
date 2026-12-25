@@ -6934,3 +6934,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 18:45:52 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
 25/12 18:45:52 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
 25/12 18:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 19:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 19:45:52 INFO    Trend superiore (ONE_DAY): GIU
+25/12 19:45:52 INFO    Prezzo 46253.14 | medie 46449.34/45485.62 trend SU | notizie -0.05 su 77 (0 nuove, 0 da Claude) | 0.5s
+25/12 19:45:52 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Globe and Mail
+25/12 19:45:52 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
+25/12 19:45:52 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
+25/12 19:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
