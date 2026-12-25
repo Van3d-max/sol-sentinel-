@@ -23620,3 +23620,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 17:15:53 INFO       (+0.5 r1.0 claude) Bitcoin reclaims $50,000 on Christmas Day as short liquidations mount - PrimeXBT
 25/12 17:15:53 INFO       (+0.5 r1.0 claude) Bitcoin Reclaims $50,000 as Crypto Market Recovery Continues - Caspian Post
 25/12 17:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 17:31:10 INFO    === btc_veloce (BTC-EUR) ===
+25/12 17:31:10 INFO    Prezzo 46184.18 | medie 46207.11/46394.36 trend GIU | notizie +0.07 su 81 (1 nuove, 1 da Claude) | 0.2s
+25/12 17:31:10 INFO       (+0.5 r0.9 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - Cryptonews.net
+25/12 17:31:10 INFO       (+0.5 r1.0 claude) Bitcoin reclaims $50,000 on Christmas Day as short liquidations mount - PrimeXBT
+25/12 17:31:10 INFO       (+0.5 r1.0 claude) Bitcoin Reclaims $50,000 as Crypto Market Recovery Continues - Caspian Post
+25/12 17:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
