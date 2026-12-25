@@ -31023,3 +31023,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 14:01:14 INFO       (+0.3 r0.9 claude) Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni
 25/12 14:01:14 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
 25/12 14:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 14:15:49 INFO    === veloce (SOL-EUR) ===
+25/12 14:15:49 INFO    Prezzo 57.7000 | medie 57.8778/58.0319 trend GIU | notizie -0.10 su 34 (1 nuove, 1 da Claude) | 0.2s
+25/12 14:15:49 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
+25/12 14:15:49 INFO       (-0.4 r0.8 claude) Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News
+25/12 14:15:49 INFO       (+0.3 r0.9 claude) Solana Tops 168 Blockchain Networks With $1.28 Billion in Trading Volume - Kriptofoni
+25/12 14:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
