@@ -6892,3 +6892,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 12:45:48 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
 25/12 12:45:48 INFO       (+0.6 r1.0 claude) Bitcoin jumps above $50,000 as oil slides and tech stocks bounce - Cryptonews.net
 25/12 12:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 13:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 13:45:51 INFO    Trend superiore (ONE_DAY): GIU
+25/12 13:45:51 INFO    Prezzo 46416.73 | medie 46227.01/45197.08 trend SU | notizie +0.10 su 84 (6 nuove, 6 da Claude) | 0.3s
+25/12 13:45:51 INFO       (+0.6 r1.0 claude) Bitcoin climbs above $50,000 as Christmas rally gathers pace - A News
+25/12 13:45:51 INFO       (-0.6 r0.8 claude) China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News
+25/12 13:45:51 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
+25/12 13:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
