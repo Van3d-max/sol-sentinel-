@@ -6832,3 +6832,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 20:01:16 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
 25/12 20:01:16 INFO       (+0.4 r0.5 claude) XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomingbit
 25/12 20:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 21:01:20 INFO    === intermedio (SOL-EUR) ===
+25/12 21:01:20 INFO    Trend superiore (ONE_DAY): GIU
+25/12 21:01:20 INFO    Prezzo 56.9900 | medie 57.5160/56.6934 trend SU | notizie +0.06 su 34 (1 nuove, 1 da Claude) | 0.3s
+25/12 21:01:20 INFO       (+0.3 r1.0 claude) Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade - Cryptonews.net
+25/12 21:01:20 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+25/12 21:01:20 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
+25/12 21:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

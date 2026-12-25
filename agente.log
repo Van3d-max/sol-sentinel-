@@ -8007,3 +8007,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 20:01:16 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
 25/12 20:01:16 INFO       (-0.4 r0.8 claude) Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News
 25/12 20:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 21:01:20 INFO    === lenta (SOL-EUR) ===
+25/12 21:01:20 INFO    Prezzo 56.9900 | medie 54.3340/57.4450 trend GIU | notizie +0.04 su 61 (1 nuove, 1 da Claude) | 0.1s
+25/12 21:01:20 INFO       (+0.3 r1.0 claude) Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade - Cryptonews.net
+25/12 21:01:20 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+25/12 21:01:20 INFO       (-0.4 r0.9 claude) Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan - PrimeXBT
+25/12 21:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista

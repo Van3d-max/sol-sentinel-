@@ -6836,3 +6836,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 20:01:20 INFO    Trend superiore (ONE_DAY): GIU
 25/12 20:01:20 INFO    Prezzo 0.7628 | medie 0.763535/0.74858 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 25/12 20:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 21:01:24 INFO    === xrp_intermedio (XRP-EUR) ===
+25/12 21:01:24 INFO    Trend superiore (ONE_DAY): GIU
+25/12 21:01:24 INFO    Prezzo 0.7601 | medie 0.76367/0.74931 trend SU | notizie -0.01 su 35 (0 nuove, 0 da Claude) | 0.3s
+25/12 21:01:24 INFO       (-0.3 r1.0 claude) Ripple can withdraw 1 billion XRP from escrow o... - Pluang
+25/12 21:01:24 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
+25/12 21:01:24 INFO       (+0.2 r0.9 claude) Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - Cryptonews.net
+25/12 21:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

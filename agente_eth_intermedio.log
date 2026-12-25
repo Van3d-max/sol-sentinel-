@@ -6981,3 +6981,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 20:01:17 INFO       (-0.4 r1.0 claude) Why Are Validators Unstaking Ethereum, and What Could It Mean for the Price? - 24/7 Wall St.
 25/12 20:01:17 INFO       (-0.4 r0.8 claude) Launchnodes exits all Ethereum validators from Lido as a precaution after infrastructure compromise - Cryptone
 25/12 20:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 21:01:21 INFO    === eth_intermedio (ETH-EUR) ===
+25/12 21:01:21 INFO    Trend superiore (ONE_DAY): GIU
+25/12 21:01:21 INFO    Prezzo 1473.21 | medie 1477.84/1459.76 trend SU | notizie -0.00 su 43 (0 nuove, 0 da Claude) | 0.3s
+25/12 21:01:21 INFO       (+0.5 r0.9 claude) Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net
+25/12 21:01:21 INFO       (-0.4 r0.8 claude) Launchnodes Security Breach: Lido’s Ethereum Staking Pool - Cryptonews.net
+25/12 21:01:21 INFO       (-0.3 r0.9 claude) Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K? - CryptoRank
+25/12 21:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
