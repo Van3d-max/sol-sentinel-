@@ -23402,3 +23402,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 13:01:26 INFO       (+0.5 r0.9 claude) Ethereum ICO whale buys $30m worth of ETH after November selloff - Crypto News
 25/12 13:01:26 INFO       (+0.6 r0.9 claude) Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoPotato
 25/12 13:01:26 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)
+25/12 13:15:53 INFO    === eth_veloce (ETH-EUR) ===
+25/12 13:15:53 INFO    Prezzo 1481.51 | medie 1502.23/1496.21 trend SU | notizie +0.23 su 42 (2 nuove, 2 da Claude) | 0.2s
+25/12 13:15:53 INFO       (+0.6 r1.0 claude) Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoRank
+25/12 13:15:53 INFO       (+0.5 r0.9 claude) Ethereum ICO whale buys $30m worth of ETH after November selloff - Crypto News
+25/12 13:15:53 INFO       (+0.6 r0.9 claude) Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH - CryptoPotato
+25/12 13:15:53 INFO    -> ATTENDI: obiettivo +1.45% sotto il minimo +2.20% (commissioni)
