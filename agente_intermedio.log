@@ -6814,3 +6814,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 17:01:22 INFO       (+0.4 r0.5 claude) XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Rapidly Gain Traction - bloomingbit
 25/12 17:01:22 INFO       (-0.4 r0.8 claude) Japan’s enish to end Solana treasury business and scrap ¥400 million crypto investment plan - Crypto News
 25/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 18:01:14 INFO    === intermedio (SOL-EUR) ===
+25/12 18:01:15 INFO    Trend superiore (ONE_DAY): GIU
+25/12 18:01:15 INFO    Prezzo 56.9500 | medie 57.5240/56.5880 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+25/12 18:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
