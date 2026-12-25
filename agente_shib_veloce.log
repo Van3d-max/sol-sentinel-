@@ -21974,3 +21974,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 15:01:20 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
 25/12 15:01:20 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
 25/12 15:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+25/12 15:14:34 INFO    === shib_veloce (SHIB-EUR) ===
+25/12 15:14:34 INFO    Prezzo 3e-06 | medie 3.05222e-06/3.04762e-06 trend SU | notizie -0.09 su 7 (0 nuove, 0 da Claude) | 0.3s
+25/12 15:14:34 INFO       (-0.3 r0.9 claude) Shiba Inu outlook mixed with MACD in sell territory and flat exchange netflows: weekly analysis - Traders Unio
+25/12 15:14:34 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+25/12 15:14:34 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+25/12 15:14:34 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)

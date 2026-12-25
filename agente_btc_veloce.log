@@ -23566,3 +23566,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 15:01:17 INFO       (+0.4 r0.9 claude) Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows
 25/12 15:01:17 INFO       (+0.4 r1.0 claude) Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
 25/12 15:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 15:14:31 INFO    === btc_veloce (BTC-EUR) ===
+25/12 15:14:31 INFO    Prezzo 46013.58 | medie 46472.64/46813.26 trend GIU | notizie +0.10 su 86 (4 nuove, 4 da Claude) | 0.3s
+25/12 15:14:31 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+25/12 15:14:31 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus - CryptoSlate
+25/12 15:14:31 INFO       (+0.5 r1.0 claude) Bitcoin Price Forecast: BTC Reclaims $50,000 As Selling Pressure Wanes - TalkMarkets - Howl.link
+25/12 15:14:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
