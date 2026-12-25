@@ -6801,3 +6801,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 24/12 23:45:50 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
 24/12 23:45:50 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
 24/12 23:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 00:46:05 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 00:46:05 INFO    Trend superiore (ONE_DAY): GIU
+25/12 00:46:05 INFO    Prezzo 46057.85 | medie 45343.37/44621.78 trend SU | notizie +0.03 su 83 (3 nuove, 3 da Claude) | 0.4s
+25/12 00:46:05 INFO       (+0.5 r0.8 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 00:46:05 INFO       (+0.6 r0.9 claude) Bitcoin Rallies as US-China Trade Truce Boosts Markets - Briefs Finance
+25/12 00:46:05 INFO       (+0.6 r0.9 claude) Bitcoin Rallies on Falling Oil Prices and Tech Stock Recovery - Caspian Post
+25/12 00:46:05 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

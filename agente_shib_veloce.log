@@ -21644,3 +21644,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 00:31:07 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
 25/12 00:31:07 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
 25/12 00:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 00:46:06 INFO    === shib_veloce (SHIB-EUR) ===
+25/12 00:46:07 INFO    Prezzo 3.01e-06 | medie 3.00333e-06/3.02429e-06 trend GIU | notizie +0.02 su 6 (0 nuove, 0 da Claude) | 0.3s
+25/12 00:46:07 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+25/12 00:46:07 INFO       (+0.3 r0.9 claude) Shiba Inu Completes First Gasless x402 Payment on Shibarium Network - BeInCrypto
+25/12 00:46:07 INFO       (+0.0 r0.9 claude) Prediction: What Is a Realistic Shiba Inu Price in 2030? - 24/7 Wall St.
+25/12 00:46:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
