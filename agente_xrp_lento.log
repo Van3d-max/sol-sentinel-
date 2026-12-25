@@ -5774,3 +5774,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 16:01:19 INFO    Prezzo 0.7574 | medie 0.71954/0.757757 trend GIU | notizie -0.07 su 1 (0 nuove, 0 da Claude) | 0.1s
 25/12 16:01:19 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
 25/12 16:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 17:01:27 INFO    === xrp_lento (XRP-EUR) ===
+25/12 17:01:27 INFO    Prezzo 0.761 | medie 0.71954/0.757757 trend GIU | notizie +0.03 su 60 (1 nuove, 1 da Claude) | 0.1s
+25/12 17:01:27 INFO       (-0.6 r1.0 claude) XRP Faces A Deeper Crisis As Trading Activity Plummets On Binance - Cointribune
+25/12 17:01:27 INFO       (+0.4 r1.0 claude) Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView
+25/12 17:01:27 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
+25/12 17:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista

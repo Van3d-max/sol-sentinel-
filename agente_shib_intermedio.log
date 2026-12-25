@@ -6624,3 +6624,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 16:01:20 INFO    Trend superiore (ONE_DAY): GIU
 25/12 16:01:20 INFO    Prezzo 2.99e-06 | medie 3.025e-06/3.005e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 25/12 16:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 17:01:27 INFO    === shib_intermedio (SHIB-EUR) ===
+25/12 17:01:28 INFO    Trend superiore (ONE_DAY): GIU
+25/12 17:01:28 INFO    Prezzo 2.99e-06 | medie 3.022e-06/3.0052e-06 trend SU | notizie +0.01 su 9 (0 nuove, 0 da Claude) | 0.3s
+25/12 17:01:28 INFO       (+0.3 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - Cryptonews.net
+25/12 17:01:28 INFO       (-0.5 r0.9 claude) Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened? - TradingView
+25/12 17:01:28 INFO       (-0.3 r0.9 claude) Shiba Inu outlook mixed with MACD in sell territory and flat exchange netflows: weekly analysis - Traders Unio
+25/12 17:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
