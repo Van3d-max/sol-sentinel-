@@ -5684,3 +5684,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 23:01:38 INFO    Prezzo 0.7563 | medie 0.71319/0.76058 trend GIU | notizie -0.17 su 1 (0 nuove, 0 da Claude) | 0.1s
 24/12 23:01:38 INFO       (-0.3 r0.9 claude) XRP ETF split could cash out investors with fewer than 10 shares
 24/12 23:01:38 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 00:01:22 INFO    === xrp_lento (XRP-EUR) ===
+25/12 00:01:22 INFO    Prezzo 0.7583 | medie 0.71954/0.757757 trend GIU | notizie +0.01 su 68 (0 nuove, 0 da Claude) | 0.1s
+25/12 00:01:22 INFO       (+0.5 r1.0 claude) Why Is XRP Price Up Today? - Coinpedia
+25/12 00:01:22 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 00:01:22 INFO       (+0.4 r1.0 claude) XRP Price Forecast — XRP-USD ($0.8137) $0.8947 Upside Target on 7.4% Breakout and Q1 Quantum Vote - TradingNEW
+25/12 00:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

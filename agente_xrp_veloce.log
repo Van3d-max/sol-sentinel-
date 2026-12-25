@@ -22421,3 +22421,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 24/12 23:45:51 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
 24/12 23:45:51 INFO       (+0.3 r0.9 claude) XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto
 24/12 23:45:51 INFO    -> ATTENDI: obiettivo +1.86% sotto il minimo +2.20% (commissioni)
+25/12 00:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 00:01:22 INFO    Prezzo 0.7583 | medie 0.7549/0.74921 trend SU | notizie +0.05 su 57 (0 nuove, 0 da Claude) | 0.2s
+25/12 00:01:22 INFO       (+0.3 r0.9 claude) XRP ETF Price Forecast — XRP ($9.13), XRPR, XRPI $9.98 Upside Target on 6% Jump and $0.81 Token - TradingNEWS
+25/12 00:01:22 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 00:01:22 INFO       (+0.3 r0.9 claude) XRP price targets $0.815 – Can tokenized stock debut fuel the next rally? - AMBCrypto
+25/12 00:01:22 INFO    -> ATTENDI: obiettivo +1.81% sotto il minimo +2.20% (commissioni)
