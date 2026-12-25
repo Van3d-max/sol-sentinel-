@@ -23144,3 +23144,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 02:15:49 INFO       (+0.5 r0.4 claude) Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Crypto Briefing
 25/12 02:15:49 INFO       (+0.4 r0.4 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
 25/12 02:15:49 INFO    -> ATTENDI: obiettivo +1.31% sotto il minimo +2.20% (commissioni)
+25/12 02:31:05 INFO    === eth_veloce (ETH-EUR) ===
+25/12 02:31:05 INFO    Prezzo 1465.40 | medie 1461.29/1457.06 trend SU | notizie +0.08 su 53 (0 nuove, 0 da Claude) | 0.2s
+25/12 02:31:05 INFO       (+0.2 r0.7 claude) Ethereum Vault Launches, Enhancing Transparency for Users - Cryptonews.net
+25/12 02:31:05 INFO       (+0.5 r0.4 claude) Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Crypto Briefing
+25/12 02:31:05 INFO       (+0.4 r0.4 claude) Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Int
+25/12 02:31:05 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
