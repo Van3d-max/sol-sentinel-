@@ -30975,3 +30975,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 12:01:14 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
 25/12 12:01:14 INFO       (-0.2 r0.4 claude) Avalanche Records $159 Million in Net Asset Inflows, Surpassing Solana - Kriptofoni
 25/12 12:01:14 INFO    -> ATTENDI: obiettivo +1.19% sotto il minimo +2.20% (commissioni)
+25/12 12:15:47 INFO    === veloce (SOL-EUR) ===
+25/12 12:15:47 INFO    Prezzo 58.2600 | medie 58.2489/57.9729 trend SU | notizie +0.12 su 35 (0 nuove, 0 da Claude) | 0.3s
+25/12 12:15:47 INFO       (+0.3 r1.0 claude) Will Solana extend its gains amid persistent buyer support? - Traders Union
+25/12 12:15:47 INFO       (+0.2 r0.9 claude) U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang
+25/12 12:15:47 INFO       (+0.1 r0.9 claude) Solana to Host Community Call on December 29 - TradingView
+25/12 12:15:47 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
