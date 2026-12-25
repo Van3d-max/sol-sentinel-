@@ -6899,3 +6899,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 13:45:51 INFO       (-0.6 r0.8 claude) China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News
 25/12 13:45:51 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
 25/12 13:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 14:46:12 INFO    === btc_intermedio (BTC-EUR) ===
+25/12 14:46:12 INFO    Trend superiore (ONE_DAY): GIU
+25/12 14:46:12 INFO    Prezzo 46262.57 | medie 46239.87/45243.72 trend SU | notizie +0.07 su 85 (4 nuove, 4 da Claude) | 0.4s
+25/12 14:46:12 INFO       (+0.5 r1.0 claude) Bitcoin Price Forecast: BTC Reclaims $50,000 As Selling Pressure Wanes - TalkMarkets - Howl.link
+25/12 14:46:12 INFO       (-0.6 r0.8 claude) China moves to expand Bitcoin mining ban to hardware manufacturing, sales and storage - Crypto News
+25/12 14:46:12 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk
+25/12 14:46:12 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
