@@ -23464,3 +23464,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 10:45:51 INFO       (-0.6 r0.9 claude) Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView
 25/12 10:45:51 INFO       (+0.4 r1.0 claude) Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu
 25/12 10:45:51 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)
+25/12 11:01:21 INFO    === btc_veloce (BTC-EUR) ===
+25/12 11:01:21 INFO    Prezzo 47108.75 | medie 46993.46/46678.27 trend SU | notizie +0.17 su 90 (2 nuove, 2 da Claude) | 0.2s
+25/12 11:01:21 INFO       (+0.6 r1.0 claude) Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
+25/12 11:01:21 INFO       (+0.6 r0.9 claude) Why Is Bitcoin Going Up? ETFs Draw $281.7M - Bitcoin Foundation
+25/12 11:01:21 INFO       (-0.6 r0.9 claude) Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView
+25/12 11:01:21 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)

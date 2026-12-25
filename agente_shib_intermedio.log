@@ -6585,3 +6585,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 10:01:24 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
 25/12 10:01:24 INFO       (+0.1 r0.9 claude) 1.2 Billion Shiba Inu (SHIB) Added in 24 Hours: How Market Reacts - Cryptonews.net
 25/12 10:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+25/12 11:01:23 INFO    === shib_intermedio (SHIB-EUR) ===
+25/12 11:01:23 INFO    Trend superiore (ONE_DAY): GIU
+25/12 11:01:23 INFO    Prezzo 3.07e-06 | medie 3.025e-06/3.0014e-06 trend SU | notizie -0.01 su 6 (0 nuove, 0 da Claude) | 0.3s
+25/12 11:01:23 INFO       (-0.4 r0.9 claude) Shiba Inu Whale Deposits Hit 1.2 Billion SHIB per Transfer as Exchange Holdings Top $272 Million - BigGo Finan
+25/12 11:01:23 INFO       (+0.1 r0.9 claude) Shiba Inu's 2021 Chart Echoes and Virtune ETP Listing Fuel 2027 Bull Case, but Thin Volume Clouds the Picture 
+25/12 11:01:23 INFO       (+0.1 r0.9 claude) 1.2 Billion Shiba Inu (SHIB) Added in 24 Hours: How Market Reacts - Cryptonews.net
+25/12 11:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
