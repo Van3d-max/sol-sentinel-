@@ -23362,3 +23362,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 06:31:17 INFO       (+0.5 r0.9 claude) Why is Bitcoin price up today? - Crypto News
 25/12 06:31:17 INFO       (+0.5 r0.9 claude) Bitcoin Price Prediction: Wedge Breakout Puts $60,000 in Sight - Cryptonews.net
 25/12 06:31:17 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
+25/12 06:45:52 INFO    === btc_veloce (BTC-EUR) ===
+25/12 06:45:52 INFO    Prezzo 46419.01 | medie 46349.77/46230.57 trend SU | notizie +0.21 su 80 (1 nuove, 1 da Claude) | 0.2s
+25/12 06:45:52 INFO       (+0.6 r1.0 claude) BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk
+25/12 06:45:52 INFO       (+0.5 r0.9 claude) Why is Bitcoin price up today? - Crypto News
+25/12 06:45:52 INFO       (+0.4 r0.9 claude) Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease - Anadolu Ajansı
+25/12 06:45:52 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)

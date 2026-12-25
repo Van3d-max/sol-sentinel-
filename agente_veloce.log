@@ -30847,3 +30847,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 06:31:15 INFO       (+0.2 r0.9 claude) U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang
 25/12 06:31:15 INFO       (+0.5 r0.5 claude) Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Cryptonews.net
 25/12 06:31:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+25/12 06:45:49 INFO    === veloce (SOL-EUR) ===
+25/12 06:45:49 INFO    Prezzo 57.6600 | medie 57.5678/57.4581 trend SU | notizie -0.02 su 46 (0 nuove, 0 da Claude) | 0.2s
+25/12 06:45:49 INFO       (-0.5 r0.9 claude) Kyle Samani Wallets Send 1.56M Solana (SOL) to Trading Desks - Cryptonews.net
+25/12 06:45:49 INFO       (+0.2 r0.9 claude) U.S. spot Solana ETFs saw $4.11 million in Dec. 24 inflows, all directed to Grayscale Solana Trust. - Pluang
+25/12 06:45:49 INFO       (+0.5 r0.5 claude) Bitcoin, Ethereum, and Solana climb as easing US-China trade tensions lift risk assets - Cryptonews.net
+25/12 06:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
