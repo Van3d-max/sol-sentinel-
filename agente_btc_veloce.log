@@ -23416,3 +23416,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 25/12 08:45:55 INFO       (+0.6 r1.0 claude) Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance
 25/12 08:45:55 INFO       (-0.6 r0.9 claude) Key facts: Strategy sold shares; JPMorgan stake fell; 855,000 bitcoin about $22B below cost - TradingView
 25/12 08:45:55 INFO    -> ATTENDI: obiettivo +1.34% sotto il minimo +2.20% (commissioni)
+25/12 09:01:21 INFO    === btc_veloce (BTC-EUR) ===
+25/12 09:01:21 INFO    Prezzo 46724.97 | medie 46480.58/46365.58 trend SU | notizie +0.17 su 88 (4 nuove, 4 da Claude) | 0.2s
+25/12 09:01:21 INFO       (-0.6 r0.9 claude) Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes - TradingView
+25/12 09:01:21 INFO       (+0.6 r1.0 claude) Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound - Bitcoin Foundation
+25/12 09:01:21 INFO       (+0.6 r1.0 claude) Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance
+25/12 09:01:21 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)
