@@ -22839,3 +22839,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 18:15:57 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
 25/12 18:15:57 INFO       (+0.2 r0.9 claude) Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - Cryptonews.net
 25/12 18:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+25/12 18:31:10 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 18:31:11 INFO    Prezzo 0.7615 | medie 0.758722/0.760362 trend GIU | notizie +0.00 su 35 (0 nuove, 0 da Claude) | 0.2s
+25/12 18:31:11 INFO       (-0.3 r1.0 claude) Ripple can withdraw 1 billion XRP from escrow o... - Pluang
+25/12 18:31:11 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
+25/12 18:31:11 INFO       (+0.2 r0.9 claude) Ripple’s New US Patent Application Details XRP’s Role in Cross-Border Payments - Cryptonews.net
+25/12 18:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
