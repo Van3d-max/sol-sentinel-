@@ -22593,3 +22593,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 07:16:00 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
 25/12 07:16:00 INFO       (+0.5 r0.9 claude) XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance - CryptoRank
 25/12 07:16:00 INFO    -> ATTENDI: obiettivo +0.95% sotto il minimo +2.20% (commissioni)
+25/12 07:31:32 INFO    === xrp_veloce (XRP-EUR) ===
+25/12 07:31:33 INFO    Prezzo 0.7608 | medie 0.763389/0.76049 trend SU | notizie +0.07 su 41 (1 nuove, 1 da Claude) | 0.3s
+25/12 07:31:33 INFO       (-0.3 r0.5 claude) XRP News Today: Ripple-Linked Evernode Shuts Down After Hack Drains 2,000+ Accounts - Coinpedia
+25/12 07:31:33 INFO       (+0.3 r1.0 claude) XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80 - FXEmpire
+25/12 07:31:33 INFO       (+0.2 r0.9 claude) XRP Ledger clears quantum-safe upgrade tests – What’s ahead? - AMBCrypto
+25/12 07:31:33 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
