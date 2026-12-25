@@ -5841,3 +5841,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 25/12 00:01:19 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
 25/12 00:01:19 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
 25/12 00:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+25/12 01:01:28 INFO    === eth_lento (ETH-EUR) ===
+25/12 01:01:28 INFO    Prezzo 1458.35 | medie 1394.04/1407.04 trend GIU | notizie +0.04 su 76 (0 nuove, 0 da Claude) | 0.1s
+25/12 01:01:28 INFO       (+0.5 r1.0 claude) Why Is Ethereum Up Today? Ether Reclaims $1,500 While Wall Street Opens Its Santa Rally Window - Around Prague
+25/12 01:01:28 INFO       (-0.3 r0.9 claude) Ethereum Supply Rises by 993,515 This Year, Diluting Holders’ Stakes by 0.81% as Burns Slow - bloomingbit
+25/12 01:01:28 INFO       (+0.6 r0.5 claude) Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash sur - T
+25/12 01:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
