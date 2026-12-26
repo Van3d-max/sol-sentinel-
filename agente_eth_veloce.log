@@ -23907,3 +23907,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 11:01:23 INFO       (-0.3 r0.9 claude) Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT
 26/12 11:01:23 INFO       (-0.5 r0.9 claude) US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit
 26/12 11:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+26/12 11:15:50 INFO    === eth_veloce (ETH-EUR) ===
+26/12 11:15:50 INFO    Prezzo 1472.40 | medie 1464.50/1462.03 trend SU | notizie -0.01 su 38 (0 nuove, 0 da Claude) | 0.3s
+26/12 11:15:50 INFO       (+0.4 r0.9 claude) Ethereum Price Prediction as Exchange Balances Fall Ahead of January 26 Upgrade - CoinGape
+26/12 11:15:50 INFO       (-0.3 r0.9 claude) Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT
+26/12 11:15:50 INFO       (-0.5 r0.9 claude) US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit
+26/12 11:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

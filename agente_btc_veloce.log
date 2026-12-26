@@ -24046,3 +24046,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 11:01:25 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
 26/12 11:01:25 INFO       (+0.4 r0.9 claude) Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform
 26/12 11:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+26/12 11:15:52 INFO    === btc_veloce (BTC-EUR) ===
+26/12 11:15:52 INFO    Prezzo 46138.53 | medie 45861.23/45849.96 trend SU | notizie -0.01 su 68 (3 nuove, 3 da Claude) | 0.2s
+26/12 11:15:52 INFO       (-0.6 r1.0 claude) Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net
+26/12 11:15:52 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
+26/12 11:15:52 INFO       (+0.4 r0.9 claude) Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform
+26/12 11:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
