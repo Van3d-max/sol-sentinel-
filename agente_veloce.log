@@ -31695,3 +31695,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 20:15:56 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
 26/12 20:15:56 INFO       (-0.3 r1.0 claude) Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL? - Bitcoinist.com
 26/12 20:15:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+26/12 20:31:00 INFO    === veloce (SOL-EUR) ===
+26/12 20:31:00 INFO    Prezzo 56.3000 | medie 56.3044/56.2105 trend SU | notizie -0.14 su 25 (1 nuove, 1 da Claude) | 0.2s
+26/12 20:31:00 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+26/12 20:31:00 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
+26/12 20:31:00 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
+26/12 20:31:00 INFO    -> ATTENDI: notizia shock: Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.n
