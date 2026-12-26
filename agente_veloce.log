@@ -31470,3 +31470,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 09:31:01 INFO       (-0.4 r1.0 claude) Wallets Tied to Kyle Samani Have Sent 1.5 Million SOL to Trading Desks - Startup Fortune
 26/12 09:31:01 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
 26/12 09:31:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+26/12 09:45:49 INFO    === veloce (SOL-EUR) ===
+26/12 09:45:49 INFO    Prezzo 56.0500 | medie 56.0267/55.9624 trend SU | notizie -0.13 su 26 (0 nuove, 0 da Claude) | 0.2s
+26/12 09:45:49 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
+26/12 09:45:49 INFO       (-0.4 r1.0 claude) Wallets Tied to Kyle Samani Have Sent 1.5 Million SOL to Trading Desks - Startup Fortune
+26/12 09:45:49 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
+26/12 09:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
