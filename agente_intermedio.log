@@ -6931,3 +6931,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 11:01:21 INFO    Trend superiore (ONE_DAY): GIU
 26/12 11:01:21 INFO    Prezzo 56.2200 | medie 56.6665/56.9786 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 26/12 11:01:21 INFO    -> ATTENDI: trend orario non rialzista
+26/12 12:01:16 INFO    === intermedio (SOL-EUR) ===
+26/12 12:01:16 INFO    Trend superiore (ONE_DAY): GIU
+26/12 12:01:16 INFO    Prezzo 56.0400 | medie 56.6175/56.9686 trend GIU | notizie -0.14 su 23 (0 nuove, 0 da Claude) | 0.3s
+26/12 12:01:16 INFO       (-0.3 r0.8 claude) Japanese game developer enish sells all Solana tokens, expects nearly ¥50 million loss and plans to end crypto
+26/12 12:01:16 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
+26/12 12:01:16 INFO       (-0.2 r0.4 claude) Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune
+26/12 12:01:16 INFO    -> ATTENDI: trend orario non rialzista
