@@ -5938,3 +5938,9 @@
 26/12 00:01:25 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
 26/12 00:01:25 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
 26/12 00:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 01:01:20 INFO    === btc_lento (BTC-EUR) ===
+26/12 01:01:20 INFO    Prezzo 46640.19 | medie 43684.81/46202.89 trend GIU | notizie +0.01 su 96 (1 nuove, 1 da Claude) | 0.2s
+26/12 01:01:20 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
+26/12 01:01:20 INFO       (+0.6 r1.0 claude) Bitcoin climbs above $50,000 as Christmas rally gathers pace - Anadolu Ajansı
+26/12 01:01:20 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+26/12 01:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
