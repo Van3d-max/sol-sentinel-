@@ -7066,3 +7066,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 08:01:23 INFO       rialzista: Il prezzo a 1464,5 è vicino a supporti tecnici e i flussi ETF mostrano segnali di miglioramento, con un possibile recupero verso i livelli più alti citati nelle previsioni.
 26/12 08:01:23 INFO       ribassista: Il prezzo è sotto sia la media mobile a 10 giorni (1474,5) sia quella a 30 giorni (1469,2), il sentiment è sostanzialmente neutro (0,007) e gli AUM degli ETF spot sono crollati del 58% quest'anno.
 26/12 08:01:23 INFO    -> BLOCCATO DAL DIBATTITO: Il trend di breve e medio periodo è debole (prezzo sotto entrambe le medie mobili), il sentiment delle notizie è neutro con un forte segnale negativo sugli ETF, e le previsioni rialziste non bastano a giustificare un ingresso spot in questo contesto.
+26/12 09:01:13 INFO    === eth_intermedio (ETH-EUR) ===
+26/12 09:01:13 INFO    Trend superiore (ONE_DAY): SU
+26/12 09:01:13 INFO    Prezzo 1464.17 | medie 1472.62/1469.70 trend SU | notizie -0.06 su 35 (0 nuove, 0 da Claude) | 0.2s
+26/12 09:01:13 INFO       (-0.3 r0.9 claude) Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT
+26/12 09:01:13 INFO       (-0.5 r0.9 claude) US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit
+26/12 09:01:13 INFO       (+0.2 r0.9 claude) Ethereum (ETH) Price Prediction: ETH holds $1,559 as Binance futures stay neutral and ETF flows start to impro
+26/12 09:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
