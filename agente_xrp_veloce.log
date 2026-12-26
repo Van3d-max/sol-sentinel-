@@ -22991,3 +22991,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 01:16:10 INFO       (-0.2 r0.6 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - TradingView
 26/12 01:16:10 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 26/12 01:16:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+26/12 01:31:16 INFO    === xrp_veloce (XRP-EUR) ===
+26/12 01:31:17 INFO    Prezzo 0.7659 | medie 0.764422/0.763857 trend SU | notizie -0.00 su 35 (0 nuove, 0 da Claude) | 0.3s
+26/12 01:31:17 INFO       (-0.2 r0.8 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - Benzinga
+26/12 01:31:17 INFO       (-0.2 r0.6 claude) XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027 - TradingView
+26/12 01:31:17 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
+26/12 01:31:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
