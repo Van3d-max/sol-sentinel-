@@ -24286,3 +24286,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 21:01:18 INFO       (-0.3 r1.0 claude) Bitcoin Price Prediction 2027: Will BTC Fall Again in January? - Cryptonews.net
 26/12 21:01:18 INFO       (-0.4 r0.8 claude) What Will Bitcoin Creator Do Amid AI Threat?..."Possibility of Moving or Cashing Out" - news.sbs.co.kr
 26/12 21:01:18 INFO    -> ATTENDI: notizia shock: Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.ne
+26/12 21:15:49 INFO    === btc_veloce (BTC-EUR) ===
+26/12 21:15:50 INFO    Prezzo 46139.34 | medie 46178.41/46185.47 trend GIU | notizie -0.15 su 63 (3 nuove, 3 da Claude) | 0.1s
+26/12 21:15:50 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
+26/12 21:15:50 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
+26/12 21:15:50 INFO       (-0.3 r1.0 claude) Bitcoin Price Prediction 2027: Will BTC Fall Again in January? - Cryptonews.net
+26/12 21:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
