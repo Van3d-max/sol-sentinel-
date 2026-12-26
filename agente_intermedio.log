@@ -6971,3 +6971,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 19:01:27 INFO    Prezzo 56.3500 | medie 56.2910/56.8756 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.4s
 26/12 19:01:27 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
 26/12 19:01:27 INFO    -> ATTENDI: trend orario non rialzista
+26/12 20:01:16 INFO    === intermedio (SOL-EUR) ===
+26/12 20:01:16 INFO    Trend superiore (ONE_DAY): GIU
+26/12 20:01:16 INFO    Prezzo 56.3100 | medie 56.2405/56.8606 trend GIU | notizie -0.02 su 26 (0 nuove, 0 da Claude) | 0.4s
+26/12 20:01:16 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
+26/12 20:01:16 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
+26/12 20:01:16 INFO       (-0.3 r1.0 claude) Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL? - Bitcoinist.com
+26/12 20:01:16 INFO    -> ATTENDI: trend orario non rialzista
