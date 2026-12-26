@@ -23701,3 +23701,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 02:01:17 INFO       (-0.3 r0.7 claude) Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan
 26/12 02:01:17 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 26/12 02:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 02:15:49 INFO    === eth_veloce (ETH-EUR) ===
+26/12 02:15:49 INFO    Prezzo 1483.38 | medie 1483.89/1484.61 trend GIU | notizie -0.02 su 40 (1 nuove, 1 da Claude) | 0.2s
+26/12 02:15:49 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
+26/12 02:15:49 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach - Cryptonews.net
+26/12 02:15:49 INFO       (-0.3 r0.7 claude) Lido begins 20-day Ethereum validator reshuffle after hack - Cryptopolitan
+26/12 02:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -22214,3 +22214,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 02:01:20 INFO       (+0.3 r1.0 claude) Shiba Inu Sees 384% Burn Rate Surge on Christmas Day - Cryptonews.net
 26/12 02:01:20 INFO       (-0.4 r0.8 claude) Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened? - Cryptonews.net
 26/12 02:01:20 INFO    -> ATTENDI: obiettivo +0.65% sotto il minimo +2.20% (commissioni)
+26/12 02:15:52 INFO    === shib_veloce (SHIB-EUR) ===
+26/12 02:15:52 INFO    Prezzo 3e-06 | medie 3.00111e-06/2.99429e-06 trend SU | notizie +0.04 su 12 (0 nuove, 0 da Claude) | 0.2s
+26/12 02:15:52 INFO       (+0.4 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - TradingView
+26/12 02:15:52 INFO       (+0.3 r1.0 claude) Shiba Inu Sees 384% Burn Rate Surge on Christmas Day - Cryptonews.net
+26/12 02:15:52 INFO       (-0.4 r0.8 claude) Shiba Inu (SHIB) Holders on Alert Amid WalletConnect Data Leak: What Happened? - Cryptonews.net
+26/12 02:15:52 INFO    -> ATTENDI: obiettivo +0.65% sotto il minimo +2.20% (commissioni)
