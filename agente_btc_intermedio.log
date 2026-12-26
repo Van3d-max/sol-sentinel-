@@ -7053,3 +7053,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 11:45:50 INFO       (-0.6 r1.0 claude) Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net
 26/12 11:45:50 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
 26/12 11:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+26/12 12:46:03 INFO    === btc_intermedio (BTC-EUR) ===
+26/12 12:46:03 INFO    Trend superiore (ONE_DAY): GIU
+26/12 12:46:03 INFO    Prezzo 45996.74 | medie 46185.80/46131.41 trend SU | notizie -0.02 su 66 (1 nuove, 1 da Claude) | 0.3s
+26/12 12:46:03 INFO       (-0.6 r0.9 claude) Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Bitcoin News
+26/12 12:46:03 INFO       (-1.0 r1.0 claude) Bitcoin slips as rebound stalls, heads for 17% drop in December - Investing.com
+26/12 12:46:03 INFO       (-0.6 r1.0 claude) Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net
+26/12 12:46:03 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
