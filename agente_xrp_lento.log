@@ -5925,3 +5925,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 22:01:20 INFO       (+0.3 r1.0 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - Cryptonews.net
 26/12 22:01:20 INFO       (-0.4 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Yahoo Finance
 26/12 22:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 23:01:22 INFO    === xrp_lento (XRP-EUR) ===
+26/12 23:01:22 INFO    Prezzo 0.7514 | medie 0.72721/0.754767 trend GIU | notizie +0.07 su 63 (0 nuove, 0 da Claude) | 0.1s
+26/12 23:01:22 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 23:01:22 INFO       (+0.3 r1.0 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - Cryptonews.net
+26/12 23:01:22 INFO       (-0.4 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Yahoo Finance
+26/12 23:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

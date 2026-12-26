@@ -6990,3 +6990,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 22:01:15 INFO       (+0.4 r0.9 claude) Solana’s average block time fell 46% in 2026 as tokenized-stock holders rose to 2.4 million. - Pluang
 26/12 22:01:15 INFO       (+0.3 r0.9 claude) Solana Named Best Hope for Bitcoin 3.0 by Crypto Fund Pioneer - Cryptonews.net
 26/12 22:01:15 INFO    -> ATTENDI: trend orario non rialzista
+26/12 23:01:18 INFO    === intermedio (SOL-EUR) ===
+26/12 23:01:18 INFO    Trend superiore (ONE_DAY): GIU
+26/12 23:01:18 INFO    Prezzo 56.0900 | medie 56.1025/56.8608 trend GIU | notizie -0.05 su 25 (0 nuove, 0 da Claude) | 0.4s
+26/12 23:01:18 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+26/12 23:01:18 INFO       (+0.4 r0.9 claude) Solana’s average block time fell 46% in 2026 as tokenized-stock holders rose to 2.4 million. - Pluang
+26/12 23:01:18 INFO       (-0.3 r0.9 claude) Coinbase Global Says Some Users May Experience Delayed Sends And Receives On The Solana Network. Buys, Sells, 
+26/12 23:01:18 INFO    -> ATTENDI: trend orario non rialzista
