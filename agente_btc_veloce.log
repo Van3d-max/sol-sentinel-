@@ -23806,3 +23806,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 01:01:20 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
 26/12 01:01:20 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - 24/7 Wall St.
 26/12 01:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+26/12 01:16:09 INFO    === btc_veloce (BTC-EUR) ===
+26/12 01:16:10 INFO    Prezzo 46696.72 | medie 46617.27/46518.43 trend SU | notizie -0.03 su 65 (0 nuove, 0 da Claude) | 0.3s
+26/12 01:16:10 INFO       (-0.2 r0.7 claude) News Story of the Year 2026: Quantum 'War Mode' and Record $6.3B Heist - Bitcoin News
+26/12 01:16:10 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
+26/12 01:16:10 INFO       (-0.4 r0.9 claude) Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
+26/12 01:16:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
