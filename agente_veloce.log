@@ -31413,3 +31413,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 07:01:18 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
 26/12 07:01:18 INFO       (+0.2 r1.0 claude) Solana: Post-quantum mainnet launches - Feb 2027 - TradingView
 26/12 07:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 07:15:52 INFO    === veloce (SOL-EUR) ===
+26/12 07:15:53 INFO    Prezzo 55.8900 | medie 55.9256/56.2081 trend GIU | notizie -0.30 su 25 (2 nuove, 2 da Claude) | 0.3s
+26/12 07:15:53 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
+26/12 07:15:53 INFO       (-0.4 r1.0 claude) Wallets Tied to Kyle Samani Have Sent 1.5 Million SOL to Trading Desks - Startup Fortune
+26/12 07:15:53 INFO       (-0.3 r1.0 claude) Solana (SOL) Price Prediction: Standard Chartered trims 2026 target to $250 as SOL holds just below $60 - bloc
+26/12 07:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
