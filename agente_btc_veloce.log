@@ -23866,3 +23866,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 03:31:08 INFO       (-0.2 r0.7 claude) News Story of the Year 2026: Quantum 'War Mode' and Record $6.3B Heist - Bitcoin News
 26/12 03:31:08 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
 26/12 03:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 03:45:51 INFO    === btc_veloce (BTC-EUR) ===
+26/12 03:45:51 INFO    Prezzo 46253.61 | medie 46469.06/46561.90 trend GIU | notizie -0.04 su 69 (2 nuove, 2 da Claude) | 0.3s
+26/12 03:45:51 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
+26/12 03:45:51 INFO       (+0.1 r1.0 claude) Bitcoin Reclaims $50,000, but Glassnode Says It Could Still Break Below $41,000 Again - bloomingbit
+26/12 03:45:51 INFO       (+0.1 r0.9 claude) $Bitcoin (BTC.CC)$ let's keep this going.... - Moomoo
+26/12 03:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
