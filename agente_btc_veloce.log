@@ -24028,3 +24028,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 10:16:05 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
 26/12 10:16:05 INFO       (+0.4 r0.9 claude) Strive CEO calls Bitcoin a historic bargain as company adds 40 BTC to treasury - BigGo Finance
 26/12 10:16:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+26/12 10:31:10 INFO    === btc_veloce (BTC-EUR) ===
+26/12 10:31:10 INFO    Prezzo 45714.11 | medie 45819.83/45813.99 trend SU | notizie -0.06 su 63 (1 nuove, 1 da Claude) | 0.3s
+26/12 10:31:10 INFO       (-0.6 r1.0 claude) Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net
+26/12 10:31:10 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
+26/12 10:31:10 INFO       (+0.4 r0.9 claude) Strive CEO calls Bitcoin a historic bargain as company adds 40 BTC to treasury - BigGo Finance
+26/12 10:31:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
