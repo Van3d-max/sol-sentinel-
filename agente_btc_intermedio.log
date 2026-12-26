@@ -6997,3 +6997,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 03:45:51 INFO       (+0.1 r1.0 claude) Bitcoin Reclaims $50,000, but Glassnode Says It Could Still Break Below $41,000 Again - bloomingbit
 26/12 03:45:51 INFO       (+0.1 r0.9 claude) $Bitcoin (BTC.CC)$ let's keep this going.... - Moomoo
 26/12 03:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+26/12 04:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+26/12 04:45:48 INFO    Trend superiore (ONE_DAY): GIU
+26/12 04:45:48 INFO    Prezzo 45715.73 | medie 46532.37/45916.90 trend SU | notizie -0.03 su 68 (2 nuove, 2 da Claude) | 0.2s
+26/12 04:45:48 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
+26/12 04:45:48 INFO       (+0.2 r0.9 claude) EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻 - Moomoo
+26/12 04:45:48 INFO       (+0.1 r1.0 claude) Bitcoin Reclaims $50,000, but Glassnode Says It Could Still Break Below $41,000 Again - bloomingbit
+26/12 04:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
