@@ -22556,3 +22556,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 17:45:56 INFO       (+0.1 r0.9 claude) Coinbase Burns 666 SHIB: Strange Number Catches Community Attention - TradingView
 26/12 17:45:56 INFO       (+0.3 r1.0 claude) 1.57 Billion Shiba Inu (SHIB) in 24 Hours: Crucial Metric Adds 20% - Cryptonews.net
 26/12 17:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 18:01:19 INFO    === shib_veloce (SHIB-EUR) ===
+26/12 18:01:19 INFO    Prezzo 2.95e-06 | medie 2.94778e-06/2.94905e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+26/12 18:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

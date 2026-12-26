@@ -6960,3 +6960,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 17:01:40 INFO       (+0.2 r1.0 claude) 'Weird': XRP Community Reacts to Proposed Amendment to Burn Ripple Escrow - TradingView
 26/12 17:01:40 INFO       (+0.2 r1.0 claude) A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escro
 26/12 17:01:40 INFO    -> ATTENDI: trend orario non rialzista
+26/12 18:01:18 INFO    === xrp_intermedio (XRP-EUR) ===
+26/12 18:01:19 INFO    Trend superiore (ONE_DAY): GIU
+26/12 18:01:19 INFO    Prezzo 0.7509 | medie 0.754125/0.758072 trend GIU | notizie +0.04 su 31 (1 nuove, 1 da Claude) | 0.3s
+26/12 18:01:19 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 18:01:19 INFO       (-0.4 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Yahoo Finance
+26/12 18:01:19 INFO       (-0.3 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Decrypt
+26/12 18:01:19 INFO    -> ATTENDI: trend orario non rialzista

@@ -5895,3 +5895,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 17:01:40 INFO       (-0.5 r0.9 claude) XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa
 26/12 17:01:40 INFO       (+0.4 r0.9 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - CoinGape
 26/12 17:01:40 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 18:01:19 INFO    === xrp_lento (XRP-EUR) ===
+26/12 18:01:19 INFO    Prezzo 0.7509 | medie 0.72721/0.754767 trend GIU | notizie +0.05 su 56 (1 nuove, 1 da Claude) | 0.1s
+26/12 18:01:19 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 18:01:19 INFO       (-0.4 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Yahoo Finance
+26/12 18:01:19 INFO       (-0.3 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Decrypt
+26/12 18:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

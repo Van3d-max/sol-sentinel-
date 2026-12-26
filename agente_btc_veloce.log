@@ -24208,3 +24208,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 17:45:54 INFO       (-0.5 r0.9 claude) Bitcoin ETFs head for first year of outflows: $7.45B - Cryptonews
 26/12 17:45:54 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
 26/12 17:45:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+26/12 18:01:16 INFO    === btc_veloce (BTC-EUR) ===
+26/12 18:01:16 INFO    Prezzo 46162.55 | medie 46114.56/46113.51 trend SU | notizie -0.12 su 59 (0 nuove, 0 da Claude) | 0.1s
+26/12 18:01:16 INFO       (-0.5 r0.9 claude) US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit - Yahoo Finance
+26/12 18:01:16 INFO       (-0.5 r0.9 claude) Bitcoin ETFs head for first year of outflows: $7.45B - Cryptonews
+26/12 18:01:16 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
+26/12 18:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
