@@ -24047,3 +24047,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 17:15:55 INFO       (-0.6 r1.0 claude) Ethereum staking exit queue is nearly 8x larger than its entry queue - Crypto Briefing
 26/12 17:15:55 INFO       (+0.4 r0.9 claude) 10x Research: Bullish Signals Emerge in Ethereum After a 46% Drop in Value - Cryptonews.net
 26/12 17:15:55 INFO    -> ATTENDI: notizia shock: Ethereum saw about $1.74 billion in net selling on Binance in early December, Ma
+26/12 17:31:06 INFO    === eth_veloce (ETH-EUR) ===
+26/12 17:31:06 INFO    Prezzo 1475.24 | medie 1472.71/1472.43 trend SU | notizie -0.11 su 36 (0 nuove, 0 da Claude) | 0.2s
+26/12 17:31:06 INFO       (-1.0 r1.0 claude) Ethereum saw about $1.74 billion in net selling on Binance in early December, Maartunn says - Crypto Briefing
+26/12 17:31:06 INFO       (-0.6 r1.0 claude) Ethereum staking exit queue is nearly 8x larger than its entry queue - Crypto Briefing
+26/12 17:31:06 INFO       (+0.4 r0.9 claude) 10x Research: Bullish Signals Emerge in Ethereum After a 46% Drop in Value - Cryptonews.net
+26/12 17:31:06 INFO    -> ATTENDI: notizia shock: Ethereum saw about $1.74 billion in net selling on Binance in early December, Ma
