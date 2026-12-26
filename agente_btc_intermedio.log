@@ -7025,3 +7025,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 07:45:51 INFO       (+0.4 r0.9 claude) Strive CEO says Bitcoin could offer one of history’s best buying opportunities - PrimeXBT
 26/12 07:45:51 INFO       (+0.4 r0.9 claude) Bitcoin buying opportunity could be one of the best in history, says Strive CEO - Crypto News
 26/12 07:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+26/12 08:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+26/12 08:45:50 INFO    Trend superiore (ONE_DAY): GIU
+26/12 08:45:50 INFO    Prezzo 45907.28 | medie 46299.56/46044.92 trend SU | notizie +0.00 su 58 (1 nuove, 1 da Claude) | 0.3s
+26/12 08:45:50 INFO       (-0.5 r1.0 claude) Bitcoin Price $48,900: Christmas Climb Above $50K Fades - FinanceFeeds
+26/12 08:45:50 INFO       (+0.4 r0.9 claude) Strive CEO says Bitcoin could offer one of history’s best buying opportunities - PrimeXBT
+26/12 08:45:50 INFO       (+0.4 r0.9 claude) Bitcoin buying opportunity could be one of the best in history, says Strive CEO - Crypto News
+26/12 08:45:50 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
