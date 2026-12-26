@@ -23711,3 +23711,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 02:31:07 INFO    Prezzo 1485.12 | medie 1484.59/1485.20 trend GIU | notizie -0.14 su 1 (0 nuove, 0 da Claude) | 0.2s
 26/12 02:31:07 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 26/12 02:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 02:45:49 INFO    === eth_veloce (ETH-EUR) ===
+26/12 02:45:49 INFO    Prezzo 1477.86 | medie 1484.48/1485.08 trend GIU | notizie -0.00 su 45 (5 nuove, 5 da Claude) | 0.2s
+26/12 02:45:49 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
+26/12 02:45:49 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach - Cryptonews.net
+26/12 02:45:49 INFO       (+0.2 r1.0 claude) 10x Research Sees Bullish Signal in Ethereum Trend Model, but Reversal Awaits Key Price Level - TradingView
+26/12 02:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
