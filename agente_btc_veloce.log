@@ -24100,3 +24100,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 13:15:57 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
 26/12 13:15:57 INFO       (-1.0 r1.0 claude) Bitcoin slips as rebound stalls, heads for 17% drop in December - Investing.com
 26/12 13:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+26/12 13:31:04 INFO    === btc_veloce (BTC-EUR) ===
+26/12 13:31:05 INFO    Prezzo 46051.41 | medie 46026.37/45938.22 trend SU | notizie +0.10 su 9 (0 nuove, 0 da Claude) | 0.2s
+26/12 13:31:05 INFO       (+0.2 r0.9 claude) Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT
+26/12 13:31:05 INFO       (+0.1 r1.0 claude) Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses
+26/12 13:31:05 INFO       (+0.1 r0.9 claude) BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight
+26/12 13:31:05 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
