@@ -8099,3 +8099,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 12:01:16 INFO       (-0.3 r0.8 claude) Japanese game developer enish sells all Solana tokens, expects nearly ¥50 million loss and plans to end crypto
 26/12 12:01:16 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
 26/12 12:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 13:01:15 INFO    === lenta (SOL-EUR) ===
+26/12 13:01:15 INFO    Prezzo 56.0600 | medie 54.9680/57.2163 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
+26/12 13:01:15 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
+26/12 13:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista

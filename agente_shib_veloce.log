@@ -22451,3 +22451,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 12:46:05 INFO       (+0.4 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - TradingView
 26/12 12:46:05 INFO       (+0.3 r1.0 claude) Shiba Inu Sees 384% Burn Rate Surge on Christmas Day - Cryptonews.net
 26/12 12:46:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 13:01:19 INFO    === shib_veloce (SHIB-EUR) ===
+26/12 13:01:20 INFO    Prezzo 2.94e-06 | medie 2.94667e-06/2.9619e-06 trend GIU | notizie +0.06 su 13 (0 nuove, 0 da Claude) | 0.4s
+26/12 13:01:20 INFO       (+0.3 r1.0 claude) 1.57 Billion Shiba Inu (SHIB) in 24 Hours: Crucial Metric Adds 20% - Cryptonews.net
+26/12 13:01:20 INFO       (+0.4 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - TradingView
+26/12 13:01:20 INFO       (+0.3 r1.0 claude) Shiba Inu Sees 384% Burn Rate Surge on Christmas Day - Cryptonews.net
+26/12 13:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
