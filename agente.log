@@ -8055,3 +8055,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 04:01:46 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
 26/12 04:01:46 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
 26/12 04:01:46 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 05:01:15 INFO    === lenta (SOL-EUR) ===
+26/12 05:01:15 INFO    Prezzo 55.9400 | medie 54.9680/57.2163 trend GIU | notizie -0.00 su 46 (1 nuove, 1 da Claude) | 0.1s
+26/12 05:01:15 INFO       (-0.3 r1.0 claude) SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43% - AMBCrypto
+26/12 05:01:15 INFO       (+0.3 r0.9 claude) Solana Developers Propose a 50% Increase in Transaction Size - Kriptofoni
+26/12 05:01:15 INFO       (+0.2 r1.0 claude) Solana: Post-quantum mainnet launches - Feb 2027 - TradingView
+26/12 05:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista

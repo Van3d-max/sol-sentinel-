@@ -23896,3 +23896,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 04:45:48 INFO       (+0.2 r0.9 claude) EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻 - Moomoo
 26/12 04:45:48 INFO       (+0.1 r1.0 claude) Bitcoin Reclaims $50,000, but Glassnode Says It Could Still Break Below $41,000 Again - bloomingbit
 26/12 04:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 05:01:17 INFO    === btc_veloce (BTC-EUR) ===
+26/12 05:01:17 INFO    Prezzo 45828.94 | medie 45947.45/46347.30 trend GIU | notizie +0.02 su 9 (0 nuove, 0 da Claude) | 0.1s
+26/12 05:01:17 INFO       (+0.5 r1.0 claude) Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus
+26/12 05:01:17 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
+26/12 05:01:17 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
+26/12 05:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
