@@ -23961,3 +23961,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 13:31:04 INFO    Prezzo 1471.74 | medie 1470.29/1466.99 trend SU | notizie -0.02 su 1 (0 nuove, 0 da Claude) | 0.2s
 26/12 13:31:04 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 26/12 13:31:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+26/12 13:45:51 INFO    === eth_veloce (ETH-EUR) ===
+26/12 13:45:51 INFO    Prezzo 1472.25 | medie 1470.59/1467.35 trend SU | notizie -0.09 su 33 (3 nuove, 3 da Claude) | 0.4s
+26/12 13:45:51 INFO       (-0.6 r0.9 claude) Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
+26/12 13:45:51 INFO       (+0.5 r0.9 claude) Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView
+26/12 13:45:51 INFO       (-0.4 r0.9 claude) Bitmine stops buying Ethereum after 76 weeks, holding 5% of supply - Crypto Briefing
+26/12 13:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
