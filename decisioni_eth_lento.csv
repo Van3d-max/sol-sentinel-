@@ -1002,3 +1002,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-26T00:01:17+01:00;1486.36;1394.04;1407.04;giu;-0.005;54;1;1;0;no;attendi;trend giornaliero non rialzista;Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net;5.997
 2026-12-26T01:01:24+01:00;1484.21;1414.30;1405.17;su;-0.033;54;3;3;0;no;attendi;notizie sotto la soglia (-0.03);Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net;5.899
 2026-12-26T02:01:18+01:00;1483.85;1414.30;1405.17;su;-0.015;51;0;0;0;no;attendi;notizie sotto la soglia (-0.01);Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net;5.9
+2026-12-26T03:01:17+01:00;1486.46;1414.30;1405.17;su;-0.015;49;0;0;0;no;attendi;notizie sotto la soglia (-0.01);Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net;5.89
