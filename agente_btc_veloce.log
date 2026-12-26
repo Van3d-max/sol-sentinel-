@@ -24334,3 +24334,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 23:01:20 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
 26/12 23:01:20 INFO       (+0.3 r0.9 claude) Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 202
 26/12 23:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 23:16:06 INFO    === btc_veloce (BTC-EUR) ===
+26/12 23:16:06 INFO    Prezzo 46013.72 | medie 45983.26/46127.43 trend GIU | notizie -0.10 su 58 (4 nuove, 4 da Claude) | 0.3s
+26/12 23:16:06 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
+26/12 23:16:06 INFO       (-0.4 r1.0 claude) Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune
+26/12 23:16:06 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
+26/12 23:16:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
