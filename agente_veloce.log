@@ -31425,3 +31425,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 07:31:03 INFO       (-0.4 r1.0 claude) Wallets Tied to Kyle Samani Have Sent 1.5 Million SOL to Trading Desks - Startup Fortune
 26/12 07:31:03 INFO       (-0.3 r1.0 claude) Solana (SOL) Price Prediction: Standard Chartered trims 2026 target to $250 as SOL holds just below $60 - bloc
 26/12 07:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 07:45:49 INFO    === veloce (SOL-EUR) ===
+26/12 07:45:50 INFO    Prezzo 55.8500 | medie 55.9156/56.0805 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+26/12 07:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
