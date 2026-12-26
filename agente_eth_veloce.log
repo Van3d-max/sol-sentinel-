@@ -23967,3 +23967,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 13:45:51 INFO       (+0.5 r0.9 claude) Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView
 26/12 13:45:51 INFO       (-0.4 r0.9 claude) Bitmine stops buying Ethereum after 76 weeks, holding 5% of supply - Crypto Briefing
 26/12 13:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
+26/12 14:01:15 INFO    === eth_veloce (ETH-EUR) ===
+26/12 14:01:15 INFO    Prezzo 1475.10 | medie 1471.14/1467.84 trend SU | notizie -0.10 su 34 (2 nuove, 2 da Claude) | 0.2s
+26/12 14:01:15 INFO       (-0.6 r0.9 claude) Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
+26/12 14:01:15 INFO       (-0.4 r0.8 claude) Ethereum Staking Migration Begins As Launchnodes Exits Lido After Security Breach - Crowdfund Insider
+26/12 14:01:15 INFO       (+0.5 r0.9 claude) Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView
+26/12 14:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)

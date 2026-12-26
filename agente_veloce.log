@@ -31557,3 +31557,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 13:45:49 INFO       (-0.3 r0.8 claude) Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027 - TradingView
 26/12 13:45:49 INFO       (-0.3 r0.8 claude) Japanese game developer enish sells all Solana tokens, expects nearly ¥50 million loss and plans to end crypto
 26/12 13:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+26/12 14:01:12 INFO    === veloce (SOL-EUR) ===
+26/12 14:01:12 INFO    Prezzo 56.2600 | medie 56.1133/56.0648 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+26/12 14:01:12 INFO    -> ATTENDI: obiettivo +0.83% sotto il minimo +2.20% (commissioni)

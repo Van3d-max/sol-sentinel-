@@ -8103,3 +8103,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 13:01:15 INFO    Prezzo 56.0600 | medie 54.9680/57.2163 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
 26/12 13:01:15 INFO       (+0.0 r0.9 claude) The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market
 26/12 13:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 14:01:12 INFO    === lenta (SOL-EUR) ===
+26/12 14:01:12 INFO    Prezzo 56.2600 | medie 54.9680/57.2163 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+26/12 14:01:12 INFO    -> ATTENDI: trend giornaliero non rialzista
