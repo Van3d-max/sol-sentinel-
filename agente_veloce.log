@@ -31673,3 +31673,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 19:16:02 INFO       (-0.3 r1.0 claude) Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL? - Bitcoinist.com
 26/12 19:16:02 INFO       (-0.2 r0.9 claude) Solana fell 52% in 2026 and would need a nearly 110% rally to regain its year-start price. - Pluang
 26/12 19:16:02 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+26/12 19:31:06 INFO    === veloce (SOL-EUR) ===
+26/12 19:31:06 INFO    Prezzo 56.2800 | medie 56.2733/56.1948 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
+26/12 19:31:06 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
+26/12 19:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
