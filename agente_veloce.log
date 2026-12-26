@@ -31506,3 +31506,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 11:15:50 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
 26/12 11:15:50 INFO       (-0.2 r0.4 claude) Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune
 26/12 11:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+26/12 11:31:05 INFO    === veloce (SOL-EUR) ===
+26/12 11:31:05 INFO    Prezzo 56.0200 | medie 56.0100/55.9857 trend SU | notizie -0.13 su 24 (0 nuove, 0 da Claude) | 0.2s
+26/12 11:31:05 INFO       (-0.3 r0.8 claude) Japanese game developer enish sells all Solana tokens, expects nearly ¥50 million loss and plans to end crypto
+26/12 11:31:05 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
+26/12 11:31:05 INFO       (-0.2 r0.4 claude) Crypto: Zcash Crushes XRP and Solana in ETF Inflows - Cointribune
+26/12 11:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
