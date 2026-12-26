@@ -24022,3 +24022,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 10:01:20 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
 26/12 10:01:20 INFO       (-0.4 r0.9 claude) Bitcoin Miners Face Profitability Crisis as Hashrate Drops Below 1 ZH/s - Coinpedia
 26/12 10:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+26/12 10:16:05 INFO    === btc_veloce (BTC-EUR) ===
+26/12 10:16:05 INFO    Prezzo 45707.74 | medie 45851.70/45814.93 trend SU | notizie -0.06 su 63 (1 nuove, 1 da Claude) | 0.5s
+26/12 10:16:05 INFO       (-0.6 r1.0 claude) Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net
+26/12 10:16:05 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
+26/12 10:16:05 INFO       (+0.4 r0.9 claude) Strive CEO calls Bitcoin a historic bargain as company adds 40 BTC to treasury - BigGo Finance
+26/12 10:16:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
