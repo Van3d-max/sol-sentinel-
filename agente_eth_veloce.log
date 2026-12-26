@@ -23895,3 +23895,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 10:31:08 INFO    Prezzo 1461.41 | medie 1462.95/1460.35 trend SU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
 26/12 10:31:08 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 26/12 10:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
+26/12 10:45:49 INFO    === eth_veloce (ETH-EUR) ===
+26/12 10:45:49 INFO    Prezzo 1464.58 | medie 1462.98/1460.69 trend SU | notizie -0.02 su 38 (4 nuove, 4 da Claude) | 0.2s
+26/12 10:45:49 INFO       (+0.4 r0.9 claude) Ethereum Price Prediction as Exchange Balances Fall Ahead of January 26 Upgrade - CoinGape
+26/12 10:45:49 INFO       (-0.3 r0.9 claude) Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT
+26/12 10:45:49 INFO       (-0.5 r0.9 claude) US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit
+26/12 10:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
