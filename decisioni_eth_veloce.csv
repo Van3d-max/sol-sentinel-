@@ -5208,3 +5208,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-26T10:16:08+01:00;1465.50;1462.68;1459.15;su;-0.071;36;1;1;0;no;attendi;notizie sotto la soglia (-0.07);Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT;0.295
 2026-12-26T10:31:01+01:00;1466.39;1463.52;1459.51;su;-0.071;36;0;0;0;no;attendi;notizie sotto la soglia (-0.07);Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT;0.282
 2026-12-26T10:45:49+01:00;1463.07;1464.02;1459.91;su;-0.070;36;0;0;0;no;attendi;notizie sotto la soglia (-0.07);Ethereum holds near $1,560 while 1.6 million ETH waits to exit staking - PrimeXBT;0.294
+2026-12-26T11:01:17+01:00;1457.32;1463.93;1460.04;su;-0.035;1;0;0;0;no;attendi;notizie sotto la soglia (-0.04);Lido operator Launchnodes to exit Ethereum validators following security breach;0.31
