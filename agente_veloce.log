@@ -31587,3 +31587,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 15:15:50 INFO       (-0.3 r0.8 claude) Japanese game developer enish sells all Solana tokens, expects nearly ¥50 million loss and plans to end crypto
 26/12 15:15:50 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
 26/12 15:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+26/12 15:31:10 INFO    === veloce (SOL-EUR) ===
+26/12 15:31:11 INFO    Prezzo 56.1900 | medie 56.2033/56.1143 trend SU | notizie -0.07 su 19 (1 nuove, 1 da Claude) | 0.2s
+26/12 15:31:11 INFO       (-0.3 r0.8 claude) Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027 - TradingView
+26/12 15:31:11 INFO       (-0.3 r0.8 claude) Japanese game developer enish sells all Solana tokens, expects nearly ¥50 million loss and plans to end crypto
+26/12 15:31:11 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
+26/12 15:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)

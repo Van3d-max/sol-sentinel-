@@ -24003,3 +24003,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 15:15:52 INFO       (-0.6 r0.9 claude) Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
 26/12 15:15:52 INFO       (-0.4 r0.7 claude) Lido Faces $289 Million Ethereum Validator Migration After Launchnodes Security Breach - FinanceFeeds
 26/12 15:15:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+26/12 15:31:13 INFO    === eth_veloce (ETH-EUR) ===
+26/12 15:31:13 INFO    Prezzo 1474.29 | medie 1473.20/1470.81 trend SU | notizie -0.10 su 37 (2 nuove, 2 da Claude) | 0.2s
+26/12 15:31:13 INFO       (+0.5 r0.9 claude) Tom Lee's BitMine Hits Its 5% Ethereum Target: Who Will Buy ETH In 2027? - Benzinga
+26/12 15:31:13 INFO       (-0.6 r0.9 claude) Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
+26/12 15:31:13 INFO       (-0.4 r0.7 claude) Lido Faces $289 Million Ethereum Validator Migration After Launchnodes Security Breach - FinanceFeeds
+26/12 15:31:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)

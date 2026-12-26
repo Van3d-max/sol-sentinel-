@@ -24148,3 +24148,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 15:15:53 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
 26/12 15:15:53 INFO       (-1.0 r1.0 claude) Bitcoin slips as rebound stalls, heads for 17% drop in December - Investing.com
 26/12 15:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+26/12 15:31:14 INFO    === btc_veloce (BTC-EUR) ===
+26/12 15:31:14 INFO    Prezzo 46162.00 | medie 46123.33/46051.20 trend SU | notizie -0.07 su 66 (3 nuove, 3 da Claude) | 0.1s
+26/12 15:31:14 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
+26/12 15:31:14 INFO       (-0.6 r0.9 claude) Bitcoin ETFs in 2026: Record Outflows and the First Losing Year - Bitcoin News
+26/12 15:31:14 INFO       (-0.3 r0.8 claude) China plans another drastic Bitcoin move after 5 years - www.thestreet.com
+26/12 15:31:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
