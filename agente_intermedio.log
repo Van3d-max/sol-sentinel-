@@ -6978,3 +6978,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 20:01:16 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
 26/12 20:01:16 INFO       (-0.3 r1.0 claude) Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL? - Bitcoinist.com
 26/12 20:01:16 INFO    -> ATTENDI: trend orario non rialzista
+26/12 21:01:15 INFO    === intermedio (SOL-EUR) ===
+26/12 21:01:15 INFO    Trend superiore (ONE_DAY): GIU
+26/12 21:01:15 INFO    Prezzo 56.2900 | medie 56.1955/56.8640 trend GIU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
+26/12 21:01:15 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
+26/12 21:01:15 INFO    -> ATTENDI: trend orario non rialzista
