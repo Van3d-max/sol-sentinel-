@@ -24304,3 +24304,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 21:45:52 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
 26/12 21:45:52 INFO       (-0.3 r1.0 claude) Bitcoin Price Prediction 2027: Will BTC Fall Again in January? - Cryptonews.net
 26/12 21:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 22:01:17 INFO    === btc_veloce (BTC-EUR) ===
+26/12 22:01:18 INFO    Prezzo 46013.80 | medie 46098.75/46168.56 trend GIU | notizie -0.13 su 64 (1 nuove, 1 da Claude) | 0.2s
+26/12 22:01:18 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
+26/12 22:01:18 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
+26/12 22:01:18 INFO       (-0.3 r1.0 claude) Bitcoin Price Prediction 2027: Will BTC Fall Again in January? - Cryptonews.net
+26/12 22:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
