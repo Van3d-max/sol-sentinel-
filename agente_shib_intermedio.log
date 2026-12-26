@@ -6763,3 +6763,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 14:01:19 INFO       (+0.3 r1.0 claude) 1.57 Billion Shiba Inu (SHIB) in 24 Hours: Crucial Metric Adds 20% - Cryptonews.net
 26/12 14:01:19 INFO       (+0.4 r1.0 claude) Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005? - TradingView
 26/12 14:01:19 INFO    -> ATTENDI: trend orario non rialzista
+26/12 15:01:24 INFO    === shib_intermedio (SHIB-EUR) ===
+26/12 15:01:24 INFO    Trend superiore (ONE_DAY): GIU
+26/12 15:01:24 INFO    Prezzo 2.95e-06 | medie 2.9675e-06/2.9996e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+26/12 15:01:24 INFO    -> ATTENDI: trend orario non rialzista

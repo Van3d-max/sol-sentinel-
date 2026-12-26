@@ -7104,3 +7104,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 14:01:15 INFO       (-0.4 r0.8 claude) Ethereum Staking Migration Begins As Launchnodes Exits Lido After Security Breach - Crowdfund Insider
 26/12 14:01:15 INFO       (+0.5 r0.9 claude) Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView
 26/12 14:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+26/12 15:01:20 INFO    === eth_intermedio (ETH-EUR) ===
+26/12 15:01:20 INFO    Trend superiore (ONE_DAY): SU
+26/12 15:01:20 INFO    Prezzo 1472.60 | medie 1470.88/1470.28 trend SU | notizie -0.12 su 33 (0 nuove, 0 da Claude) | 0.3s
+26/12 15:01:20 INFO       (-0.6 r0.9 claude) Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
+26/12 15:01:20 INFO       (-0.4 r0.8 claude) Ethereum Staking Migration Begins As Launchnodes Exits Lido After Security Breach - Crowdfund Insider
+26/12 15:01:20 INFO       (+0.5 r0.9 claude) Key facts: Ethereum BitMine stakes about 85%; SBI selects it; Sberbank launches Ether trading - TradingView
+26/12 15:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)

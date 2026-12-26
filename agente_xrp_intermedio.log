@@ -6941,3 +6941,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 14:01:18 INFO       (+0.4 r0.9 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - CoinGape
 26/12 14:01:18 INFO       (+0.3 r0.9 claude) Key facts: XRP escrow burn proposed; migration shifts to 2027; 365-millisecond closes shown - TradingView
 26/12 14:01:18 INFO    -> ATTENDI: trend orario non rialzista
+26/12 15:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+26/12 15:01:23 INFO    Trend superiore (ONE_DAY): GIU
+26/12 15:01:23 INFO    Prezzo 0.7522 | medie 0.755735/0.758286 trend GIU | notizie +0.11 su 25 (0 nuove, 0 da Claude) | 0.2s
+26/12 15:01:23 INFO       (-0.5 r0.9 claude) XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa
+26/12 15:01:23 INFO       (+0.4 r0.9 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - CoinGape
+26/12 15:01:23 INFO       (+0.2 r1.0 claude) XRP News Today: Proposal To Burn 30.8 Billion XRP In Ripple Escrow Lands On GitHub - Coinpedia
+26/12 15:01:23 INFO    -> ATTENDI: trend orario non rialzista
