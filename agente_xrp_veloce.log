@@ -23337,3 +23337,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 17:01:40 INFO       (+0.2 r1.0 claude) 'Weird': XRP Community Reacts to Proposed Amendment to Burn Ripple Escrow - TradingView
 26/12 17:01:40 INFO       (+0.2 r1.0 claude) A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escro
 26/12 17:01:40 INFO    -> ATTENDI: obiettivo +0.71% sotto il minimo +2.20% (commissioni)
+26/12 17:16:00 INFO    === xrp_veloce (XRP-EUR) ===
+26/12 17:16:00 INFO    Prezzo 0.7507 | medie 0.752056/0.751957 trend SU | notizie +0.08 su 28 (4 nuove, 4 da Claude) | 0.3s
+26/12 17:16:00 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 17:16:00 INFO       (-0.2 r1.0 claude) Ripple wins federal trust bank charter in a year XRP slid below $1 - Crypto Briefing
+26/12 17:16:00 INFO       (+0.2 r1.0 claude) 'Weird': XRP Community Reacts to Proposed Amendment to Burn Ripple Escrow - TradingView
+26/12 17:16:00 INFO    -> ATTENDI: obiettivo +0.69% sotto il minimo +2.20% (commissioni)

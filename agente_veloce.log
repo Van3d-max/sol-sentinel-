@@ -31621,3 +31621,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 17:01:33 INFO    Prezzo 56.2100 | medie 56.1222/56.1305 trend GIU | notizie -0.06 su 1 (0 nuove, 0 da Claude) | 0.3s
 26/12 17:01:33 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
 26/12 17:01:33 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 17:15:54 INFO    === veloce (SOL-EUR) ===
+26/12 17:15:54 INFO    Prezzo 56.1700 | medie 56.1222/56.1348 trend GIU | notizie +0.02 su 23 (5 nuove, 5 da Claude) | 0.3s
+26/12 17:15:54 INFO       (+0.4 r0.7 claude) XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed - BigGo Finance
+26/12 17:15:54 INFO       (+0.3 r0.5 claude) XRP and Solana ETFs Are Defying the 2026 Crypto Bear Market - Coinpaper
+26/12 17:15:54 INFO       (-0.2 r0.5 claude) Circle’s USDC falls below half of Solana’s stablecoin market - PrimeXBT
+26/12 17:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
