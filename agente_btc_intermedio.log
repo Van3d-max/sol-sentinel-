@@ -7004,3 +7004,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 04:45:48 INFO       (+0.2 r0.9 claude) EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻 - Moomoo
 26/12 04:45:48 INFO       (+0.1 r1.0 claude) Bitcoin Reclaims $50,000, but Glassnode Says It Could Still Break Below $41,000 Again - bloomingbit
 26/12 04:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+26/12 05:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+26/12 05:45:48 INFO    Trend superiore (ONE_DAY): GIU
+26/12 05:45:48 INFO    Prezzo 45778.83 | medie 46486.29/45952.28 trend SU | notizie -0.01 su 70 (0 nuove, 0 da Claude) | 0.4s
+26/12 05:45:48 INFO       (+0.3 r0.9 claude) Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History - bloomingbit
+26/12 05:45:48 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
+26/12 05:45:48 INFO       (-0.3 r0.8 claude) Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand
+26/12 05:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
