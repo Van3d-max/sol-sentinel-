@@ -24025,3 +24025,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 16:16:28 INFO    Prezzo 1470.71 | medie 1472.48/1471.55 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 26/12 16:16:28 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 26/12 16:16:28 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+26/12 16:31:08 INFO    === eth_veloce (ETH-EUR) ===
+26/12 16:31:08 INFO    Prezzo 1472.39 | medie 1472.29/1471.56 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
+26/12 16:31:08 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
+26/12 16:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

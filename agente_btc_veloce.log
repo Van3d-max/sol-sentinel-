@@ -24172,3 +24172,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 16:16:36 INFO       (+0.1 r1.0 claude) Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses
 26/12 16:16:36 INFO       (-0.1 r0.6 claude) Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve
 26/12 16:16:36 INFO    -> ATTENDI: obiettivo +0.77% sotto il minimo +2.20% (commissioni)
+26/12 16:31:10 INFO    === btc_veloce (BTC-EUR) ===
+26/12 16:31:10 INFO    Prezzo 46106.63 | medie 46106.51/46077.30 trend SU | notizie -0.08 su 63 (3 nuove, 3 da Claude) | 0.3s
+26/12 16:31:10 INFO       (-0.5 r0.9 claude) China plans another drastic Bitcoin move after 5 years - TheStreet
+26/12 16:31:10 INFO       (-0.4 r0.9 claude) Bitcoin quantum threat explained: Why Satoshi's coins could move and what it means for price - Geo News
+26/12 16:31:10 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
+26/12 16:31:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
