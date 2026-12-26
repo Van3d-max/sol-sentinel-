@@ -23854,3 +23854,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 03:01:19 INFO       (-0.2 r1.0 claude) Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
 26/12 03:01:19 INFO       (+0.4 r1.0 claude) Bitcoin taps $50K for first time in 2 weeks as Santa rally holds
 26/12 03:01:19 INFO    -> ATTENDI: obiettivo +1.20% sotto il minimo +2.20% (commissioni)
+26/12 03:15:59 INFO    === btc_veloce (BTC-EUR) ===
+26/12 03:15:59 INFO    Prezzo 46151.06 | medie 46575.93/46611.37 trend GIU | notizie -0.01 su 67 (2 nuove, 2 da Claude) | 0.3s
+26/12 03:15:59 INFO       (+0.1 r0.9 claude) $Bitcoin (BTC.CC)$ let's keep this going.... - Moomoo
+26/12 03:15:59 INFO       (-0.2 r0.7 claude) News Story of the Year 2026: Quantum 'War Mode' and Record $6.3B Heist - Bitcoin News
+26/12 03:15:59 INFO       (-0.5 r0.9 claude) 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
+26/12 03:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
