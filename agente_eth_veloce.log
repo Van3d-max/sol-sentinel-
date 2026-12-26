@@ -23813,3 +23813,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 06:44:08 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
 26/12 06:44:08 INFO       (+0.1 r1.0 claude) Ethereum consolidates near $1,522 support while oversold signals limit further selling - Traders Union
 26/12 06:44:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 07:01:19 INFO    === eth_veloce (ETH-EUR) ===
+26/12 07:01:19 INFO    Prezzo 1456.43 | medie 1456.89/1464.10 trend GIU | notizie -0.04 su 37 (0 nuove, 0 da Claude) | 0.2s
+26/12 07:01:19 INFO       (-0.5 r0.9 claude) US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit
+26/12 07:01:19 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
+26/12 07:01:19 INFO       (+0.1 r1.0 claude) Ethereum consolidates near $1,522 support while oversold signals limit further selling - Traders Union
+26/12 07:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
