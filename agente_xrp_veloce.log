@@ -23315,3 +23315,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 16:01:39 INFO    Prezzo 0.7521 | medie 0.752933/0.752138 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 26/12 16:01:39 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 26/12 16:01:39 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+26/12 16:16:44 INFO    === xrp_veloce (XRP-EUR) ===
+26/12 16:16:44 INFO    Prezzo 0.7511 | medie 0.752567/0.752029 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
+26/12 16:16:44 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
+26/12 16:16:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
