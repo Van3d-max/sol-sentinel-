@@ -23998,3 +23998,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 09:01:15 INFO       (+0.3 r0.8 claude) Crypto ETFs draw $51M as Christmas Eve inflows rescue Bitcoin funds - Crypto News
 26/12 09:01:15 INFO       (+0.4 r0.9 claude) Bitcoin buying opportunity could be one of the best in history, says Strive CEO - Crypto News
 26/12 09:01:15 INFO    -> ATTENDI: obiettivo +0.88% sotto il minimo +2.20% (commissioni)
+26/12 09:16:10 INFO    === btc_veloce (BTC-EUR) ===
+26/12 09:16:10 INFO    Prezzo 45902.74 | medie 45896.04/45813.20 trend SU | notizie -0.05 su 61 (4 nuove, 4 da Claude) | 0.3s
+26/12 09:16:10 INFO       (-0.6 r1.0 claude) Bitcoin’s 45% ten-week slide has only two precedents, analyst says - Cryptonews.net
+26/12 09:16:10 INFO       (-0.6 r1.0 claude) Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
+26/12 09:16:10 INFO       (+0.4 r0.9 claude) Strive CEO says Bitcoin could offer one of history’s best buying opportunities - PrimeXBT
+26/12 09:16:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)

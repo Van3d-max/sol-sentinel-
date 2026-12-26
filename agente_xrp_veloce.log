@@ -23165,3 +23165,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 09:01:16 INFO    Prezzo 0.752 | medie 0.751633/0.75051 trend SU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
 26/12 09:01:16 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 26/12 09:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+26/12 09:16:12 INFO    === xrp_veloce (XRP-EUR) ===
+26/12 09:16:12 INFO    Prezzo 0.7521 | medie 0.751889/0.750548 trend SU | notizie +0.14 su 33 (3 nuove, 3 da Claude) | 0.3s
+26/12 09:16:12 INFO       (+0.3 r1.0 claude) Developer proposes burning 30.8 billion XRP held in Ripple’s escrows - PrimeXBT
+26/12 09:16:12 INFO       (+0.3 r1.0 claude) XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP - Cryptonews
+26/12 09:16:12 INFO       (+0.2 r1.0 claude) XRP Ledger Proposal Would Burn 30.8 Billion Escrowed Tokens Worth About $25 Billion - BigGo Finance
+26/12 09:16:12 INFO    -> ATTENDI: obiettivo +0.68% sotto il minimo +2.20% (commissioni)
