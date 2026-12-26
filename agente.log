@@ -8112,3 +8112,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 16:01:34 INFO    === lenta (SOL-EUR) ===
 26/12 16:01:34 INFO    Prezzo 56.0800 | medie 54.9680/57.2163 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 26/12 16:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 17:01:34 INFO    === lenta (SOL-EUR) ===
+26/12 17:01:34 INFO    Prezzo 56.2100 | medie 54.9680/57.2163 trend GIU | notizie -0.06 su 1 (0 nuove, 0 da Claude) | 0.1s
+26/12 17:01:34 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
+26/12 17:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista

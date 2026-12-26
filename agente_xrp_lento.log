@@ -5889,3 +5889,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 16:01:39 INFO    Prezzo 0.7521 | medie 0.72721/0.754767 trend GIU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.1s
 26/12 16:01:39 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 26/12 16:01:39 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 17:01:40 INFO    === xrp_lento (XRP-EUR) ===
+26/12 17:01:40 INFO    Prezzo 0.7511 | medie 0.72721/0.754767 trend GIU | notizie +0.12 su 53 (3 nuove, 3 da Claude) | 0.1s
+26/12 17:01:40 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 17:01:40 INFO       (-0.5 r0.9 claude) XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa
+26/12 17:01:40 INFO       (+0.4 r0.9 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - CoinGape
+26/12 17:01:40 INFO    -> ATTENDI: trend giornaliero non rialzista

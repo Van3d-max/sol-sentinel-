@@ -24184,3 +24184,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 16:45:56 INFO       (-0.4 r0.9 claude) Bitcoin quantum threat explained: Why Satoshi's coins could move and what it means for price - Geo News
 26/12 16:45:56 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
 26/12 16:45:56 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+26/12 17:01:37 INFO    === btc_veloce (BTC-EUR) ===
+26/12 17:01:37 INFO    Prezzo 46142.21 | medie 46102.32/46084.65 trend SU | notizie -0.10 su 62 (2 nuove, 2 da Claude) | 0.4s
+26/12 17:01:37 INFO       (-0.5 r0.9 claude) Bitcoin ETFs head for first year of outflows: $7.45B - Cryptonews
+26/12 17:01:37 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
+26/12 17:01:37 INFO       (-0.5 r0.9 claude) China plans another drastic Bitcoin move after 5 years - TheStreet
+26/12 17:01:37 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)

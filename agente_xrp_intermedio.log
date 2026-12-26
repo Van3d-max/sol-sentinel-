@@ -6953,3 +6953,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 16:01:39 INFO    Prezzo 0.7521 | medie 0.75526/0.758518 trend GIU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 26/12 16:01:39 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 26/12 16:01:39 INFO    -> ATTENDI: trend orario non rialzista
+26/12 17:01:40 INFO    === xrp_intermedio (XRP-EUR) ===
+26/12 17:01:40 INFO    Trend superiore (ONE_DAY): GIU
+26/12 17:01:40 INFO    Prezzo 0.7511 | medie 0.754795/0.75839 trend GIU | notizie +0.14 su 27 (3 nuove, 3 da Claude) | 0.4s
+26/12 17:01:40 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 17:01:40 INFO       (+0.2 r1.0 claude) 'Weird': XRP Community Reacts to Proposed Amendment to Burn Ripple Escrow - TradingView
+26/12 17:01:40 INFO       (+0.2 r1.0 claude) A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escro
+26/12 17:01:40 INFO    -> ATTENDI: trend orario non rialzista
