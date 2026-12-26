@@ -6003,3 +6003,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 03:01:18 INFO       (+0.5 r0.9 claude) Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn - Cryptonews.net
 26/12 03:01:18 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach - Cryptonews.net
 26/12 03:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+26/12 04:01:48 INFO    === eth_lento (ETH-EUR) ===
+26/12 04:01:48 INFO    Prezzo 1454.80 | medie 1414.30/1405.17 trend SU | notizie -0.03 su 49 (1 nuove, 1 da Claude) | 0.2s
+26/12 04:01:48 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
+26/12 04:01:48 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach - Cryptonews.net
+26/12 04:01:48 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
+26/12 04:01:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)

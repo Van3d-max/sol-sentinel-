@@ -5827,3 +5827,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 03:01:20 INFO    Prezzo 0.757 | medie 0.72721/0.754767 trend GIU | notizie -0.06 su 1 (0 nuove, 0 da Claude) | 0.1s
 26/12 03:01:20 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
 26/12 03:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
+26/12 04:01:52 INFO    === xrp_lento (XRP-EUR) ===
+26/12 04:01:52 INFO    Prezzo 0.7485 | medie 0.72721/0.754767 trend GIU | notizie +0.02 su 56 (1 nuove, 1 da Claude) | 0.1s
+26/12 04:01:52 INFO       (+0.2 r1.0 claude) Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target - CoinDesk
+26/12 04:01:52 INFO       (+0.4 r1.0 claude) Key facts: XRP funds saw inflows; ETFs drew inflows Dec. 24; quantum roadmap moved to 2027 - TradingView
+26/12 04:01:52 INFO       (+0.3 r1.0 claude) Ripple moves XRP Ledger quantum upgrade to 2027 as XRP tops $0.80 - PrimeXBT
+26/12 04:01:52 INFO    -> ATTENDI: trend giornaliero non rialzista
