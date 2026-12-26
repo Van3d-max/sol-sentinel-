@@ -23373,3 +23373,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 18:31:09 INFO       (-0.4 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Yahoo Finance
 26/12 18:31:09 INFO       (-0.3 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Decrypt
 26/12 18:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 18:45:58 INFO    === xrp_veloce (XRP-EUR) ===
+26/12 18:45:58 INFO    Prezzo 0.7555 | medie 0.751833/0.752276 trend GIU | notizie +0.04 su 30 (1 nuove, 1 da Claude) | 0.3s
+26/12 18:45:58 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+26/12 18:45:58 INFO       (-0.4 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Yahoo Finance
+26/12 18:45:58 INFO       (-0.3 r0.9 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1 - Decrypt
+26/12 18:45:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

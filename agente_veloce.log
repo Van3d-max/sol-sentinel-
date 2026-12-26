@@ -31657,3 +31657,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 18:31:07 INFO       (-0.3 r1.0 claude) Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL? - Bitcoinist.com
 26/12 18:31:07 INFO       (+0.4 r0.7 claude) XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed - BigGo Finance
 26/12 18:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+26/12 18:45:51 INFO    === veloce (SOL-EUR) ===
+26/12 18:45:51 INFO    Prezzo 56.4300 | medie 56.2267/56.1862 trend SU | notizie -0.07 su 26 (1 nuove, 1 da Claude) | 0.4s
+26/12 18:45:51 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
+26/12 18:45:51 INFO       (-0.3 r1.0 claude) Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL? - Bitcoinist.com
+26/12 18:45:51 INFO       (-0.2 r0.9 claude) Solana fell 52% in 2026 and would need a nearly 110% rally to regain its year-start price. - Pluang
+26/12 18:45:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
