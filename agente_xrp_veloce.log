@@ -23205,3 +23205,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 10:45:53 INFO       (+0.3 r1.0 claude) XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP - Cryptonews
 26/12 10:45:53 INFO       (+0.2 r1.0 claude) XRP Ledger Proposal Would Burn 30.8 Billion Escrowed Tokens Worth About $25 Billion - BigGo Finance
 26/12 10:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 11:01:25 INFO    === xrp_veloce (XRP-EUR) ===
+26/12 11:01:25 INFO    Prezzo 0.7527 | medie 0.750444/0.750852 trend GIU | notizie -0.01 su 1 (0 nuove, 0 da Claude) | 0.1s
+26/12 11:01:25 INFO       (-0.1 r0.9 claude) XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings
+26/12 11:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -31497,3 +31497,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 10:45:47 INFO       (-0.6 r0.9 claude) Solana extends losses while downward price move signals ongoing weakness - Traders Union
 26/12 10:45:47 INFO       (-0.4 r1.0 claude) Wallets Tied to Kyle Samani Have Sent 1.5 Million SOL to Trading Desks - Startup Fortune
 26/12 10:45:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
+26/12 11:01:21 INFO    === veloce (SOL-EUR) ===
+26/12 11:01:21 INFO    Prezzo 56.2200 | medie 56.0167/55.9714 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+26/12 11:01:21 INFO    -> ATTENDI: obiettivo +0.98% sotto il minimo +2.20% (commissioni)
