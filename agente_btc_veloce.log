@@ -23938,3 +23938,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 06:31:08 INFO       (+0.3 r0.9 claude) Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History - bloomingbit
 26/12 06:31:08 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
 26/12 06:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 06:44:09 INFO    === btc_veloce (BTC-EUR) ===
+26/12 06:44:10 INFO    Prezzo 45760.59 | medie 45754.57/46108.94 trend GIU | notizie +0.03 su 64 (2 nuove, 2 da Claude) | 0.2s
+26/12 06:44:10 INFO       (+0.3 r0.9 claude) Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News
+26/12 06:44:10 INFO       (+0.3 r0.9 claude) Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History - bloomingbit
+26/12 06:44:10 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
+26/12 06:44:10 INFO    -> ATTENDI: trend 15 minuti non rialzista

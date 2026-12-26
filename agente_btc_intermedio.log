@@ -7011,3 +7011,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 05:45:48 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
 26/12 05:45:48 INFO       (-0.3 r0.8 claude) Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand
 26/12 05:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+26/12 06:44:10 INFO    === btc_intermedio (BTC-EUR) ===
+26/12 06:44:10 INFO    Trend superiore (ONE_DAY): GIU
+26/12 06:44:10 INFO    Prezzo 45760.59 | medie 46421.48/45986.07 trend SU | notizie +0.03 su 64 (2 nuove, 2 da Claude) | 0.3s
+26/12 06:44:10 INFO       (+0.3 r0.9 claude) Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News
+26/12 06:44:10 INFO       (+0.3 r0.9 claude) Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History - bloomingbit
+26/12 06:44:10 INFO       (-0.4 r0.9 claude) Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ - TradingView
+26/12 06:44:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

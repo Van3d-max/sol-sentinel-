@@ -23807,3 +23807,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 06:31:06 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
 26/12 06:31:06 INFO       (+0.2 r0.6 claude) SBI Will Let Its JPYSC Yen Stablecoin Move on Ethereum From January 6 - Startup Fortune
 26/12 06:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 06:44:07 INFO    === eth_veloce (ETH-EUR) ===
+26/12 06:44:08 INFO    Prezzo 1456.44 | medie 1456.49/1467.07 trend GIU | notizie -0.04 su 38 (1 nuove, 1 da Claude) | 0.2s
+26/12 06:44:08 INFO       (-0.5 r0.9 claude) US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year - bloomingbit
+26/12 06:44:08 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction: ETH Eyes a 27% Recovery Toward $2,000 - CryptoRank
+26/12 06:44:08 INFO       (+0.1 r1.0 claude) Ethereum consolidates near $1,522 support while oversold signals limit further selling - Traders Union
+26/12 06:44:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
