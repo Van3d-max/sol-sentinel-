@@ -24274,3 +24274,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 20:31:03 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
 26/12 20:31:03 INFO       (-0.4 r0.9 claude) China plans another drastic Bitcoin move after 5 years - Yahoo Finance
 26/12 20:31:03 INFO    -> ATTENDI: notizia shock: Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.ne
+26/12 20:45:54 INFO    === btc_veloce (BTC-EUR) ===
+26/12 20:45:55 INFO    Prezzo 46190.41 | medie 46223.54/46180.61 trend SU | notizie -0.13 su 62 (4 nuove, 4 da Claude) | 0.3s
+26/12 20:45:55 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
+26/12 20:45:55 INFO       (-0.4 r1.0 claude) McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027 - Bitcoin News
+26/12 20:45:55 INFO       (-0.4 r0.9 claude) China plans another drastic Bitcoin move after 5 years - Yahoo Finance
+26/12 20:45:55 INFO    -> ATTENDI: notizia shock: Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.ne

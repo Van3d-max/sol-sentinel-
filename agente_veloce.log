@@ -31701,3 +31701,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 20:31:00 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
 26/12 20:31:00 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
 26/12 20:31:00 INFO    -> ATTENDI: notizia shock: Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.n
+26/12 20:45:50 INFO    === veloce (SOL-EUR) ===
+26/12 20:45:51 INFO    Prezzo 56.2900 | medie 56.3000/56.2162 trend SU | notizie -0.15 su 26 (0 nuove, 0 da Claude) | 0.3s
+26/12 20:45:51 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+26/12 20:45:51 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
+26/12 20:45:51 INFO       (-0.3 r1.0 claude) Solana declines amid substantial rise in network transactions and ongoing market volatility - Traders Union
+26/12 20:45:51 INFO    -> ATTENDI: notizia shock: Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.n
