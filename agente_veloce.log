@@ -31769,3 +31769,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 23:30:59 INFO       (+0.4 r0.9 claude) Solana’s average block time fell 46% in 2026 as tokenized-stock holders rose to 2.4 million. - Pluang
 26/12 23:30:59 INFO       (+0.3 r0.9 claude) Solana Named Best Hope for Bitcoin 3.0 by Crypto Fund Pioneer - Cryptonews.net
 26/12 23:30:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+26/12 23:45:45 INFO    === veloce (SOL-EUR) ===
+26/12 23:45:45 INFO    Prezzo 56.0300 | medie 55.9867/56.1410 trend GIU | notizie -0.08 su 22 (0 nuove, 0 da Claude) | 0.3s
+26/12 23:45:45 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+26/12 23:45:45 INFO       (+0.3 r0.9 claude) Solana Named Best Hope for Bitcoin 3.0 by Crypto Fund Pioneer - Cryptonews.net
+26/12 23:45:45 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
+26/12 23:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
