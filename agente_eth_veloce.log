@@ -24564,3 +24564,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 15:45:47 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
 27/12 15:45:47 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
 27/12 15:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 16:01:15 INFO    === eth_veloce (ETH-EUR) ===
+27/12 16:01:15 INFO    Prezzo 1494.73 | medie 1489.91/1488.86 trend SU | notizie -0.16 su 2 (0 nuove, 0 da Claude) | 0.3s
+27/12 16:01:15 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 16:01:15 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
+27/12 16:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)

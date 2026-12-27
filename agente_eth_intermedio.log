@@ -7276,3 +7276,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 15:01:21 INFO       rialzista: Il prezzo (1489,21) è sopra la media a 10 periodi (1480,155) e quella a 30 (1475,369), con la media breve sopra quella lunga, quindi il trend è positivo, e il grande acquisto di ETH da parte di una balena da 337 milioni di dollari suggerisce accumulo a lungo termine.
 27/12 15:01:21 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,09), l'incidente di sicurezza su Lido che coinvolge 259.596 ETH in movimento è un rischio reputazionale e operativo non risolto, e il prezzo è solo circa lo 0,6% sopra la media a 10 periodi, quindi il vantaggio è debole.
 27/12 15:01:21 INFO    -> BLOCCATO DAL DIBATTITO: Il trend è favorevole ma le notizie sono contrastanti e quasi neutre, con un incidente di sicurezza su Lido ancora aperto, e l'evidenza complessiva non è sufficientemente forte per giustificare l'acquisto spot anche senza leva.
+27/12 16:01:15 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 16:01:16 INFO    Trend superiore (ONE_DAY): SU
+27/12 16:01:16 INFO    Prezzo 1494.73 | medie 1481.03/1475.54 trend SU | notizie -0.16 su 2 (0 nuove, 0 da Claude) | 0.3s
+27/12 16:01:16 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 16:01:16 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
+27/12 16:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)
