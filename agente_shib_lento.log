@@ -5861,3 +5861,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 21:01:20 INFO    === shib_lento (SHIB-EUR) ===
 27/12 21:01:21 INFO    Prezzo 2.97e-06 | medie 3.002e-06/3.05033e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 27/12 21:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 22:01:18 INFO    === shib_lento (SHIB-EUR) ===
+27/12 22:01:18 INFO    Prezzo 2.95e-06 | medie 3.002e-06/3.05033e-06 trend GIU | notizie -0.07 su 12 (0 nuove, 0 da Claude) | 0.1s
+27/12 22:01:18 INFO       (-0.6 r1.0 claude) Largest Shiba Inu (SHIB) Whales Cash Out - Cryptonews.net
+27/12 22:01:18 INFO       (+0.2 r0.9 claude) Shiba Inu’s Shibarium Year-End Update Adds Gaming Changes for SHIB Community - Cryptonews.net
+27/12 22:01:18 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - Cryptonews.net
+27/12 22:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
