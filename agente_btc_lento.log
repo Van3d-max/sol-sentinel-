@@ -6112,3 +6112,9 @@
 27/12 05:01:24 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
 27/12 05:01:24 INFO       (-0.3 r1.0 claude) Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com
 27/12 05:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 06:01:22 INFO    === btc_lento (BTC-EUR) ===
+27/12 06:01:22 INFO    Prezzo 46008.77 | medie 44171.81/45900.38 trend GIU | notizie +0.04 su 11 (0 nuove, 0 da Claude) | 0.1s
+27/12 06:01:22 INFO       (+0.2 r0.9 claude) Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT
+27/12 06:01:22 INFO       (+0.1 r1.0 claude) Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses
+27/12 06:01:22 INFO       (+0.1 r0.9 claude) BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight
+27/12 06:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

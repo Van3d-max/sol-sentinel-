@@ -24330,3 +24330,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 05:45:52 INFO       (+0.3 r0.6 claude) SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC - The Defiant
 27/12 05:45:52 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper
 27/12 05:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+27/12 06:01:21 INFO    === eth_veloce (ETH-EUR) ===
+27/12 06:01:21 INFO    Prezzo 1474.80 | medie 1474.46/1474.33 trend SU | notizie -0.11 su 35 (1 nuove, 1 da Claude) | 0.2s
+27/12 06:01:21 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Cryptonews.net
+27/12 06:01:21 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper
+27/12 06:01:21 INFO       (+0.1 r0.9 claude) Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - CryptoRank
+27/12 06:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
