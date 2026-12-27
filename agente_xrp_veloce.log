@@ -23581,3 +23581,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 03:16:03 INFO       (-0.2 r0.9 claude) Ripple Pushes Further Into Mainstream Finance as XRP Sinks 80% From Record High - bloomingbit
 27/12 03:16:03 INFO       (-0.3 r0.7 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptopolitan
 27/12 03:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 03:31:05 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 03:31:05 INFO    Prezzo 0.7485 | medie 0.7479/0.749243 trend GIU | notizie -0.02 su 39 (0 nuove, 0 da Claude) | 0.2s
+27/12 03:31:05 INFO       (-0.2 r1.0 claude) XRP at $0.80 Despite Ripple's Federal Trust Bank Approval — Down 80% From All-Time High - BigGo Finance
+27/12 03:31:05 INFO       (-0.2 r0.9 claude) Ripple Pushes Further Into Mainstream Finance as XRP Sinks 80% From Record High - bloomingbit
+27/12 03:31:05 INFO       (-0.3 r0.7 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptopolitan
+27/12 03:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
