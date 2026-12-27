@@ -24454,3 +24454,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 04:01:15 INFO       (+0.1 r1.0 claude) Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses
 27/12 04:01:15 INFO       (-0.1 r0.6 claude) Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve
 27/12 04:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 04:16:01 INFO    === btc_veloce (BTC-EUR) ===
+27/12 04:16:01 INFO    Prezzo 46095.72 | medie 46009.63/46036.91 trend GIU | notizie -0.13 su 48 (3 nuove, 3 da Claude) | 0.2s
+27/12 04:16:01 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 04:16:01 INFO       (-0.3 r1.0 claude) Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com
+27/12 04:16:01 INFO       (-0.4 r0.7 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 04:16:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
