@@ -7256,3 +7256,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 16:45:48 INFO       (+0.3 r0.9 claude) Bitcoin Rises 7.74% in a Week, Market Enters New Week with Extreme Fear: Here’s the Key Data - Cryptonews.net
 27/12 16:45:48 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finan
 27/12 16:45:48 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+27/12 17:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 17:45:49 INFO    Trend superiore (ONE_DAY): GIU
+27/12 17:45:49 INFO    Prezzo 46707.83 | medie 46266.03/46212.63 trend SU | notizie +0.01 su 60 (0 nuove, 0 da Claude) | 0.4s
+27/12 17:45:49 INFO       (+0.5 r0.9 claude) Bitcoin on Cusp of 50% January Rally? Analyst Spots Familiar Pattern - Cryptonews.net
+27/12 17:45:49 INFO       (-0.6 r0.8 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
+27/12 17:45:49 INFO       (+0.3 r0.9 claude) US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance
+27/12 17:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
