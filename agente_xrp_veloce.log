@@ -23801,3 +23801,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 12:45:50 INFO       (+0.2 r0.9 claude) XRP Ledger Community Member Proposes Burning $25 Billion in Ripple Tokens - ForkLog
 27/12 12:45:50 INFO       (-0.2 r1.0 claude) XRP Ledger Logs 2.88 Million Transfers, Yet Fee Burn Totals Just $950 - BigGo Finance
 27/12 12:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 13:01:42 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 13:01:42 INFO    Prezzo 0.7527 | medie 0.753367/0.753781 trend GIU | notizie -0.08 su 37 (0 nuove, 0 da Claude) | 0.1s
+27/12 13:01:42 INFO       (-0.4 r0.9 claude) Key facts: XRP Ripple plans proposal; ETFs' December outflows peak; Ripple's 1B unlock due - TradingView
+27/12 13:01:42 INFO       (+0.2 r0.9 claude) XRP Ledger Community Member Proposes Burning $25 Billion in Ripple Tokens - ForkLog
+27/12 13:01:42 INFO       (-0.2 r1.0 claude) XRP Ledger Logs 2.88 Million Transfers, Yet Fee Burn Totals Just $950 - BigGo Finance
+27/12 13:01:42 INFO    -> ATTENDI: trend 15 minuti non rialzista

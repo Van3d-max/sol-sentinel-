@@ -6192,3 +6192,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 12:01:23 INFO       rialzista: Il prezzo (1493,4) si colloca sopra la media mobile a 10 periodi (1434,4) e a 30 periodi (1403,0), segnalando un trend rialzista di breve e medio periodo, con l'afflusso di 337 milioni di dollari in ETH da parte di una balena.
 27/12 12:01:23 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,034), le notizie sono contrastanti e la violazione di sicurezza che coinvolge 259.596 ETH in staking pesa come rischio reputazionale, mentre l'ATR giornaliero di circa 84 dollari (circa 5,6%) implica una volatilità elevata per un ingresso spot senza leva.
 27/12 12:01:23 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale di trend è favorevole, ma le notizie sono neutre e contrastanti, la volatilità giornaliera è elevata e le prove non sono sufficientemente forti per giustificare l'ingresso in questo momento.
+27/12 13:01:37 INFO    === eth_lento (ETH-EUR) ===
+27/12 13:01:38 INFO    Prezzo 1488.12 | medie 1434.44/1403.04 trend SU | notizie +0.07 su 30 (0 nuove, 0 da Claude) | 0.1s
+27/12 13:01:38 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 13:01:38 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
+27/12 13:01:38 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 13:01:41 INFO       rialzista: Il prezzo (1488,12) è sopra le medie mobili a 10 e 30 periodi, segnalando un trend rialzista, e il grande acquisto di ETH da parte di una balena sostiene la domanda.
+27/12 13:01:41 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,068), l'incidente di sicurezza su Lido con 259.596 ETH in movimento è un rischio non risolto, e l'ATR giornaliero di circa 84 (circa il 5,6%) rende lo stop-loss costoso e rischioso.
+27/12 13:01:41 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale tecnico è favorevole, ma il sentiment è debole, l'incidente Lido non è chiarito e la volatilità elevata non giustifica l'ingresso a spot senza leva.

@@ -7249,3 +7249,12 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 12:01:20 INFO       rialzista: Il prezzo (1493,4) è sopra entrambe le medie mobili a 10 e 30 periodi, e il titolo sulla balena da 337 milioni di dollari che accumula ETH suggerisce domanda istituzionale di lungo periodo.
 27/12 12:01:20 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,082), il titolo sulla violazione della sicurezza dello staking (-0,6) pesa sul sentiment e il vantaggio sul prezzo rispetto alle medie è di appena circa l'1%.
 27/12 12:01:20 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il trend è modesto, il sentiment quasi neutro e le notizie contrastanti, quindi il segnale non supera chiaramente il rumore giornaliero (ATR circa 8,9).
+27/12 13:01:34 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 13:01:34 INFO    Trend superiore (ONE_DAY): SU
+27/12 13:01:34 INFO    Prezzo 1488.12 | medie 1479.21/1476.10 trend SU | notizie +0.08 su 26 (0 nuove, 0 da Claude) | 0.2s
+27/12 13:01:34 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 13:01:34 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 13:01:34 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
+27/12 13:01:37 INFO       rialzista: Il prezzo (1488,12) si trova sopra le medie mobili a 10 e 30 periodi, e i grandi acquisti di ETH da parte di una balena potrebbero sostenere un ulteriore rialzo.
+27/12 13:01:37 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,081), l'incidente di sicurezza su Lido che coinvolge 259.596 ETH introduce un rischio reputazionale e di staking, e il margine rispetto alle medie è ridotto.
+27/12 13:01:37 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il trend è modestamente positivo ma il sentiment è quasi neutro e l'incidente Lido pesa come rischio concreto, quindi non giustifica l'ingresso spot in questo momento.

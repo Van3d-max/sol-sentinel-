@@ -7080,3 +7080,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 12:01:15 INFO    Prezzo 56.6000 | medie 56.1355/56.5234 trend GIU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 27/12 12:01:15 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
 27/12 12:01:15 INFO    -> ATTENDI: trend orario non rialzista
+27/12 13:01:33 INFO    === intermedio (SOL-EUR) ===
+27/12 13:01:33 INFO    Trend superiore (ONE_DAY): GIU
+27/12 13:01:33 INFO    Prezzo 56.4900 | medie 56.1510/56.4874 trend GIU | notizie -0.06 su 29 (0 nuove, 0 da Claude) | 0.2s
+27/12 13:01:33 INFO       (-0.5 r0.8 claude) USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog
+27/12 13:01:33 INFO       (-0.3 r0.7 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Cryptonews.net
+27/12 13:01:33 INFO       (-0.2 r0.8 claude) Key facts: Solana users may face transfer delays; Norby sets $25B stablecoin goal for 2027 - TradingView
+27/12 13:01:33 INFO    -> ATTENDI: trend orario non rialzista
