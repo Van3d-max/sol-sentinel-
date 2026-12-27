@@ -23998,3 +23998,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 22:01:16 INFO       (-0.6 r0.9 claude) XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape
 27/12 22:01:16 INFO       (+0.2 r0.9 claude) XRP January 2027 Forecast: Three Catalysts That Could Drive XRP Higher - Coinpaper
 27/12 22:01:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 22:15:53 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 22:15:53 INFO    Prezzo 0.7488 | medie 0.748756/0.750924 trend GIU | notizie -0.07 su 32 (1 nuove, 1 da Claude) | 0.2s
+27/12 22:15:53 INFO       (-0.2 r1.0 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Coinpaper
+27/12 22:15:53 INFO       (-0.6 r0.9 claude) XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape
+27/12 22:15:53 INFO       (+0.2 r0.9 claude) XRP January 2027 Forecast: Three Catalysts That Could Drive XRP Higher - Coinpaper
+27/12 22:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista

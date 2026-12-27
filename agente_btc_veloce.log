@@ -24886,3 +24886,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 22:01:14 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
 27/12 22:01:14 INFO       (+0.4 r0.9 claude) Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block
 27/12 22:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 22:15:51 INFO    === btc_veloce (BTC-EUR) ===
+27/12 22:15:51 INFO    Prezzo 46587.03 | medie 46582.04/46722.58 trend GIU | notizie +0.02 su 68 (4 nuove, 4 da Claude) | 0.2s
+27/12 22:15:51 INFO       (+0.5 r0.9 claude) 10x Research: Signals of Recovery Emerge in Bitcoin - Cryptonews.net
+27/12 22:15:51 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
+27/12 22:15:51 INFO       (+0.4 r0.9 claude) Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block
+27/12 22:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

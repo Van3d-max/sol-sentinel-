@@ -24706,3 +24706,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 22:01:12 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
 27/12 22:01:12 INFO       (-0.2 r1.0 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - Cryptonews.net
 27/12 22:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 22:15:49 INFO    === eth_veloce (ETH-EUR) ===
+27/12 22:15:49 INFO    Prezzo 1487.93 | medie 1489.06/1495.20 trend GIU | notizie -0.06 su 39 (0 nuove, 0 da Claude) | 0.2s
+27/12 22:15:49 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
+27/12 22:15:49 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
+27/12 22:15:49 INFO       (-0.2 r1.0 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - Cryptonews.net
+27/12 22:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
