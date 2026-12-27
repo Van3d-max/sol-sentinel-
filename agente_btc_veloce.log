@@ -24442,3 +24442,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 03:31:04 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
 27/12 03:31:04 INFO       (-0.4 r1.0 claude) Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune
 27/12 03:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 03:45:50 INFO    === btc_veloce (BTC-EUR) ===
+27/12 03:45:50 INFO    Prezzo 46044.41 | medie 45999.17/46026.51 trend GIU | notizie -0.12 su 51 (2 nuove, 2 da Claude) | 0.3s
+27/12 03:45:50 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 03:45:50 INFO       (-0.5 r1.0 claude) Bitcoin buyers thinned after failed $50,000 close - Startup Fortune
+27/12 03:45:50 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
+27/12 03:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
