@@ -7134,3 +7134,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 20:01:14 INFO       (+0.4 r0.9 claude) Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
 27/12 20:01:14 INFO       (-0.3 r0.9 claude) USDC Market Share on Solana Falls Below 50% as Supply Declines Nearly 40% - Hokanews - Howl.link
 27/12 20:01:14 INFO    -> ATTENDI: trend orario non rialzista
+27/12 21:01:14 INFO    === intermedio (SOL-EUR) ===
+27/12 21:01:15 INFO    Trend superiore (ONE_DAY): GIU
+27/12 21:01:15 INFO    Prezzo 56.5200 | medie 56.3885/56.3722 trend SU | notizie +0.02 su 20 (1 nuove, 1 da Claude) | 0.6s
+27/12 21:01:15 INFO       (+0.6 r0.9 claude) Solana reclaims $60 as longs absorb most liquidations - PrimeXBT
+27/12 21:01:15 INFO       (+0.4 r0.9 claude) Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
+27/12 21:01:15 INFO       (-0.3 r0.9 claude) USDC Market Share on Solana Falls Below 50% as Supply Declines Nearly 40% - Hokanews - Howl.link
+27/12 21:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

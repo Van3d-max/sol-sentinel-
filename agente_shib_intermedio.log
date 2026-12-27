@@ -6934,3 +6934,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 20:01:19 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027 - TradingView
 27/12 20:01:19 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - Cryptonews.net
 27/12 20:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+27/12 21:01:20 INFO    === shib_intermedio (SHIB-EUR) ===
+27/12 21:01:20 INFO    Trend superiore (ONE_DAY): GIU
+27/12 21:01:20 INFO    Prezzo 2.97e-06 | medie 2.9705e-06/2.9686e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+27/12 21:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

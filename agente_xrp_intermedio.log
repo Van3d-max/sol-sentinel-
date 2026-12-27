@@ -7135,3 +7135,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 20:01:17 INFO    Trend superiore (ONE_DAY): GIU
 27/12 20:01:17 INFO    Prezzo 0.752 | medie 0.75145/0.753522 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 27/12 20:01:17 INFO    -> ATTENDI: trend orario non rialzista
+27/12 21:01:19 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 21:01:19 INFO    Trend superiore (ONE_DAY): GIU
+27/12 21:01:19 INFO    Prezzo 0.7474 | medie 0.751335/0.753214 trend GIU | notizie -0.06 su 29 (2 nuove, 2 da Claude) | 0.5s
+27/12 21:01:19 INFO       (-0.6 r0.9 claude) XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape
+27/12 21:01:19 INFO       (+0.2 r0.9 claude) XRP January 2027 Forecast: Three Catalysts That Could Drive XRP Higher - Coinpaper
+27/12 21:01:19 INFO       (-0.4 r0.8 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptonews.net
+27/12 21:01:19 INFO    -> ATTENDI: trend orario non rialzista
