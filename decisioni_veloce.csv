@@ -5003,3 +5003,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-27T12:45:45+01:00;56.3900;56.3933;56.3790;su;-0.053;31;0;0;0;no;attendi;notizie sotto la soglia (-0.05);USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog;0.265
 2026-12-27T13:01:15+01:00;56.6000;56.4044;56.4019;su;-0.002;1;0;0;0;no;attendi;notizie sotto la soglia (-0.00);Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half;0.29
 2026-12-27T13:16:01+01:00;56.5100;56.4222;56.4205;su;-0.058;32;2;2;0;no;attendi;notizie sotto la soglia (-0.06);USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog;0.288
+2026-12-27T13:31:02+01:00;56.3700;56.4222;56.4248;giu;-0.053;32;1;1;0;no;attendi;trend 15 minuti non rialzista;USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog;0.292
