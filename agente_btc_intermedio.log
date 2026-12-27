@@ -7172,3 +7172,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 04:45:55 INFO       (-0.4 r0.7 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
 27/12 04:45:55 INFO       (-0.5 r1.0 claude) Bitcoin buyers thinned after failed $50,000 close - Startup Fortune
 27/12 04:45:55 INFO    -> ATTENDI: trend orario non rialzista
+27/12 05:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 05:45:54 INFO    Trend superiore (ONE_DAY): GIU
+27/12 05:45:54 INFO    Prezzo 46004.14 | medie 46057.97/46255.77 trend GIU | notizie -0.11 su 51 (1 nuove, 1 da Claude) | 0.5s
+27/12 05:45:54 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
+27/12 05:45:54 INFO       (+0.4 r0.9 claude) 2,272 Bitcoin Worth $110 Million Flow Into Wallet Linked to Metaplanet - BigGo Finance
+27/12 05:45:54 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 05:45:54 INFO    -> ATTENDI: trend orario non rialzista
