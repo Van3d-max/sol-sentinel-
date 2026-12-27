@@ -7095,3 +7095,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 13:01:43 INFO       (+0.2 r0.9 claude) XRP Ledger Community Member Proposes Burning $25 Billion in Ripple Tokens - ForkLog
 27/12 13:01:43 INFO       (-0.2 r1.0 claude) XRP Ledger Logs 2.88 Million Transfers, Yet Fee Burn Totals Just $950 - BigGo Finance
 27/12 13:01:43 INFO    -> ATTENDI: trend orario non rialzista
+27/12 14:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 14:01:28 INFO    Trend superiore (ONE_DAY): GIU
+27/12 14:01:28 INFO    Prezzo 0.7472 | medie 0.75162/0.75483 trend GIU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.4s
+27/12 14:01:28 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
+27/12 14:01:28 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+27/12 14:01:28 INFO    -> ATTENDI: trend orario non rialzista

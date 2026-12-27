@@ -7258,3 +7258,12 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 13:01:37 INFO       rialzista: Il prezzo (1488,12) si trova sopra le medie mobili a 10 e 30 periodi, e i grandi acquisti di ETH da parte di una balena potrebbero sostenere un ulteriore rialzo.
 27/12 13:01:37 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,081), l'incidente di sicurezza su Lido che coinvolge 259.596 ETH introduce un rischio reputazionale e di staking, e il margine rispetto alle medie è ridotto.
 27/12 13:01:37 INFO    -> BLOCCATO DAL DIBATTITO: Le prove sono deboli: il trend è modestamente positivo ma il sentiment è quasi neutro e l'incidente Lido pesa come rischio concreto, quindi non giustifica l'ingresso spot in questo momento.
+27/12 14:01:17 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 14:01:17 INFO    Trend superiore (ONE_DAY): SU
+27/12 14:01:17 INFO    Prezzo 1482.52 | medie 1479.60/1475.65 trend SU | notizie +0.12 su 27 (0 nuove, 0 da Claude) | 0.4s
+27/12 14:01:17 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 14:01:17 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 14:01:17 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
+27/12 14:01:21 INFO       rialzista: Il prezzo (1482,52) si trova sopra le medie mobili a 10 e 30 periodi, con l'acquisto di ETH da parte di una grande balena che ne suggerisce un interesse di lungo periodo.
+27/12 14:01:21 INFO       ribassista: Il punteggio delle notizie è appena positivo (0,121), l'incidente di sicurezza su Lido con 259.596 ETH in movimento è un rischio non risolto, e lo scarto dalle medie è di soli circa 3 punti, con una volatilità giornaliera di 10,18.
+27/12 14:01:21 INFO    -> BLOCCATO DAL DIBATTITO: Il segnale è debole: il prezzo è appena sopra le medie, il sentiment è quasi neutro e l'incidente Lido introduce un rischio specifico non ancora chiarito, quindi non vale la pena entrare ora anche senza leva.
