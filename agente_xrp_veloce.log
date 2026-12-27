@@ -23835,3 +23835,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 14:15:56 INFO       (-0.1 r1.0 claude) Proposal Emerges to Burn Roughly ¥4 Trillion of Ripple-Held XRP Without Consent; XRPL Upgrade Plan Draws Mixed
 27/12 14:15:56 INFO       (+0.1 r1.0 claude) XRP Ledger Validator Says Ripple's 30.8 Billion XRP Escrow Cannot Be Burned by Outsiders - BigGo Finance
 27/12 14:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 14:31:08 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 14:31:08 INFO    Prezzo 0.7505 | medie 0.750911/0.752481 trend GIU | notizie -0.03 su 40 (1 nuove, 1 da Claude) | 0.3s
+27/12 14:31:08 INFO       (-0.4 r0.9 claude) Key facts: XRP Ripple plans proposal; ETFs' December outflows peak; Ripple's 1B unlock due - TradingView
+27/12 14:31:08 INFO       (+0.2 r0.8 claude) David Schwartz’s XRP Ledger hub now handles 32,000 peer messages per second - PrimeXBT
+27/12 14:31:08 INFO       (-0.1 r1.0 claude) Proposal Emerges to Burn Roughly ¥4 Trillion of Ripple-Held XRP Without Consent; XRPL Upgrade Plan Draws Mixed
+27/12 14:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
