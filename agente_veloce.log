@@ -32039,3 +32039,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 11:15:46 INFO       (-0.3 r0.7 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Cryptonews.net
 27/12 11:15:46 INFO       (+0.2 r0.8 claude) STABLECOINS | Over 1/3 of Solana's Stablecoin Supply in 2026 Sits Outside USDC and USDT, Up From Just 4% a Yea
 27/12 11:15:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+27/12 11:31:07 INFO    === veloce (SOL-EUR) ===
+27/12 11:31:07 INFO    Prezzo 56.3500 | medie 56.4100/56.3576 trend SU | notizie -0.06 su 32 (0 nuove, 0 da Claude) | 0.3s
+27/12 11:31:07 INFO       (-0.5 r0.8 claude) USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog
+27/12 11:31:07 INFO       (-0.3 r0.7 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Cryptonews.net
+27/12 11:31:07 INFO       (+0.2 r0.8 claude) STABLECOINS | Over 1/3 of Solana's Stablecoin Supply in 2026 Sits Outside USDC and USDT, Up From Just 4% a Yea
+27/12 11:31:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
