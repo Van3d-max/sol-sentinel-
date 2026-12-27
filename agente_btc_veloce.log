@@ -24910,3 +24910,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 23:01:17 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
 27/12 23:01:17 INFO       (+0.3 r0.6 claude) Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com
 27/12 23:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 23:15:49 INFO    === btc_veloce (BTC-EUR) ===
+27/12 23:15:49 INFO    Prezzo 45919.09 | medie 46363.55/46633.47 trend GIU | notizie +0.04 su 65 (2 nuove, 2 da Claude) | 0.2s
+27/12 23:15:49 INFO       (+0.5 r0.9 claude) 10x Research: Signals of Recovery Emerge in Bitcoin - Cryptonews.net
+27/12 23:15:49 INFO       (+0.3 r1.0 claude) Bitcoin Tops $50,000 for First Time in 2.5 Weeks, but Fear Index Remains at Bottom - BigGo Finance
+27/12 23:15:49 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
+27/12 23:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
