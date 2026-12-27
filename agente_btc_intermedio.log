@@ -7221,3 +7221,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 11:45:48 INFO       (+0.3 r0.9 claude) Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - Sto
 27/12 11:45:48 INFO       (+0.3 r0.9 claude) Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
 27/12 11:45:48 INFO    -> ATTENDI: trend orario non rialzista
+27/12 12:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 12:45:49 INFO    Trend superiore (ONE_DAY): GIU
+27/12 12:45:49 INFO    Prezzo 46551.27 | medie 46177.65/46236.82 trend GIU | notizie -0.06 su 58 (2 nuove, 2 da Claude) | 0.4s
+27/12 12:45:49 INFO       (+0.4 r0.9 claude) Key facts: Bitcoin Strategy buys 1,500 BTC; Bitmax plans sale; ETFs gain $281.7 million - TradingView
+27/12 12:45:49 INFO       (-0.3 r0.9 claude) Bitcoin ETF short interest hits record high, raising questions about a bottom - Cryptonews.net
+27/12 12:45:49 INFO       (+0.3 r0.9 claude) Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
+27/12 12:45:49 INFO    -> ATTENDI: trend orario non rialzista
