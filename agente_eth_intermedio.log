@@ -7240,3 +7240,12 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 11:01:21 INFO       rialzista: Il prezzo (1488,12) si trova sopra sia la media mobile a 10 giorni (1477,38) sia quella a 30 giorni (1476,44), il che suggerisce un leggero momentum rialzista di breve periodo.
 27/12 11:01:21 INFO       ribassista: Il prezzo è appena lo 0,7% sopra la media a 10 giorni, entro un ATR giornaliero di circa 8,6, e le notizie sono neutre o irrilevanti, quindi il segnale è debole e facilmente invertibile.
 27/12 11:01:21 INFO    -> BLOCCATO DAL DIBATTITO: Il vantaggio rispetto alle medie mobili è marginale, non c'è alcuna notizia di supporto (punteggio 0,0) e il titolo disponibile è un'inserzione non pertinente, quindi le prove sono insufficienti per giustificare l'acquisto.
+27/12 12:01:16 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 12:01:16 INFO    Trend superiore (ONE_DAY): SU
+27/12 12:01:16 INFO    Prezzo 1493.40 | medie 1478.46/1476.46 trend SU | notizie +0.08 su 25 (0 nuove, 0 da Claude) | 0.2s
+27/12 12:01:16 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 12:01:16 INFO       (+0.4 r0.6 claude) Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
+27/12 12:01:16 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Cryptonews.net
+27/12 12:01:20 INFO       rialzista: Il prezzo (1493,4) è sopra entrambe le medie mobili a 10 e 30 periodi, e il titolo sulla balena da 337 milioni di dollari che accumula ETH suggerisce domanda istituzionale di lungo periodo.
+27/12 12:01:20 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,082), il titolo sulla violazione della sicurezza dello staking (-0,6) pesa sul sentiment e il vantaggio sul prezzo rispetto alle medie è di appena circa l'1%.
+27/12 12:01:20 INFO    -> BLOCCATO DAL DIBATTITO: L'evidenza è debole: il trend è modesto, il sentiment quasi neutro e le notizie contrastanti, quindi il segnale non supera chiaramente il rumore giornaliero (ATR circa 8,9).

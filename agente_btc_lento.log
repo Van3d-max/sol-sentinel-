@@ -6148,3 +6148,9 @@
 27/12 11:01:22 INFO       (+0.1 r1.0 claude) Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses
 27/12 11:01:22 INFO       (+0.1 r0.9 claude) BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight
 27/12 11:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 12:01:24 INFO    === btc_lento (BTC-EUR) ===
+27/12 12:01:24 INFO    Prezzo 46730.22 | medie 44171.81/45900.38 trend GIU | notizie +0.01 su 10 (0 nuove, 0 da Claude) | 0.2s
+27/12 12:01:24 INFO       (+0.2 r0.9 claude) Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT
+27/12 12:01:24 INFO       (+0.1 r1.0 claude) Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses
+27/12 12:01:24 INFO       (+0.1 r0.9 claude) BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight
+27/12 12:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
