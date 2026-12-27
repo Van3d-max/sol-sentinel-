@@ -7009,3 +7009,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 00:01:24 INFO       (-0.2 r1.0 claude) How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.
 27/12 00:01:24 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
 27/12 00:01:24 INFO    -> ATTENDI: trend orario non rialzista
+27/12 01:01:37 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 01:01:37 INFO    Trend superiore (ONE_DAY): GIU
+27/12 01:01:37 INFO    Prezzo 0.7476 | medie 0.751615/0.758002 trend GIU | notizie +0.03 su 35 (1 nuove, 1 da Claude) | 0.4s
+27/12 01:01:37 INFO       (-0.3 r0.7 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptopolitan
+27/12 01:01:37 INFO       (+0.3 r1.0 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - Cryptonews.net
+27/12 01:01:37 INFO       (-0.2 r1.0 claude) How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.
+27/12 01:01:37 INFO    -> ATTENDI: trend orario non rialzista
