@@ -32079,3 +32079,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 13:01:33 INFO       (-0.3 r0.7 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Cryptonews.net
 27/12 13:01:33 INFO       (-0.2 r0.8 claude) Key facts: Solana users may face transfer delays; Norby sets $25B stablecoin goal for 2027 - TradingView
 27/12 13:01:33 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 13:15:48 INFO    === veloce (SOL-EUR) ===
+27/12 13:15:49 INFO    Prezzo 56.5100 | medie 56.4422/56.4510 trend GIU | notizie -0.07 su 28 (1 nuove, 1 da Claude) | 0.2s
+27/12 13:15:49 INFO       (-0.2 r0.9 claude) Solana DEX swaps rose to $7.54 billion, but SOL closed below $60 - PrimeXBT
+27/12 13:15:49 INFO       (-0.5 r0.8 claude) USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog
+27/12 13:15:49 INFO       (-0.3 r0.7 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Cryptonews.net
+27/12 13:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
