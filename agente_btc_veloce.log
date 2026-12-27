@@ -24826,3 +24826,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 19:31:04 INFO       (+0.4 r0.9 claude) Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block
 27/12 19:31:04 INFO       (-0.5 r0.8 claude) Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly
 27/12 19:31:04 INFO    -> ATTENDI: notizia shock: Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, B
+27/12 19:46:04 INFO    === btc_veloce (BTC-EUR) ===
+27/12 19:46:04 INFO    Prezzo 46884.39 | medie 46865.56/46730.53 trend SU | notizie -0.04 su 63 (0 nuove, 0 da Claude) | 0.3s
+27/12 19:46:04 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
+27/12 19:46:04 INFO       (+0.4 r0.9 claude) Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block
+27/12 19:46:04 INFO       (-0.5 r0.8 claude) Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly
+27/12 19:46:04 INFO    -> ATTENDI: notizia shock: Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, B
