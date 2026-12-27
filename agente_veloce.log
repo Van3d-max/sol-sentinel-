@@ -31879,3 +31879,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 04:15:58 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
 27/12 04:15:58 INFO       (-0.4 r1.0 claude) Solana Rebuffed at $63 as Traders Brace for Third Defense of $53 Floor - BigGo Finance
 27/12 04:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 04:31:05 INFO    === veloce (SOL-EUR) ===
+27/12 04:31:06 INFO    Prezzo 55.9100 | medie 55.8044/55.8790 trend GIU | notizie -0.16 su 23 (1 nuove, 1 da Claude) | 0.3s
+27/12 04:31:06 INFO       (-0.2 r0.8 claude) USDC’s market value on Solana fell $362 million in 30 days, while the network’s stablecoin total rose 0.47%. -
+27/12 04:31:06 INFO       (-0.4 r0.6 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Crypto Briefing
+27/12 04:31:06 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+27/12 04:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
