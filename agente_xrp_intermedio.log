@@ -7023,3 +7023,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 02:01:28 INFO       (+0.3 r1.0 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - Cryptonews.net
 27/12 02:01:28 INFO       (-0.2 r1.0 claude) How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.
 27/12 02:01:28 INFO    -> ATTENDI: trend orario non rialzista
+27/12 03:01:48 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 03:01:48 INFO    Trend superiore (ONE_DAY): GIU
+27/12 03:01:48 INFO    Prezzo 0.7454 | medie 0.75147/0.757624 trend GIU | notizie +0.01 su 2 (0 nuove, 0 da Claude) | 0.4s
+27/12 03:01:48 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
+27/12 03:01:48 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+27/12 03:01:48 INFO    -> ATTENDI: trend orario non rialzista

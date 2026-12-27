@@ -8166,3 +8166,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 02:01:24 INFO       (-0.4 r1.0 claude) Solana Rebuffed at $63 as Traders Brace for Third Defense of $53 Floor - BigGo Finance
 27/12 02:01:24 INFO       (-0.3 r0.9 claude) Coinbase Global Says Some Users May Experience Delayed Sends And Receives On The Solana Network. Buys, Sells, 
 27/12 02:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 03:01:33 INFO    === lenta (SOL-EUR) ===
+27/12 03:01:33 INFO    Prezzo 55.5700 | medie 55.4920/56.9260 trend GIU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.1s
+27/12 03:01:33 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
+27/12 03:01:33 INFO    -> ATTENDI: trend giornaliero non rialzista
