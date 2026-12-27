@@ -24580,3 +24580,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 09:15:58 INFO       (-0.3 r1.0 claude) Bitcoin Heads for Its First Back-to-Back Losing Years - The Defiant
 27/12 09:15:58 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
 27/12 09:15:58 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+27/12 09:31:06 INFO    === btc_veloce (BTC-EUR) ===
+27/12 09:31:06 INFO    Prezzo 46511.17 | medie 46448.96/46209.28 trend SU | notizie -0.14 su 47 (5 nuove, 5 da Claude) | 0.2s
+27/12 09:31:06 INFO       (-0.3 r0.9 claude) Bitcoin lost 2026 to a bowl of rice - www.thestreet.com
+27/12 09:31:06 INFO       (-0.3 r0.8 claude) Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading - BigGo Finance
+27/12 09:31:06 INFO       (-0.4 r0.8 claude) Satoshi's $50 Billion in Bitcoin: Will Quantum Computers Move the Market? Odds of Movement Double - BigGo Fina
+27/12 09:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
