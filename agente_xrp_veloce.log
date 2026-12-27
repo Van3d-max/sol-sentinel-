@@ -24025,3 +24025,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 23:15:52 INFO       (-0.2 r1.0 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Coinpaper
 27/12 23:15:52 INFO       (-0.6 r0.9 claude) XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape
 27/12 23:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 23:31:26 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 23:31:27 INFO    Prezzo 0.7355 | medie 0.744367/0.748819 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+27/12 23:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
