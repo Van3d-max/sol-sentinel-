@@ -24581,3 +24581,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 16:31:02 INFO       (-0.6 r0.6 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
 27/12 16:31:02 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
 27/12 16:31:02 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+27/12 16:45:45 INFO    === eth_veloce (ETH-EUR) ===
+27/12 16:45:45 INFO    Prezzo 1491.66 | medie 1491.41/1489.43 trend SU | notizie +0.07 su 28 (0 nuove, 0 da Claude) | 0.3s
+27/12 16:45:45 INFO       (+0.6 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - Cryptonews.ne
+27/12 16:45:45 INFO       (-0.6 r0.6 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
+27/12 16:45:45 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 16:45:45 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
