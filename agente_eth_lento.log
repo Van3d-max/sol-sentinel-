@@ -6162,3 +6162,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 07:01:15 INFO       (+0.3 r1.0 claude) Ethereum price forecast: Momentum improves with upward move toward resistance - Traders Union
 27/12 07:01:15 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper
 27/12 07:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+27/12 08:01:15 INFO    === eth_lento (ETH-EUR) ===
+27/12 08:01:16 INFO    Prezzo 1485.54 | medie 1434.44/1403.04 trend SU | notizie -0.04 su 37 (0 nuove, 0 da Claude) | 0.2s
+27/12 08:01:16 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Cryptonews.net
+27/12 08:01:16 INFO       (-0.3 r1.0 claude) Ethereum Faces Third-Worst Year in History as ETH Falls 47% in 2026 - Hokanews - Howl.link
+27/12 08:01:16 INFO       (+0.3 r0.9 claude) Ethereum (ETH) Price Prediction: Price steadies at $1,584.95 as ETH leans on $1,577 pivot and spot ETF inflows
+27/12 08:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
