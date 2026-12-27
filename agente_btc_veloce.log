@@ -24484,3 +24484,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 05:15:51 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
 27/12 05:15:51 INFO       (-0.3 r1.0 claude) Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com
 27/12 05:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 05:31:04 INFO    === btc_veloce (BTC-EUR) ===
+27/12 05:31:04 INFO    Prezzo 45997.99 | medie 46014.18/46015.03 trend GIU | notizie -0.14 su 50 (1 nuove, 1 da Claude) | 0.3s
+27/12 05:31:04 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
+27/12 05:31:04 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 05:31:04 INFO       (-0.3 r1.0 claude) Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com
+27/12 05:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
