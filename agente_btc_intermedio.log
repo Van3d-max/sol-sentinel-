@@ -7263,3 +7263,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 17:45:49 INFO       (-0.6 r0.8 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
 27/12 17:45:49 INFO       (+0.3 r0.9 claude) US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance
 27/12 17:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+27/12 18:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 18:45:52 INFO    Trend superiore (ONE_DAY): GIU
+27/12 18:45:52 INFO    Prezzo 46846.98 | medie 46311.44/46225.22 trend SU | notizie -0.02 su 64 (3 nuove, 3 da Claude) | 0.4s
+27/12 18:45:52 INFO       (-0.5 r0.8 claude) Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly
+27/12 18:45:52 INFO       (+0.5 r0.9 claude) Bitcoin on Cusp of 50% January Rally? Analyst Spots Familiar Pattern - Cryptonews.net
+27/12 18:45:52 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+27/12 18:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
