@@ -7165,3 +7165,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 03:45:51 INFO       (-0.5 r1.0 claude) Bitcoin buyers thinned after failed $50,000 close - Startup Fortune
 27/12 03:45:51 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
 27/12 03:45:51 INFO    -> ATTENDI: trend orario non rialzista
+27/12 04:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 04:45:55 INFO    Trend superiore (ONE_DAY): GIU
+27/12 04:45:55 INFO    Prezzo 45961.79 | medie 46056.58/46259.03 trend GIU | notizie -0.09 su 52 (1 nuove, 1 da Claude) | 0.4s
+27/12 04:45:55 INFO       (-0.3 r1.0 claude) Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com
+27/12 04:45:55 INFO       (-0.4 r0.7 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 04:45:55 INFO       (-0.5 r1.0 claude) Bitcoin buyers thinned after failed $50,000 close - Startup Fortune
+27/12 04:45:55 INFO    -> ATTENDI: trend orario non rialzista

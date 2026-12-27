@@ -31885,3 +31885,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 04:31:06 INFO       (-0.4 r0.6 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Crypto Briefing
 27/12 04:31:06 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
 27/12 04:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 04:45:52 INFO    === veloce (SOL-EUR) ===
+27/12 04:45:52 INFO    Prezzo 55.9200 | medie 55.8422/55.8743 trend GIU | notizie -0.14 su 26 (4 nuove, 4 da Claude) | 0.3s
+27/12 04:45:52 INFO       (-0.2 r0.8 claude) USDC’s market value on Solana fell $362 million in 30 days, while the network’s stablecoin total rose 0.47%. -
+27/12 04:45:52 INFO       (-0.4 r0.6 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Crypto Briefing
+27/12 04:45:52 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+27/12 04:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista

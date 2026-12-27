@@ -24302,3 +24302,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 04:31:08 INFO       (+0.1 r0.9 claude) Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - CryptoRank
 27/12 04:31:08 INFO       (-0.4 r0.9 claude) Ethereum’s recovery faces hourly pressure as the Fear & Greed Index sits at 15 - Cryptonews.net
 27/12 04:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 04:45:52 INFO    === eth_veloce (ETH-EUR) ===
+27/12 04:45:53 INFO    Prezzo 1474.02 | medie 1474.20/1474.81 trend GIU | notizie -0.03 su 33 (0 nuove, 0 da Claude) | 0.3s
+27/12 04:45:53 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper
+27/12 04:45:53 INFO       (+0.1 r0.9 claude) Ethereum Price Prediction: ETH Could Rally 73% by May 2027 - CryptoRank
+27/12 04:45:53 INFO       (-0.4 r0.9 claude) Ethereum’s recovery faces hourly pressure as the Fear & Greed Index sits at 15 - Cryptonews.net
+27/12 04:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
