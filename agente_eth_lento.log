@@ -6208,3 +6208,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 14:01:25 INFO       rialzista: Il prezzo (1482,52) è sopra la media a 10 periodi (1434,44) e quella a 30 (1403,04), segnalando un trend rialzista, e la grande accumulazione di ETH da parte della balena BTC supporta la domanda.
 27/12 14:01:25 INFO       ribassista: Il punteggio delle notizie è quasi neutro (0,094), i titoli sulla balena provengono da fonti non verificate, l'incidente di sicurezza su Lido con 259.596 ETH in movimento è un rischio non risolto e l'ATR giornaliero di 84 (circa il 5,7%) rende il trade molto volatile.
 27/12 14:01:25 INFO    -> BLOCCATO DAL DIBATTITO: Il trend è favorevole, ma le notizie sono deboli e contrastanti, l'incidente Lido non è chiarito e la volatilità giornaliera elevata non giustifica un ingresso spot in questo momento.
+27/12 15:01:21 INFO    === eth_lento (ETH-EUR) ===
+27/12 15:01:21 INFO    Prezzo 1489.21 | medie 1434.44/1403.04 trend SU | notizie +0.08 su 34 (2 nuove, 2 da Claude) | 0.2s
+27/12 15:01:21 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 15:01:21 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
+27/12 15:01:21 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 15:01:25 INFO       rialzista: Il prezzo (1489,21) è sopra la media mobile a 10 giorni (1434,44) e a 30 giorni (1403,04), segnalando un trend rialzista, e i titoli sull'accumulo di ETH da parte di una grande balena sostengono la domanda.
+27/12 15:01:25 INFO       ribassista: La volatilità giornaliera elevata (ATR 84,13, circa il 5,6%) e l'incidente di sicurezza su Lido, con 259.596 ETH in movimento, possono innescare vendite rapide e ampie oscillazioni al ribasso.
+27/12 15:01:25 INFO    -> COMPRA: trend su + notizie +0.08; Il trend e il sentiment complessivo leggermente positivo giustificano un acquisto spot senza leva, purché la dimensione della posizione tenga conto della volatilità elevata e del rischio legato all'incidente su Lido.

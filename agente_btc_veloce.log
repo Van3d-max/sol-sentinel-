@@ -24712,3 +24712,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 14:45:53 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall S
 27/12 14:45:53 INFO       (-0.4 r0.8 claude) Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto
 27/12 14:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 15:01:25 INFO    === btc_veloce (BTC-EUR) ===
+27/12 15:01:25 INFO    Prezzo 46575.38 | medie 46499.95/46521.42 trend GIU | notizie +0.04 su 5 (0 nuove, 0 da Claude) | 0.2s
+27/12 15:01:25 INFO       (+0.3 r0.8 claude) Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve
+27/12 15:01:25 INFO       (-0.2 r0.9 claude) Bitcoin’s government adoption came with a hefty price tag in 2026
+27/12 15:01:25 INFO       (+0.1 r0.4 claude) The West is building walls. Build your plan B first
+27/12 15:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

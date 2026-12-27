@@ -23847,3 +23847,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 14:45:55 INFO       (+0.2 r0.8 claude) David Schwartz’s XRP Ledger hub now handles 32,000 peer messages per second - PrimeXBT
 27/12 14:45:55 INFO       (-0.1 r1.0 claude) Proposal Emerges to Burn Roughly ¥4 Trillion of Ripple-Held XRP Without Consent; XRPL Upgrade Plan Draws Mixed
 27/12 14:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 15:01:26 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 15:01:26 INFO    Prezzo 0.7508 | medie 0.750511/0.75211 trend GIU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.2s
+27/12 15:01:26 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
+27/12 15:01:26 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+27/12 15:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista

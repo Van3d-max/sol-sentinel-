@@ -1,7 +1,32 @@
 {
-  "pos": null,
+  "pos": {
+    "apertura": "2026-12-27T16:01:25+01:00",
+    "quantita": 0.06674679863820415,
+    "entrata": 1489.21,
+    "costo": 100.0,
+    "comm": 0.6,
+    "sl": 1236.82077372812,
+    "sl_limite": 1224.4525659908388,
+    "id_stop": null,
+    "tp": null,
+    "ordini": [
+      "paper-b37ed83f"
+    ],
+    "notizie": 0.079,
+    "dibattito": "Il trend e il sentiment complessivo leggermente positivo giustificano un acquisto spot senza leva, purch\u00e9 la dimensione della posizione tenga conto della volatilit\u00e0 elevata e del rischio legato all'incidente su Lido.",
+    "ctx": {
+      "ora": 16,
+      "giorno": 6,
+      "notizie": 0.079,
+      "distanza_media_pct": 6.142,
+      "forza_trend_pct": 2.238,
+      "atr_pct": 5.649,
+      "obiettivo_pct": null,
+      "stop_pct": 16.948
+    }
+  },
   "giorno": "2026-12-27",
-  "ingressi_oggi": 0,
+  "ingressi_oggi": 1,
   "pnl_oggi": 0.0,
   "ultima_uscita": 0.0,
   "bloccato": null
