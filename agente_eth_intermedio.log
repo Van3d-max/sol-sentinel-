@@ -7176,3 +7176,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 01:01:33 INFO       (-0.4 r0.9 claude) Ethereum’s recovery faces hourly pressure as the Fear & Greed Index sits at 15 - Cryptonews.net
 27/12 01:01:33 INFO       (-1.0 r1.0 claude) Ethereum saw about $1.74 billion in net selling on Binance in early December, Maartunn says - Crypto Briefing
 27/12 01:01:33 INFO    -> ATTENDI: trend orario non rialzista
+27/12 02:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 02:01:26 INFO    Trend superiore (ONE_DAY): SU
+27/12 02:01:26 INFO    Prezzo 1478.96 | medie 1470.86/1474.02 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
+27/12 02:01:26 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
+27/12 02:01:26 INFO    -> ATTENDI: trend orario non rialzista

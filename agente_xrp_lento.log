@@ -5943,3 +5943,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 01:01:37 INFO       (+0.3 r1.0 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - Cryptonews.net
 27/12 01:01:37 INFO       (-0.3 r0.7 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptopolitan
 27/12 01:01:37 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 02:01:28 INFO    === xrp_lento (XRP-EUR) ===
+27/12 02:01:28 INFO    Prezzo 0.751 | medie 0.73368/0.75116 trend GIU | notizie +0.07 su 58 (0 nuove, 0 da Claude) | 0.1s
+27/12 02:01:28 INFO       (+0.5 r1.0 claude) Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next? - CryptoPotato
+27/12 02:01:28 INFO       (+0.3 r1.0 claude) XRP News: New Proposal Seeks to Burn Ripple’s $25 Billion XRP Escrow - Cryptonews.net
+27/12 02:01:28 INFO       (-0.3 r0.7 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptopolitan
+27/12 02:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
