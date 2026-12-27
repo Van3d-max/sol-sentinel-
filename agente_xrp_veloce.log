@@ -23819,3 +23819,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 13:31:08 INFO       (-0.1 r1.0 claude) Proposal Emerges to Burn Roughly ¥4 Trillion of Ripple-Held XRP Without Consent; XRPL Upgrade Plan Draws Mixed
 27/12 13:31:08 INFO       (+0.2 r0.9 claude) XRP Ledger Community Member Proposes Burning $25 Billion in Ripple Tokens - ForkLog
 27/12 13:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 13:46:00 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 13:46:00 INFO    Prezzo 0.7456 | medie 0.7526/0.753252 trend GIU | notizie +0.00 su 2 (0 nuove, 0 da Claude) | 0.3s
+27/12 13:46:00 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
+27/12 13:46:00 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+27/12 13:46:00 INFO    -> ATTENDI: trend 15 minuti non rialzista

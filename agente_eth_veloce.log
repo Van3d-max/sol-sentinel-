@@ -24510,3 +24510,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 13:31:05 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
 27/12 13:31:05 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
 27/12 13:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 13:45:57 INFO    === eth_veloce (ETH-EUR) ===
+27/12 13:45:57 INFO    Prezzo 1475.65 | medie 1488.12/1489.47 trend GIU | notizie +0.12 su 27 (2 nuove, 2 da Claude) | 0.3s
+27/12 13:45:57 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 13:45:57 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 13:45:57 INFO       (+0.5 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
+27/12 13:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -7228,3 +7228,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 12:45:49 INFO       (-0.3 r0.9 claude) Bitcoin ETF short interest hits record high, raising questions about a bottom - Cryptonews.net
 27/12 12:45:49 INFO       (+0.3 r0.9 claude) Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
 27/12 12:45:49 INFO    -> ATTENDI: trend orario non rialzista
+27/12 13:45:59 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 13:46:00 INFO    Trend superiore (ONE_DAY): GIU
+27/12 13:46:00 INFO    Prezzo 46240.99 | medie 46199.56/46224.97 trend GIU | notizie -0.08 su 61 (5 nuove, 5 da Claude) | 0.4s
+27/12 13:46:00 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finan
+27/12 13:46:00 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall S
+27/12 13:46:00 INFO       (+0.4 r0.9 claude) Key facts: Bitcoin Strategy buys 1,500 BTC; Bitmax plans sale; ETFs gain $281.7 million - TradingView
+27/12 13:46:00 INFO    -> ATTENDI: trend orario non rialzista
