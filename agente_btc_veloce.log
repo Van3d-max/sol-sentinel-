@@ -24718,3 +24718,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 15:01:25 INFO       (-0.2 r0.9 claude) Bitcoin’s government adoption came with a hefty price tag in 2026
 27/12 15:01:25 INFO       (+0.1 r0.4 claude) The West is building walls. Build your plan B first
 27/12 15:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 15:15:50 INFO    === btc_veloce (BTC-EUR) ===
+27/12 15:15:51 INFO    Prezzo 46577.79 | medie 46505.05/46529.51 trend GIU | notizie -0.06 su 61 (4 nuove, 4 da Claude) | 0.2s
+27/12 15:15:51 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finan
+27/12 15:15:51 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall S
+27/12 15:15:51 INFO       (-0.4 r0.8 claude) Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto
+27/12 15:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
