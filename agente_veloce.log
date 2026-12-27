@@ -32113,3 +32113,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 14:31:03 INFO       (-0.2 r0.9 claude) Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60 - Bitcoinist.com
 27/12 14:31:03 INFO       (-0.5 r0.8 claude) USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog
 27/12 14:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 14:45:51 INFO    === veloce (SOL-EUR) ===
+27/12 14:45:51 INFO    Prezzo 56.6000 | medie 56.4167/56.4176 trend GIU | notizie -0.08 su 30 (0 nuove, 0 da Claude) | 0.3s
+27/12 14:45:51 INFO       (-0.2 r0.9 claude) Solana DEX swaps rose to $7.54 billion, but SOL closed below $60 - PrimeXBT
+27/12 14:45:51 INFO       (-0.2 r0.9 claude) Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60 - Bitcoinist.com
+27/12 14:45:51 INFO       (-0.5 r0.8 claude) USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog
+27/12 14:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
