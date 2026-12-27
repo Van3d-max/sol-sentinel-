@@ -24790,3 +24790,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 18:01:14 INFO       (+0.3 r0.8 claude) Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve
 27/12 18:01:14 INFO       (-0.2 r0.9 claude) Bitcoin’s government adoption came with a hefty price tag in 2026
 27/12 18:01:14 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
+27/12 18:15:51 INFO    === btc_veloce (BTC-EUR) ===
+27/12 18:15:51 INFO    Prezzo 46918.80 | medie 46702.42/46609.81 trend SU | notizie -0.00 su 61 (5 nuove, 5 da Claude) | 0.3s
+27/12 18:15:51 INFO       (-0.5 r0.8 claude) Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly
+27/12 18:15:51 INFO       (+0.5 r0.9 claude) Bitcoin on Cusp of 50% January Rally? Analyst Spots Familiar Pattern - Cryptonews.net
+27/12 18:15:51 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+27/12 18:15:51 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)

@@ -32195,3 +32195,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 18:01:11 INFO       (+0.4 r0.9 claude) Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
 27/12 18:01:11 INFO       (-0.2 r0.9 claude) Solana DEX swaps rose to $7.54 billion, but SOL closed below $60 - PrimeXBT
 27/12 18:01:11 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+27/12 18:15:46 INFO    === veloce (SOL-EUR) ===
+27/12 18:15:47 INFO    Prezzo 57.1600 | medie 56.7433/56.6062 trend SU | notizie +0.14 su 20 (0 nuove, 0 da Claude) | 0.4s
+27/12 18:15:47 INFO       (+0.6 r0.9 claude) Solana reclaims $60 as longs absorb most liquidations - PrimeXBT
+27/12 18:15:47 INFO       (+0.4 r0.9 claude) Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
+27/12 18:15:47 INFO       (-0.2 r0.9 claude) Solana DEX swaps rose to $7.54 billion, but SOL closed below $60 - PrimeXBT
+27/12 18:15:47 INFO    -> ATTENDI: obiettivo +1.11% sotto il minimo +2.20% (commissioni)
