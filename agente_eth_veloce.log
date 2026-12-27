@@ -24354,3 +24354,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 06:45:50 INFO       (+0.3 r1.0 claude) Ethereum price forecast: Momentum improves with upward move toward resistance - Traders Union
 27/12 06:45:50 INFO       (+0.3 r0.6 claude) SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC - The Defiant
 27/12 06:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+27/12 07:01:15 INFO    === eth_veloce (ETH-EUR) ===
+27/12 07:01:15 INFO    Prezzo 1479.95 | medie 1474.82/1474.49 trend SU | notizie -0.01 su 35 (0 nuove, 0 da Claude) | 0.3s
+27/12 07:01:15 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Cryptonews.net
+27/12 07:01:15 INFO       (+0.3 r1.0 claude) Ethereum price forecast: Momentum improves with upward move toward resistance - Traders Union
+27/12 07:01:15 INFO       (+0.3 r0.6 claude) SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC - The Defiant
+27/12 07:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
