@@ -23829,3 +23829,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 14:01:28 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
 27/12 14:01:28 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
 27/12 14:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 14:15:56 INFO    === xrp_veloce (XRP-EUR) ===
+27/12 14:15:56 INFO    Prezzo 0.7501 | medie 0.751356/0.75261 trend GIU | notizie -0.06 su 39 (4 nuove, 4 da Claude) | 0.3s
+27/12 14:15:56 INFO       (-0.4 r0.9 claude) Key facts: XRP Ripple plans proposal; ETFs' December outflows peak; Ripple's 1B unlock due - TradingView
+27/12 14:15:56 INFO       (-0.1 r1.0 claude) Proposal Emerges to Burn Roughly ¥4 Trillion of Ripple-Held XRP Without Consent; XRPL Upgrade Plan Draws Mixed
+27/12 14:15:56 INFO       (+0.1 r1.0 claude) XRP Ledger Validator Says Ripple's 30.8 Billion XRP Escrow Cannot Be Burned by Outsiders - BigGo Finance
+27/12 14:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
