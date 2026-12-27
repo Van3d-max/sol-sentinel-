@@ -6228,3 +6228,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 17:01:24 INFO       (+0.6 r0.9 claude) Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - Cryptonews.ne
 27/12 17:01:24 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
 27/12 17:01:24 INFO    -> TIENI: trend su, notizie +0.01, stop 1236.82
+27/12 18:01:12 INFO    === eth_lento (ETH-EUR) ===
+27/12 18:01:12 INFO    Prezzo 1502.49 | medie 1434.44/1403.04 trend SU | notizie -0.02 su 40 (0 nuove, 0 da Claude) | 0.1s
+27/12 18:01:12 INFO       (-0.6 r0.9 claude) Sustained spot ETF outflows may deepen macro demand concerns for Ethereum - Traders Union
+27/12 18:01:12 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 18:01:12 INFO       (-0.6 r0.6 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
+27/12 18:01:12 INFO    -> TIENI: trend su, notizie -0.02, stop 1236.82

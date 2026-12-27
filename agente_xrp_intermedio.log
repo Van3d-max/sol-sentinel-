@@ -7120,3 +7120,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 17:01:28 INFO       (-0.4 r0.8 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptonews.net
 27/12 17:01:28 INFO       (-0.3 r0.8 claude) ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - 24/7 Wall St.
 27/12 17:01:28 INFO    -> ATTENDI: trend orario non rialzista
+27/12 18:01:15 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 18:01:15 INFO    Trend superiore (ONE_DAY): GIU
+27/12 18:01:15 INFO    Prezzo 0.7536 | medie 0.75123/0.75374 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+27/12 18:01:15 INFO    -> ATTENDI: trend orario non rialzista

@@ -24784,3 +24784,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 17:45:48 INFO       (-0.6 r0.8 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
 27/12 17:45:48 INFO       (+0.3 r0.9 claude) US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance
 27/12 17:45:48 INFO    -> ATTENDI: obiettivo +0.93% sotto il minimo +2.20% (commissioni)
+27/12 18:01:14 INFO    === btc_veloce (BTC-EUR) ===
+27/12 18:01:14 INFO    Prezzo 46831.18 | medie 46673.14/46591.49 trend SU | notizie +0.15 su 5 (1 nuove, 1 da Claude) | 0.2s
+27/12 18:01:14 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+27/12 18:01:14 INFO       (+0.3 r0.8 claude) Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve
+27/12 18:01:14 INFO       (-0.2 r0.9 claude) Bitcoin’s government adoption came with a hefty price tag in 2026
+27/12 18:01:14 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)

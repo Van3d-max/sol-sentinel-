@@ -6184,3 +6184,9 @@
 27/12 17:01:25 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finan
 27/12 17:01:25 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall S
 27/12 17:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 18:01:14 INFO    === btc_lento (BTC-EUR) ===
+27/12 18:01:14 INFO    Prezzo 46831.18 | medie 44171.81/45900.38 trend GIU | notizie +0.11 su 5 (1 nuove, 1 da Claude) | 0.1s
+27/12 18:01:14 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+27/12 18:01:14 INFO       (+0.3 r0.8 claude) Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve
+27/12 18:01:14 INFO       (-0.2 r0.9 claude) Bitcoin’s government adoption came with a hefty price tag in 2026
+27/12 18:01:14 INFO    -> ATTENDI: trend giornaliero non rialzista
