@@ -6136,3 +6136,9 @@
 27/12 09:01:17 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
 27/12 09:01:17 INFO       (-0.3 r1.0 claude) Bitcoin Heads for Its First Back-to-Back Losing Years - The Defiant
 27/12 09:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 10:01:26 INFO    === btc_lento (BTC-EUR) ===
+27/12 10:01:26 INFO    Prezzo 46470.41 | medie 44171.81/45900.38 trend GIU | notizie -0.15 su 62 (2 nuove, 2 da Claude) | 0.2s
+27/12 10:01:26 INFO       (-0.4 r0.9 claude) Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit
+27/12 10:01:26 INFO       (-0.3 r1.0 claude) Bitcoin lost 2026 to a bowl of rice - TheStreet
+27/12 10:01:26 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
+27/12 10:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
