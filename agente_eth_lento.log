@@ -6240,3 +6240,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 19:01:34 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 27/12 19:01:34 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
 27/12 19:01:34 INFO    -> TIENI: trend su, notizie -0.19, stop 1236.82
+27/12 20:01:15 INFO    === eth_lento (ETH-EUR) ===
+27/12 20:01:15 INFO    Prezzo 1499.33 | medie 1434.44/1403.04 trend SU | notizie -0.04 su 41 (0 nuove, 0 da Claude) | 0.1s
+27/12 20:01:15 INFO       (-0.6 r0.9 claude) Sustained spot ETF outflows may deepen macro demand concerns for Ethereum - Traders Union
+27/12 20:01:15 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
+27/12 20:01:15 INFO       (-0.6 r0.6 claude) Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm - Cointribune
+27/12 20:01:15 INFO    -> TIENI: trend su, notizie -0.04, stop 1236.82
