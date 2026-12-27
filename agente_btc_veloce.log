@@ -24556,3 +24556,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 08:15:54 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
 27/12 08:15:54 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
 27/12 08:15:54 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)
+27/12 08:31:05 INFO    === btc_veloce (BTC-EUR) ===
+27/12 08:31:05 INFO    Prezzo 46434.90 | medie 46256.76/46117.48 trend SU | notizie -0.10 su 49 (0 nuove, 0 da Claude) | 0.3s
+27/12 08:31:05 INFO       (-0.3 r1.0 claude) Bitcoin Heads for Its First Back-to-Back Losing Years - The Defiant
+27/12 08:31:05 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
+27/12 08:31:05 INFO       (-0.5 r0.8 claude) Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone War
+27/12 08:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
