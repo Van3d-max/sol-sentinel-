@@ -32147,3 +32147,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 16:01:14 INFO    Prezzo 56.7900 | medie 56.5567/56.4710 trend SU | notizie -0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
 27/12 16:01:14 INFO       (-0.1 r0.7 claude) Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
 27/12 16:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+27/12 16:15:59 INFO    === veloce (SOL-EUR) ===
+27/12 16:15:59 INFO    Prezzo 56.8700 | medie 56.6278/56.4938 trend SU | notizie -0.06 su 26 (0 nuove, 0 da Claude) | 0.3s
+27/12 16:15:59 INFO       (-0.2 r0.9 claude) Solana DEX swaps rose to $7.54 billion, but SOL closed below $60 - PrimeXBT
+27/12 16:15:59 INFO       (-0.5 r0.8 claude) USDC’s Market Cap on Solana Drops Nearly 40% in 2026 - ForkLog
+27/12 16:15:59 INFO       (-0.3 r0.7 claude) USDC market cap on Solana falls nearly 40% this year as share slips below 50% - Cryptonews.net
+27/12 16:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
