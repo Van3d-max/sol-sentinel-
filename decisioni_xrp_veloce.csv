@@ -5337,3 +5337,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-27T18:45:49+01:00;0.7491;0.749989;0.750476;giu;-0.102;33;0;0;0;no;attendi;trend 15 minuti non rialzista;XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape;0.279
 2026-12-27T19:01:15+01:00;0.7536;0.750322;0.750543;giu;+0.000;0;0;0;0;no;attendi;trend 15 minuti non rialzista;;0.323
 2026-12-27T19:15:53+01:00;0.7555;0.750778;0.750667;su;-0.099;34;1;1;0;no;attendi;notizie sotto la soglia (-0.10);XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape;0.325
+2026-12-27T19:31:11+01:00;0.7528;0.751;0.750705;su;-0.097;32;0;0;0;no;attendi;notizie sotto la soglia (-0.10);XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape;0.328

@@ -24622,3 +24622,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 18:15:48 INFO       (-0.3 r0.9 claude) Ethereum presses $1,600 resistance after Christmas Day rejection - PrimeXBT
 27/12 18:15:48 INFO       (-0.3 r0.9 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - CoinGape
 27/12 18:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+27/12 18:31:08 INFO    === eth_veloce (ETH-EUR) ===
+27/12 18:31:08 INFO    Prezzo 1498.08 | medie 1495.18/1491.67 trend SU | notizie -0.06 su 31 (1 nuove, 1 da Claude) | 0.2s
+27/12 18:31:08 INFO       (-0.6 r0.9 claude) Sustained spot ETF outflows may deepen macro demand concerns for Ethereum - Traders Union
+27/12 18:31:08 INFO       (-0.3 r0.9 claude) Ethereum presses $1,600 resistance after Christmas Day rejection - PrimeXBT
+27/12 18:31:08 INFO       (-0.3 r0.9 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - CoinGape
+27/12 18:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
