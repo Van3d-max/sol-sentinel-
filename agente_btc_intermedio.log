@@ -7242,3 +7242,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 14:45:53 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall S
 27/12 14:45:53 INFO       (-0.4 r0.8 claude) Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto
 27/12 14:45:53 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+27/12 15:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 15:45:49 INFO    Trend superiore (ONE_DAY): GIU
+27/12 15:45:49 INFO    Prezzo 46616.35 | medie 46221.91/46202.30 trend SU | notizie -0.05 su 62 (3 nuove, 3 da Claude) | 0.2s
+27/12 15:45:49 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finan
+27/12 15:45:49 INFO       (-0.5 r0.9 claude) Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall S
+27/12 15:45:49 INFO       (-0.4 r0.9 claude) Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto
+27/12 15:45:49 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
