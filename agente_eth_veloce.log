@@ -24694,3 +24694,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 21:31:00 INFO       (-0.2 r1.0 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - Cryptonews.net
 27/12 21:31:00 INFO       (-0.2 r1.0 claude) Ethereum Price Prediction: Could ETH Fall to $1,000 Before Hitting $3,000? - Coinpaper
 27/12 21:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 21:45:50 INFO    === eth_veloce (ETH-EUR) ===
+27/12 21:45:50 INFO    Prezzo 1478.81 | medie 1492.95/1495.83 trend GIU | notizie -0.05 su 40 (4 nuove, 4 da Claude) | 0.3s
+27/12 21:45:50 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
+27/12 21:45:50 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
+27/12 21:45:50 INFO       (-0.2 r1.0 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - Cryptonews.net
+27/12 21:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
