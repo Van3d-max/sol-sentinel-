@@ -7061,3 +7061,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 08:01:17 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
 27/12 08:01:17 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
 27/12 08:01:17 INFO    -> ATTENDI: trend orario non rialzista
+27/12 09:01:18 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 09:01:18 INFO    Trend superiore (ONE_DAY): GIU
+27/12 09:01:18 INFO    Prezzo 0.7537 | medie 0.751555/0.75653 trend GIU | notizie -0.06 su 39 (0 nuove, 0 da Claude) | 0.3s
+27/12 09:01:18 INFO       (-0.2 r1.0 claude) XRP Ledger Logs 2.88 Million Transfers, Yet Fee Burn Totals Just $950 - BigGo Finance
+27/12 09:01:18 INFO       (-0.4 r0.8 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptonews.net
+27/12 09:01:18 INFO       (-0.2 r1.0 claude) XRP at $0.80 Despite Ripple's Federal Trust Bank Approval — Down 80% From All-Time High - BigGo Finance
+27/12 09:01:18 INFO    -> ATTENDI: trend orario non rialzista
