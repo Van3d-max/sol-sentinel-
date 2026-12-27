@@ -24586,3 +24586,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 09:31:06 INFO       (-0.3 r0.8 claude) Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading - BigGo Finance
 27/12 09:31:06 INFO       (-0.4 r0.8 claude) Satoshi's $50 Billion in Bitcoin: Will Quantum Computers Move the Market? Odds of Movement Double - BigGo Fina
 27/12 09:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.14)
+27/12 09:45:52 INFO    === btc_veloce (BTC-EUR) ===
+27/12 09:45:52 INFO    Prezzo 46531.96 | medie 46477.24/46234.51 trend SU | notizie -0.16 su 47 (1 nuove, 1 da Claude) | 0.3s
+27/12 09:45:52 INFO       (-0.4 r0.9 claude) Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit
+27/12 09:45:52 INFO       (-0.3 r0.9 claude) Bitcoin lost 2026 to a bowl of rice - www.thestreet.com
+27/12 09:45:52 INFO       (-0.3 r0.8 claude) Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading - BigGo Finance
+27/12 09:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.16)

@@ -7200,3 +7200,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 08:45:52 INFO       (-0.4 r0.9 claude) Bitcoin Stuck Below $50,000 as Fed Rate Bets, Thin Liquidity Cap Year-End Rebound - BigGo Finance
 27/12 08:45:52 INFO       (-0.2 r0.9 claude) Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On? - TradingView
 27/12 08:45:52 INFO    -> ATTENDI: trend orario non rialzista
+27/12 09:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 09:45:52 INFO    Trend superiore (ONE_DAY): GIU
+27/12 09:45:52 INFO    Prezzo 46531.96 | medie 46113.15/46251.47 trend GIU | notizie -0.16 su 47 (1 nuove, 1 da Claude) | 0.4s
+27/12 09:45:52 INFO       (-0.4 r0.9 claude) Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit
+27/12 09:45:52 INFO       (-0.3 r0.9 claude) Bitcoin lost 2026 to a bowl of rice - www.thestreet.com
+27/12 09:45:52 INFO       (-0.3 r0.8 claude) Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading - BigGo Finance
+27/12 09:45:52 INFO    -> ATTENDI: trend orario non rialzista
