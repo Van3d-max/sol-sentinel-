@@ -22745,3 +22745,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 02:15:55 INFO       (-0.3 r1.0 claude) Shiba Inu Price Prediction: SHIB Could Fall Another 29% in 2027 - Coinpaper
 27/12 02:15:55 INFO       (+0.1 r0.9 claude) Coinbase Burns 666 SHIB: Strange Number Catches Community Attention - TradingView
 27/12 02:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 02:31:06 INFO    === shib_veloce (SHIB-EUR) ===
+27/12 02:31:06 INFO    Prezzo 2.93e-06 | medie 2.95111e-06/2.95905e-06 trend GIU | notizie -0.09 su 11 (1 nuove, 1 da Claude) | 0.2s
+27/12 02:31:06 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - TradingView
+27/12 02:31:06 INFO       (-0.3 r1.0 claude) Shiba Inu Price Prediction: SHIB Could Fall Another 29% in 2027 - Coinpaper
+27/12 02:31:06 INFO       (+0.1 r0.9 claude) Coinbase Burns 666 SHIB: Strange Number Catches Community Attention - TradingView
+27/12 02:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
