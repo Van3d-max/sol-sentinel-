@@ -7164,3 +7164,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 23:01:20 INFO    Prezzo 1473.36 | medie 1468.47/1472.71 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.4s
 26/12 23:01:20 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
 26/12 23:01:20 INFO    -> ATTENDI: trend orario non rialzista
+27/12 00:01:21 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 00:01:22 INFO    Trend superiore (ONE_DAY): SU
+27/12 00:01:22 INFO    Prezzo 1474.30 | medie 1469.19/1473.27 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.3s
+27/12 00:01:22 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
+27/12 00:01:22 INFO    -> ATTENDI: trend orario non rialzista

@@ -31775,3 +31775,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 23:45:45 INFO       (+0.3 r0.9 claude) Solana Named Best Hope for Bitcoin 3.0 by Crypto Fund Pioneer - Cryptonews.net
 26/12 23:45:45 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
 26/12 23:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
+27/12 00:01:20 INFO    === veloce (SOL-EUR) ===
+27/12 00:01:20 INFO    Prezzo 55.9800 | medie 55.9944/56.1195 trend GIU | notizie -0.07 su 21 (0 nuove, 0 da Claude) | 0.3s
+27/12 00:01:20 INFO       (-1.0 r1.0 claude) Solana drops 3% as bearish daily trend outweighs recovery signals - Cryptonews.net
+27/12 00:01:20 INFO       (+0.3 r0.9 claude) Solana Named Best Hope for Bitcoin 3.0 by Crypto Fund Pioneer - Cryptonews.net
+27/12 00:01:20 INFO       (+0.4 r0.7 claude) Circle mints 250 million USDC on Solana - Crypto Briefing
+27/12 00:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -6118,3 +6118,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 26/12 23:01:20 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 26/12 23:01:20 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
 26/12 23:01:20 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+27/12 00:01:22 INFO    === eth_lento (ETH-EUR) ===
+27/12 00:01:22 INFO    Prezzo 1474.30 | medie 1434.44/1403.04 trend SU | notizie -0.05 su 2 (0 nuove, 0 da Claude) | 0.1s
+27/12 00:01:22 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
+27/12 00:01:22 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
+27/12 00:01:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
