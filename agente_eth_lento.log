@@ -6258,3 +6258,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 22:01:12 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
 27/12 22:01:12 INFO       (+0.6 r1.0 claude) Mystery Bitcoin Whale Swaps $337M Into Ethereum, Stakes Most of It for Long Haul - BigGo Finance
 27/12 22:01:12 INFO    -> TIENI: trend su, notizie -0.04, stop 1236.82
+27/12 23:01:17 INFO    === eth_lento (ETH-EUR) ===
+27/12 23:01:17 INFO    Prezzo 1483.52 | medie 1434.44/1403.04 trend SU | notizie -0.15 su 1 (0 nuove, 0 da Claude) | 0.1s
+27/12 23:01:17 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 23:01:17 INFO    -> TIENI: trend su, notizie -0.15, stop 1236.82

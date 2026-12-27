@@ -5867,3 +5867,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 22:01:18 INFO       (+0.2 r0.9 claude) Shiba Inu’s Shibarium Year-End Update Adds Gaming Changes for SHIB Community - Cryptonews.net
 27/12 22:01:18 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - Cryptonews.net
 27/12 22:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 23:01:19 INFO    === shib_lento (SHIB-EUR) ===
+27/12 23:01:19 INFO    Prezzo 2.95e-06 | medie 3.002e-06/3.05033e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+27/12 23:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -7320,3 +7320,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 22:01:12 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
 27/12 22:01:12 INFO       (-0.2 r1.0 claude) Ethereum Price Tests $1,600: Can Bulls Defend This Key Support? - Cryptonews.net
 27/12 22:01:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+27/12 23:01:16 INFO    === eth_intermedio (ETH-EUR) ===
+27/12 23:01:17 INFO    Trend superiore (ONE_DAY): SU
+27/12 23:01:17 INFO    Prezzo 1483.52 | medie 1487.71/1478.27 trend SU | notizie -0.04 su 1 (0 nuove, 0 da Claude) | 0.3s
+27/12 23:01:17 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+27/12 23:01:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
