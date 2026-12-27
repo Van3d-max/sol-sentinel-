@@ -5837,3 +5837,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 16:01:19 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - Cryptonews.net
 27/12 16:01:19 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - TradingView
 27/12 16:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+27/12 17:01:29 INFO    === shib_lento (SHIB-EUR) ===
+27/12 17:01:29 INFO    Prezzo 2.99e-06 | medie 3.002e-06/3.05033e-06 trend GIU | notizie -0.18 su 15 (0 nuove, 0 da Claude) | 0.1s
+27/12 17:01:29 INFO       (-0.6 r1.0 claude) Largest Shiba Inu (SHIB) Whales Cash Out - Cryptonews.net
+27/12 17:01:29 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - Cryptonews.net
+27/12 17:01:29 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - TradingView
+27/12 17:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -7113,3 +7113,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 16:01:18 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
 27/12 16:01:18 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
 27/12 16:01:18 INFO    -> ATTENDI: trend orario non rialzista
+27/12 17:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 17:01:28 INFO    Trend superiore (ONE_DAY): GIU
+27/12 17:01:28 INFO    Prezzo 0.7489 | medie 0.75104/0.753818 trend GIU | notizie -0.10 su 38 (2 nuove, 2 da Claude) | 0.4s
+27/12 17:01:28 INFO       (-0.6 r0.9 claude) XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape
+27/12 17:01:28 INFO       (-0.4 r0.8 claude) How RLUSD became Ripple’s main product in 2026 as XRP faded - Cryptonews.net
+27/12 17:01:28 INFO       (-0.3 r0.8 claude) ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - 24/7 Wall St.
+27/12 17:01:28 INFO    -> ATTENDI: trend orario non rialzista
