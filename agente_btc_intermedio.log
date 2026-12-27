@@ -7137,3 +7137,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 26/12 23:45:46 INFO       (-0.4 r1.0 claude) Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune
 26/12 23:45:46 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
 26/12 23:45:46 INFO    -> ATTENDI: trend orario non rialzista
+27/12 00:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+27/12 00:45:48 INFO    Trend superiore (ONE_DAY): GIU
+27/12 00:45:48 INFO    Prezzo 46094.85 | medie 46026.73/46262.16 trend GIU | notizie -0.08 su 59 (0 nuove, 0 da Claude) | 0.2s
+27/12 00:45:48 INFO       (-1.0 r1.0 claude) Bitcoin’s 19.35% monthly drop leaves its recovery under pressure - Cryptonews.net
+27/12 00:45:48 INFO       (-0.4 r1.0 claude) Bitcoin missed a $50,000 close by $93 and buyers thinned out the next day - Startup Fortune
+27/12 00:45:48 INFO       (-0.5 r0.8 claude) Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
+27/12 00:45:48 INFO    -> ATTENDI: trend orario non rialzista
