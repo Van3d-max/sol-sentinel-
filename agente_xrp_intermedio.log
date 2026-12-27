@@ -7029,3 +7029,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 03:01:48 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
 27/12 03:01:48 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
 27/12 03:01:48 INFO    -> ATTENDI: trend orario non rialzista
+27/12 04:01:15 INFO    === xrp_intermedio (XRP-EUR) ===
+27/12 04:01:16 INFO    Trend superiore (ONE_DAY): GIU
+27/12 04:01:16 INFO    Prezzo 0.7504 | medie 0.751395/0.75738 trend GIU | notizie +0.01 su 2 (0 nuove, 0 da Claude) | 0.3s
+27/12 04:01:16 INFO       (+0.1 r0.6 claude) Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity
+27/12 04:01:16 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+27/12 04:01:16 INFO    -> ATTENDI: trend orario non rialzista

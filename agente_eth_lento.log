@@ -6139,3 +6139,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 03:01:40 INFO       (-0.4 r0.8 claude) Lido operator Launchnodes to exit Ethereum validators following security breach
 27/12 03:01:40 INFO       (+0.0 r0.1 claude) Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
 27/12 03:01:40 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
+27/12 04:01:14 INFO    === eth_lento (ETH-EUR) ===
+27/12 04:01:14 INFO    Prezzo 1476.11 | medie 1434.44/1403.04 trend SU | notizie -0.09 su 38 (1 nuove, 1 da Claude) | 0.1s
+27/12 04:01:14 INFO       (-0.6 r0.9 claude) How Safe Is Ethereum Staking? Security Breach Affects 259,596 ETH - Coinpaper
+27/12 04:01:14 INFO       (-0.4 r0.9 claude) Ethereum’s recovery faces hourly pressure as the Fear & Greed Index sits at 15 - Cryptonews.net
+27/12 04:01:14 INFO       (+0.3 r1.0 claude) Ethereum Price Prediction as Exchange Balances Fall Ahead of January 26 Upgrade - Cryptonews.net
+27/12 04:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
