@@ -25414,3 +25414,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 20:01:20 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
 28/12 20:01:20 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
 28/12 20:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 20:15:58 INFO    === btc_veloce (BTC-EUR) ===
+28/12 20:15:59 INFO    Prezzo 45590.22 | medie 45473.21/45484.98 trend GIU | notizie -0.34 su 106 (3 nuove, 3 da Claude) | 0.3s
+28/12 20:15:59 INFO       (-0.8 r0.9 claude) Crypto Market Loses $43 Billion in a Day as Bitcoin Drops Below $49,000 - Caspian Post
+28/12 20:15:59 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip - ClashReport
+28/12 20:15:59 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
+28/12 20:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
