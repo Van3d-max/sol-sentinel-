@@ -24976,3 +24976,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 09:46:05 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 09:46:05 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 09:46:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 10:01:22 INFO    === eth_veloce (ETH-EUR) ===
+28/12 10:01:23 INFO    Prezzo 1437.59 | medie 1435.20/1442.70 trend GIU | notizie -0.01 su 31 (0 nuove, 0 da Claude) | 0.3s
+28/12 10:01:23 INFO       (-0.4 r0.9 claude) Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate - Traders Union
+28/12 10:01:23 INFO       (+0.3 r0.9 claude) Is Ethereum’s 2020 playbook back as Bitfinex longs hit a 5-year high? - AMBCrypto
+28/12 10:01:23 INFO       (-0.4 r0.9 claude) Ethereum (ETH) Price Prediction: $1,549 ETH tests support after a low-volume pullback and aggressive taker sel
+28/12 10:01:23 INFO    -> ATTENDI: trend 15 minuti non rialzista

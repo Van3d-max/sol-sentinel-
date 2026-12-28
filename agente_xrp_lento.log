@@ -6119,3 +6119,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 09:01:26 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
 28/12 09:01:26 INFO       (-0.3 r1.0 claude) XRP struggles to hold above $2 despite Ripple’s regulatory gains - Traders Union
 28/12 09:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 10:01:28 INFO    === xrp_lento (XRP-EUR) ===
+28/12 10:01:28 INFO    Prezzo 0.7201 | medie 0.73651/0.746853 trend GIU | notizie -0.11 su 2 (0 nuove, 0 da Claude) | 0.1s
+28/12 10:01:28 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 10:01:28 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+28/12 10:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista

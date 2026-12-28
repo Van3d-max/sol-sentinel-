@@ -25168,3 +25168,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 09:46:09 INFO       (-0.7 r1.0 claude) Bitcoin extends drop below $50,000 after US strike on Cuba - TradingView
 28/12 09:46:09 INFO       (-0.7 r0.8 claude) COIN, HOOD, CRCL Stocks Lose Their Christmas Cheer As Bitcoin Falls Below $50K Amid US Strikes Cuba - Stocktwi
 28/12 09:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 10:01:26 INFO    === btc_veloce (BTC-EUR) ===
+28/12 10:01:26 INFO    Prezzo 45197.69 | medie 45081.42/45100.84 trend GIU | notizie -0.33 su 80 (4 nuove, 4 da Claude) | 0.3s
+28/12 10:01:26 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
+28/12 10:01:26 INFO       (-0.7 r1.0 claude) Bitcoin extends drop below $50,000 after US strike on Cuba - TradingView
+28/12 10:01:26 INFO       (-0.7 r0.8 claude) COIN, HOOD, CRCL Stocks Lose Their Christmas Cheer As Bitcoin Falls Below $50K Amid US Strikes Cuba - Stocktwi
+28/12 10:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
