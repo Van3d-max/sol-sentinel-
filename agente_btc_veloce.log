@@ -24994,3 +24994,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 02:31:08 INFO       (-0.6 r1.0 claude) Satoshi’s $50 Billion Bitcoin Holdings May Move as Quantum Fears Mount - Businesskorea
 28/12 02:31:08 INFO       (-0.5 r0.9 claude) Bitcoin's 425-Day Bear Market Is the Longest Ever, Stalling at the $50,000 Threshold on High Rates and Quantum
 28/12 02:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 02:45:50 INFO    === btc_veloce (BTC-EUR) ===
+28/12 02:45:51 INFO    Prezzo 45455.52 | medie 45731.99/45977.16 trend GIU | notizie -0.10 su 67 (2 nuove, 2 da Claude) | 0.4s
+28/12 02:45:51 INFO       (-0.5 r1.0 claude) Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End - Mo
+28/12 02:45:51 INFO       (-0.6 r0.8 claude) Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Ben
+28/12 02:45:51 INFO       (-0.6 r1.0 claude) Satoshi’s $50 Billion Bitcoin Holdings May Move as Quantum Fears Mount - Businesskorea
+28/12 02:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
