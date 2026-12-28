@@ -24383,3 +24383,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 16:01:27 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
 28/12 16:01:27 INFO       (-0.3 r1.0 claude) XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Cryptonews.net
 28/12 16:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 16:16:17 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 16:16:17 INFO    Prezzo 0.7114 | medie 0.714911/0.716643 trend GIU | notizie -0.11 su 44 (3 nuove, 3 da Claude) | 0.3s
+28/12 16:16:17 INFO       (-0.3 r1.0 claude) XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - FXEmpire
+28/12 16:16:17 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 16:16:17 INFO       (-0.3 r1.0 claude) XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Cryptonews.net
+28/12 16:16:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
