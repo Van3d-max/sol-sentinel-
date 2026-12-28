@@ -25192,3 +25192,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 19:01:26 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
 28/12 19:01:26 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 19:01:26 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+28/12 19:15:59 INFO    === eth_veloce (ETH-EUR) ===
+28/12 19:15:59 INFO    Prezzo 1444.06 | medie 1445.94/1444.19 trend SU | notizie -0.00 su 59 (5 nuove, 5 da Claude) | 0.3s
+28/12 19:15:59 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,540) $1,720 Upside Target on BitMine's Final Buy and Falling Exit Queue 
+28/12 19:15:59 INFO       (-0.4 r0.8 claude) TRON Is Up in 2026 While Ethereum Is Down 47%. What Has Helped TRON Avoid Ethereum's Steep 2026 Decline? - 24/
+28/12 19:15:59 INFO       (+0.6 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Cryptonews.net
+28/12 19:15:59 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
