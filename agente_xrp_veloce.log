@@ -24435,3 +24435,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 18:15:56 INFO       (-0.4 r0.9 claude) Why XRP Is Falling Today - The Motley Fool
 28/12 18:15:56 INFO       (-0.2 r0.9 claude) XRP Ledger privacy upgrade falls 7 votes short - Crypto News
 28/12 18:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 18:31:12 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 18:31:12 INFO    Prezzo 0.7138 | medie 0.712089/0.714262 trend GIU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
+28/12 18:31:12 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 18:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
