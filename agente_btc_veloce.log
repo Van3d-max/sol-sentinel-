@@ -25342,3 +25342,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 17:01:41 INFO       (-0.7 r1.0 claude) The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninvest
 28/12 17:01:41 INFO       (-0.6 r0.9 claude) Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash
 28/12 17:01:41 INFO    -> ATTENDI: notizia shock: The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninves
+28/12 17:16:01 INFO    === btc_veloce (BTC-EUR) ===
+28/12 17:16:01 INFO    Prezzo 45545.53 | medie 45478.38/45413.88 trend SU | notizie -0.39 su 96 (8 nuove, 8 da Claude) | 0.3s
+28/12 17:16:01 INFO       (-0.8 r1.0 claude) Bitcoin falls below $49,000 as crypto market loses over $43B in 24 hours - Anadolu Ajansı
+28/12 17:16:01 INFO       (-0.6 r1.0 claude) Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash - Decrypt
+28/12 17:16:01 INFO       (-0.7 r1.0 claude) The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninvest
+28/12 17:16:01 INFO    -> ATTENDI: notizia shock: The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninves
