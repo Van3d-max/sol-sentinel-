@@ -6165,3 +6165,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 17:01:43 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
 28/12 17:01:43 INFO       (-0.4 r0.9 claude) Why XRP Is Falling Today - The Motley Fool
 28/12 17:01:43 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 18:01:31 INFO    === xrp_lento (XRP-EUR) ===
+28/12 18:01:31 INFO    Prezzo 0.7128 | medie 0.73651/0.746853 trend GIU | notizie -0.16 su 56 (1 nuove, 1 da Claude) | 0.1s
+28/12 18:01:31 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
+28/12 18:01:31 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 18:01:31 INFO       (-0.4 r0.9 claude) Why XRP Is Falling Today - The Motley Fool
+28/12 18:01:31 INFO    -> ATTENDI: trend giornaliero non rialzista

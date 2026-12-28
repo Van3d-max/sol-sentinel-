@@ -7270,3 +7270,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 17:01:36 INFO    Prezzo 55.4100 | medie 55.3360/55.9136 trend GIU | notizie +0.12 su 1 (0 nuove, 0 da Claude) | 0.4s
 28/12 17:01:36 INFO       (+0.2 r0.9 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less
 28/12 17:01:36 INFO    -> ATTENDI: trend orario non rialzista
+28/12 18:01:21 INFO    === intermedio (SOL-EUR) ===
+28/12 18:01:22 INFO    Trend superiore (ONE_DAY): GIU
+28/12 18:01:22 INFO    Prezzo 55.4800 | medie 55.2925/55.9006 trend GIU | notizie +0.18 su 23 (0 nuove, 0 da Claude) | 0.4s
+28/12 18:01:22 INFO       (+0.3 r0.9 claude) Solana apps out-earned Ethereum apps in week to Dec. 26 despite lower fees - PrimeXBT
+28/12 18:01:22 INFO       (+0.3 r0.8 claude) Solana Apps Beat Ethereum in Christmas-Week Revenue Despite Lower Fees - bloomingbit
+28/12 18:01:22 INFO       (+0.3 r0.8 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less - CryptoSlate
+28/12 18:01:22 INFO    -> ATTENDI: trend orario non rialzista
