@@ -25210,3 +25210,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 11:31:07 INFO       (-0.6 r1.0 claude) Christmas Rally Is Over: Bitcoin Falls Back Below $50,000 - www.trendingtopics.eu
 28/12 11:31:07 INFO       (-0.6 r1.0 claude) Mt. Gox wallets move $1.66 billion in Bitcoin and nobody has said why - Startup Fortune
 28/12 11:31:07 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite - Investi
+28/12 11:45:53 INFO    === btc_veloce (BTC-EUR) ===
+28/12 11:45:53 INFO    Prezzo 45188.00 | medie 45175.84/45074.98 trend SU | notizie -0.29 su 83 (3 nuove, 3 da Claude) | 0.2s
+28/12 11:45:53 INFO       (-0.7 r1.0 claude) Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite - Investing.com
+28/12 11:45:53 INFO       (-0.6 r1.0 claude) Christmas Rally Is Over: Bitcoin Falls Back Below $50,000 - www.trendingtopics.eu
+28/12 11:45:53 INFO       (-0.6 r1.0 claude) Mt. Gox wallets move $1.66 billion in Bitcoin and nobody has said why - Startup Fortune
+28/12 11:45:53 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite - Investi
