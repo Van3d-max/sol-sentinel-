@@ -25054,3 +25054,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 05:01:20 INFO       (-0.5 r1.0 claude) Bitcoin Bear Market Sets Duration Record as $50,000 Year-End Threshold Becomes Key Market Test - BigGo Finance
 28/12 05:01:20 INFO       (-0.5 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again - Cryptonews.net
 28/12 05:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 05:15:53 INFO    === btc_veloce (BTC-EUR) ===
+28/12 05:15:53 INFO    Prezzo 45188.52 | medie 45308.00/45546.79 trend GIU | notizie -0.14 su 66 (3 nuove, 3 da Claude) | 0.2s
+28/12 05:15:53 INFO       (-0.6 r1.0 claude) Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - BigGo Finance
+28/12 05:15:53 INFO       (-0.5 r1.0 claude) Bitcoin slips under $48,500 as Trump clears way for China chip curbs - CoinDesk
+28/12 05:15:53 INFO       (-0.5 r1.0 claude) Bitcoin Bear Market Sets Duration Record as $50,000 Year-End Threshold Becomes Key Market Test - BigGo Finance
+28/12 05:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista

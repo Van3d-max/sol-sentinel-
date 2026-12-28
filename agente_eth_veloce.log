@@ -24869,3 +24869,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 05:01:17 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
 28/12 05:01:17 INFO       (-0.3 r0.4 claude) Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.
 28/12 05:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 05:15:50 INFO    === eth_veloce (ETH-EUR) ===
+28/12 05:15:51 INFO    Prezzo 1454.88 | medie 1458.82/1463.26 trend GIU | notizie -0.09 su 39 (2 nuove, 2 da Claude) | 0.2s
+28/12 05:15:51 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Price Declines After Reaching Our Price Target – Analysis –28-12-2026 - Economies.com
+28/12 05:15:51 INFO       (+0.4 r0.9 claude) Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH - Cryptonews.net
+28/12 05:15:51 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
+28/12 05:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
