@@ -25138,3 +25138,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 08:31:12 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 08:31:12 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
 28/12 08:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 08:45:54 INFO    === btc_veloce (BTC-EUR) ===
+28/12 08:45:54 INFO    Prezzo 45210.94 | medie 44946.11/45135.65 trend GIU | notizie -0.26 su 74 (8 nuove, 8 da Claude) | 0.3s
+28/12 08:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $48,000 as Mt. Gox Transfer and Cuba Strike Add to Year-End Selling - finance.biggo.com
+28/12 08:45:54 INFO       (-0.6 r0.9 claude) Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity - CoinDesk
+28/12 08:45:54 INFO       (-0.6 r1.0 claude) Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity - FinanceFeeds
+28/12 08:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista

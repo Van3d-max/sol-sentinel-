@@ -7361,3 +7361,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 07:45:52 INFO       (-0.6 r0.9 claude) Mt. Gox moves 34,358 Bitcoin worth $1.66 billion after six months of silence - Cryptonews.net
 28/12 07:45:52 INFO       (-0.5 r1.0 claude) Bitcoin slips under $48,500 as Trump clears way for China chip curbs - CoinDesk
 28/12 07:45:52 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+28/12 08:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 08:45:55 INFO    Trend superiore (ONE_DAY): GIU
+28/12 08:45:55 INFO    Prezzo 45210.94 | medie 46085.52/46102.44 trend GIU | notizie -0.26 su 74 (8 nuove, 8 da Claude) | 0.4s
+28/12 08:45:55 INFO       (-0.8 r1.0 claude) Bitcoin Slips Below $48,000 as Mt. Gox Transfer and Cuba Strike Add to Year-End Selling - finance.biggo.com
+28/12 08:45:55 INFO       (-0.6 r0.9 claude) Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity - CoinDesk
+28/12 08:45:55 INFO       (-0.6 r1.0 claude) Mt. Gox Moves $1.66 Billion in Bitcoin After Six Months of Inactivity - FinanceFeeds
+28/12 08:45:55 INFO    -> ATTENDI: trend orario non rialzista
