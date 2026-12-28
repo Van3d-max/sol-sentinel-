@@ -25258,3 +25258,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 13:31:32 INFO       (-0.5 r1.0 claude) Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? - Benzinga
 28/12 13:31:32 INFO       (-0.5 r1.0 claude) Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite - Bloomberg.com
 28/12 13:31:32 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can I
+28/12 13:46:04 INFO    === btc_veloce (BTC-EUR) ===
+28/12 13:46:04 INFO    Prezzo 45745.16 | medie 45266.46/45207.57 trend SU | notizie -0.11 su 8 (0 nuove, 0 da Claude) | 0.3s
+28/12 13:46:04 INFO       (-0.4 r0.9 claude) Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week
+28/12 13:46:04 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 13:46:04 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 13:46:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.11)

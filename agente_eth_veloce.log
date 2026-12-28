@@ -25062,3 +25062,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 13:31:30 INFO       (-0.4 r0.7 claude) Bitmine Immersion Technologies (NYSE: BMNR) Sits On $11 Billion Paper Loss As Ethereum Accumulation Halts - ww
 28/12 13:31:30 INFO       (+0.3 r0.9 claude) Bitcoin Stalled Below $51,000, Ethereum Is Outperforming the Market — A Trader Assessed Year-End Scenarios - I
 28/12 13:31:30 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)
+28/12 13:46:03 INFO    === eth_veloce (ETH-EUR) ===
+28/12 13:46:03 INFO    Prezzo 1449.87 | medie 1438.10/1437.31 trend SU | notizie +0.16 su 36 (3 nuove, 3 da Claude) | 0.3s
+28/12 13:46:03 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 13:46:03 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 13:46:03 INFO       (+0.3 r0.9 claude) Bitcoin Stalled Below $51,000, Ethereum Is Outperforming the Market — A Trader Assessed Year-End Scenarios - I
+28/12 13:46:03 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)

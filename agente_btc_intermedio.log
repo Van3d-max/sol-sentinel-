@@ -7396,3 +7396,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 12:45:53 INFO       (-0.6 r0.9 claude) Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling - Coinpedia
 28/12 12:45:53 INFO       (-0.6 r0.9 claude) Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite - Investing.com
 28/12 12:45:53 INFO    -> ATTENDI: trend orario non rialzista
+28/12 13:46:04 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 13:46:04 INFO    Trend superiore (ONE_DAY): GIU
+28/12 13:46:04 INFO    Prezzo 45745.16 | medie 45735.72/46028.31 trend GIU | notizie -0.11 su 8 (0 nuove, 0 da Claude) | 0.4s
+28/12 13:46:04 INFO       (-0.4 r0.9 claude) Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week
+28/12 13:46:04 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 13:46:04 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 13:46:04 INFO    -> ATTENDI: trend orario non rialzista
