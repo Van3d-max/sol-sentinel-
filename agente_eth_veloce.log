@@ -24961,3 +24961,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 09:01:20 INFO    Prezzo 1436.16 | medie 1434.88/1446.98 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.2s
 28/12 09:01:20 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 09:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:16:22 INFO    === eth_veloce (ETH-EUR) ===
+28/12 09:16:22 INFO    Prezzo 1434.87 | medie 1433.42/1445.60 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
+28/12 09:16:22 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 09:16:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

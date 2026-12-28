@@ -25150,3 +25150,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 09:01:24 INFO       (-0.6 r1.0 claude) Bitcoin falls below $48,100 amid broader crypto market downturn on December 28, 2026 - UkrMedia News
 28/12 09:01:24 INFO       (-0.6 r0.9 claude) Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity - CoinDesk
 28/12 09:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:16:32 INFO    === btc_veloce (BTC-EUR) ===
+28/12 09:16:32 INFO    Prezzo 45096.27 | medie 44941.49/45106.79 trend GIU | notizie -0.07 su 9 (0 nuove, 0 da Claude) | 0.3s
+28/12 09:16:32 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 09:16:32 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 09:16:32 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+28/12 09:16:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
