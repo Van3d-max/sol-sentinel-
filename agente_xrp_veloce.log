@@ -24085,3 +24085,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 02:15:52 INFO       (+0.3 r0.9 claude) Ripple Is Expanding Its Global Payments Business. Could XRP's Price Benefit if the Network Handles Trillions i
 28/12 02:15:52 INFO       (+0.3 r0.6 claude) Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdo
 28/12 02:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 02:31:08 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 02:31:08 INFO    Prezzo 0.732 | medie 0.735289/0.739305 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+28/12 02:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
