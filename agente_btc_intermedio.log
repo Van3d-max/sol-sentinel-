@@ -7417,3 +7417,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 15:45:54 INFO       (-0.7 r0.9 claude) Bitcoin outlook after US strikes on Cuba: $40K next? - Crypto News
 28/12 15:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
 28/12 15:45:54 INFO    -> ATTENDI: trend orario non rialzista
+28/12 16:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 16:45:56 INFO    Trend superiore (ONE_DAY): GIU
+28/12 16:45:56 INFO    Prezzo 45338.51 | medie 45523.79/45992.18 trend GIU | notizie -0.37 su 91 (1 nuove, 1 da Claude) | 0.3s
+28/12 16:45:56 INFO       (-0.8 r1.0 claude) Bitcoin falls below $49,000 as crypto market loses over $43B in 24 hours - Anadolu Ajansı
+28/12 16:45:56 INFO       (-0.7 r1.0 claude) The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninvest
+28/12 16:45:56 INFO       (-0.7 r1.0 claude) Bitcoin slides to below $50K after US strikes Cuba, AI chip exports curbed (BTC-USD) - Seeking Alpha
+28/12 16:45:56 INFO    -> ATTENDI: trend orario non rialzista
