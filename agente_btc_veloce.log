@@ -25312,3 +25312,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 15:45:54 INFO       (-0.7 r0.9 claude) Bitcoin outlook after US strikes on Cuba: $40K next? - Crypto News
 28/12 15:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
 28/12 15:45:54 INFO    -> ATTENDI: notizia shock: Bitcoin outlook after US strikes on Cuba: $40K next? - Crypto News
+28/12 16:01:26 INFO    === btc_veloce (BTC-EUR) ===
+28/12 16:01:26 INFO    Prezzo 45405.13 | medie 45500.44/45356.19 trend SU | notizie -0.24 su 10 (0 nuove, 0 da Claude) | 0.2s
+28/12 16:01:26 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
+28/12 16:01:26 INFO       (-0.5 r0.8 claude) Strategy pauses Bitcoin purchases, buys back $243M in STRC shares
+28/12 16:01:26 INFO       (-0.5 r0.8 claude) Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock
+28/12 16:01:26 INFO    -> ATTENDI: notizia shock: Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, 

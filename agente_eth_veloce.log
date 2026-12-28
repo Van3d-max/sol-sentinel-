@@ -25114,3 +25114,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 15:45:52 INFO       (+0.5 r0.9 claude) Bitmine Achieves Goal of Accumulating 5% of Ethereum Supply - ForkLog
 28/12 15:45:52 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
 28/12 15:45:52 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)
+28/12 16:01:25 INFO    === eth_veloce (ETH-EUR) ===
+28/12 16:01:25 INFO    Prezzo 1441.21 | medie 1443.41/1440.38 trend SU | notizie -0.07 su 3 (0 nuove, 0 da Claude) | 0.2s
+28/12 16:01:25 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
+28/12 16:01:25 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 16:01:25 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 16:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)

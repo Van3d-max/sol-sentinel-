@@ -7431,3 +7431,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 15:01:27 INFO       (+0.4 r0.8 claude) Bitmine Reaches 5% of Global Ethereum Supply as Stock Buybacks Top $547 Million - Quiver Quantitative
 28/12 15:01:27 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
 28/12 15:01:27 INFO    -> ATTENDI: trend orario non rialzista
+28/12 16:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+28/12 16:01:26 INFO    Trend superiore (ONE_DAY): SU
+28/12 16:01:26 INFO    Prezzo 1441.21 | medie 1454.09/1470.94 trend GIU | notizie -0.07 su 3 (0 nuove, 0 da Claude) | 0.2s
+28/12 16:01:26 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
+28/12 16:01:26 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 16:01:26 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 16:01:26 INFO    -> ATTENDI: trend orario non rialzista

@@ -7249,3 +7249,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 15:01:31 INFO    Prezzo 0.7154 | medie 0.72968/0.742898 trend GIU | notizie -0.06 su 1 (0 nuove, 0 da Claude) | 0.5s
 28/12 15:01:31 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 15:01:31 INFO    -> ATTENDI: trend orario non rialzista
+28/12 16:01:27 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 16:01:27 INFO    Trend superiore (ONE_DAY): GIU
+28/12 16:01:27 INFO    Prezzo 0.711 | medie 0.72755/0.742044 trend GIU | notizie -0.11 su 45 (0 nuove, 0 da Claude) | 0.2s
+28/12 16:01:27 INFO       (-0.3 r1.0 claude) XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - FXEmpire
+28/12 16:01:27 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 16:01:27 INFO       (-0.3 r1.0 claude) XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Cryptonews.net
+28/12 16:01:27 INFO    -> ATTENDI: trend orario non rialzista
