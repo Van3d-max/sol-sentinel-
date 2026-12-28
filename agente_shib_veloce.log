@@ -23489,3 +23489,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 12:15:58 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027 - TradingView
 28/12 12:15:58 INFO       (+0.0 r0.1 claude) Shiba Inu rescued from alleged outdoor cage living now looking for a forever home, Singapore News - AsiaOne.co
 28/12 12:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 12:31:13 INFO    === shib_veloce (SHIB-EUR) ===
+28/12 12:31:13 INFO    Prezzo 2.85e-06 | medie 2.85111e-06/2.8519e-06 trend GIU | notizie -0.07 su 6 (0 nuove, 0 da Claude) | 0.2s
+28/12 12:31:13 INFO       (-0.2 r0.9 claude) Shiba Inu Whales Shift Strategy Amid Massive Exchange Reserves - Cointribune
+28/12 12:31:13 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027 - TradingView
+28/12 12:31:13 INFO       (+0.0 r0.1 claude) Shiba Inu rescued from alleged outdoor cage living now looking for a forever home, Singapore News - AsiaOne.co
+28/12 12:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
