@@ -23429,3 +23429,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 09:16:47 INFO    === shib_veloce (SHIB-EUR) ===
 28/12 09:16:48 INFO    Prezzo 2.85e-06 | medie 2.85111e-06/2.87571e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.5s
 28/12 09:16:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:31:32 INFO    === shib_veloce (SHIB-EUR) ===
+28/12 09:31:32 INFO    Prezzo 2.86e-06 | medie 2.85e-06/2.87333e-06 trend GIU | notizie -0.09 su 5 (1 nuove, 1 da Claude) | 0.1s
+28/12 09:31:32 INFO       (-0.2 r0.9 claude) Shiba Inu Whales Shift Strategy Amid Massive Exchange Reserves - Cointribune
+28/12 09:31:32 INFO       (+0.2 r0.9 claude) Shiba Inu’s Shibarium Year-End Update Adds Gaming Changes for SHIB Community - Cryptonews.net
+28/12 09:31:32 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027 - TradingView
+28/12 09:31:32 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -24229,3 +24229,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 09:16:40 INFO    === xrp_veloce (XRP-EUR) ===
 28/12 09:16:40 INFO    Prezzo 0.7188 | medie 0.718022/0.724167 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 28/12 09:16:40 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:31:30 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 09:31:31 INFO    Prezzo 0.7189 | medie 0.717789/0.723581 trend GIU | notizie -0.07 su 39 (3 nuove, 3 da Claude) | 0.2s
+28/12 09:31:31 INFO       (-0.6 r0.9 claude) “Ripple Is A Failed Company”: XRP Backlash Grows After SBI Ethereum News - Coinpedia
+28/12 09:31:31 INFO       (+0.3 r0.8 claude) XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Le
+28/12 09:31:31 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
+28/12 09:31:31 INFO    -> ATTENDI: trend 15 minuti non rialzista

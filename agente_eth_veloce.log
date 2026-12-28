@@ -24965,3 +24965,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 09:16:22 INFO    Prezzo 1434.87 | medie 1433.42/1445.60 trend GIU | notizie +0.01 su 1 (0 nuove, 0 da Claude) | 0.3s
 28/12 09:16:22 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 09:16:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:31:28 INFO    === eth_veloce (ETH-EUR) ===
+28/12 09:31:28 INFO    Prezzo 1437.43 | medie 1433.45/1444.58 trend GIU | notizie -0.02 su 31 (5 nuove, 5 da Claude) | 0.1s
+28/12 09:31:28 INFO       (-0.4 r0.9 claude) Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate - Traders Union
+28/12 09:31:28 INFO       (+0.3 r0.9 claude) Is Ethereum’s 2020 playbook back as Bitfinex longs hit a 5-year high? - AMBCrypto
+28/12 09:31:28 INFO       (-0.4 r0.9 claude) Ethereum (ETH) Price Prediction: $1,549 ETH tests support after a low-volume pullback and aggressive taker sel
+28/12 09:31:28 INFO    -> ATTENDI: trend 15 minuti non rialzista

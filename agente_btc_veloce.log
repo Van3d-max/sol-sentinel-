@@ -25156,3 +25156,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 09:16:32 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 09:16:32 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
 28/12 09:16:32 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:31:29 INFO    === btc_veloce (BTC-EUR) ===
+28/12 09:31:29 INFO    Prezzo 45228.19 | medie 44979.23/45101.87 trend GIU | notizie -0.06 su 9 (0 nuove, 0 da Claude) | 0.2s
+28/12 09:31:29 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 09:31:29 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 09:31:29 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+28/12 09:31:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
