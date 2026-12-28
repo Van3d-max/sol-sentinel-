@@ -25005,3 +25005,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 11:01:24 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 11:01:24 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 11:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 11:15:55 INFO    === eth_veloce (ETH-EUR) ===
+28/12 11:15:55 INFO    Prezzo 1439.70 | medie 1436.52/1437.91 trend GIU | notizie +0.03 su 2 (0 nuove, 0 da Claude) | 0.3s
+28/12 11:15:55 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 11:15:55 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 11:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
