@@ -7410,3 +7410,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 14:46:04 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
 28/12 14:46:04 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
 28/12 14:46:04 INFO    -> ATTENDI: trend orario non rialzista
+28/12 15:45:54 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 15:45:54 INFO    Trend superiore (ONE_DAY): GIU
+28/12 15:45:54 INFO    Prezzo 45565.55 | medie 45595.22/46006.78 trend GIU | notizie -0.32 su 87 (1 nuove, 1 da Claude) | 0.2s
+28/12 15:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Price Slides To $47,646 After Cuba Strike - Bitcoin Magazine
+28/12 15:45:54 INFO       (-0.7 r0.9 claude) Bitcoin outlook after US strikes on Cuba: $40K next? - Crypto News
+28/12 15:45:54 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
+28/12 15:45:54 INFO    -> ATTENDI: trend orario non rialzista

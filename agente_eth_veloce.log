@@ -25108,3 +25108,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 15:31:06 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 15:31:06 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 15:31:06 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+28/12 15:45:52 INFO    === eth_veloce (ETH-EUR) ===
+28/12 15:45:52 INFO    Prezzo 1443.57 | medie 1444.28/1439.96 trend SU | notizie +0.10 su 46 (5 nuove, 5 da Claude) | 0.1s
+28/12 15:45:52 INFO       (+0.6 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Cryptonews.net
+28/12 15:45:52 INFO       (+0.5 r0.9 claude) Bitmine Achieves Goal of Accumulating 5% of Ethereum Supply - ForkLog
+28/12 15:45:52 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 15:45:52 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)
