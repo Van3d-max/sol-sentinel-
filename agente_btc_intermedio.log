@@ -7452,3 +7452,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 20:45:56 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
 28/12 20:45:56 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
 28/12 20:45:56 INFO    -> ATTENDI: trend orario non rialzista
+28/12 21:45:57 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 21:45:58 INFO    Trend superiore (ONE_DAY): GIU
+28/12 21:45:58 INFO    Prezzo 45650.43 | medie 45339.28/45927.74 trend GIU | notizie -0.30 su 110 (5 nuove, 5 da Claude) | 0.4s
+28/12 21:45:58 INFO       (-0.6 r0.9 claude) Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com
+28/12 21:45:58 INFO       (-0.5 r0.9 claude) Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com
+28/12 21:45:58 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
+28/12 21:45:58 INFO    -> ATTENDI: trend orario non rialzista
