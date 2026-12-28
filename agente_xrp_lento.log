@@ -6109,3 +6109,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 07:01:34 INFO       (-0.3 r1.0 claude) XRP struggles to hold above $2 despite Ripple’s regulatory gains - Traders Union
 28/12 07:01:34 INFO       (-0.3 r1.0 claude) XRP Fails to Sustain $2 for Nearly a Decade Despite Regulatory Wins, Highlighting Need for Real-World Demand -
 28/12 07:01:34 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 08:01:27 INFO    === xrp_lento (XRP-EUR) ===
+28/12 08:01:27 INFO    Prezzo 0.7184 | medie 0.73651/0.746853 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
+28/12 08:01:27 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+28/12 08:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
