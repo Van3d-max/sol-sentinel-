@@ -25420,3 +25420,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 20:15:59 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip - ClashReport
 28/12 20:15:59 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
 28/12 20:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 20:31:19 INFO    === btc_veloce (BTC-EUR) ===
+28/12 20:31:19 INFO    Prezzo 45550.42 | medie 45490.83/45490.33 trend SU | notizie -0.33 su 107 (2 nuove, 2 da Claude) | 0.4s
+28/12 20:31:19 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip - ClashReport
+28/12 20:31:19 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
+28/12 20:31:19 INFO       (-0.5 r0.9 claude) Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock
+28/12 20:31:19 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip
