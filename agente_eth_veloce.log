@@ -24758,3 +24758,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 00:15:48 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
 28/12 00:15:48 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
 28/12 00:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 00:31:02 INFO    === eth_veloce (ETH-EUR) ===
+28/12 00:31:02 INFO    Prezzo 1471.52 | medie 1475.14/1485.03 trend GIU | notizie -0.01 su 38 (0 nuove, 0 da Claude) | 0.2s
+28/12 00:31:02 INFO       (+0.4 r0.9 claude) Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH - Cryptonews.net
+28/12 00:31:02 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
+28/12 00:31:02 INFO       (+0.3 r0.8 claude) Whale Swaps 5,951 Bitcoin for 190,482 Ethereum - Cryptonews.net
+28/12 00:31:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
