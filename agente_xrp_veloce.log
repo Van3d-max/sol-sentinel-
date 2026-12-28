@@ -24273,3 +24273,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 11:15:58 INFO       (-0.6 r0.9 claude) “Ripple Is A Failed Company”: XRP Backlash Grows After SBI Ethereum News - Coinpedia
 28/12 11:15:58 INFO       (-0.2 r0.9 claude) XRP News Latest: Ripple Can’t Promise a Price Rally, but It Laid Out XRP’s Next 12 Months - Coinpedia
 28/12 11:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 11:31:09 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 11:31:09 INFO    Prezzo 0.719 | medie 0.719211/0.719933 trend GIU | notizie -0.12 su 44 (3 nuove, 3 da Claude) | 0.1s
+28/12 11:31:09 INFO       (-0.4 r1.0 claude) XRP Whales Are Disappearing From Binance - TradingView
+28/12 11:31:09 INFO       (-0.4 r0.8 claude) Ethereum now holds about 77.4% of Ripple’s RLUSD as XRP Ledger supply shrinks - PrimeXBT
+28/12 11:31:09 INFO       (-0.3 r0.7 claude) Ripple Stablecoin RLUSD Expands to 77% of Supply on Ethereum as XRP Ledger Share Declines - bloomingbit
+28/12 11:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista

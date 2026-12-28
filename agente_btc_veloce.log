@@ -25204,3 +25204,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 11:15:57 INFO       (-0.6 r1.0 claude) Mt. Gox wallets move $1.66 billion in Bitcoin and nobody has said why - Startup Fortune
 28/12 11:15:57 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
 28/12 11:15:57 INFO    -> ATTENDI: notizia shock: COIN, HOOD, CRCL Stocks Lose Their Christmas Cheer As Bitcoin Falls Below $50K A
+28/12 11:31:07 INFO    === btc_veloce (BTC-EUR) ===
+28/12 11:31:07 INFO    Prezzo 45230.56 | medie 45178.72/45077.32 trend SU | notizie -0.31 su 84 (5 nuove, 5 da Claude) | 0.1s
+28/12 11:31:07 INFO       (-0.7 r1.0 claude) Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite - Investing.com
+28/12 11:31:07 INFO       (-0.6 r1.0 claude) Christmas Rally Is Over: Bitcoin Falls Back Below $50,000 - www.trendingtopics.eu
+28/12 11:31:07 INFO       (-0.6 r1.0 claude) Mt. Gox wallets move $1.66 billion in Bitcoin and nobody has said why - Startup Fortune
+28/12 11:31:07 INFO    -> ATTENDI: notizia shock: Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite - Investi

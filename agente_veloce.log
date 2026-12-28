@@ -32594,3 +32594,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 11:15:54 INFO       (+0.5 r0.8 claude) Solana stablecoin borrowing hits record $21.87 billion in 30 days - PrimeXBT
 28/12 11:15:54 INFO       (+0.5 r0.8 claude) Solana accounted for 92% of stablecoin borrowin... - Pluang
 28/12 11:15:54 INFO    -> ATTENDI: obiettivo +1.15% sotto il minimo +2.20% (commissioni)
+28/12 11:31:03 INFO    === veloce (SOL-EUR) ===
+28/12 11:31:03 INFO    Prezzo 54.9900 | medie 54.9300/54.8681 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+28/12 11:31:03 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
