@@ -32525,3 +32525,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 08:01:21 INFO       (-0.3 r0.9 claude) Solana spot ETFs saw $2.28 million in net outfl... - Pluang
 28/12 08:01:21 INFO       (+0.2 r0.4 claude) South Korea’s Kyobo Life completes stablecoin insurance payout tests on Solana, Ethereum - Crypto News
 28/12 08:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 08:15:53 INFO    === veloce (SOL-EUR) ===
+28/12 08:15:53 INFO    Prezzo 54.7600 | medie 54.8622/55.1590 trend GIU | notizie +0.00 su 18 (1 nuove, 1 da Claude) | 0.3s
+28/12 08:15:53 INFO       (-0.3 r0.9 claude) Solana technical analysis: Price struggles below $57.81 support with oversold signals - Traders Union
+28/12 08:15:53 INFO       (-0.3 r0.9 claude) Solana spot ETFs saw $2.28 million in net outfl... - Pluang
+28/12 08:15:53 INFO       (+0.2 r0.4 claude) Kyobo Life completes stablecoin insurance payout tests on Solana and Ethereum - PrimeXBT
+28/12 08:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
