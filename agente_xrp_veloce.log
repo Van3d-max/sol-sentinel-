@@ -24355,3 +24355,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 14:46:07 INFO       (-0.3 r1.0 claude) XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Cryptonews.net
 28/12 14:46:07 INFO       (+0.2 r1.0 claude) Could XRP Become More Valuable Than the World's Largest Banks? - Coinpaper
 28/12 14:46:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 15:01:30 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 15:01:30 INFO    Prezzo 0.7154 | medie 0.717267/0.717838 trend GIU | notizie -0.06 su 1 (0 nuove, 0 da Claude) | 0.5s
+28/12 15:01:30 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 15:01:30 INFO    -> ATTENDI: trend 15 minuti non rialzista

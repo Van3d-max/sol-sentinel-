@@ -6344,3 +6344,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 14:01:23 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 14:01:23 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 14:01:23 INFO    -> TIENI: trend su, notizie +0.04, stop 1236.82
+28/12 15:01:27 INFO    === eth_lento (ETH-EUR) ===
+28/12 15:01:28 INFO    Prezzo 1442.22 | medie 1448.12/1401.58 trend SU | notizie +0.05 su 48 (4 nuove, 4 da Claude) | 0.5s
+28/12 15:01:28 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 15:01:28 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 15:01:28 INFO       (+0.4 r0.8 claude) Bitmine Reaches 5% of Global Ethereum Supply as Stock Buybacks Top $547 Million - Quiver Quantitative
+28/12 15:01:28 INFO    -> TIENI: trend su, notizie +0.05, stop 1236.82

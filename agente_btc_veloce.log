@@ -25288,3 +25288,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 14:46:04 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
 28/12 14:46:04 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
 28/12 14:46:04 INFO    -> ATTENDI: notizia shock: Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Tod
+28/12 15:01:29 INFO    === btc_veloce (BTC-EUR) ===
+28/12 15:01:29 INFO    Prezzo 45471.50 | medie 45434.26/45276.91 trend SU | notizie -0.25 su 11 (1 nuove, 1 da Claude) | 0.1s
+28/12 15:01:29 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
+28/12 15:01:29 INFO       (-0.5 r0.8 claude) Strategy pauses Bitcoin purchases, buys back $243M in STRC shares
+28/12 15:01:29 INFO       (-0.5 r0.8 claude) Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock
+28/12 15:01:29 INFO    -> ATTENDI: notizia shock: Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, 
