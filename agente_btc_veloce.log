@@ -25036,3 +25036,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 04:15:54 INFO       (-0.5 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again - Cryptonews.net
 28/12 04:15:54 INFO       (-0.5 r1.0 claude) Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End - Mo
 28/12 04:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 04:31:12 INFO    === btc_veloce (BTC-EUR) ===
+28/12 04:31:12 INFO    Prezzo 45273.30 | medie 45402.61/45657.10 trend GIU | notizie -0.12 su 7 (0 nuove, 0 da Claude) | 0.4s
+28/12 04:31:12 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 04:31:12 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 04:31:12 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+28/12 04:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista

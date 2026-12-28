@@ -23321,3 +23321,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 04:15:57 INFO       (-0.6 r1.0 claude) Largest Shiba Inu (SHIB) Whales Cash Out - Cryptonews.net
 28/12 04:15:57 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027 - TradingView
 28/12 04:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 04:31:13 INFO    === shib_veloce (SHIB-EUR) ===
+28/12 04:31:14 INFO    Prezzo 2.89e-06 | medie 2.90556e-06/2.93762e-06 trend GIU | notizie +0.00 su 8 (0 nuove, 0 da Claude) | 0.3s
+28/12 04:31:14 INFO       (+0.2 r0.9 claude) Shiba Inu’s Shibarium Year-End Update Adds Gaming Changes for SHIB Community - Cryptonews.net
+28/12 04:31:14 INFO       (-0.6 r1.0 claude) Largest Shiba Inu (SHIB) Whales Cash Out - Cryptonews.net
+28/12 04:31:14 INFO       (+0.1 r0.9 claude) Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027 - TradingView
+28/12 04:31:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
