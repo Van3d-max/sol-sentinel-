@@ -6186,3 +6186,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 21:01:25 INFO    === xrp_lento (XRP-EUR) ===
 28/12 21:01:25 INFO    Prezzo 0.7157 | medie 0.73651/0.746853 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 28/12 21:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 22:01:26 INFO    === xrp_lento (XRP-EUR) ===
+28/12 22:01:26 INFO    Prezzo 0.7163 | medie 0.73651/0.746853 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+28/12 22:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
