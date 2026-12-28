@@ -7193,3 +7193,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 06:01:32 INFO       (-0.3 r1.0 claude) XRP Fails to Sustain $2 for Nearly a Decade Despite Regulatory Wins, Highlighting Need for Real-World Demand -
 28/12 06:01:32 INFO       (-0.3 r1.0 claude) Why is XRP still failing to beat $2 resistance from 2017? - CoinDesk
 28/12 06:01:32 INFO    -> ATTENDI: trend orario non rialzista
+28/12 07:01:33 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 07:01:33 INFO    Trend superiore (ONE_DAY): GIU
+28/12 07:01:33 INFO    Prezzo 0.7282 | medie 0.743195/0.748144 trend GIU | notizie -0.08 su 40 (1 nuove, 1 da Claude) | 0.4s
+28/12 07:01:33 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
+28/12 07:01:33 INFO       (-0.3 r1.0 claude) XRP struggles to hold above $2 despite Ripple’s regulatory gains - Traders Union
+28/12 07:01:33 INFO       (-0.3 r1.0 claude) XRP Fails to Sustain $2 for Nearly a Decade Despite Regulatory Wins, Highlighting Need for Real-World Demand -
+28/12 07:01:33 INFO    -> ATTENDI: trend orario non rialzista

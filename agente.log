@@ -8321,3 +8321,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 06:01:26 INFO    === lenta (SOL-EUR) ===
 28/12 06:01:26 INFO    Prezzo 55.4000 | medie 55.8560/56.6073 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 28/12 06:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 07:01:23 INFO    === lenta (SOL-EUR) ===
+28/12 07:01:23 INFO    Prezzo 55.1800 | medie 55.8560/56.6073 trend GIU | notizie +0.03 su 23 (2 nuove, 2 da Claude) | 0.2s
+28/12 07:01:23 INFO       (-0.3 r0.9 claude) Solana technical analysis: Price struggles below $57.81 support with oversold signals - Traders Union
+28/12 07:01:23 INFO       (+0.4 r0.9 claude) Solana Swaps Hit $716M as SOL Reaches $60 - KuCoin
+28/12 07:01:23 INFO       (-0.3 r0.9 claude) Solana spot ETFs saw $2.28 million in net outfl... - Pluang
+28/12 07:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -6301,3 +6301,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 06:01:27 INFO       (+0.4 r0.9 claude) Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH - Cryptonews.net
 28/12 06:01:27 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
 28/12 06:01:27 INFO    -> TIENI: trend su, notizie -0.08, stop 1236.82
+28/12 07:01:26 INFO    === eth_lento (ETH-EUR) ===
+28/12 07:01:26 INFO    Prezzo 1450.16 | medie 1448.12/1401.58 trend SU | notizie -0.06 su 41 (1 nuove, 1 da Claude) | 0.2s
+28/12 07:01:26 INFO       (-0.3 r1.0 claude) Ethereum (ETHUSD) Price Declines After Reaching Our Price Target – Analysis –28-12-2026 - Economies.com
+28/12 07:01:26 INFO       (+0.4 r0.9 claude) Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH - Cryptonews.net
+28/12 07:01:26 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
+28/12 07:01:26 INFO    -> TIENI: trend su, notizie -0.06, stop 1236.82
