@@ -7161,3 +7161,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 01:01:23 INFO    Trend superiore (ONE_DAY): GIU
 28/12 01:01:23 INFO    Prezzo 0.7383 | medie 0.74987/0.751556 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 28/12 01:01:23 INFO    -> ATTENDI: trend orario non rialzista
+28/12 02:01:12 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 02:01:13 INFO    Trend superiore (ONE_DAY): GIU
+28/12 02:01:13 INFO    Prezzo 0.7333 | medie 0.74903/0.750922 trend GIU | notizie +0.01 su 34 (0 nuove, 0 da Claude) | 0.3s
+28/12 02:01:13 INFO       (-0.3 r0.9 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net
+28/12 02:01:13 INFO       (+0.3 r0.9 claude) Ripple Is Expanding Its Global Payments Business. Could XRP's Price Benefit if the Network Handles Trillions i
+28/12 02:01:13 INFO       (+0.3 r0.6 claude) Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdo
+28/12 02:01:13 INFO    -> ATTENDI: trend orario non rialzista
