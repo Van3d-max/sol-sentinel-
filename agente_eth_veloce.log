@@ -25180,3 +25180,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 18:31:08 INFO       (+0.6 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Cryptonews.net
 28/12 18:31:08 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: What Happens to ETH if BTC Falls to $40K? - Coinpaper
 28/12 18:31:08 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)
+28/12 18:45:52 INFO    === eth_veloce (ETH-EUR) ===
+28/12 18:45:52 INFO    Prezzo 1445.19 | medie 1446.33/1444.58 trend SU | notizie +0.04 su 55 (0 nuove, 0 da Claude) | 0.2s
+28/12 18:45:52 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,540) $1,720 Upside Target on BitMine's Final Buy and Falling Exit Queue 
+28/12 18:45:52 INFO       (+0.6 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Cryptonews.net
+28/12 18:45:52 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: What Happens to ETH if BTC Falls to $40K? - Coinpaper
+28/12 18:45:52 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)

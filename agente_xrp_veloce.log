@@ -24439,3 +24439,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 18:31:12 INFO    Prezzo 0.7138 | medie 0.712089/0.714262 trend GIU | notizie -0.03 su 1 (0 nuove, 0 da Claude) | 0.3s
 28/12 18:31:12 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 18:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 18:45:57 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 18:45:57 INFO    Prezzo 0.7151 | medie 0.712756/0.714114 trend GIU | notizie -0.21 su 44 (3 nuove, 3 da Claude) | 0.2s
+28/12 18:45:57 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
+28/12 18:45:57 INFO       (-0.4 r1.0 claude) XRP Has Lost 47% This Quarter. How Quickly Could It Recover? - Yahoo Finance
+28/12 18:45:57 INFO       (-0.4 r1.0 claude) XRP Has Lost 47% This Quarter. How Quickly Could It Recover? - 24/7 Wall St.
+28/12 18:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
