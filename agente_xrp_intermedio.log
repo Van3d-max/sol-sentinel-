@@ -7230,3 +7230,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 12:01:29 INFO       (-0.4 r0.8 claude) Ethereum now holds about 77.4% of Ripple’s RLUSD as XRP Ledger supply shrinks - PrimeXBT
 28/12 12:01:29 INFO       (-0.3 r0.7 claude) Ripple Stablecoin RLUSD Expands to 77% of Supply on Ethereum as XRP Ledger Share Declines - bloomingbit
 28/12 12:01:29 INFO    -> ATTENDI: trend orario non rialzista
+28/12 13:01:28 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 13:01:28 INFO    Trend superiore (ONE_DAY): GIU
+28/12 13:01:28 INFO    Prezzo 0.7171 | medie 0.733325/0.744242 trend GIU | notizie -0.13 su 44 (1 nuove, 1 da Claude) | 0.3s
+28/12 13:01:28 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 13:01:28 INFO       (+0.3 r0.9 claude) Key facts: XRP fix wins 97%; GOPAX partly resumes deposits; Foundation plans quantum review - TradingView
+28/12 13:01:28 INFO       (-0.4 r1.0 claude) XRP Whales Are Disappearing From Binance - TradingView
+28/12 13:01:28 INFO    -> ATTENDI: trend orario non rialzista
