@@ -24061,3 +24061,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 01:15:51 INFO       (+0.3 r0.9 claude) Ripple Is Expanding Its Global Payments Business. Could XRP's Price Benefit if the Network Handles Trillions i
 28/12 01:15:51 INFO       (+0.3 r0.6 claude) Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdo
 28/12 01:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 01:31:21 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 01:31:21 INFO    Prezzo 0.7357 | medie 0.736711/0.742419 trend GIU | notizie +0.01 su 34 (0 nuove, 0 da Claude) | 0.3s
+28/12 01:31:21 INFO       (-0.3 r0.9 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net
+28/12 01:31:21 INFO       (+0.3 r0.9 claude) Ripple Is Expanding Its Global Payments Business. Could XRP's Price Benefit if the Network Handles Trillions i
+28/12 01:31:21 INFO       (+0.3 r0.6 claude) Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdo
+28/12 01:31:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
