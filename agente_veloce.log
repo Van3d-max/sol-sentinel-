@@ -32803,3 +32803,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 21:01:18 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
 28/12 21:01:18 INFO       (+0.2 r0.9 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less
 28/12 21:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+28/12 21:15:54 INFO    === veloce (SOL-EUR) ===
+28/12 21:15:55 INFO    Prezzo 55.8000 | medie 55.5089/55.3767 trend SU | notizie +0.05 su 27 (2 nuove, 2 da Claude) | 0.4s
+28/12 21:15:55 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
+28/12 21:15:55 INFO       (-0.2 r0.7 claude) Coinbase closes third Solana transfer alert since Christmas Day - CryptoSlate
+28/12 21:15:55 INFO       (+0.3 r0.9 claude) Solana apps out-earned Ethereum apps in week to Dec. 26 despite lower fees - PrimeXBT
+28/12 21:15:55 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)

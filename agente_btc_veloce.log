@@ -25438,3 +25438,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 21:01:24 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip - ClashReport
 28/12 21:01:24 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
 28/12 21:01:24 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip
+28/12 21:15:58 INFO    === btc_veloce (BTC-EUR) ===
+28/12 21:15:59 INFO    Prezzo 45765.28 | medie 45524.07/45488.55 trend SU | notizie -0.30 su 108 (3 nuove, 3 da Claude) | 0.4s
+28/12 21:15:59 INFO       (-0.5 r0.9 claude) Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com
+28/12 21:15:59 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip - ClashReport
+28/12 21:15:59 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
+28/12 21:15:59 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip

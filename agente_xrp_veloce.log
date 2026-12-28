@@ -24496,3 +24496,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 21:01:25 INFO    === xrp_veloce (XRP-EUR) ===
 28/12 21:01:25 INFO    Prezzo 0.7157 | medie 0.714911/0.713352 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 28/12 21:01:25 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
+28/12 21:16:01 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 21:16:01 INFO    Prezzo 0.72 | medie 0.715278/0.713619 trend SU | notizie -0.17 su 48 (3 nuove, 3 da Claude) | 0.4s
+28/12 21:16:01 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bears Test Crucial Triangle Support as Whale Transactions Plunge 73% - Cryptonews.net
+28/12 21:16:01 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 21:16:01 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
+28/12 21:16:01 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)
