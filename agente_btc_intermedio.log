@@ -7326,3 +7326,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 02:45:51 INFO       (-0.6 r0.8 claude) Bitcoin, Ethereum, XRP, Dogecoin Inch Down as ‘Extreme Fear’ Lingers: Top Analyst Foresees Prolonged BTC - Ben
 28/12 02:45:51 INFO       (-0.6 r1.0 claude) Satoshi’s $50 Billion Bitcoin Holdings May Move as Quantum Fears Mount - Businesskorea
 28/12 02:45:51 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+28/12 03:46:09 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 03:46:10 INFO    Trend superiore (ONE_DAY): GIU
+28/12 03:46:10 INFO    Prezzo 45416.52 | medie 46405.60/46189.36 trend SU | notizie -0.10 su 68 (3 nuove, 3 da Claude) | 0.4s
+28/12 03:46:10 INFO       (-0.5 r1.0 claude) Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End - Mo
+28/12 03:46:10 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 03:46:10 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again - TradingView
+28/12 03:46:10 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
