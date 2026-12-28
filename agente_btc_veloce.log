@@ -25498,3 +25498,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 23:31:24 INFO       (-0.6 r0.9 claude) Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tension
 28/12 23:31:24 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
 28/12 23:31:24 INFO    -> ATTENDI: notizia shock: Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows 
+28/12 23:45:52 INFO    === btc_veloce (BTC-EUR) ===
+28/12 23:45:53 INFO    Prezzo 45993.95 | medie 45654.96/45579.76 trend SU | notizie -0.31 su 107 (0 nuove, 0 da Claude) | 0.4s
+28/12 23:45:53 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
+28/12 23:45:53 INFO       (-0.6 r0.9 claude) Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tension
+28/12 23:45:53 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
+28/12 23:45:53 INFO    -> ATTENDI: notizia shock: Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows 
