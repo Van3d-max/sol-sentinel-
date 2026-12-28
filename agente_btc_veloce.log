@@ -25462,3 +25462,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 22:01:24 INFO       (-0.5 r0.9 claude) Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com
 28/12 22:01:24 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
 28/12 22:01:25 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
+28/12 22:15:56 INFO    === btc_veloce (BTC-EUR) ===
+28/12 22:15:57 INFO    Prezzo 45581.37 | medie 45612.18/45538.97 trend SU | notizie -0.28 su 106 (1 nuove, 1 da Claude) | 0.2s
+28/12 22:15:57 INFO       (-0.6 r0.9 claude) Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com
+28/12 22:15:57 INFO       (-0.5 r1.0 claude) Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite - Bloomberg.com
+28/12 22:15:57 INFO       (-0.5 r0.9 claude) Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com
+28/12 22:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)

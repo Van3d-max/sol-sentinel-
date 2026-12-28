@@ -32827,3 +32827,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 22:01:20 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
 28/12 22:01:20 INFO       (-0.2 r0.7 claude) Coinbase closes third Solana transfer alert since Christmas Day - CryptoSlate
 28/12 22:01:20 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+28/12 22:15:52 INFO    === veloce (SOL-EUR) ===
+28/12 22:15:52 INFO    Prezzo 55.5200 | medie 55.5989/55.4719 trend SU | notizie +0.07 su 31 (1 nuove, 1 da Claude) | 0.2s
+28/12 22:15:52 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
+28/12 22:15:52 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
+28/12 22:15:52 INFO       (-0.2 r0.7 claude) Coinbase closes third Solana transfer alert since Christmas Day - CryptoSlate
+28/12 22:15:52 INFO    -> ATTENDI: obiettivo +1.13% sotto il minimo +2.20% (commissioni)
