@@ -25162,3 +25162,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 09:31:29 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 09:31:29 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
 28/12 09:31:29 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 09:46:08 INFO    === btc_veloce (BTC-EUR) ===
+28/12 09:46:09 INFO    Prezzo 45235.22 | medie 45022.75/45101.95 trend GIU | notizie -0.33 su 78 (10 nuove, 10 da Claude) | 0.3s
+28/12 09:46:09 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
+28/12 09:46:09 INFO       (-0.7 r1.0 claude) Bitcoin extends drop below $50,000 after US strike on Cuba - TradingView
+28/12 09:46:09 INFO       (-0.7 r0.8 claude) COIN, HOOD, CRCL Stocks Lose Their Christmas Cheer As Bitcoin Falls Below $50K Amid US Strikes Cuba - Stocktwi
+28/12 09:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
