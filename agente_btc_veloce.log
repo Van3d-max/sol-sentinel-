@@ -25072,3 +25072,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 05:45:53 INFO       (-0.5 r0.9 claude) Mt. Gox Makes First External Bitcoin Transfer in Six Months, Moving $1.66 Billion - bloomingbit
 28/12 05:45:53 INFO       (-0.4 r1.0 claude) Why is Bitcoin price down today after failing at $50K? - Crypto News
 28/12 05:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:01:29 INFO    === btc_veloce (BTC-EUR) ===
+28/12 06:01:29 INFO    Prezzo 45345.78 | medie 45268.66/45460.41 trend GIU | notizie -0.17 su 67 (4 nuove, 4 da Claude) | 0.1s
+28/12 06:01:29 INFO       (-0.6 r1.0 claude) Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - BigGo Finance
+28/12 06:01:29 INFO       (-0.6 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again - FXStreet
+28/12 06:01:29 INFO       (-0.5 r0.9 claude) Mt. Gox Makes First External Bitcoin Transfer in Six Months, Moving $1.66 Billion - bloomingbit
+28/12 06:01:29 INFO    -> ATTENDI: trend 15 minuti non rialzista

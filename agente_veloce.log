@@ -32474,3 +32474,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 05:45:50 INFO       (+0.5 r0.8 claude) 2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth - Cryptonews.net
 28/12 05:45:50 INFO       (+0.6 r0.9 claude) Solana reclaims $60 as longs absorb most liquidations - PrimeXBT
 28/12 05:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:01:25 INFO    === veloce (SOL-EUR) ===
+28/12 06:01:25 INFO    Prezzo 55.4000 | medie 55.3822/55.4871 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+28/12 06:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

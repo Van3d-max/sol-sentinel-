@@ -6097,3 +6097,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 05:01:21 INFO       (-0.6 r0.9 claude) XRPL Validator Warns Forced Burn of Ripple’s 30.8 Billion XRP Could Split Network - CoinGape
 28/12 05:01:21 INFO       (-0.3 r0.9 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net
 28/12 05:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 06:01:32 INFO    === xrp_lento (XRP-EUR) ===
+28/12 06:01:32 INFO    Prezzo 0.7301 | medie 0.73651/0.746853 trend GIU | notizie -0.07 su 64 (6 nuove, 6 da Claude) | 0.1s
+28/12 06:01:32 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
+28/12 06:01:32 INFO       (-0.3 r1.0 claude) XRP Fails to Sustain $2 for Nearly a Decade Despite Regulatory Wins, Highlighting Need for Real-World Demand -
+28/12 06:01:32 INFO       (-0.3 r1.0 claude) Why is XRP still failing to beat $2 resistance from 2017? - CoinDesk
+28/12 06:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista

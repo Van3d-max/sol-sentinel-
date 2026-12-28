@@ -8318,3 +8318,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 05:01:16 INFO       (+0.6 r0.9 claude) Solana reclaims $60 as longs absorb most liquidations - PrimeXBT
 28/12 05:01:16 INFO       (+0.4 r0.9 claude) Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
 28/12 05:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 06:01:26 INFO    === lenta (SOL-EUR) ===
+28/12 06:01:26 INFO    Prezzo 55.4000 | medie 55.8560/56.6073 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+28/12 06:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
