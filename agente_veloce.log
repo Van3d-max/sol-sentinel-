@@ -32576,3 +32576,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:31:11 INFO    === veloce (SOL-EUR) ===
 28/12 10:31:11 INFO    Prezzo 54.8300 | medie 54.9033/54.9524 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 28/12 10:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 10:45:49 INFO    === veloce (SOL-EUR) ===
+28/12 10:45:49 INFO    Prezzo 54.7500 | medie 54.9111/54.9229 trend GIU | notizie +0.18 su 20 (3 nuove, 3 da Claude) | 0.3s
+28/12 10:45:49 INFO       (+0.6 r0.8 claude) Stablecoin borrowing on Solana hits record $21.87b in 30 days - Crypto News
+28/12 10:45:49 INFO       (+0.5 r0.8 claude) Solana accounted for 92% of stablecoin borrowin... - Pluang
+28/12 10:45:49 INFO       (+0.4 r0.9 claude) Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit
+28/12 10:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -24255,3 +24255,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:31:16 INFO       (-0.4 r0.8 claude) Ethereum now holds about 77.4% of Ripple’s RLUSD as XRP Ledger supply shrinks - PrimeXBT
 28/12 10:31:16 INFO       (+0.3 r0.8 claude) XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Le
 28/12 10:31:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 10:45:54 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 10:45:55 INFO    Prezzo 0.7177 | medie 0.719089/0.721295 trend GIU | notizie -0.09 su 44 (1 nuove, 1 da Claude) | 0.4s
+28/12 10:45:55 INFO       (-0.6 r0.9 claude) “Ripple Is A Failed Company”: XRP Backlash Grows After SBI Ethereum News - Coinpedia
+28/12 10:45:55 INFO       (-0.4 r0.8 claude) Ethereum now holds about 77.4% of Ripple’s RLUSD as XRP Ledger supply shrinks - PrimeXBT
+28/12 10:45:55 INFO       (-0.2 r0.9 claude) XRP News Latest: Ripple Can’t Promise a Price Rally, but It Laid Out XRP’s Next 12 Months - Coinpedia
+28/12 10:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista

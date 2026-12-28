@@ -24994,3 +24994,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:31:12 INFO       (+0.3 r0.9 claude) Is Ethereum’s 2020 playbook back as Bitfinex longs hit a 5-year high? - AMBCrypto
 28/12 10:31:12 INFO       (-0.4 r0.9 claude) Ethereum (ETH) Price Prediction: $1,549 ETH tests support after a low-volume pullback and aggressive taker sel
 28/12 10:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 10:45:50 INFO    === eth_veloce (ETH-EUR) ===
+28/12 10:45:51 INFO    Prezzo 1433.99 | medie 1436.24/1439.68 trend GIU | notizie -0.07 su 30 (1 nuove, 1 da Claude) | 0.3s
+28/12 10:45:51 INFO       (-0.5 r0.9 claude) Lido moves $400 million in ether after contractor breach cuts staking returns - Cryptonews.net
+28/12 10:45:51 INFO       (-0.4 r0.9 claude) Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate - Traders Union
+28/12 10:45:51 INFO       (+0.3 r0.9 claude) Is Ethereum’s 2020 playbook back as Bitfinex longs hit a 5-year high? - AMBCrypto
+28/12 10:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
