@@ -7236,3 +7236,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 11:01:23 INFO       (+0.5 r0.8 claude) Solana accounted for 92% of stablecoin borrowin... - Pluang
 28/12 11:01:23 INFO       (+0.4 r0.9 claude) Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit
 28/12 11:01:23 INFO    -> ATTENDI: trend orario non rialzista
+28/12 12:01:22 INFO    === intermedio (SOL-EUR) ===
+28/12 12:01:22 INFO    Trend superiore (ONE_DAY): GIU
+28/12 12:01:22 INFO    Prezzo 54.7800 | medie 55.7440/56.0074 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+28/12 12:01:22 INFO    -> ATTENDI: trend orario non rialzista

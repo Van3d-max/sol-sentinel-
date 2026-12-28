@@ -25022,3 +25022,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 11:45:51 INFO       (+0.3 r0.9 claude) Is Ethereum’s 2020 playbook back as Bitfinex longs hit a 5-year high? - AMBCrypto
 28/12 11:45:51 INFO       (-0.4 r0.9 claude) Ethereum (ETH) Price Prediction: $1,549 ETH tests support after a low-volume pullback and aggressive taker sel
 28/12 11:45:51 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
+28/12 12:01:23 INFO    === eth_veloce (ETH-EUR) ===
+28/12 12:01:23 INFO    Prezzo 1431.81 | medie 1436.23/1435.73 trend SU | notizie +0.03 su 2 (0 nuove, 0 da Claude) | 0.4s
+28/12 12:01:23 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 12:01:23 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 12:01:23 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)

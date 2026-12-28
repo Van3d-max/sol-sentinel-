@@ -6130,3 +6130,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 11:01:30 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
 28/12 11:01:30 INFO       (-0.4 r0.8 claude) Ethereum now holds about 77.4% of Ripple’s RLUSD as XRP Ledger supply shrinks - PrimeXBT
 28/12 11:01:30 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 12:01:29 INFO    === xrp_lento (XRP-EUR) ===
+28/12 12:01:29 INFO    Prezzo 0.7159 | medie 0.73651/0.746853 trend GIU | notizie -0.09 su 66 (1 nuove, 1 da Claude) | 0.1s
+28/12 12:01:29 INFO       (-0.4 r1.0 claude) XRP Whales Are Disappearing From Binance - TradingView
+28/12 12:01:29 INFO       (-0.6 r0.9 claude) “Ripple Is A Failed Company”: XRP Backlash Grows After SBI Ethereum News - Coinpedia
+28/12 12:01:29 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
+28/12 12:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
