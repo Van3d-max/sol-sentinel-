@@ -25324,3 +25324,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 16:16:14 INFO       (-0.5 r0.8 claude) Strategy pauses Bitcoin purchases, buys back $243M in STRC shares
 28/12 16:16:14 INFO       (-0.5 r0.8 claude) Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock
 28/12 16:16:14 INFO    -> ATTENDI: notizia shock: Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, 
+28/12 16:31:21 INFO    === btc_veloce (BTC-EUR) ===
+28/12 16:31:22 INFO    Prezzo 45232.35 | medie 45458.58/45368.93 trend SU | notizie -0.37 su 92 (14 nuove, 14 da Claude) | 0.2s
+28/12 16:31:22 INFO       (-0.8 r1.0 claude) Bitcoin falls below $49,000 as crypto market loses over $43B in 24 hours - Anadolu Ajansı
+28/12 16:31:22 INFO       (-0.7 r1.0 claude) The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninvest
+28/12 16:31:22 INFO       (-0.7 r1.0 claude) Bitcoin slides to below $50K after US strikes Cuba, AI chip exports curbed (BTC-USD) - Seeking Alpha
+28/12 16:31:22 INFO    -> ATTENDI: notizia shock: The price of Bitcoin fell below $50,000 following U.S. strikes on Cuba - Oninves

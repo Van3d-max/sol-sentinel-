@@ -25126,3 +25126,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 16:16:12 INFO       (+0.5 r0.9 claude) Bitmine Achieves Goal of Accumulating 5% of Ethereum Supply - ForkLog
 28/12 16:16:12 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
 28/12 16:16:12 INFO    -> ATTENDI: obiettivo +1.29% sotto il minimo +2.20% (commissioni)
+28/12 16:31:17 INFO    === eth_veloce (ETH-EUR) ===
+28/12 16:31:18 INFO    Prezzo 1436.52 | medie 1442.03/1440.51 trend SU | notizie +0.04 su 52 (2 nuove, 2 da Claude) | 0.2s
+28/12 16:31:18 INFO       (+0.6 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Cryptonews.net
+28/12 16:31:18 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: What Happens to ETH if BTC Falls to $40K? - Coinpaper
+28/12 16:31:18 INFO       (+0.5 r0.9 claude) Bitmine Achieves Goal of Accumulating 5% of Ethereum Supply - ForkLog
+28/12 16:31:18 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
