@@ -25234,3 +25234,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 12:31:11 INFO       (-0.6 r0.9 claude) Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling - Coinpedia
 28/12 12:31:11 INFO       (-0.6 r0.9 claude) Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite - Investing.com
 28/12 12:31:11 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can I
+28/12 12:45:52 INFO    === btc_veloce (BTC-EUR) ===
+28/12 12:45:52 INFO    Prezzo 45263.54 | medie 45151.32/45100.55 trend SU | notizie -0.27 su 85 (4 nuove, 4 da Claude) | 0.2s
+28/12 12:45:52 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go? - CCN.com
+28/12 12:45:52 INFO       (-0.6 r0.9 claude) Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling - Coinpedia
+28/12 12:45:52 INFO       (-0.6 r0.9 claude) Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite - Investing.com
+28/12 12:45:52 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can I
