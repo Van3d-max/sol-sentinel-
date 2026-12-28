@@ -25079,3 +25079,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 14:15:59 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
 28/12 14:15:59 INFO       (+0.2 r1.0 claude) Eight Ethereum client teams ship updates ahead of January 26 Glamsterdam upgrade - PrimeXBT
 28/12 14:15:59 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+28/12 14:31:15 INFO    === eth_veloce (ETH-EUR) ===
+28/12 14:31:15 INFO    Prezzo 1443.18 | medie 1440.85/1438.36 trend SU | notizie +0.11 su 39 (3 nuove, 3 da Claude) | 0.2s
+28/12 14:31:15 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 14:31:15 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 14:31:15 INFO       (-0.2 r1.0 claude) Ethereum Price Came Within 27 Cents of Erasing a $104 Rally - TradingView
+28/12 14:31:15 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)

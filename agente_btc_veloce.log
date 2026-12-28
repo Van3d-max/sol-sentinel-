@@ -25276,3 +25276,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 14:16:03 INFO       (-0.7 r1.0 claude) Bitcoin Price Prediction: BTC Could Resume Its Downtrend to $40K as Mt. Gox Transfers Billions - FXEmpire
 28/12 14:16:03 INFO       (-0.6 r1.0 claude) He Dumps $400,000 of Bitcoin at 69 as It Crashes to a Yearly Low Near $43,000. Booking the Loss Shrinks the Ta
 28/12 14:16:03 INFO    -> ATTENDI: notizia shock: Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
+28/12 14:31:17 INFO    === btc_veloce (BTC-EUR) ===
+28/12 14:31:17 INFO    Prezzo 45492.76 | medie 45372.28/45255.46 trend SU | notizie -0.39 su 10 (2 nuove, 2 da Claude) | 0.2s
+28/12 14:31:17 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
+28/12 14:31:17 INFO       (-0.5 r0.8 claude) Strategy pauses Bitcoin purchases, buys back $243M in STRC shares
+28/12 14:31:17 INFO       (-0.5 r0.8 claude) Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock
+28/12 14:31:17 INFO    -> ATTENDI: notizia shock: Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, 
