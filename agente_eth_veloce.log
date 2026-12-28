@@ -25073,3 +25073,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 14:01:23 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 14:01:23 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 14:01:23 INFO    -> ATTENDI: obiettivo +1.19% sotto il minimo +2.20% (commissioni)
+28/12 14:15:59 INFO    === eth_veloce (ETH-EUR) ===
+28/12 14:15:59 INFO    Prezzo 1444.84 | medie 1440.51/1438.15 trend SU | notizie +0.15 su 37 (2 nuove, 2 da Claude) | 0.3s
+28/12 14:15:59 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 14:15:59 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 14:15:59 INFO       (+0.2 r1.0 claude) Eight Ethereum client teams ship updates ahead of January 26 Glamsterdam upgrade - PrimeXBT
+28/12 14:15:59 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
