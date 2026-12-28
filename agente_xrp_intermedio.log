@@ -7277,3 +7277,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 19:01:32 INFO       (-0.4 r1.0 claude) XRP Has Lost 47% This Quarter. How Quickly Could It Recover? - 24/7 Wall St.
 28/12 19:01:32 INFO       (-0.4 r0.9 claude) Why XRP Is Falling Today - The Motley Fool
 28/12 19:01:32 INFO    -> ATTENDI: trend orario non rialzista
+28/12 20:01:22 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 20:01:23 INFO    Trend superiore (ONE_DAY): GIU
+28/12 20:01:23 INFO    Prezzo 0.7153 | medie 0.721435/0.738994 trend GIU | notizie -0.14 su 45 (2 nuove, 2 da Claude) | 0.3s
+28/12 20:01:23 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 20:01:23 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
+28/12 20:01:23 INFO       (-0.4 r1.0 claude) XRP Has Lost 47% This Quarter. How Quickly Could It Recover? - 24/7 Wall St.
+28/12 20:01:23 INFO    -> ATTENDI: trend orario non rialzista

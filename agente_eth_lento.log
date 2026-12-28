@@ -6374,3 +6374,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 19:01:27 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
 28/12 19:01:27 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 19:01:27 INFO    -> TIENI: trend su, notizie -0.09, stop 1236.82
+28/12 20:01:18 INFO    === eth_lento (ETH-EUR) ===
+28/12 20:01:19 INFO    Prezzo 1452.17 | medie 1448.12/1401.58 trend SU | notizie -0.09 su 5 (0 nuove, 0 da Claude) | 0.1s
+28/12 20:01:19 INFO       (-0.2 r0.6 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less
+28/12 20:01:19 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
+28/12 20:01:19 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+28/12 20:01:19 INFO    -> TIENI: trend su, notizie -0.09, stop 1236.82
