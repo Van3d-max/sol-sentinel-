@@ -24487,3 +24487,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 20:31:21 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
 28/12 20:31:21 INFO       (-0.4 r1.0 claude) XRP Has Lost 47% This Quarter. How Quickly Could It Recover? - 24/7 Wall St.
 28/12 20:31:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
+28/12 20:45:56 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 20:45:57 INFO    Prezzo 0.7153 | medie 0.714689/0.713281 trend SU | notizie -0.12 su 45 (0 nuove, 0 da Claude) | 0.3s
+28/12 20:45:57 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 20:45:57 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
+28/12 20:45:57 INFO       (-0.4 r1.0 claude) XRP Has Lost 47% This Quarter. How Quickly Could It Recover? - 24/7 Wall St.
+28/12 20:45:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)

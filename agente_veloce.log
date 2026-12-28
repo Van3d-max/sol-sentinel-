@@ -32792,3 +32792,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 20:31:15 INFO       (+0.3 r0.8 claude) Solana Apps Beat Ethereum in Christmas-Week Revenue Despite Lower Fees - bloomingbit
 28/12 20:31:15 INFO       (+0.3 r0.8 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less - CryptoSlate
 28/12 20:31:15 INFO    -> ATTENDI: obiettivo +1.12% sotto il minimo +2.20% (commissioni)
+28/12 20:45:51 INFO    === veloce (SOL-EUR) ===
+28/12 20:45:51 INFO    Prezzo 55.4900 | medie 55.4556/55.3390 trend SU | notizie +0.10 su 25 (3 nuove, 3 da Claude) | 0.3s
+28/12 20:45:51 INFO       (+0.3 r0.9 claude) Solana apps out-earned Ethereum apps in week to Dec. 26 despite lower fees - PrimeXBT
+28/12 20:45:51 INFO       (+0.3 r0.8 claude) Solana Apps Beat Ethereum in Christmas-Week Revenue Despite Lower Fees - bloomingbit
+28/12 20:45:51 INFO       (+0.3 r0.8 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less - CryptoSlate
+28/12 20:45:51 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
