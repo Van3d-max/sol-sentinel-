@@ -25222,3 +25222,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 12:01:27 INFO       (-0.7 r1.0 claude) Bitcoin falls below $48,500 as China chip curbs weigh on risk appetite - Investing.com
 28/12 12:01:27 INFO       (-0.6 r1.0 claude) Christmas Rally Is Over: Bitcoin Falls Back Below $50,000 - www.trendingtopics.eu
 28/12 12:01:27 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can I
+28/12 12:15:55 INFO    === btc_veloce (BTC-EUR) ===
+28/12 12:15:55 INFO    Prezzo 45109.89 | medie 45151.73/45070.84 trend SU | notizie -0.29 su 83 (2 nuove, 2 da Claude) | 0.2s
+28/12 12:15:55 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go? - CCN.com
+28/12 12:15:55 INFO       (-0.6 r0.9 claude) Bitcoin slides to $48.3k as China chip curbs weigh on risk appetite - Investing.com
+28/12 12:15:55 INFO       (-0.6 r1.0 claude) Christmas Rally Is Over: Bitcoin Falls Back Below $50,000 - www.trendingtopics.eu
+28/12 12:15:55 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can I

@@ -25027,3 +25027,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 12:01:23 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 12:01:23 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 12:01:23 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
+28/12 12:15:53 INFO    === eth_veloce (ETH-EUR) ===
+28/12 12:15:53 INFO    Prezzo 1434.51 | medie 1436.13/1435.17 trend SU | notizie +0.08 su 32 (5 nuove, 5 da Claude) | 0.3s
+28/12 12:15:53 INFO       (+0.3 r0.8 claude) Key facts: Ethereum — Bitmine hits 5% goal; Launchnodes exits; PQ Orbit chosen for Izar - TradingView
+28/12 12:15:53 INFO       (-0.4 r0.9 claude) Ethereum price prediction: $1,500 support faces test as Cuba tensions escalate - Traders Union
+28/12 12:15:53 INFO       (+0.3 r0.9 claude) Is Ethereum’s 2020 playbook back as Bitfinex longs hit a 5-year high? - AMBCrypto
+28/12 12:15:53 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
