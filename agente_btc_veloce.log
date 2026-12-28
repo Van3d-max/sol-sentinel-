@@ -25108,3 +25108,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 07:15:59 INFO       (-0.6 r0.9 claude) Mt. Gox moves 34,358 Bitcoin worth $1.66 billion after six months of silence - Cryptonews.net
 28/12 07:15:59 INFO       (-0.6 r1.0 claude) Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite - Investing.com
 28/12 07:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 07:31:12 INFO    === btc_veloce (BTC-EUR) ===
+28/12 07:31:12 INFO    Prezzo 44895.97 | medie 45148.06/45264.74 trend GIU | notizie -0.23 su 73 (2 nuove, 2 da Claude) | 0.2s
+28/12 07:31:12 INFO       (-0.6 r1.0 claude) Bitcoin falls below $48,500 as US chip curbs on China hit risk appetite - PrimeXBT
+28/12 07:31:12 INFO       (-0.6 r0.9 claude) Mt. Gox moves 34,358 Bitcoin worth $1.66 billion after six months of silence - Cryptonews.net
+28/12 07:31:12 INFO       (-0.6 r1.0 claude) Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite - Investing.com
+28/12 07:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
