@@ -24840,3 +24840,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 03:46:06 INFO       (-0.5 r1.0 claude) Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade - Benzinga
 28/12 03:46:06 INFO       (-0.3 r0.4 claude) Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.
 28/12 03:46:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 04:01:12 INFO    === eth_veloce (ETH-EUR) ===
+28/12 04:01:13 INFO    Prezzo 1462.93 | medie 1461.09/1467.36 trend GIU | notizie +0.01 su 2 (0 nuove, 0 da Claude) | 0.2s
+28/12 04:01:13 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 04:01:13 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+28/12 04:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista

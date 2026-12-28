@@ -25024,3 +25024,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 03:46:09 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
 28/12 03:46:09 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again - TradingView
 28/12 03:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 04:01:17 INFO    === btc_veloce (BTC-EUR) ===
+28/12 04:01:17 INFO    Prezzo 45447.61 | medie 45471.84/45742.87 trend GIU | notizie -0.10 su 67 (4 nuove, 4 da Claude) | 0.2s
+28/12 04:01:17 INFO       (-0.5 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again - Cryptonews.net
+28/12 04:01:17 INFO       (-0.5 r1.0 claude) Bitcoin Sets Record for Longest Bear Market; Market Watches Whether It Can Hold Above $50,000 by Year-End - Mo
+28/12 04:01:17 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 04:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
