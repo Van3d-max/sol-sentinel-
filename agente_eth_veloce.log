@@ -25097,3 +25097,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 15:01:27 INFO       (+0.4 r0.8 claude) Bitmine Reaches 5% of Global Ethereum Supply as Stock Buybacks Top $547 Million - Quiver Quantitative
 28/12 15:01:27 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
 28/12 15:01:27 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
+28/12 15:15:54 INFO    === eth_veloce (ETH-EUR) ===
+28/12 15:15:54 INFO    Prezzo 1442.81 | medie 1443.00/1439.01 trend SU | notizie +0.05 su 45 (3 nuove, 3 da Claude) | 0.2s
+28/12 15:15:54 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 15:15:54 INFO       (+0.4 r0.8 claude) Bitmine Reaches 5% of Global Ethereum Supply as Stock Buybacks Top $547 Million - Quiver Quantitative
+28/12 15:15:54 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 15:15:54 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
