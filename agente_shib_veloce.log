@@ -23684,3 +23684,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 21:16:02 INFO       (+0.1 r1.0 claude) Prediction: Could 500 Million Shiba Inu Eventually Become a $50,000 Holding? - 24/7 Wall St.
 28/12 21:16:02 INFO       (-0.3 r0.9 claude) Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown - Bitcoin Foundation
 28/12 21:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 21:31:16 INFO    === shib_veloce (SHIB-EUR) ===
+28/12 21:31:17 INFO    Prezzo 2.86e-06 | medie 2.84556e-06/2.84952e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.6s
+28/12 21:31:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
