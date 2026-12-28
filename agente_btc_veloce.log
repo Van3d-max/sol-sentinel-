@@ -25132,3 +25132,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 08:15:58 INFO       (-0.6 r1.0 claude) Bitcoin falls below $48,500 as US chip curbs on China hit risk appetite - PrimeXBT
 28/12 08:15:58 INFO       (-0.6 r0.9 claude) Mt. Gox moves 34,358 Bitcoin worth $1.66 billion after six months of silence - Cryptonews.net
 28/12 08:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 08:31:12 INFO    === btc_veloce (BTC-EUR) ===
+28/12 08:31:12 INFO    Prezzo 44873.98 | medie 44962.53/45149.80 trend GIU | notizie -0.07 su 8 (0 nuove, 0 da Claude) | 0.2s
+28/12 08:31:12 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
+28/12 08:31:12 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 08:31:12 INFO       (+0.3 r1.0 claude) Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday
+28/12 08:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
