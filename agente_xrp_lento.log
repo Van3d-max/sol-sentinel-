@@ -6159,3 +6159,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 16:01:28 INFO       (-0.3 r1.0 claude) XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - FXEmpire
 28/12 16:01:28 INFO       (-0.3 r1.0 claude) XRP's Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1 - Cryptonews.net
 28/12 16:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 17:01:43 INFO    === xrp_lento (XRP-EUR) ===
+28/12 17:01:43 INFO    Prezzo 0.7129 | medie 0.73651/0.746853 trend GIU | notizie -0.16 su 59 (1 nuove, 1 da Claude) | 0.1s
+28/12 17:01:43 INFO       (-0.6 r0.9 claude) Why XRP Is Falling Today - AOL.com
+28/12 17:01:43 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 17:01:43 INFO       (-0.4 r0.9 claude) Why XRP Is Falling Today - The Motley Fool
+28/12 17:01:43 INFO    -> ATTENDI: trend giornaliero non rialzista
