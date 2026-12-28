@@ -24172,3 +24172,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 06:31:15 INFO       (-0.3 r1.0 claude) XRP struggles to hold above $2 despite Ripple’s regulatory gains - Traders Union
 28/12 06:31:15 INFO       (-0.3 r1.0 claude) XRP Fails to Sustain $2 for Nearly a Decade Despite Regulatory Wins, Highlighting Need for Real-World Demand -
 28/12 06:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:46:04 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 06:46:04 INFO    Prezzo 0.7265 | medie 0.728678/0.730319 trend GIU | notizie -0.09 su 39 (1 nuove, 1 da Claude) | 0.2s
+28/12 06:46:04 INFO       (+0.5 r1.0 claude) XRP ETF Inflows Return After Weeks: Can XRP Price Break Its Downtrend? - Coinpedia
+28/12 06:46:04 INFO       (-0.3 r1.0 claude) XRP struggles to hold above $2 despite Ripple’s regulatory gains - Traders Union
+28/12 06:46:04 INFO       (-0.3 r1.0 claude) XRP Fails to Sustain $2 for Nearly a Decade Despite Regulatory Wins, Highlighting Need for Real-World Demand -
+28/12 06:46:04 INFO    -> ATTENDI: trend 15 minuti non rialzista

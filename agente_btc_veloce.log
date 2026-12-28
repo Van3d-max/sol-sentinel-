@@ -25090,3 +25090,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 06:31:15 INFO       (-0.6 r0.9 claude) Mt. Gox Bitcoin transfers move $1.66b after nearly 7 months of inactivity - Crypto News
 28/12 06:31:15 INFO       (-0.5 r1.0 claude) Bitcoin Cratered Almost 50% in 2026. Here Are the Major Headwinds It Faces in 2027 - South Florida Reporter
 28/12 06:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:46:02 INFO    === btc_veloce (BTC-EUR) ===
+28/12 06:46:02 INFO    Prezzo 45142.67 | medie 45221.91/45360.61 trend GIU | notizie -0.21 su 70 (3 nuove, 3 da Claude) | 0.2s
+28/12 06:46:02 INFO       (-0.6 r0.9 claude) Mt. Gox moves 34,358 Bitcoin worth $1.66 billion after six months of silence - Cryptonews.net
+28/12 06:46:02 INFO       (-0.6 r1.0 claude) Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite - Investing.com
+28/12 06:46:02 INFO       (-0.6 r0.9 claude) Mt. Gox Bitcoin transfers move $1.66b after nearly 7 months of inactivity - Crypto News
+28/12 06:46:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
