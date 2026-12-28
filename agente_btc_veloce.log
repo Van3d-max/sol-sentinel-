@@ -25402,3 +25402,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 19:31:36 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
 28/12 19:31:36 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000 - Decrypt
 28/12 19:31:36 INFO    -> ATTENDI: notizia shock: Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
+28/12 19:45:54 INFO    === btc_veloce (BTC-EUR) ===
+28/12 19:45:54 INFO    Prezzo 45445.00 | medie 45468.36/45474.70 trend GIU | notizie -0.32 su 105 (0 nuove, 0 da Claude) | 0.4s
+28/12 19:45:54 INFO       (-0.8 r0.9 claude) Crypto Market Loses $43 Billion in a Day as Bitcoin Drops Below $49,000 - Caspian Post
+28/12 19:45:54 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
+28/12 19:45:54 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
+28/12 19:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
