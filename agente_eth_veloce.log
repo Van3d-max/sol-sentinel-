@@ -25068,3 +25068,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 13:46:03 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
 28/12 13:46:03 INFO       (+0.3 r0.9 claude) Bitcoin Stalled Below $51,000, Ethereum Is Outperforming the Market — A Trader Assessed Year-End Scenarios - I
 28/12 13:46:03 INFO    -> ATTENDI: obiettivo +1.14% sotto il minimo +2.20% (commissioni)
+28/12 14:01:23 INFO    === eth_veloce (ETH-EUR) ===
+28/12 14:01:23 INFO    Prezzo 1444.85 | medie 1438.90/1437.70 trend SU | notizie +0.02 su 2 (0 nuove, 0 da Claude) | 0.2s
+28/12 14:01:23 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 14:01:23 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 14:01:23 INFO    -> ATTENDI: obiettivo +1.19% sotto il minimo +2.20% (commissioni)

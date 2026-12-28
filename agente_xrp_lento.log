@@ -6142,3 +6142,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 13:01:28 INFO       (-0.4 r1.0 claude) XRP Whales Are Disappearing From Binance - TradingView
 28/12 13:01:28 INFO       (-0.6 r0.9 claude) “Ripple Is A Failed Company”: XRP Backlash Grows After SBI Ethereum News - Coinpedia
 28/12 13:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 14:01:25 INFO    === xrp_lento (XRP-EUR) ===
+28/12 14:01:25 INFO    Prezzo 0.7172 | medie 0.73651/0.746853 trend GIU | notizie -0.10 su 66 (0 nuove, 0 da Claude) | 0.1s
+28/12 14:01:25 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 14:01:25 INFO       (-0.4 r1.0 claude) XRP Whales Are Disappearing From Binance - TradingView
+28/12 14:01:25 INFO       (-0.6 r0.9 claude) “Ripple Is A Failed Company”: XRP Backlash Grows After SBI Ethereum News - Coinpedia
+28/12 14:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

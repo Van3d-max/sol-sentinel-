@@ -24333,3 +24333,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 13:46:07 INFO       (+0.2 r1.0 claude) XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss - CCN.com
 28/12 13:46:07 INFO       (+0.3 r0.9 claude) Key facts: XRP fix wins 97%; GOPAX partly resumes deposits; Foundation plans quantum review - TradingView
 28/12 13:46:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 14:01:25 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 14:01:25 INFO    Prezzo 0.7172 | medie 0.717367/0.718381 trend GIU | notizie -0.09 su 44 (0 nuove, 0 da Claude) | 0.2s
+28/12 14:01:25 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 14:01:25 INFO       (+0.2 r1.0 claude) XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss - CCN.com
+28/12 14:01:25 INFO       (+0.3 r0.9 claude) Key facts: XRP fix wins 97%; GOPAX partly resumes deposits; Foundation plans quantum review - TradingView
+28/12 14:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -7237,3 +7237,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 13:01:28 INFO       (+0.3 r0.9 claude) Key facts: XRP fix wins 97%; GOPAX partly resumes deposits; Foundation plans quantum review - TradingView
 28/12 13:01:28 INFO       (-0.4 r1.0 claude) XRP Whales Are Disappearing From Binance - TradingView
 28/12 13:01:28 INFO    -> ATTENDI: trend orario non rialzista
+28/12 14:01:25 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 14:01:25 INFO    Trend superiore (ONE_DAY): GIU
+28/12 14:01:25 INFO    Prezzo 0.7172 | medie 0.731495/0.74357 trend GIU | notizie -0.09 su 44 (0 nuove, 0 da Claude) | 0.3s
+28/12 14:01:25 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
+28/12 14:01:25 INFO       (+0.2 r1.0 claude) XRP Lands Wall Street Journal Ad as Analyst Backs $26.30 Despite Looming Q4 Record Loss - CCN.com
+28/12 14:01:25 INFO       (+0.3 r0.9 claude) Key facts: XRP fix wins 97%; GOPAX partly resumes deposits; Foundation plans quantum review - TradingView
+28/12 14:01:25 INFO    -> ATTENDI: trend orario non rialzista
