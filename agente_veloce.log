@@ -32483,3 +32483,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 06:16:07 INFO       (+0.2 r0.4 claude) Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum - Crypto Briefing
 28/12 06:16:07 INFO       (+0.5 r0.8 claude) 2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth - Cryptonews.net
 28/12 06:16:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:31:11 INFO    === veloce (SOL-EUR) ===
+28/12 06:31:11 INFO    Prezzo 55.2700 | medie 55.3344/55.4338 trend GIU | notizie -0.00 su 16 (1 nuove, 1 da Claude) | 0.2s
+28/12 06:31:11 INFO       (-0.3 r0.9 claude) Solana spot ETFs saw $2.28 million in net outfl... - Pluang
+28/12 06:31:11 INFO       (+0.2 r0.4 claude) Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum - Crypto Briefing
+28/12 06:31:11 INFO       (+0.5 r0.8 claude) 2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth - Cryptonews.net
+28/12 06:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista

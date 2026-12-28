@@ -24899,3 +24899,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 06:16:08 INFO       (+0.2 r0.6 claude) Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum - Crypto Briefing
 28/12 06:16:08 INFO       (+0.4 r0.9 claude) Whale Swaps Bitcoin (BTC) for Ethereum (ETH), Stakes 95,440 ETH - Cryptonews.net
 28/12 06:16:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:31:12 INFO    === eth_veloce (ETH-EUR) ===
+28/12 06:31:12 INFO    Prezzo 1453.65 | medie 1456.13/1459.48 trend GIU | notizie +0.01 su 2 (0 nuove, 0 da Claude) | 0.2s
+28/12 06:31:12 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 06:31:12 INFO       (-0.4 r0.8 claude) Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?
+28/12 06:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista

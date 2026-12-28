@@ -25084,3 +25084,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 06:16:10 INFO       (-0.5 r1.0 claude) Bitcoin Cratered Almost 50% in 2026. Here Are the Major Headwinds It Faces in 2027 - South Florida Reporter
 28/12 06:16:10 INFO       (-0.6 r1.0 claude) Bitcoin's Christmas Surge Fizzles as Price Slides to $48.5K, Slipping Below Key Cost Basis - BigGo Finance
 28/12 06:16:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 06:31:14 INFO    === btc_veloce (BTC-EUR) ===
+28/12 06:31:15 INFO    Prezzo 45255.34 | medie 45238.57/45394.50 trend GIU | notizie -0.20 su 70 (5 nuove, 5 da Claude) | 0.2s
+28/12 06:31:15 INFO       (-0.6 r1.0 claude) Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite - Investing.com
+28/12 06:31:15 INFO       (-0.6 r0.9 claude) Mt. Gox Bitcoin transfers move $1.66b after nearly 7 months of inactivity - Crypto News
+28/12 06:31:15 INFO       (-0.5 r1.0 claude) Bitcoin Cratered Almost 50% in 2026. Here Are the Major Headwinds It Faces in 2027 - South Florida Reporter
+28/12 06:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
