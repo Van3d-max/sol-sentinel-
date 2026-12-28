@@ -25085,3 +25085,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 14:31:15 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
 28/12 14:31:15 INFO       (-0.2 r1.0 claude) Ethereum Price Came Within 27 Cents of Erasing a $104 Rally - TradingView
 28/12 14:31:15 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
+28/12 14:46:01 INFO    === eth_veloce (ETH-EUR) ===
+28/12 14:46:01 INFO    Prezzo 1441.36 | medie 1441.63/1438.47 trend SU | notizie +0.09 su 40 (2 nuove, 2 da Claude) | 0.2s
+28/12 14:46:01 INFO       (+0.5 r0.9 claude) BitMine hits 5% of Ethereum supply, buys back about $27 million in shares - Crypto Briefing
+28/12 14:46:01 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 14:46:01 INFO       (-0.3 r0.9 claude) Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid - Yahoo Finance
+28/12 14:46:01 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)

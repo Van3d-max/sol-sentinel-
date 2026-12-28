@@ -32657,3 +32657,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 14:31:14 INFO       (+0.6 r0.8 claude) Stablecoin borrowing on Solana hits record $21.87b in 30 days - Crypto News
 28/12 14:31:14 INFO       (+0.5 r0.8 claude) Solana stablecoin borrowing hits record $21.87 billion in 30 days - PrimeXBT
 28/12 14:31:14 INFO    -> ATTENDI: obiettivo +1.23% sotto il minimo +2.20% (commissioni)
+28/12 14:45:59 INFO    === veloce (SOL-EUR) ===
+28/12 14:45:59 INFO    Prezzo 55.2500 | medie 55.2422/55.0457 trend SU | notizie +0.04 su 22 (0 nuove, 0 da Claude) | 0.2s
+28/12 14:45:59 INFO       (+0.5 r0.8 claude) Solana Stablecoin Borrowing Hits Record $21.87B in 30 Days - Cryptonews.net
+28/12 14:45:59 INFO       (-0.4 r1.0 claude) Solana is down 17% in 30 days as bearish trend holds - Cryptonews.net
+28/12 14:45:59 INFO       (+0.6 r0.8 claude) Stablecoin borrowing on Solana hits record $21.87b in 30 days - Crypto News
+28/12 14:45:59 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)

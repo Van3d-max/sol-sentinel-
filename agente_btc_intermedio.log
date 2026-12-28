@@ -7403,3 +7403,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 13:46:04 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
 28/12 13:46:04 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 13:46:04 INFO    -> ATTENDI: trend orario non rialzista
+28/12 14:46:04 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 14:46:04 INFO    Trend superiore (ONE_DAY): GIU
+28/12 14:46:04 INFO    Prezzo 45399.53 | medie 45667.44/46017.87 trend GIU | notizie -0.33 su 88 (11 nuove, 11 da Claude) | 0.3s
+28/12 14:46:04 INFO       (-0.8 r1.0 claude) Bitcoin Price Slides To $47,646 After Cuba Strike - Bitcoin Magazine
+28/12 14:46:04 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
+28/12 14:46:04 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
+28/12 14:46:04 INFO    -> ATTENDI: trend orario non rialzista
