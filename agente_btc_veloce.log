@@ -24928,3 +24928,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 27/12 23:45:50 INFO       (+0.3 r1.0 claude) Bitcoin Tops $50,000 for First Time in 2.5 Weeks, but Fear Index Remains at Bottom - BigGo Finance
 27/12 23:45:50 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
 27/12 23:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 00:01:26 INFO    === btc_veloce (BTC-EUR) ===
+28/12 00:01:26 INFO    Prezzo 45964.69 | medie 46205.74/46502.41 trend GIU | notizie -0.01 su 66 (3 nuove, 3 da Claude) | 0.2s
+28/12 00:01:26 INFO       (+0.5 r0.9 claude) 10x Research: Signals of Recovery Emerge in Bitcoin - Cryptonews.net
+28/12 00:01:26 INFO       (-0.7 r0.9 claude) Bitcoin Price Faces Historic 2-Year Losing Streak Amid Quantum Security Fears, BTC Miner AI Pivots, and Corpor
+28/12 00:01:26 INFO       (+0.3 r0.6 claude) Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com
+28/12 00:01:26 INFO    -> ATTENDI: trend 15 minuti non rialzista

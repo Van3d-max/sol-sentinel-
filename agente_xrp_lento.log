@@ -6067,3 +6067,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 23:01:18 INFO    Prezzo 0.7452 | medie 0.73368/0.75116 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
 27/12 23:01:18 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
 27/12 23:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 00:01:27 INFO    === xrp_lento (XRP-EUR) ===
+28/12 00:01:27 INFO    Prezzo 0.7364 | medie 0.73651/0.746853 trend GIU | notizie +0.00 su 1 (0 nuove, 0 da Claude) | 0.1s
+28/12 00:01:27 INFO       (+0.0 r1.0 claude) The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1
+28/12 00:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista

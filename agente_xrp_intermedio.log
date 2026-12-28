@@ -7153,3 +7153,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 27/12 23:01:18 INFO    Trend superiore (ONE_DAY): GIU
 27/12 23:01:18 INFO    Prezzo 0.7452 | medie 0.75108/0.752588 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 27/12 23:01:18 INFO    -> ATTENDI: trend orario non rialzista
+28/12 00:01:27 INFO    === xrp_intermedio (XRP-EUR) ===
+28/12 00:01:27 INFO    Trend superiore (ONE_DAY): GIU
+28/12 00:01:27 INFO    Prezzo 0.7364 | medie 0.750445/0.75207 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+28/12 00:01:27 INFO    -> ATTENDI: trend orario non rialzista
