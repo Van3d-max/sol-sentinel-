@@ -25252,3 +25252,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 13:15:57 INFO       (-0.4 r1.0 claude) Bitcoin slips to $48.5K as Christmas rally loses steam again
 28/12 13:15:57 INFO       (+0.2 r0.6 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
 28/12 13:15:57 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)
+28/12 13:31:32 INFO    === btc_veloce (BTC-EUR) ===
+28/12 13:31:32 INFO    Prezzo 45447.03 | medie 45206.83/45166.14 trend SU | notizie -0.27 su 85 (5 nuove, 5 da Claude) | 0.3s
+28/12 13:31:32 INFO       (-0.7 r1.0 claude) Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can It Go? - CCN.com
+28/12 13:31:32 INFO       (-0.5 r1.0 claude) Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? - Benzinga
+28/12 13:31:32 INFO       (-0.5 r1.0 claude) Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite - Bloomberg.com
+28/12 13:31:32 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $48K After Trump Announces US Strike on Cuba — How Low Can I
