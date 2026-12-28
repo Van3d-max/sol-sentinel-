@@ -25480,3 +25480,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 22:46:11 INFO       (-0.6 r0.9 claude) Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com
 28/12 22:46:11 INFO       (-0.5 r1.0 claude) Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite - Bloomberg.com
 28/12 22:46:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.29)
+28/12 23:01:29 INFO    === btc_veloce (BTC-EUR) ===
+28/12 23:01:29 INFO    Prezzo 45505.79 | medie 45606.26/45543.89 trend SU | notizie -0.31 su 104 (4 nuove, 4 da Claude) | 0.3s
+28/12 23:01:29 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
+28/12 23:01:29 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
+28/12 23:01:29 INFO       (-0.6 r0.7 claude) Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill - Investing.com
+28/12 23:01:29 INFO    -> ATTENDI: notizia shock: Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows 

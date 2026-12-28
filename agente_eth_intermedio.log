@@ -7480,3 +7480,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 22:01:22 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
 28/12 22:01:22 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 28/12 22:01:22 INFO    -> ATTENDI: trend orario non rialzista
+28/12 23:01:26 INFO    === eth_intermedio (ETH-EUR) ===
+28/12 23:01:26 INFO    Trend superiore (ONE_DAY): SU
+28/12 23:01:26 INFO    Prezzo 1457.11 | medie 1446.32/1467.76 trend GIU | notizie -0.08 su 71 (0 nuove, 0 da Claude) | 0.4s
+28/12 23:01:26 INFO       (-0.5 r0.9 claude) Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa
+28/12 23:01:26 INFO       (-0.5 r1.0 claude) Ethereum staking posts its biggest 30-day drop since May as Binance’s ETH balance grows - PrimeXBT
+28/12 23:01:26 INFO       (-0.5 r1.0 claude) Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? - TradingView
+28/12 23:01:26 INFO    -> ATTENDI: trend orario non rialzista

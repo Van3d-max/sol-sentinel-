@@ -8406,3 +8406,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 22:01:21 INFO       (+0.5 r0.8 claude) Solana Stablecoin Borrowing Hits Record $21.87B in 30 Days - Cryptonews.net
 28/12 22:01:21 INFO       (+0.3 r0.9 claude) Solana apps out-earned Ethereum apps in week to Dec. 26 despite lower fees - PrimeXBT
 28/12 22:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 23:01:25 INFO    === lenta (SOL-EUR) ===
+28/12 23:01:25 INFO    Prezzo 55.6900 | medie 55.8560/56.6073 trend GIU | notizie +0.08 su 30 (1 nuove, 1 da Claude) | 0.2s
+28/12 23:01:25 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
+28/12 23:01:25 INFO       (+0.5 r0.8 claude) Solana Stablecoin Borrowing Hits Record $21.87B in 30 Days - Cryptonews.net
+28/12 23:01:25 INFO       (-0.4 r1.0 claude) Solana is down 17% in 30 days as bearish trend holds - Cryptonews.net
+28/12 23:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
