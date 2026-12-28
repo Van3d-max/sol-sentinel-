@@ -25050,3 +25050,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 13:01:23 INFO       (+0.3 r0.9 claude) Bitcoin Stalled Below $51,000, Ethereum Is Outperforming the Market — A Trader Assessed Year-End Scenarios - I
 28/12 13:01:23 INFO       (+0.3 r0.8 claude) Key facts: Ethereum — Bitmine hits 5% goal; Launchnodes exits; PQ Orbit chosen for Izar - TradingView
 28/12 13:01:23 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
+28/12 13:15:57 INFO    === eth_veloce (ETH-EUR) ===
+28/12 13:15:57 INFO    Prezzo 1438.47 | medie 1436.64/1435.95 trend SU | notizie +0.10 su 36 (4 nuove, 4 da Claude) | 0.3s
+28/12 13:15:57 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
+28/12 13:15:57 INFO       (-0.4 r0.7 claude) Bitmine Immersion Technologies (NYSE: BMNR) Sits On $11 Billion Paper Loss As Ethereum Accumulation Halts - ww
+28/12 13:15:57 INFO       (+0.3 r0.9 claude) Bitcoin Stalled Below $51,000, Ethereum Is Outperforming the Market — A Trader Assessed Year-End Scenarios - I
+28/12 13:15:57 INFO    -> ATTENDI: obiettivo +0.99% sotto il minimo +2.20% (commissioni)
