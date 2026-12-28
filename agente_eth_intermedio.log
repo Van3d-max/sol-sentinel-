@@ -7452,3 +7452,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 18:01:25 INFO       (-0.4 r0.9 claude) Ethereum Price Prediction: What Happens to ETH if BTC Falls to $40K? - Coinpaper
 28/12 18:01:25 INFO       (+0.5 r0.9 claude) Bitmine Achieves Goal of Accumulating 5% of Ethereum Supply - ForkLog
 28/12 18:01:25 INFO    -> ATTENDI: trend orario non rialzista
+28/12 19:01:26 INFO    === eth_intermedio (ETH-EUR) ===
+28/12 19:01:26 INFO    Trend superiore (ONE_DAY): SU
+28/12 19:01:26 INFO    Prezzo 1446.57 | medie 1448.50/1469.36 trend GIU | notizie -0.10 su 4 (0 nuove, 0 da Claude) | 0.5s
+28/12 19:01:26 INFO       (-0.2 r0.6 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less
+28/12 19:01:26 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
+28/12 19:01:26 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 19:01:26 INFO    -> ATTENDI: trend orario non rialzista
