@@ -24245,3 +24245,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:01:27 INFO    Prezzo 0.7201 | medie 0.7186/0.72271 trend GIU | notizie -0.11 su 1 (0 nuove, 0 da Claude) | 0.4s
 28/12 10:01:27 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 28/12 10:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 10:15:58 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 10:15:58 INFO    Prezzo 0.7192 | medie 0.718689/0.722214 trend GIU | notizie -0.11 su 1 (0 nuove, 0 da Claude) | 0.2s
+28/12 10:15:58 INFO       (-0.2 r0.7 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 10:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
