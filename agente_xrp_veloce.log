@@ -24100,3 +24100,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 03:01:22 INFO       (-0.3 r0.9 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net
 28/12 03:01:22 INFO       (+0.3 r0.9 claude) Ripple Is Expanding Its Global Payments Business. Could XRP's Price Benefit if the Network Handles Trillions i
 28/12 03:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 03:15:53 INFO    === xrp_veloce (XRP-EUR) ===
+28/12 03:15:53 INFO    Prezzo 0.729 | medie 0.733144/0.737038 trend GIU | notizie -0.04 su 34 (1 nuove, 1 da Claude) | 0.2s
+28/12 03:15:53 INFO       (-0.3 r0.7 claude) Could Stablecoins Be Taking Demand Away From XRP, Stellar and Ethereum? - 24/7 Wall St.
+28/12 03:15:53 INFO       (-0.3 r0.9 claude) Ripple Became a Bank in 2026, but XRP Fell Below $1: Will It Recover in 2027? - Cryptonews.net
+28/12 03:15:53 INFO       (+0.3 r0.9 claude) Ripple Is Expanding Its Global Payments Business. Could XRP's Price Benefit if the Network Handles Trillions i
+28/12 03:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
