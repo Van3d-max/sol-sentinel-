@@ -25288,3 +25288,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 23:01:26 INFO       (-0.5 r1.0 claude) Ethereum staking posts its biggest 30-day drop since May as Binance’s ETH balance grows - PrimeXBT
 28/12 23:01:26 INFO       (-0.5 r1.0 claude) Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? - TradingView
 28/12 23:01:26 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+28/12 23:15:53 INFO    === eth_veloce (ETH-EUR) ===
+28/12 23:15:53 INFO    Prezzo 1461.72 | medie 1460.09/1454.11 trend SU | notizie -0.09 su 70 (1 nuove, 1 da Claude) | 0.3s
+28/12 23:15:53 INFO       (-0.5 r0.9 claude) Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa
+28/12 23:15:53 INFO       (-0.5 r1.0 claude) Ethereum staking posts its biggest 30-day drop since May as Binance’s ETH balance grows - PrimeXBT
+28/12 23:15:53 INFO       (-0.5 r1.0 claude) Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? - TradingView
+28/12 23:15:53 INFO    -> ATTENDI: notizie sotto la soglia (-0.09)
