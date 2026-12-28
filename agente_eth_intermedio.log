@@ -7466,3 +7466,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 20:01:18 INFO       (-0.2 r0.4 claude) An empty Ethereum wallet could still give an old app access to your next Dai deposit
 28/12 20:01:18 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 28/12 20:01:18 INFO    -> ATTENDI: trend orario non rialzista
+28/12 21:01:21 INFO    === eth_intermedio (ETH-EUR) ===
+28/12 21:01:21 INFO    Trend superiore (ONE_DAY): SU
+28/12 21:01:21 INFO    Prezzo 1457.69 | medie 1446.56/1468.45 trend GIU | notizie -0.04 su 65 (1 nuove, 1 da Claude) | 0.4s
+28/12 21:01:21 INFO       (-0.4 r0.9 claude) Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid - BeInCrypto
+28/12 21:01:21 INFO       (-0.3 r0.9 claude) Ethereum Price Forecast: BitMine pauses ETH buying after reaching 5% target - FXStreet
+28/12 21:01:21 INFO       (+0.4 r1.0 claude) Ethereum Price Forecast — ETH-USD ($1,540) $1,720 Upside Target on BitMine's Final Buy and Falling Exit Queue 
+28/12 21:01:21 INFO    -> ATTENDI: trend orario non rialzista

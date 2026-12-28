@@ -25432,3 +25432,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 20:45:56 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
 28/12 20:45:56 INFO       (-0.6 r1.0 claude) Why Is Bitcoin Dropping? BTC Slips Below $50K - Bitcoin Foundation
 28/12 20:45:56 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip
+28/12 21:01:24 INFO    === btc_veloce (BTC-EUR) ===
+28/12 21:01:24 INFO    Prezzo 45599.71 | medie 45504.09/45483.25 trend SU | notizie -0.30 su 108 (4 nuove, 4 da Claude) | 0.3s
+28/12 21:01:24 INFO       (-0.5 r0.9 claude) Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com
+28/12 21:01:24 INFO       (-0.8 r1.0 claude) Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip - ClashReport
+28/12 21:01:24 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
+28/12 21:01:24 INFO    -> ATTENDI: notizia shock: Bitcoin Falls Below $49,000 as Crypto Market Loses $43.3 Billion and Stocks Slip

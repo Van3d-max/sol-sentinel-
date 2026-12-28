@@ -8395,3 +8395,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 20:01:18 INFO       (+0.3 r0.9 claude) Solana apps out-earned Ethereum apps in week to Dec. 26 despite lower fees - PrimeXBT
 28/12 20:01:18 INFO       (+0.6 r0.8 claude) Stablecoin borrowing on Solana hits record $21.87b in 30 days - Crypto News
 28/12 20:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 21:01:18 INFO    === lenta (SOL-EUR) ===
+28/12 21:01:18 INFO    Prezzo 55.5600 | medie 55.8560/56.6073 trend GIU | notizie -0.03 su 2 (1 nuove, 1 da Claude) | 0.1s
+28/12 21:01:18 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
+28/12 21:01:18 INFO       (+0.2 r0.9 claude) Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less
+28/12 21:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

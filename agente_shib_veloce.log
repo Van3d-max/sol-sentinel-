@@ -23672,3 +23672,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 20:45:57 INFO       (-0.3 r0.9 claude) Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown - Bitcoin Foundation
 28/12 20:45:57 INFO       (+0.3 r1.0 claude) Shiba Inu (SHIB) Bulls Take the Lead With 312 Billion Tokens - TradingView
 28/12 20:45:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+28/12 21:01:27 INFO    === shib_veloce (SHIB-EUR) ===
+28/12 21:01:27 INFO    Prezzo 2.85e-06 | medie 2.84444e-06/2.84952e-06 trend GIU | notizie +0.01 su 13 (2 nuove, 2 da Claude) | 0.2s
+28/12 21:01:27 INFO       (-0.6 r1.0 claude) Shiba Inu (SHIB) Bulls Walk Into 4 Sell Walls as Almost 85 Trillion Tokens Sit on Exchanges - TradingView
+28/12 21:01:27 INFO       (+0.1 r1.0 claude) Prediction: Could 500 Million Shiba Inu Eventually Become a $50,000 Holding? - 24/7 Wall St.
+28/12 21:01:27 INFO       (+0.3 r1.0 claude) Shiba Inu (SHIB) Bulls Take the Lead With 312 Billion Tokens - Cryptonews.net
+28/12 21:01:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
