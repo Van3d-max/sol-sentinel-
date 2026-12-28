@@ -25103,3 +25103,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 15:15:54 INFO       (+0.4 r0.8 claude) Bitmine Reaches 5% of Global Ethereum Supply as Stock Buybacks Top $547 Million - Quiver Quantitative
 28/12 15:15:54 INFO       (+0.4 r1.0 claude) Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity
 28/12 15:15:54 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
+28/12 15:31:05 INFO    === eth_veloce (ETH-EUR) ===
+28/12 15:31:06 INFO    Prezzo 1449.92 | medie 1444.15/1439.65 trend SU | notizie +0.01 su 2 (0 nuove, 0 da Claude) | 0.2s
+28/12 15:31:06 INFO       (+0.1 r0.3 claude) Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
+28/12 15:31:06 INFO       (+0.1 r0.3 claude) Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest
+28/12 15:31:06 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
