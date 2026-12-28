@@ -25474,3 +25474,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 22:31:11 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
 28/12 22:31:11 INFO       (-0.4 r0.9 claude) Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
 28/12 22:31:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.28)
+28/12 22:46:10 INFO    === btc_veloce (BTC-EUR) ===
+28/12 22:46:11 INFO    Prezzo 45568.99 | medie 45597.37/45540.21 trend SU | notizie -0.29 su 107 (3 nuove, 3 da Claude) | 0.2s
+28/12 22:46:11 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
+28/12 22:46:11 INFO       (-0.6 r0.9 claude) Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com
+28/12 22:46:11 INFO       (-0.5 r1.0 claude) Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite - Bloomberg.com
+28/12 22:46:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.29)

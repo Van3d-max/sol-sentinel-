@@ -7459,3 +7459,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 21:45:58 INFO       (-0.5 r0.9 claude) Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com
 28/12 21:45:58 INFO       (+0.5 r0.9 claude) How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk
 28/12 21:45:58 INFO    -> ATTENDI: trend orario non rialzista
+28/12 22:46:11 INFO    === btc_intermedio (BTC-EUR) ===
+28/12 22:46:11 INFO    Trend superiore (ONE_DAY): GIU
+28/12 22:46:11 INFO    Prezzo 45568.99 | medie 45337.17/45914.69 trend GIU | notizie -0.29 su 107 (3 nuove, 3 da Claude) | 0.2s
+28/12 22:46:11 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
+28/12 22:46:11 INFO       (-0.6 r0.9 claude) Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com
+28/12 22:46:11 INFO       (-0.5 r1.0 claude) Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite - Bloomberg.com
+28/12 22:46:11 INFO    -> ATTENDI: trend orario non rialzista
