@@ -7229,3 +7229,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:01:22 INFO       (-0.3 r0.9 claude) Solana technical analysis: Price struggles below $57.81 support with oversold signals - Traders Union
 28/12 10:01:22 INFO       (+0.2 r0.5 claude) Kyobo Life Wraps Up Stablecoin Payout Security Tests on Solana, Ethereum - BigGo Finance
 28/12 10:01:22 INFO    -> ATTENDI: trend orario non rialzista
+28/12 11:01:23 INFO    === intermedio (SOL-EUR) ===
+28/12 11:01:23 INFO    Trend superiore (ONE_DAY): GIU
+28/12 11:01:23 INFO    Prezzo 54.7900 | medie 55.8425/56.0284 trend GIU | notizie +0.17 su 19 (0 nuove, 0 da Claude) | 0.4s
+28/12 11:01:23 INFO       (+0.6 r0.8 claude) Stablecoin borrowing on Solana hits record $21.87b in 30 days - Crypto News
+28/12 11:01:23 INFO       (+0.5 r0.8 claude) Solana accounted for 92% of stablecoin borrowin... - Pluang
+28/12 11:01:23 INFO       (+0.4 r0.9 claude) Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit
+28/12 11:01:23 INFO    -> ATTENDI: trend orario non rialzista

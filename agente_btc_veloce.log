@@ -25192,3 +25192,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 28/12 10:45:52 INFO       (-0.6 r1.0 claude) Bitcoin Price Falls Below $50K Again: Is the Recovery Losing Momentum? - Coinpedia
 28/12 10:45:52 INFO       (-0.7 r1.0 claude) Bitcoin extends drop below $50,000 after US strike on Cuba - TradingView
 28/12 10:45:52 INFO    -> ATTENDI: notizia shock: COIN, HOOD, CRCL Stocks Lose Their Christmas Cheer As Bitcoin Falls Below $50K A
+28/12 11:01:27 INFO    === btc_veloce (BTC-EUR) ===
+28/12 11:01:27 INFO    Prezzo 45073.84 | medie 45153.45/45082.12 trend SU | notizie -0.30 su 84 (3 nuove, 3 da Claude) | 0.3s
+28/12 11:01:27 INFO       (-0.6 r1.0 claude) Mt. Gox wallets move $1.66 billion in Bitcoin and nobody has said why - Startup Fortune
+28/12 11:01:27 INFO       (-0.8 r1.0 claude) Bitcoin Slides Below $48K After US Military Strikes Cuba - Bitcoin News
+28/12 11:01:27 INFO       (-0.6 r1.0 claude) Bitcoin Price Falls Below $50K Again: Is the Recovery Losing Momentum? - Coinpedia
+28/12 11:01:27 INFO    -> ATTENDI: notizia shock: COIN, HOOD, CRCL Stocks Lose Their Christmas Cheer As Bitcoin Falls Below $50K A

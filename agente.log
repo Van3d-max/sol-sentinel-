@@ -8345,3 +8345,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:01:22 INFO       (-0.3 r0.9 claude) Solana technical analysis: Price struggles below $57.81 support with oversold signals - Traders Union
 28/12 10:01:22 INFO       (+0.5 r0.8 claude) 2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth - Cryptonews.net
 28/12 10:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 11:01:23 INFO    === lenta (SOL-EUR) ===
+28/12 11:01:23 INFO    Prezzo 54.7900 | medie 55.8560/56.6073 trend GIU | notizie +0.15 su 23 (0 nuove, 0 da Claude) | 0.1s
+28/12 11:01:23 INFO       (+0.6 r0.8 claude) Stablecoin borrowing on Solana hits record $21.87b in 30 days - Crypto News
+28/12 11:01:23 INFO       (+0.5 r0.8 claude) Solana accounted for 92% of stablecoin borrowin... - Pluang
+28/12 11:01:23 INFO       (+0.4 r0.9 claude) Solana Says 30-Day Stablecoin Lending Reached Record $21.87 Billion - bloomingbit
+28/12 11:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista

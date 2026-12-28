@@ -5924,3 +5924,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 28/12 10:01:29 INFO    === shib_lento (SHIB-EUR) ===
 28/12 10:01:29 INFO    Prezzo 2.86e-06 | medie 2.995e-06/3.03533e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 28/12 10:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
+28/12 11:01:32 INFO    === shib_lento (SHIB-EUR) ===
+28/12 11:01:32 INFO    Prezzo 2.85e-06 | medie 2.995e-06/3.03533e-06 trend GIU | notizie -0.08 su 10 (1 nuove, 1 da Claude) | 0.1s
+28/12 11:01:32 INFO       (-0.2 r0.9 claude) Shiba Inu Whales Shift Strategy Amid Massive Exchange Reserves - Cointribune
+28/12 11:01:32 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - Cryptonews.net
+28/12 11:01:32 INFO       (-0.5 r1.0 claude) Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades - TradingView
+28/12 11:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista
