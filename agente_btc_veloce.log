@@ -25696,3 +25696,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 08:01:44 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
 29/12 08:01:44 INFO       (+0.2 r0.8 lessico) Bitcoin Found A Rally Catalyst In The 2023 Banking Crisis — VanEck’s Matthew Sigel Says That Spark Is Missing 
 29/12 08:01:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 08:15:52 INFO    === btc_veloce (BTC-EUR) ===
+29/12 08:15:52 INFO    Prezzo 45371.23 | medie 45728.61/45896.55 trend GIU | notizie +0.04 su 101 (33 nuove, 0 da Claude) | 0.4s
+29/12 08:15:52 INFO       (+0.4 r0.8 lessico) Key facts: Strategy sells shares, buys STRC; pauses Bitcoin buys; reserve pays dividends - TradingView
+29/12 08:15:52 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
+29/12 08:15:52 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
+29/12 08:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
