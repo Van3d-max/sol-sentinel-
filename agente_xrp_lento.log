@@ -6267,3 +6267,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 13:01:25 INFO    Prezzo 0.7057 | medie 0.73669/0.74234 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.1s
 29/12 13:01:25 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
 29/12 13:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 14:01:24 INFO    === xrp_lento (XRP-EUR) ===
+29/12 14:01:24 INFO    Prezzo 0.704 | medie 0.73669/0.74234 trend GIU | notizie -0.05 su 54 (21 nuove, 0 da Claude) | 0.1s
+29/12 14:01:24 INFO       (-0.8 r0.8 lessico) XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT
+29/12 14:01:24 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
+29/12 14:01:24 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - Yahoo Finance
+29/12 14:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
