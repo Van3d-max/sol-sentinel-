@@ -6484,3 +6484,9 @@
 29/12 19:01:22 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 29/12 19:01:22 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 29/12 19:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 20:01:22 INFO    === btc_lento (BTC-EUR) ===
+29/12 20:01:22 INFO    Prezzo 45038.79 | medie 44907.71/45331.91 trend GIU | notizie +0.07 su 127 (95 nuove, 0 da Claude) | 0.1s
+29/12 20:01:22 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
+29/12 20:01:22 INFO       (+0.9 r0.8 lessico) Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January - TradingView
+29/12 20:01:22 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+29/12 20:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

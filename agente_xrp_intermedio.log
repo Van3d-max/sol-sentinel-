@@ -7425,3 +7425,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 19:01:23 INFO       (-0.8 r0.8 lessico) XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT
 29/12 19:01:23 INFO       (+0.6 r0.8 lessico) XRP ETFs Attract $589 Million in Inflows in 2026 - TradingView
 29/12 19:01:23 INFO    -> ATTENDI: trend orario non rialzista
+29/12 20:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+29/12 20:01:23 INFO    Trend superiore (ONE_DAY): GIU
+29/12 20:01:23 INFO    Prezzo 0.7038 | medie 0.711335/0.720286 trend GIU | notizie +0.03 su 33 (31 nuove, 0 da Claude) | 0.2s
+29/12 20:01:23 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+29/12 20:01:23 INFO       (-1.0 r0.8 lessico) 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This 
+29/12 20:01:23 INFO       (-0.8 r0.8 lessico) XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT
+29/12 20:01:23 INFO    -> ATTENDI: trend orario non rialzista

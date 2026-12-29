@@ -7436,3 +7436,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 19:01:20 INFO    Prezzo 55.6100 | medie 55.9905/55.7414 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
 29/12 19:01:20 INFO       (+0.0 r0.8 lessico) Solana could double from today’s price and still leave a 2025 year-end buyer underwater
 29/12 19:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+29/12 20:01:20 INFO    === intermedio (SOL-EUR) ===
+29/12 20:01:20 INFO    Trend superiore (ONE_DAY): GIU
+29/12 20:01:20 INFO    Prezzo 55.4800 | medie 55.9510/55.7108 trend SU | notizie +0.05 su 37 (35 nuove, 0 da Claude) | 0.3s
+29/12 20:01:20 INFO       (+0.5 r0.8 lessico) Solana activated its Alpenglow upgrade and expa... - Pluang
+29/12 20:01:20 INFO       (-0.5 r0.8 lessico) Solana Lending Protocol Save Exploited, Roughly $10,000 Stolen; Deposits and Borrowing Suspended - BigGo Finan
+29/12 20:01:20 INFO       (+0.3 r0.8 lessico) Solana stablecoin card spending sets monthly record of $150.8 million in December - Crypto Briefing
+29/12 20:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
