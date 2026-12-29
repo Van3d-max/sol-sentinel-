@@ -26020,3 +26020,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 21:31:12 INFO       (+0.3 r0.8 lessico) Where to Buy Bitcoin – Pick an Exchange or ETF, and Skip Bitcoin ATMs - Money Crashers
 29/12 21:31:12 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 29/12 21:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 21:45:55 INFO    === btc_veloce (BTC-EUR) ===
+29/12 21:45:55 INFO    Prezzo 45166.52 | medie 45085.03/45103.09 trend GIU | notizie +0.07 su 99 (97 nuove, 0 da Claude) | 0.2s
+29/12 21:45:55 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
+29/12 21:45:55 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
+29/12 21:45:55 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
+29/12 21:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
