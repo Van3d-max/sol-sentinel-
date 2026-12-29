@@ -25092,3 +25092,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 23:31:24 INFO    Prezzo 0.7056 | medie 0.705556/0.703862 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
 29/12 23:31:24 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
 29/12 23:31:24 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
+29/12 23:45:50 INFO    === xrp_veloce (XRP-EUR) ===
+29/12 23:45:51 INFO    Prezzo 0.7052 | medie 0.705778/0.704052 trend SU | notizie +0.05 su 30 (29 nuove, 0 da Claude) | 0.2s
+29/12 23:45:51 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+29/12 23:45:51 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
+29/12 23:45:51 INFO       (-1.0 r0.8 lessico) 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This 
+29/12 23:45:51 INFO    -> ATTENDI: obiettivo +0.92% sotto il minimo +2.20% (commissioni)
