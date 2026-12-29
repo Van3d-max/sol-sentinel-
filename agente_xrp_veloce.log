@@ -24834,3 +24834,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:15:58 INFO       (+0.1 r0.9 claude) More XRP Fixes Coming? Ripple Engineer Reveals What's Next for XRP Ledger in 2027 - Cryptonews.net
 29/12 12:15:58 INFO       (-0.2 r0.8 lessico) XRP Price Forecast: XRP falls below $0.77 as ETF outflows and EscrowBurn debate weigh - FXStreet
 29/12 12:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 12:31:07 INFO    === xrp_veloce (XRP-EUR) ===
+29/12 12:31:08 INFO    Prezzo 0.7076 | medie 0.707222/0.710452 trend GIU | notizie +0.07 su 29 (17 nuove, 0 da Claude) | 0.2s
+29/12 12:31:08 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
+29/12 12:31:08 INFO       (+0.1 r0.9 claude) More XRP Fixes Coming? Ripple Engineer Reveals What's Next for XRP Ledger in 2027 - Cryptonews.net
+29/12 12:31:08 INFO       (-0.2 r0.8 lessico) XRP Price Forecast: XRP falls below $0.77 as ETF outflows and EscrowBurn debate weigh - FXStreet
+29/12 12:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista

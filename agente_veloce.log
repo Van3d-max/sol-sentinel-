@@ -33143,3 +33143,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:15:57 INFO       (+0.3 r0.8 lessico) Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion - BigGo Finance
 29/12 12:15:57 INFO       (-0.1 r0.8 lessico) Key facts: Solana hit by Coinbase delays; Alpenglow speeds finality; tokenized assets grow - TradingView
 29/12 12:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 12:31:05 INFO    === veloce (SOL-EUR) ===
+29/12 12:31:06 INFO    Prezzo 55.7700 | medie 55.7311/55.9014 trend GIU | notizie +0.05 su 25 (14 nuove, 0 da Claude) | 0.2s
+29/12 12:31:06 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
+29/12 12:31:06 INFO       (+0.3 r0.8 lessico) Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion - BigGo Finance
+29/12 12:31:06 INFO       (-0.1 r0.8 lessico) Key facts: Solana hit by Coinbase delays; Alpenglow speeds finality; tokenized assets grow - TradingView
+29/12 12:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
