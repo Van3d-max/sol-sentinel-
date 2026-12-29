@@ -8464,3 +8464,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 08:01:42 INFO       (+0.5 r0.8 claude) Solana Stablecoin Borrowing Hits Record $21.87B in 30 Days - Cryptonews.net
 29/12 08:01:42 INFO       (-0.2 r0.9 claude) Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit
 29/12 08:01:42 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 09:01:24 INFO    === lenta (SOL-EUR) ===
+29/12 09:01:24 INFO    Prezzo 56.0500 | medie 56.0770/56.3337 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+29/12 09:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista

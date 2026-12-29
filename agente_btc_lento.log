@@ -6418,3 +6418,9 @@
 29/12 08:01:44 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
 29/12 08:01:44 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
 29/12 08:01:44 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 09:01:25 INFO    === btc_lento (BTC-EUR) ===
+29/12 09:01:25 INFO    Prezzo 45604.53 | medie 44907.71/45331.91 trend GIU | notizie -0.05 su 113 (37 nuove, 0 da Claude) | 0.1s
+29/12 09:01:25 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
+29/12 09:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+29/12 09:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - TradingView
+29/12 09:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

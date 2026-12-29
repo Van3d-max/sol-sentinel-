@@ -33071,3 +33071,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 08:45:49 INFO       (-0.2 r0.9 claude) Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit
 29/12 08:45:49 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
 29/12 08:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 09:01:23 INFO    === veloce (SOL-EUR) ===
+29/12 09:01:24 INFO    Prezzo 56.0500 | medie 56.0600/56.2500 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+29/12 09:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
