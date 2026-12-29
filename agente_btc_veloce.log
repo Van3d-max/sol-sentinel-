@@ -26026,3 +26026,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 21:45:55 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
 29/12 21:45:55 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
 29/12 21:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 22:01:18 INFO    === btc_veloce (BTC-EUR) ===
+29/12 22:01:18 INFO    Prezzo 45264.10 | medie 45122.10/45106.84 trend SU | notizie +0.07 su 100 (98 nuove, 0 da Claude) | 0.3s
+29/12 22:01:18 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
+29/12 22:01:18 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
+29/12 22:01:18 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
+29/12 22:01:18 INFO    -> ATTENDI: notizia shock: Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startu

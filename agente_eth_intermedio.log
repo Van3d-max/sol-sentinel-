@@ -7648,3 +7648,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 21:01:21 INFO       (+0.5 r0.8 lessico) Ethereum’s Glamsterdam Upgrade Targets January 26 for Proposer-Builder Separation - WEEX
 29/12 21:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 29/12 21:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+29/12 22:01:17 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 22:01:17 INFO    Trend superiore (ONE_DAY): SU
+29/12 22:01:17 INFO    Prezzo 1448.85 | medie 1456.58/1455.84 trend SU | notizie +0.12 su 74 (71 nuove, 0 da Claude) | 0.4s
+29/12 22:01:17 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+29/12 22:01:17 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
+29/12 22:01:17 INFO       (+0.2 r0.8 lessico) Ethereum upgrade could leave some Lido validators without rewards for 73 days
+29/12 22:01:17 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+29/12 22:01:17 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

@@ -8531,3 +8531,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 21:01:20 INFO       (+0.6 r0.8 lessico) Solana in 2026: Alpenglow, Wall Street Adoption and a Brutal Year for SOL - Bitcoin News
 29/12 21:01:20 INFO       (+0.4 r0.8 lessico) Solana Targets February 2027 for Post-Quantum Signatures on Mainnet - WEEX
 29/12 21:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 22:01:16 INFO    === lenta (SOL-EUR) ===
+29/12 22:01:16 INFO    Prezzo 55.8300 | medie 56.0770/56.3337 trend GIU | notizie +0.18 su 57 (41 nuove, 0 da Claude) | 0.1s
+29/12 22:01:16 INFO       (+1.0 r0.8 lessico) 21Shares Solana Staking ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView
+29/12 22:01:16 INFO       (+1.0 r0.8 lessico) Solana Falls 56% This Year Despite Landmark Upgrade, Broader Wall Street Adoption; Still 81% Below Record High
+29/12 22:01:16 INFO       (+0.6 r0.8 lessico) Solana in 2026: Alpenglow, Wall Street Adoption and a Brutal Year for SOL - Bitcoin News
+29/12 22:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
