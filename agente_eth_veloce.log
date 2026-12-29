@@ -25690,3 +25690,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:58:48 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape
 29/12 15:58:48 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
 29/12 15:58:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 16:15:51 INFO    === eth_veloce (ETH-EUR) ===
+29/12 16:15:51 INFO    Prezzo 1441.29 | medie 1448.13/1449.28 trend GIU | notizie +0.10 su 72 (51 nuove, 0 da Claude) | 0.2s
+29/12 16:15:51 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Cryptonews
+29/12 16:15:51 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
+29/12 16:15:51 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape
+29/12 16:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
