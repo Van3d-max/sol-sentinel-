@@ -33197,3 +33197,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 14:45:50 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
 29/12 14:45:50 INFO       (+0.3 r0.8 lessico) Tokenized Shares on the Solana Crypto Network have Surpassed 2.4 Million Holders - Cointribune
 29/12 14:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 15:01:23 INFO    === veloce (SOL-EUR) ===
+29/12 15:01:24 INFO    Prezzo 56.0000 | medie 55.7978/55.7852 trend SU | notizie +0.05 su 30 (26 nuove, 0 da Claude) | 0.3s
+29/12 15:01:24 INFO       (+0.3 r0.8 lessico) Solana stablecoin card spending sets monthly record of $150.8 million in December - Crypto Briefing
+29/12 15:01:24 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
+29/12 15:01:24 INFO       (+0.3 r0.8 lessico) Tokenized Shares on the Solana Crypto Network have Surpassed 2.4 Million Holders - Cointribune
+29/12 15:01:24 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)

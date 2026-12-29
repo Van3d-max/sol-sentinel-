@@ -6488,3 +6488,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 14:01:22 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
 29/12 14:01:22 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
 29/12 14:01:22 INFO    -> TIENI: trend su, notizie +0.06, stop 1236.82
+29/12 15:01:25 INFO    === eth_lento (ETH-EUR) ===
+29/12 15:01:25 INFO    Prezzo 1453.27 | medie 1453.52/1400.53 trend SU | notizie +0.05 su 75 (41 nuove, 0 da Claude) | 0.1s
+29/12 15:01:25 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
+29/12 15:01:25 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 15:01:25 INFO       (+0.6 r0.3 lessico) $449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction - Cryptonews.net
+29/12 15:01:25 INFO    -> TIENI: trend su, notizie +0.05, stop 1236.82

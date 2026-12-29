@@ -6273,3 +6273,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 14:01:24 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
 29/12 14:01:24 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - Yahoo Finance
 29/12 14:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 15:01:27 INFO    === xrp_lento (XRP-EUR) ===
+29/12 15:01:27 INFO    Prezzo 0.7071 | medie 0.73669/0.74234 trend GIU | notizie -0.09 su 53 (22 nuove, 0 da Claude) | 0.1s
+29/12 15:01:27 INFO       (-1.0 r0.8 lessico) 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This 
+29/12 15:01:27 INFO       (-0.8 r0.8 lessico) XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT
+29/12 15:01:27 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
+29/12 15:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
