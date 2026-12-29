@@ -7550,3 +7550,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 10:45:53 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - TradingView
 29/12 10:45:53 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
 29/12 10:45:53 INFO    -> ATTENDI: trend orario non rialzista
+29/12 11:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+29/12 11:45:53 INFO    Trend superiore (ONE_DAY): GIU
+29/12 11:45:53 INFO    Prezzo 45240.28 | medie 45660.64/45825.77 trend GIU | notizie +0.07 su 98 (50 nuove, 0 da Claude) | 0.3s
+29/12 11:45:53 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
+29/12 11:45:53 INFO       (-0.3 r0.8 lessico) Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%
+29/12 11:45:53 INFO       (-0.3 r0.8 lessico) Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6% - TradingView
+29/12 11:45:53 INFO    -> ATTENDI: trend orario non rialzista
