@@ -25636,3 +25636,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 05:31:14 INFO       (+0.3 r0.8 lessico) Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk
 29/12 05:31:14 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
 29/12 05:31:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+29/12 05:46:04 INFO    === btc_veloce (BTC-EUR) ===
+29/12 05:46:04 INFO    Prezzo 46064.19 | medie 46074.33/45938.00 trend SU | notizie -0.06 su 101 (22 nuove, 0 da Claude) | 0.3s
+29/12 05:46:04 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
+29/12 05:46:04 INFO       (+0.3 r0.8 lessico) Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk
+29/12 05:46:04 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
+29/12 05:46:04 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
