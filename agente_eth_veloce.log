@@ -25576,3 +25576,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 11:15:55 INFO       (+0.3 r0.6 lessico) Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT
 29/12 11:15:55 INFO       (+0.4 r0.6 lessico) BitMine Buys Back $27M of Stock, Holds 5% of ETH Supply - FinanceFeeds
 29/12 11:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 11:31:13 INFO    === eth_veloce (ETH-EUR) ===
+29/12 11:31:13 INFO    Prezzo 1450.03 | medie 1454.92/1460.73 trend GIU | notizie +0.13 su 62 (29 nuove, 0 da Claude) | 0.2s
+29/12 11:31:13 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 11:31:13 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
+29/12 11:31:13 INFO       (+0.3 r0.6 lessico) Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT
+29/12 11:31:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
