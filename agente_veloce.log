@@ -33170,3 +33170,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 13:31:07 INFO    === veloce (SOL-EUR) ===
 29/12 13:31:07 INFO    Prezzo 55.8000 | medie 55.7611/55.8629 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 29/12 13:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 13:45:53 INFO    === veloce (SOL-EUR) ===
+29/12 13:46:13 INFO    Prezzo 55.6500 | medie 55.7544/55.8481 trend GIU | notizie +0.03 su 28 (19 nuove, 0 da Claude) | 20.3s
+29/12 13:46:13 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
+29/12 13:46:13 INFO       (+0.3 r0.8 lessico) Tokenized Shares on the Solana Crypto Network have Surpassed 2.4 Million Holders - Cointribune
+29/12 13:46:13 INFO       (-0.1 r0.8 lessico) Solana Fees Drop $22,560 While Burn Rises in Week Ending December 28 - KuCoin
+29/12 13:46:13 INFO    -> ATTENDI: trend 15 minuti non rialzista

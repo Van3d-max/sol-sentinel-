@@ -7564,3 +7564,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 12:45:50 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
 29/12 12:45:50 INFO       (+0.3 r0.8 lessico) Kazakhstan adds mined Bitcoin to crypto reserve, minister says
 29/12 12:45:50 INFO    -> ATTENDI: trend orario non rialzista
+29/12 13:46:15 INFO    === btc_intermedio (BTC-EUR) ===
+29/12 13:46:15 INFO    Trend superiore (ONE_DAY): GIU
+29/12 13:46:15 INFO    Prezzo 45133.63 | medie 45636.20/45777.17 trend GIU | notizie +0.05 su 101 (64 nuove, 0 da Claude) | 0.4s
+29/12 13:46:15 INFO       (+0.8 r0.8 lessico) Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers - TradingView
+29/12 13:46:15 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
+29/12 13:46:15 INFO       (-0.3 r0.8 lessico) China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin mine
+29/12 13:46:15 INFO    -> ATTENDI: trend orario non rialzista

@@ -24860,3 +24860,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 13:31:08 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
 29/12 13:31:08 INFO       (+0.1 r0.9 claude) More XRP Fixes Coming? Ripple Engineer Reveals What's Next for XRP Ledger in 2027 - Cryptonews.net
 29/12 13:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 13:46:16 INFO    === xrp_veloce (XRP-EUR) ===
+29/12 13:46:16 INFO    Prezzo 0.7039 | medie 0.706278/0.708867 trend GIU | notizie -0.03 su 30 (21 nuove, 0 da Claude) | 0.3s
+29/12 13:46:16 INFO       (-0.8 r0.8 lessico) XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT
+29/12 13:46:16 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
+29/12 13:46:16 INFO       (+0.1 r0.9 claude) More XRP Fixes Coming? Ripple Engineer Reveals What's Next for XRP Ledger in 2027 - Cryptonews.net
+29/12 13:46:16 INFO    -> ATTENDI: trend 15 minuti non rialzista

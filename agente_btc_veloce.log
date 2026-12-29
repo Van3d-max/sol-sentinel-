@@ -25828,3 +25828,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 13:31:08 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
 29/12 13:31:08 INFO       (-0.3 r0.8 lessico) China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin mine
 29/12 13:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 13:46:15 INFO    === btc_veloce (BTC-EUR) ===
+29/12 13:46:15 INFO    Prezzo 45133.63 | medie 45243.02/45364.33 trend GIU | notizie +0.05 su 101 (64 nuove, 0 da Claude) | 0.3s
+29/12 13:46:15 INFO       (+0.8 r0.8 lessico) Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers - TradingView
+29/12 13:46:15 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
+29/12 13:46:15 INFO       (-0.3 r0.8 lessico) China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin mine
+29/12 13:46:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
