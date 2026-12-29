@@ -7444,3 +7444,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 22:01:20 INFO    Prezzo 0.7053 | medie 0.709715/0.718288 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
 29/12 22:01:20 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
 29/12 22:01:20 INFO    -> ATTENDI: trend orario non rialzista
+29/12 23:01:21 INFO    === xrp_intermedio (XRP-EUR) ===
+29/12 23:01:21 INFO    Trend superiore (ONE_DAY): GIU
+29/12 23:01:21 INFO    Prezzo 0.7071 | medie 0.70914/0.717476 trend GIU | notizie +0.05 su 32 (31 nuove, 0 da Claude) | 0.4s
+29/12 23:01:21 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+29/12 23:01:21 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
+29/12 23:01:21 INFO       (-1.0 r0.8 lessico) 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This 
+29/12 23:01:21 INFO    -> ATTENDI: trend orario non rialzista
