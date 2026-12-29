@@ -25588,3 +25588,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 03:31:06 INFO       (-0.5 r0.9 claude) Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock
 29/12 03:31:06 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
 29/12 03:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+29/12 03:45:47 INFO    === btc_veloce (BTC-EUR) ===
+29/12 03:45:47 INFO    Prezzo 46039.27 | medie 45841.43/45819.34 trend SU | notizie -0.12 su 103 (19 nuove, 0 da Claude) | 0.2s
+29/12 03:45:47 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
+29/12 03:45:47 INFO       (-0.6 r0.7 claude) Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill - Investing.com
+29/12 03:45:47 INFO       (+0.2 r0.8 lessico) Bitcoin Futures Bets Surge But Weak Network Activity Raises Questions About The Recovery - Stocktwits
+29/12 03:45:47 INFO    -> ATTENDI: notizie sotto la soglia (-0.12)
