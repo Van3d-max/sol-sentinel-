@@ -7585,3 +7585,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 15:45:55 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
 29/12 15:45:55 INFO       (-0.3 r0.8 lessico) Bitcoin Rebounds After Rapid Crash, but Past Recoveries Signal Risk of Retesting Lows - Yahoo Finance
 29/12 15:45:55 INFO    -> ATTENDI: trend orario non rialzista
+29/12 16:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+29/12 16:45:56 INFO    Trend superiore (ONE_DAY): GIU
+29/12 16:45:56 INFO    Prezzo 45243.27 | medie 45607.41/45701.69 trend GIU | notizie +0.05 su 95 (77 nuove, 0 da Claude) | 0.4s
+29/12 16:45:56 INFO       (+0.9 r0.8 lessico) Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January - TradingView
+29/12 16:45:56 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
+29/12 16:45:56 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
+29/12 16:45:56 INFO    -> ATTENDI: trend orario non rialzista

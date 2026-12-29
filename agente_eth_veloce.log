@@ -25702,3 +25702,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 16:31:15 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
 29/12 16:31:15 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape
 29/12 16:31:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 16:45:55 INFO    === eth_veloce (ETH-EUR) ===
+29/12 16:45:55 INFO    Prezzo 1448.25 | medie 1447.39/1449.15 trend GIU | notizie +0.08 su 73 (54 nuove, 0 da Claude) | 0.2s
+29/12 16:45:55 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Cryptonews
+29/12 16:45:55 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
+29/12 16:45:55 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape
+29/12 16:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
