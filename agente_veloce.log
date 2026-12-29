@@ -33322,3 +33322,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 20:15:52 INFO       (+0.4 r0.8 lessico) Solana Targets February 2027 for Post-Quantum Signatures on Mainnet - WEEX
 29/12 20:15:52 INFO       (+0.3 r0.8 lessico) Solana Onchain Card Payments Set Monthly Record Above $150M - Bitcoin Foundation
 29/12 20:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 20:31:26 INFO    === veloce (SOL-EUR) ===
+29/12 20:31:26 INFO    Prezzo 55.4300 | medie 55.4167/55.6243 trend GIU | notizie +0.15 su 38 (33 nuove, 0 da Claude) | 0.3s
+29/12 20:31:26 INFO       (+0.6 r0.8 lessico) Solana in 2026: Alpenglow, Wall Street Adoption and a Brutal Year for SOL - Bitcoin News
+29/12 20:31:26 INFO       (+0.5 r0.8 lessico) Solana activated its Alpenglow upgrade and expa... - Pluang
+29/12 20:31:26 INFO       (+0.4 r0.8 lessico) Solana Targets February 2027 for Post-Quantum Signatures on Mainnet - WEEX
+29/12 20:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
