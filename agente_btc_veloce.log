@@ -25924,3 +25924,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 17:31:12 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb - TradingView
 29/12 17:31:12 INFO       (+0.9 r0.8 lessico) Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January - TradingView
 29/12 17:31:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 17:46:14 INFO    === btc_veloce (BTC-EUR) ===
+29/12 17:46:14 INFO    Prezzo 45162.04 | medie 45188.96/45208.55 trend GIU | notizie +0.12 su 92 (81 nuove, 0 da Claude) | 0.6s
+29/12 17:46:14 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+29/12 17:46:14 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb - TradingView
+29/12 17:46:14 INFO       (+0.9 r0.8 lessico) Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January - TradingView
+29/12 17:46:14 INFO    -> ATTENDI: trend 15 minuti non rialzista

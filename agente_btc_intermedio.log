@@ -7592,3 +7592,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 16:45:56 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 29/12 16:45:56 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
 29/12 16:45:56 INFO    -> ATTENDI: trend orario non rialzista
+29/12 17:46:14 INFO    === btc_intermedio (BTC-EUR) ===
+29/12 17:46:15 INFO    Trend superiore (ONE_DAY): GIU
+29/12 17:46:15 INFO    Prezzo 45162.04 | medie 45591.86/45675.72 trend GIU | notizie +0.12 su 92 (81 nuove, 0 da Claude) | 0.4s
+29/12 17:46:15 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+29/12 17:46:15 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb - TradingView
+29/12 17:46:15 INFO       (+0.9 r0.8 lessico) Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January - TradingView
+29/12 17:46:15 INFO    -> ATTENDI: trend orario non rialzista
