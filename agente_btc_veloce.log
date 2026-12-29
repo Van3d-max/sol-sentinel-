@@ -25558,3 +25558,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 02:16:11 INFO       (-0.6 r0.7 claude) Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill - Investing.com
 29/12 02:16:11 INFO       (-0.6 r0.9 claude) Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tension
 29/12 02:16:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.20)
+29/12 02:31:08 INFO    === btc_veloce (BTC-EUR) ===
+29/12 02:31:08 INFO    Prezzo 45866.06 | medie 45842.99/45759.97 trend SU | notizie -0.13 su 23 (2 nuove, 0 da Claude) | 0.4s
+29/12 02:31:08 INFO       (+0.2 r0.8 lessico) Bitcoin rallies 6% as active addresses hit their lowest level since 2020
+29/12 02:31:08 INFO       (-0.5 r0.9 claude) Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock
+29/12 02:31:08 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
+29/12 02:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.13)

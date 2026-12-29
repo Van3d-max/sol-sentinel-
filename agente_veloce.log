@@ -32923,3 +32923,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 02:16:10 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
 29/12 02:16:10 INFO       (-0.2 r0.9 claude) Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit
 29/12 02:16:10 INFO    -> ATTENDI: obiettivo +1.19% sotto il minimo +2.20% (commissioni)
+29/12 02:31:06 INFO    === veloce (SOL-EUR) ===
+29/12 02:31:06 INFO    Prezzo 56.3200 | medie 56.0800/55.9333 trend SU | notizie +0.08 su 26 (3 nuove, 0 da Claude) | 0.4s
+29/12 02:31:06 INFO       (+0.5 r0.9 claude) Solana recorded a 30-day record of $21.87 billi... - Pluang
+29/12 02:31:06 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
+29/12 02:31:06 INFO       (-0.2 r0.9 claude) Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit
+29/12 02:31:06 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
