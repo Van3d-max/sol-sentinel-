@@ -24158,3 +24158,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 18:45:59 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 29 Dec at 12:45 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 29/12 18:45:59 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 11:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 29/12 18:45:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 19:01:24 INFO    === shib_veloce (SHIB-EUR) ===
+29/12 19:01:24 INFO    Prezzo 2.86e-06 | medie 2.85889e-06/2.86524e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+29/12 19:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista

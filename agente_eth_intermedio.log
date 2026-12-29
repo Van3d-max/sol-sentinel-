@@ -7624,3 +7624,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 18:01:22 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 18:01:22 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 29/12 18:01:22 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+29/12 19:01:21 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 19:01:21 INFO    Trend superiore (ONE_DAY): SU
+29/12 19:01:21 INFO    Prezzo 1440.77 | medie 1460.75/1459.34 trend SU | notizie +0.11 su 5 (3 nuove, 0 da Claude) | 0.3s
+29/12 19:01:21 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+29/12 19:01:21 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 19:01:21 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 19:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+29/12 19:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
