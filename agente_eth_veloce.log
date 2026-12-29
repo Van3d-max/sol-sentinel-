@@ -25366,3 +25366,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 02:31:07 INFO       (+0.4 r0.8 lessico) HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 - BigGo Finance
 29/12 02:31:07 INFO       (+0.3 r0.8 lessico) Ethereum launches orb-devnet-1 post-quantum testnet with 45,216 validators - Crypto Briefing
 29/12 02:31:08 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+29/12 02:45:49 INFO    === eth_veloce (ETH-EUR) ===
+29/12 02:45:50 INFO    Prezzo 1474.07 | medie 1472.58/1468.18 trend SU | notizie -0.01 su 67 (12 nuove, 0 da Claude) | 0.3s
+29/12 02:45:50 INFO       (+0.5 r0.8 lessico) Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive
+29/12 02:45:50 INFO       (+0.4 r0.8 lessico) HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 - BigGo Finance
+29/12 02:45:50 INFO       (+0.3 r0.8 lessico) Ethereum launches orb-devnet-1 post-quantum testnet with 45,216 validators - Crypto Briefing
+29/12 02:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
