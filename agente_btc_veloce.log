@@ -25972,3 +25972,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 19:31:10 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 29/12 19:31:10 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack - TradingView
 29/12 19:31:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 19:45:52 INFO    === btc_veloce (BTC-EUR) ===
+29/12 19:45:52 INFO    Prezzo 44949.77 | medie 45042.33/45131.02 trend GIU | notizie +0.09 su 97 (91 nuove, 0 da Claude) | 0.6s
+29/12 19:45:52 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
+29/12 19:45:52 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+29/12 19:45:52 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack - TradingView
+29/12 19:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
