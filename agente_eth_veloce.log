@@ -25588,3 +25588,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 11:45:52 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
 29/12 11:45:52 INFO       (+0.3 r0.6 lessico) Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT
 29/12 11:45:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 12:01:25 INFO    === eth_veloce (ETH-EUR) ===
+29/12 12:01:25 INFO    Prezzo 1448.47 | medie 1452.80/1458.49 trend GIU | notizie +0.13 su 61 (29 nuove, 0 da Claude) | 0.3s
+29/12 12:01:25 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 12:01:25 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
+29/12 12:01:25 INFO       (+0.3 r0.6 lessico) Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT
+29/12 12:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -6436,3 +6436,9 @@
 29/12 11:01:26 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
 29/12 11:01:26 INFO       (-0.6 r0.9 claude) Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash
 29/12 11:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 12:01:26 INFO    === btc_lento (BTC-EUR) ===
+29/12 12:01:27 INFO    Prezzo 45167.79 | medie 44907.71/45331.91 trend GIU | notizie -0.02 su 114 (53 nuove, 0 da Claude) | 0.2s
+29/12 12:01:27 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
+29/12 12:01:27 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
+29/12 12:01:27 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+29/12 12:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista

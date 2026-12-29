@@ -6470,3 +6470,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 11:01:25 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 11:01:25 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
 29/12 11:01:25 INFO    -> TIENI: trend su, notizie -0.08, stop 1236.82
+29/12 12:01:26 INFO    === eth_lento (ETH-EUR) ===
+29/12 12:01:26 INFO    Prezzo 1448.47 | medie 1453.52/1400.53 trend SU | notizie +0.05 su 70 (29 nuove, 0 da Claude) | 0.1s
+29/12 12:01:26 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 12:01:26 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
+29/12 12:01:26 INFO       (-0.3 r0.8 lessico) Ethereum Price Is Back Within $50 of Where a $327 Crash Began - TradingView
+29/12 12:01:26 INFO    -> TIENI: trend su, notizie +0.05, stop 1236.82

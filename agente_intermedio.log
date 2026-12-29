@@ -7385,3 +7385,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 11:01:24 INFO    Trend superiore (ONE_DAY): GIU
 29/12 11:01:24 INFO    Prezzo 55.5900 | medie 55.8445/55.8530 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 29/12 11:01:24 INFO    -> ATTENDI: trend orario non rialzista
+29/12 12:01:24 INFO    === intermedio (SOL-EUR) ===
+29/12 12:01:24 INFO    Trend superiore (ONE_DAY): GIU
+29/12 12:01:24 INFO    Prezzo 55.6500 | medie 55.8740/55.8400 trend SU | notizie +0.06 su 26 (17 nuove, 0 da Claude) | 0.3s
+29/12 12:01:24 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
+29/12 12:01:24 INFO       (+0.3 r0.8 lessico) Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion - BigGo Finance
+29/12 12:01:24 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
+29/12 12:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
