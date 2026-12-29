@@ -25750,3 +25750,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 18:31:17 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - Cryptonews.net
 29/12 18:31:17 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Yahoo Tech
 29/12 18:31:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 18:45:55 INFO    === eth_veloce (ETH-EUR) ===
+29/12 18:45:55 INFO    Prezzo 1439.23 | medie 1444.59/1446.63 trend GIU | notizie +0.13 su 73 (57 nuove, 0 da Claude) | 0.4s
+29/12 18:45:55 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
+29/12 18:45:55 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - Cryptonews.net
+29/12 18:45:55 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Yahoo Tech
+29/12 18:45:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
