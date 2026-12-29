@@ -25354,3 +25354,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 02:01:36 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
 29/12 02:01:36 INFO       (-0.5 r0.9 claude) Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa
 29/12 02:01:36 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+29/12 02:16:11 INFO    === eth_veloce (ETH-EUR) ===
+29/12 02:16:11 INFO    Prezzo 1467.36 | medie 1472.25/1466.94 trend SU | notizie -0.04 su 64 (9 nuove, 0 da Claude) | 0.2s
+29/12 02:16:11 INFO       (+0.5 r0.8 lessico) Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive
+29/12 02:16:11 INFO       (+0.3 r0.8 lessico) Ethereum launches orb-devnet-1 post-quantum testnet with 45,216 validators - Crypto Briefing
+29/12 02:16:11 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 02:16:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
