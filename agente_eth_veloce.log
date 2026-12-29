@@ -25552,3 +25552,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 10:15:58 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 10:15:58 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
 29/12 10:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 10:31:11 INFO    === eth_veloce (ETH-EUR) ===
+29/12 10:31:11 INFO    Prezzo 1457.51 | medie 1460.17/1466.32 trend GIU | notizie +0.03 su 62 (26 nuove, 0 da Claude) | 0.2s
+29/12 10:31:11 INFO       (+0.5 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,570 ETH holds above the 7-day average as ETF inflows return and derivative
+29/12 10:31:11 INFO       (+0.4 r0.6 lessico) BitMine Buys Back $27M of Stock, Holds 5% of ETH Supply - FinanceFeeds
+29/12 10:31:11 INFO       (-0.3 r0.8 lessico) Ethereum Price Is Back Within $50 of Where a $327 Crash Began - TradingView
+29/12 10:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
