@@ -7522,3 +7522,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 06:45:52 INFO       (+0.3 r0.8 lessico) Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone - Crypto News
 29/12 06:45:52 INFO       (+0.3 r0.8 lessico) Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk
 29/12 06:45:52 INFO    -> ATTENDI: trend orario non rialzista
+29/12 07:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+29/12 07:45:52 INFO    Trend superiore (ONE_DAY): GIU
+29/12 07:45:52 INFO    Prezzo 45548.14 | medie 45630.99/45887.43 trend GIU | notizie +0.01 su 102 (31 nuove, 0 da Claude) | 0.4s
+29/12 07:45:52 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
+29/12 07:45:52 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
+29/12 07:45:52 INFO       (+0.3 r0.8 lessico) Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone - Crypto News
+29/12 07:45:52 INFO    -> ATTENDI: trend orario non rialzista
