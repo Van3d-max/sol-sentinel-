@@ -7536,3 +7536,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 08:45:51 INFO       (+0.4 r0.8 lessico) Key facts: Strategy sells shares, buys STRC; pauses Bitcoin buys; reserve pays dividends - TradingView
 29/12 08:45:51 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
 29/12 08:45:51 INFO    -> ATTENDI: trend orario non rialzista
+29/12 09:46:05 INFO    === btc_intermedio (BTC-EUR) ===
+29/12 09:46:06 INFO    Trend superiore (ONE_DAY): GIU
+29/12 09:46:06 INFO    Prezzo 45584.92 | medie 45669.29/45866.84 trend GIU | notizie +0.12 su 99 (38 nuove, 0 da Claude) | 0.2s
+29/12 09:46:06 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+29/12 09:46:06 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - TradingView
+29/12 09:46:06 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
+29/12 09:46:06 INFO    -> ATTENDI: trend orario non rialzista
