@@ -6382,3 +6382,9 @@
 29/12 02:01:37 INFO       (-0.6 r0.9 claude) Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tension
 29/12 02:01:37 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
 29/12 02:01:37 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 03:01:25 INFO    === btc_lento (BTC-EUR) ===
+29/12 03:01:25 INFO    Prezzo 45768.55 | medie 44907.71/45331.91 trend GIU | notizie -0.23 su 115 (14 nuove, 0 da Claude) | 0.2s
+29/12 03:01:25 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
+29/12 03:01:25 INFO       (-0.6 r0.9 claude) Michael Saylor’s Strategy Pauses Bitcoin Buying - The Information
+29/12 03:01:25 INFO       (-0.6 r0.7 claude) Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill - Investing.com
+29/12 03:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

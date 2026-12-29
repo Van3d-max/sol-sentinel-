@@ -7508,3 +7508,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 02:01:36 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
 29/12 02:01:36 INFO       (-0.5 r0.9 claude) Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa
 29/12 02:01:36 INFO    -> ATTENDI: trend orario non rialzista
+29/12 03:01:23 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 03:01:24 INFO    Trend superiore (ONE_DAY): SU
+29/12 03:01:24 INFO    Prezzo 1475.35 | medie 1449.49/1467.71 trend GIU | notizie -0.14 su 3 (1 nuove, 0 da Claude) | 0.3s
+29/12 03:01:24 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 03:01:24 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 03:01:24 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+29/12 03:01:24 INFO    -> ATTENDI: trend orario non rialzista

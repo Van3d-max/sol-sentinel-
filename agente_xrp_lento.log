@@ -6209,3 +6209,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 02:01:39 INFO    Prezzo 0.7204 | medie 0.73669/0.74234 trend GIU | notizie +0.17 su 1 (0 nuove, 0 da Claude) | 0.1s
 29/12 02:01:39 INFO       (+0.3 r0.9 claude) Bitwise accounted for 99% of the XRP five ETFs added over Christmas week
 29/12 02:01:39 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 03:01:26 INFO    === xrp_lento (XRP-EUR) ===
+29/12 03:01:26 INFO    Prezzo 0.7196 | medie 0.73669/0.74234 trend GIU | notizie -0.06 su 53 (4 nuove, 0 da Claude) | 0.1s
+29/12 03:01:26 INFO       (-0.5 r1.0 claude) XRP Price Prediction: Bears Test Crucial Triangle Support as Whale Transactions Plunge 73% - Cryptonews.net
+29/12 03:01:26 INFO       (+0.4 r1.0 claude) XRP ETF Price Forecast — XRP ($8.52), XRPI, XRPR $10 Upside Target on XRPI 1-for-10 Split and $4.4M Inflow - T
+29/12 03:01:26 INFO       (-0.6 r1.0 claude) XRP Price Prediction: Confirmed Liquidity Sweep Sets Stage for a Drop to $0.70 - Yahoo Finance
+29/12 03:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista

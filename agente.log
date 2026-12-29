@@ -8430,3 +8430,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 02:01:35 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
 29/12 02:01:35 INFO       (+0.5 r0.8 claude) Solana Stablecoin Borrowing Hits Record $21.87B in 30 Days - Cryptonews.net
 29/12 02:01:35 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 03:01:23 INFO    === lenta (SOL-EUR) ===
+29/12 03:01:23 INFO    Prezzo 56.2500 | medie 56.0770/56.3337 trend GIU | notizie +0.08 su 32 (6 nuove, 0 da Claude) | 0.1s
+29/12 03:01:23 INFO       (+0.5 r0.9 claude) Solana recorded a 30-day record of $21.87 billi... - Pluang
+29/12 03:01:23 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
+29/12 03:01:23 INFO       (+0.5 r0.8 claude) Solana Stablecoin Borrowing Hits Record $21.87B in 30 Days - Cryptonews.net
+29/12 03:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista
