@@ -25912,3 +25912,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 17:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 29/12 17:01:25 INFO       (+0.4 r0.6 lessico) Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card
 29/12 17:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 17:15:53 INFO    === btc_veloce (BTC-EUR) ===
+29/12 17:15:53 INFO    Prezzo 45195.85 | medie 45169.23/45213.98 trend GIU | notizie +0.12 su 96 (81 nuove, 0 da Claude) | 0.2s
+29/12 17:15:53 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+29/12 17:15:53 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb - TradingView
+29/12 17:15:53 INFO       (+0.9 r0.8 lessico) Bitcoin Extends $449 Million ETF Inflow Streak Ahead of ‘Evergreen’ January - TradingView
+29/12 17:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
