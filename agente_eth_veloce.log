@@ -25798,3 +25798,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 20:31:27 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
 29/12 20:31:27 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - Cryptonews.net
 29/12 20:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 20:45:53 INFO    === eth_veloce (ETH-EUR) ===
+29/12 20:45:54 INFO    Prezzo 1443.37 | medie 1440.06/1443.07 trend GIU | notizie +0.14 su 70 (63 nuove, 0 da Claude) | 0.3s
+29/12 20:45:54 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+29/12 20:45:54 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
+29/12 20:45:54 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+29/12 20:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
