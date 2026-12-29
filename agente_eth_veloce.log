@@ -25606,3 +25606,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:31:06 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
 29/12 12:31:06 INFO       (-0.4 r0.3 lessico) Strategy and BitMine Halt Bitcoin and Ethereum Buying, Shift $270M Into Own Stocks - CoinCodex
 29/12 12:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 12:45:50 INFO    === eth_veloce (ETH-EUR) ===
+29/12 12:45:50 INFO    Prezzo 1449.09 | medie 1450.09/1455.52 trend GIU | notizie +0.09 su 64 (32 nuove, 0 da Claude) | 0.1s
+29/12 12:45:50 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 12:45:50 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
+29/12 12:45:50 INFO       (-0.4 r0.3 lessico) Strategy and BitMine Halt Bitcoin and Ethereum Buying, Shift $270M Into Own Stocks - CoinCodex
+29/12 12:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
