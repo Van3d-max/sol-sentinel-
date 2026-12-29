@@ -25546,3 +25546,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 10:01:24 INFO       (+0.4 r0.6 lessico) BitMine Buys Back $27M of Stock, Holds 5% of ETH Supply - FinanceFeeds
 29/12 10:01:24 INFO       (-0.3 r0.8 lessico) Ethereum Price Is Back Within $50 of Where a $327 Crash Began - TradingView
 29/12 10:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 10:15:58 INFO    === eth_veloce (ETH-EUR) ===
+29/12 10:15:58 INFO    Prezzo 1457.04 | medie 1459.90/1467.50 trend GIU | notizie -0.03 su 4 (2 nuove, 0 da Claude) | 0.2s
+29/12 10:15:58 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 10:15:58 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 10:15:58 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+29/12 10:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
