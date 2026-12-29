@@ -25960,3 +25960,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 19:01:22 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
 29/12 19:01:22 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 29/12 19:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 19:16:03 INFO    === btc_veloce (BTC-EUR) ===
+29/12 19:16:03 INFO    Prezzo 45063.22 | medie 45109.17/45156.61 trend GIU | notizie +0.10 su 95 (87 nuove, 0 da Claude) | 0.2s
+29/12 19:16:03 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
+29/12 19:16:03 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb - Cryptonews.net
+29/12 19:16:03 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+29/12 19:16:03 INFO    -> ATTENDI: trend 15 minuti non rialzista

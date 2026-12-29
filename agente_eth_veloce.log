@@ -25762,3 +25762,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 19:01:21 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
 29/12 19:01:21 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 19:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 19:16:02 INFO    === eth_veloce (ETH-EUR) ===
+29/12 19:16:02 INFO    Prezzo 1440.53 | medie 1442.87/1445.85 trend GIU | notizie +0.17 su 71 (58 nuove, 0 da Claude) | 0.3s
+29/12 19:16:02 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+29/12 19:16:02 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
+29/12 19:16:02 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - Cryptonews.net
+29/12 19:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
