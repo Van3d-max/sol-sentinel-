@@ -6428,3 +6428,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 04:01:22 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 04:01:22 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
 29/12 04:01:22 INFO    -> TIENI: trend su, notizie -0.14, stop 1236.82
+29/12 05:01:20 INFO    === eth_lento (ETH-EUR) ===
+29/12 05:01:20 INFO    Prezzo 1477.98 | medie 1453.52/1400.53 trend SU | notizie -0.01 su 73 (18 nuove, 0 da Claude) | 0.1s
+29/12 05:01:20 INFO       (+0.5 r0.8 lessico) Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive
+29/12 05:01:20 INFO       (-0.5 r1.0 claude) Ethereum staking posts its biggest 30-day drop since May as Binance’s ETH balance grows - PrimeXBT
+29/12 05:01:20 INFO       (+0.4 r0.8 lessico) HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 - BigGo Finance
+29/12 05:01:20 INFO    -> TIENI: trend su, notizie -0.01, stop 1236.82

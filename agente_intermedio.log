@@ -7342,3 +7342,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 04:01:20 INFO    Prezzo 56.4100 | medie 55.4670/55.8478 trend GIU | notizie -0.05 su 1 (0 nuove, 0 da Claude) | 0.5s
 29/12 04:01:20 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
 29/12 04:01:20 INFO    -> ATTENDI: trend orario non rialzista
+29/12 05:01:18 INFO    === intermedio (SOL-EUR) ===
+29/12 05:01:18 INFO    Trend superiore (ONE_DAY): GIU
+29/12 05:01:18 INFO    Prezzo 56.3100 | medie 55.5410/55.8630 trend GIU | notizie +0.03 su 27 (6 nuove, 0 da Claude) | 0.4s
+29/12 05:01:18 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
+29/12 05:01:18 INFO       (-0.2 r0.9 claude) Coinbase Reports Three Solana Deposit, Withdrawal Delays Over Christmas Holiday - bloomingbit
+29/12 05:01:18 INFO       (-0.2 r0.9 claude) Coinbase closes third Solana transfer alert since Christmas Day
+29/12 05:01:18 INFO    -> ATTENDI: trend orario non rialzista
