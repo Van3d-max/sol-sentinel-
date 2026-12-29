@@ -25672,3 +25672,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:15:55 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
 29/12 15:15:55 INFO       (+0.6 r0.3 lessico) $449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction - Cryptonews.net
 29/12 15:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 15:31:24 INFO    === eth_veloce (ETH-EUR) ===
+29/12 15:31:24 INFO    Prezzo 1445.82 | medie 1449.70/1450.51 trend GIU | notizie -0.01 su 4 (2 nuove, 0 da Claude) | 0.2s
+29/12 15:31:24 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 15:31:24 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 15:31:24 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+29/12 15:31:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
