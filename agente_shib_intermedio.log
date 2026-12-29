@@ -7169,3 +7169,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:01:29 INFO    Trend superiore (ONE_DAY): GIU
 29/12 12:01:29 INFO    Prezzo 2.88e-06 | medie 2.87e-06/2.9068e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 29/12 12:01:29 INFO    -> ATTENDI: trend orario non rialzista
+29/12 13:01:26 INFO    === shib_intermedio (SHIB-EUR) ===
+29/12 13:01:26 INFO    Trend superiore (ONE_DAY): GIU
+29/12 13:01:26 INFO    Prezzo 2.88e-06 | medie 2.871e-06/2.9056e-06 trend GIU | notizie -0.00 su 8 (6 nuove, 0 da Claude) | 0.3s
+29/12 13:01:26 INFO       (-0.6 r1.0 claude) Shiba Inu (SHIB) Bulls Walk Into 4 Sell Walls as Almost 85 Trillion Tokens Sit on Exchanges - TradingView
+29/12 13:01:26 INFO       (+0.1 r1.0 claude) Prediction: Could 500 Million Shiba Inu Eventually Become a $50,000 Holding? - 24/7 Wall St.
+29/12 13:01:26 INFO       (-0.3 r0.9 claude) Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown - Bitcoin Foundation
+29/12 13:01:26 INFO    -> ATTENDI: trend orario non rialzista

@@ -7578,3 +7578,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:01:26 INFO       (+0.5 r0.6 lessico) Lido Sets Jan. 11 DAO Vote on Post-Quantum Validator Keys Ahead of Ethereum's Izar Upgrade - BigGo Finance
 29/12 12:01:26 INFO       (+0.3 r0.6 lessico) Buterin backs an earlier quantum-resistant switch for Ethereum’s consensus layer - PrimeXBT
 29/12 12:01:26 INFO    -> ATTENDI: trend orario non rialzista
+29/12 13:01:23 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 13:01:23 INFO    Trend superiore (ONE_DAY): SU
+29/12 13:01:23 INFO    Prezzo 1450.38 | medie 1462.28/1464.43 trend GIU | notizie -0.02 su 4 (2 nuove, 0 da Claude) | 0.3s
+29/12 13:01:23 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 13:01:23 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 13:01:23 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+29/12 13:01:23 INFO    -> ATTENDI: trend orario non rialzista

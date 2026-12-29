@@ -8482,3 +8482,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:01:24 INFO       (+0.3 r0.8 lessico) Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion - BigGo Finance
 29/12 12:01:24 INFO       (+0.4 r0.9 claude) Solana Price Forecast — SOL-USD ($59.45) $66 Upside Target on Faster Disinflation and $832M ETF Base - Trading
 29/12 12:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 13:01:22 INFO    === lenta (SOL-EUR) ===
+29/12 13:01:22 INFO    Prezzo 55.7600 | medie 56.0770/56.3337 trend GIU | notizie +0.06 su 40 (20 nuove, 0 da Claude) | 0.1s
+29/12 13:01:22 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
+29/12 13:01:22 INFO       (+0.3 r0.8 lessico) Tokenized Shares on the Solana Crypto Network have Surpassed 2.4 Million Holders - Cointribune
+29/12 13:01:22 INFO       (+0.3 r0.8 lessico) Solana Captures 92% of Stablecoin Lending as Monthly Volume Hits Record $21.87 Billion - BigGo Finance
+29/12 13:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista

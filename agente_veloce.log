@@ -33155,3 +33155,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 12:45:50 INFO       (+0.3 r0.8 lessico) Tokenized Shares on the Solana Crypto Network have Surpassed 2.4 Million Holders - Cointribune
 29/12 12:45:50 INFO       (-0.1 r0.8 lessico) Solana Fees Drop $22,560 While Burn Rises in Week Ending December 28 - KuCoin
 29/12 12:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 13:01:21 INFO    === veloce (SOL-EUR) ===
+29/12 13:01:21 INFO    Prezzo 55.7600 | medie 55.7211/55.8738 trend GIU | notizie +0.04 su 27 (20 nuove, 0 da Claude) | 0.2s
+29/12 13:01:21 INFO       (+0.3 r0.8 lessico) Solana captures over 90% of stablecoin borrowing as 30-day volume hits record $21.87 billion - Cryptonews.net
+29/12 13:01:21 INFO       (+0.3 r0.8 lessico) Tokenized Shares on the Solana Crypto Network have Surpassed 2.4 Million Holders - Cointribune
+29/12 13:01:21 INFO       (-0.1 r0.8 lessico) Solana Fees Drop $22,560 While Burn Rises in Week Ending December 28 - KuCoin
+29/12 13:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
