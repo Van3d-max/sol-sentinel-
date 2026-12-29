@@ -24071,3 +24071,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:01:28 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 10:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 29/12 15:01:28 INFO       (+0.0 r0.8 lessico) Shiba Inu (SHIB) Founder Ryoshi's Four Letters Locked Onto Shibarium Forever - Cryptonews.net
 29/12 15:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 15:15:57 INFO    === shib_veloce (SHIB-EUR) ===
+29/12 15:15:57 INFO    Prezzo 2.86e-06 | medie 2.87444e-06/2.88714e-06 trend GIU | notizie +0.00 su 7 (5 nuove, 0 da Claude) | 0.2s
+29/12 15:15:57 INFO       (+0.1 r1.0 claude) Prediction: Could 500 Million Shiba Inu Eventually Become a $50,000 Holding? - 24/7 Wall St.
+29/12 15:15:57 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 10:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+29/12 15:15:57 INFO       (+0.0 r0.8 lessico) Shiba Inu (SHIB) Founder Ryoshi's Four Letters Locked Onto Shibarium Forever - Cryptonews.net
+29/12 15:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista

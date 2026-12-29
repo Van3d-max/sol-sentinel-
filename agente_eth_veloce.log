@@ -25666,3 +25666,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:01:24 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
 29/12 15:01:24 INFO       (+0.6 r0.3 lessico) $449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction - Cryptonews.net
 29/12 15:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 15:15:55 INFO    === eth_veloce (ETH-EUR) ===
+29/12 15:15:55 INFO    Prezzo 1446.71 | medie 1450.08/1450.94 trend GIU | notizie +0.09 su 68 (43 nuove, 0 da Claude) | 0.2s
+29/12 15:15:55 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
+29/12 15:15:55 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 15:15:55 INFO       (+0.6 r0.3 lessico) $449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction - Cryptonews.net
+29/12 15:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
