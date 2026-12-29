@@ -25708,3 +25708,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 08:31:26 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
 29/12 08:31:26 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
 29/12 08:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 08:45:50 INFO    === btc_veloce (BTC-EUR) ===
+29/12 08:45:51 INFO    Prezzo 45702.61 | medie 45664.14/45873.97 trend GIU | notizie +0.09 su 101 (35 nuove, 0 da Claude) | 0.1s
+29/12 08:45:51 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+29/12 08:45:51 INFO       (+0.4 r0.8 lessico) Key facts: Strategy sells shares, buys STRC; pauses Bitcoin buys; reserve pays dividends - TradingView
+29/12 08:45:51 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
+29/12 08:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
