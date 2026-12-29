@@ -6430,3 +6430,9 @@
 29/12 10:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
 29/12 10:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - TradingView
 29/12 10:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 11:01:26 INFO    === btc_lento (BTC-EUR) ===
+29/12 11:01:26 INFO    Prezzo 45160.94 | medie 44907.71/45331.91 trend GIU | notizie -0.06 su 27 (6 nuove, 0 da Claude) | 0.1s
+29/12 11:01:26 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+29/12 11:01:26 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
+29/12 11:01:26 INFO       (-0.6 r0.9 claude) Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash
+29/12 11:01:26 INFO    -> ATTENDI: trend giornaliero non rialzista
