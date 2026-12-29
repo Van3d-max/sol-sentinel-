@@ -6412,3 +6412,9 @@
 29/12 07:01:24 INFO       (-0.6 r0.9 claude) Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash
 29/12 07:01:24 INFO       (-0.7 r0.9 claude) Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Mov
 29/12 07:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 08:01:44 INFO    === btc_lento (BTC-EUR) ===
+29/12 08:01:44 INFO    Prezzo 45474.99 | medie 44907.71/45331.91 trend GIU | notizie -0.12 su 110 (31 nuove, 0 da Claude) | 0.2s
+29/12 08:01:44 INFO       (+0.9 r0.8 lessico) Bitcoin Price Eyes $50,000 Breakout as $371 Million in ETF Inflows Revive Bullish Hopes - Coinpedia
+29/12 08:01:44 INFO       (-0.8 r1.0 claude) Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows - FXStreet
+29/12 08:01:44 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
+29/12 08:01:44 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -7543,3 +7543,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 07:01:23 INFO       (+0.4 r0.8 lessico) HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 - BigGo Finance
 29/12 07:01:23 INFO       (+0.3 r0.8 lessico) ETH2030 launches formally verified Ethereum execution client - grafa.com
 29/12 07:01:23 INFO    -> ATTENDI: trend orario non rialzista
+29/12 08:01:43 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 08:01:43 INFO    Trend superiore (ONE_DAY): SU
+29/12 08:01:43 INFO    Prezzo 1455.93 | medie 1459.50/1467.72 trend GIU | notizie +0.05 su 63 (21 nuove, 0 da Claude) | 0.4s
+29/12 08:01:43 INFO       (+0.5 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,570 ETH holds above the 7-day average as ETF inflows return and derivative
+29/12 08:01:43 INFO       (+0.5 r0.8 lessico) Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive
+29/12 08:01:43 INFO       (+0.4 r0.8 lessico) HPP Announces Shutdown of Ethereum L2 Mainnet, Full Migration to Base in February 2027 - BigGo Finance
+29/12 08:01:43 INFO    -> ATTENDI: trend orario non rialzista
