@@ -7608,3 +7608,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:58:48 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
 29/12 15:58:48 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 29/12 15:58:48 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+29/12 17:01:24 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 17:01:24 INFO    Trend superiore (ONE_DAY): SU
+29/12 17:01:24 INFO    Prezzo 1449.89 | medie 1462.47/1461.38 trend SU | notizie +0.10 su 74 (55 nuove, 0 da Claude) | 0.4s
+29/12 17:01:24 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - Cryptonews.net
+29/12 17:01:24 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Yahoo Tech
+29/12 17:01:24 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Cryptonews
+29/12 17:01:24 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+29/12 17:01:24 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

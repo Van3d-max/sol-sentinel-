@@ -25906,3 +25906,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 16:45:56 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 29/12 16:45:56 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
 29/12 16:45:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 17:01:25 INFO    === btc_veloce (BTC-EUR) ===
+29/12 17:01:25 INFO    Prezzo 45271.80 | medie 45182.84/45211.85 trend GIU | notizie +0.22 su 23 (19 nuove, 0 da Claude) | 0.2s
+29/12 17:01:25 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+29/12 17:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
+29/12 17:01:25 INFO       (+0.4 r0.6 lessico) Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card
+29/12 17:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
