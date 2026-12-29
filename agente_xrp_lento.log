@@ -6201,3 +6201,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 00:01:29 INFO       (-0.7 r0.9 claude) XRP Falls 5.4% as Risk-Off Selling Hits It Harder Than Bitcoin and Ethereum - PrimeXBT
 29/12 00:01:29 INFO       (-0.6 r1.0 claude) XRP Binance Deposits Hit 2026 High as Exchange Data Signals Selling Pressure - Coinpedia
 29/12 00:01:29 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 01:01:19 INFO    === xrp_lento (XRP-EUR) ===
+29/12 01:01:19 INFO    Prezzo 0.7193 | medie 0.73669/0.74234 trend GIU | notizie +0.18 su 1 (0 nuove, 0 da Claude) | 0.1s
+29/12 01:01:19 INFO       (+0.3 r0.9 claude) Bitwise accounted for 99% of the XRP five ETFs added over Christmas week
+29/12 01:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

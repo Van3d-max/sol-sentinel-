@@ -6404,3 +6404,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 00:01:27 INFO       (-0.5 r1.0 claude) Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? - TradingView
 29/12 00:01:27 INFO       (-0.5 r0.9 claude) Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa
 29/12 00:01:27 INFO    -> TIENI: trend su, notizie -0.05, stop 1236.82
+29/12 01:01:17 INFO    === eth_lento (ETH-EUR) ===
+29/12 01:01:17 INFO    Prezzo 1469.77 | medie 1453.52/1400.53 trend SU | notizie -0.06 su 73 (4 nuove, 0 da Claude) | 0.2s
+29/12 01:01:17 INFO       (-0.5 r1.0 claude) Ethereum staking posts its biggest 30-day drop since May as Binance’s ETH balance grows - PrimeXBT
+29/12 01:01:17 INFO       (-0.5 r1.0 claude) Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? - TradingView
+29/12 01:01:17 INFO       (-0.5 r0.9 claude) Ethereum Declines As US Strike In Cuba Halts Momentum - MarketForces Africa
+29/12 01:01:17 INFO    -> TIENI: trend su, notizie -0.06, stop 1236.82
