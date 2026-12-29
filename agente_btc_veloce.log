@@ -25816,3 +25816,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 13:01:24 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
 29/12 13:01:24 INFO       (-0.3 r0.8 lessico) Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6% - Cryptonews.net
 29/12 13:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 13:15:58 INFO    === btc_veloce (BTC-EUR) ===
+29/12 13:15:58 INFO    Prezzo 45283.90 | medie 45244.46/45395.40 trend GIU | notizie +0.07 su 102 (60 nuove, 0 da Claude) | 0.3s
+29/12 13:15:58 INFO       (+0.8 r0.8 lessico) Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers - TradingView
+29/12 13:15:58 INFO       (+1.0 r0.8 lessico) Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) - Seeking Alpha
+29/12 13:15:58 INFO       (+0.3 r0.8 lessico) Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve
+29/12 13:15:58 INFO    -> ATTENDI: trend 15 minuti non rialzista

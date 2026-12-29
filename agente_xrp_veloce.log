@@ -24850,3 +24850,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 13:01:24 INFO    Prezzo 0.7057 | medie 0.706533/0.709776 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
 29/12 13:01:24 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
 29/12 13:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 13:15:59 INFO    === xrp_veloce (XRP-EUR) ===
+29/12 13:15:59 INFO    Prezzo 0.7062 | medie 0.706578/0.709519 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
+29/12 13:15:59 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
+29/12 13:15:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
