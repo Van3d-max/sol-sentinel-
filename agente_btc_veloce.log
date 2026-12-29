@@ -25720,3 +25720,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 09:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - TradingView
 29/12 09:01:25 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
 29/12 09:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 09:15:56 INFO    === btc_veloce (BTC-EUR) ===
+29/12 09:15:56 INFO    Prezzo 45668.40 | medie 45605.38/45834.30 trend GIU | notizie +0.13 su 99 (36 nuove, 0 da Claude) | 0.3s
+29/12 09:15:56 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+29/12 09:15:56 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows - TradingView
+29/12 09:15:56 INFO       (+0.5 r0.8 lessico) Bitcoin's quantum upgrade needs wallet rules, and now it has a draft - CoinDesk
+29/12 09:15:57 INFO    -> ATTENDI: trend 15 minuti non rialzista

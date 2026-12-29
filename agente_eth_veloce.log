@@ -25522,3 +25522,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 09:01:25 INFO       (-0.3 r0.8 lessico) Ethereum Price Is Back Within $50 of Where a $327 Crash Began - TradingView
 29/12 09:01:25 INFO       (+0.5 r0.8 lessico) Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive
 29/12 09:01:25 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 09:15:55 INFO    === eth_veloce (ETH-EUR) ===
+29/12 09:15:55 INFO    Prezzo 1461.54 | medie 1462.25/1471.82 trend GIU | notizie +0.01 su 63 (26 nuove, 0 da Claude) | 0.4s
+29/12 09:15:55 INFO       (+0.5 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,570 ETH holds above the 7-day average as ETF inflows return and derivative
+29/12 09:15:55 INFO       (-0.3 r0.8 lessico) Ethereum Price Is Back Within $50 of Where a $327 Crash Began - TradingView
+29/12 09:15:55 INFO       (+0.5 r0.8 lessico) Ethereum's 2027 security upgrade: safer signatures first, faster transactions later - investingLive
+29/12 09:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
