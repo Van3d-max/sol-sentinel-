@@ -7600,3 +7600,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:01:25 INFO       (+0.6 r0.3 lessico) $449.4 Million Inflows into Bitcoin ETFs in Three Trading Days, Ethereum Changes Direction - Cryptonews.net
 29/12 15:01:25 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 29/12 15:01:25 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+29/12 15:58:48 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 15:58:48 INFO    Trend superiore (ONE_DAY): SU
+29/12 15:58:48 INFO    Prezzo 1447.60 | medie 1462.98/1462.87 trend SU | notizie +0.10 su 68 (47 nuove, 0 da Claude) | 0.2s
+29/12 15:58:48 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
+29/12 15:58:48 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape
+29/12 15:58:48 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 15:58:48 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+29/12 15:58:48 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
