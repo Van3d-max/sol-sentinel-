@@ -24185,3 +24185,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 20:01:24 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 29 Dec at 12:45 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 29/12 20:01:24 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 11:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 29/12 20:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 20:15:54 INFO    === shib_veloce (SHIB-EUR) ===
+29/12 20:15:55 INFO    Prezzo 2.86e-06 | medie 2.85222e-06/2.8581e-06 trend GIU | notizie +0.00 su 9 (8 nuove, 0 da Claude) | 0.3s
+29/12 20:15:55 INFO       (+0.1 r1.0 claude) Prediction: Could 500 Million Shiba Inu Eventually Become a $50,000 Holding? - 24/7 Wall St.
+29/12 20:15:55 INFO       (+0.0 r0.8 lessico) Has Holding Shiba Inu for Three Years Ever Been Enough to Make a Profit? - 24/7 Wall St.
+29/12 20:15:55 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 29 Dec at 12:45 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+29/12 20:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
