@@ -6422,3 +6422,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 03:01:24 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 03:01:24 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
 29/12 03:01:24 INFO    -> TIENI: trend su, notizie -0.14, stop 1236.82
+29/12 04:01:22 INFO    === eth_lento (ETH-EUR) ===
+29/12 04:01:22 INFO    Prezzo 1481.36 | medie 1453.52/1400.53 trend SU | notizie -0.14 su 4 (1 nuove, 0 da Claude) | 0.2s
+29/12 04:01:22 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 04:01:22 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 04:01:22 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+29/12 04:01:22 INFO    -> TIENI: trend su, notizie -0.14, stop 1236.82

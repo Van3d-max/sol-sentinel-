@@ -23825,3 +23825,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 03:45:49 INFO       (-0.6 r1.0 claude) Shiba Inu (SHIB) Bulls Walk Into 4 Sell Walls as Almost 85 Trillion Tokens Sit on Exchanges - Cryptonews.net
 29/12 03:45:49 INFO       (-0.3 r0.9 claude) Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown - Bitcoin Foundation
 29/12 03:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+29/12 04:01:25 INFO    === shib_veloce (SHIB-EUR) ===
+29/12 04:01:25 INFO    Prezzo 2.87e-06 | medie 2.86778e-06/2.85571e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+29/12 04:01:25 INFO    -> ATTENDI: obiettivo +0.86% sotto il minimo +2.20% (commissioni)
