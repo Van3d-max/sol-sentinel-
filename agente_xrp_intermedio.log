@@ -7413,3 +7413,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 17:01:27 INFO       (-0.8 r0.8 lessico) XRP and SHIB leave Brasil Bitcoin wallets in suspected $4 million hack - PrimeXBT
 29/12 17:01:27 INFO       (+0.6 r0.8 lessico) XRP ETFs Attract $589 Million in Inflows in 2026 - TradingView
 29/12 17:01:27 INFO    -> ATTENDI: trend orario non rialzista
+29/12 18:01:24 INFO    === xrp_intermedio (XRP-EUR) ===
+29/12 18:01:24 INFO    Trend superiore (ONE_DAY): GIU
+29/12 18:01:24 INFO    Prezzo 0.7013 | medie 0.713175/0.722246 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
+29/12 18:01:24 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
+29/12 18:01:24 INFO    -> ATTENDI: trend orario non rialzista

@@ -25732,3 +25732,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 17:46:13 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Yahoo Tech
 29/12 17:46:13 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Cryptonews
 29/12 17:46:13 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 18:01:22 INFO    === eth_veloce (ETH-EUR) ===
+29/12 18:01:22 INFO    Prezzo 1440.07 | medie 1446.56/1448.37 trend GIU | notizie +0.12 su 5 (3 nuove, 0 da Claude) | 0.1s
+29/12 18:01:22 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+29/12 18:01:22 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 18:01:22 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 18:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

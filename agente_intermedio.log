@@ -7424,3 +7424,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 17:01:23 INFO       (+0.3 r0.8 lessico) Solana stablecoin card spending sets monthly record of $150.8 million in December - Crypto Briefing
 29/12 17:01:23 INFO       (+0.1 r0.8 lessico) Solana price gains 2.6% as SOL eyes a $62 breakout - Crypto News
 29/12 17:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+29/12 18:01:21 INFO    === intermedio (SOL-EUR) ===
+29/12 18:01:21 INFO    Trend superiore (ONE_DAY): GIU
+29/12 18:01:21 INFO    Prezzo 55.4500 | medie 55.9985/55.7614 trend SU | notizie +0.01 su 34 (32 nuove, 0 da Claude) | 0.3s
+29/12 18:01:21 INFO       (-0.5 r0.8 lessico) Solana Lending Protocol Save Exploited, Roughly $10,000 Stolen; Deposits and Borrowing Suspended - BigGo Finan
+29/12 18:01:21 INFO       (+0.3 r0.8 lessico) Solana stablecoin card spending sets monthly record of $150.8 million in December - Crypto Briefing
+29/12 18:01:21 INFO       (+0.1 r0.8 lessico) Solana price gains 2.6% as SOL eyes a $62 breakout - Crypto News
+29/12 18:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

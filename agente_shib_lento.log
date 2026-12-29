@@ -6080,3 +6080,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 17:01:28 INFO    === shib_lento (SHIB-EUR) ===
 29/12 17:01:28 INFO    Prezzo 2.86e-06 | medie 2.98e-06/3.023e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 29/12 17:01:28 INFO    -> ATTENDI: trend giornaliero non rialzista
+29/12 18:01:25 INFO    === shib_lento (SHIB-EUR) ===
+29/12 18:01:25 INFO    Prezzo 2.87e-06 | medie 2.98e-06/3.023e-06 trend GIU | notizie -0.01 su 16 (8 nuove, 0 da Claude) | 0.1s
+29/12 18:01:25 INFO       (-0.6 r1.0 claude) Shiba Inu (SHIB) Bulls Walk Into 4 Sell Walls as Almost 85 Trillion Tokens Sit on Exchanges - TradingView
+29/12 18:01:25 INFO       (-0.3 r0.9 claude) Shiba Inu Burns Add Up to Just $43 in Year-End Slowdown - Bitcoin Foundation
+29/12 18:01:25 INFO       (+0.3 r1.0 claude) Shiba Inu (SHIB) Bulls Take the Lead With 312 Billion Tokens - TradingView
+29/12 18:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -7616,3 +7616,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 17:01:24 INFO       (+0.5 r0.8 lessico) Ethereum to pause attester slashings from January 7 until post-quantum upgrade - Cryptonews
 29/12 17:01:24 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 29/12 17:01:24 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+29/12 18:01:22 INFO    === eth_intermedio (ETH-EUR) ===
+29/12 18:01:22 INFO    Trend superiore (ONE_DAY): SU
+29/12 18:01:22 INFO    Prezzo 1440.07 | medie 1461.69/1460.33 trend SU | notizie +0.12 su 5 (3 nuove, 0 da Claude) | 0.3s
+29/12 18:01:22 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+29/12 18:01:22 INFO       (-0.5 r0.6 lessico) Aave proposal seeks to accelerate $477M leveraged ETH unwind
+29/12 18:01:22 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
+29/12 18:01:22 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+29/12 18:01:22 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
