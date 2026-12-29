@@ -25678,3 +25678,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 15:31:24 INFO       (-0.1 r0.3 claude) Ethereum L2 HPP to shut down mainnet, migrate to Base
 29/12 15:31:24 INFO       (+0.1 r0.4 claude) Aave approves up to $63M to settle Kelp exploit debt on Ethereum
 29/12 15:31:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+29/12 15:45:54 INFO    === eth_veloce (ETH-EUR) ===
+29/12 15:45:54 INFO    Prezzo 1444.48 | medie 1449.02/1449.88 trend GIU | notizie +0.12 su 72 (48 nuove, 0 da Claude) | 0.3s
+29/12 15:45:54 INFO       (+0.7 r0.8 lessico) Starknet L1 to replace Ethereum as settlement layer months after launch - Crypto News
+29/12 15:45:54 INFO       (+0.5 r0.8 lessico) Ethereum Sets January 7 Upgrade to Temporarily Pause Automatic Attester Slashings - CoinGape
+29/12 15:45:54 INFO       (+0.8 r0.8 lessico) Vitalik Buterin backs faster Ethereum consensus upgrade amid quantum security concerns - Crypto News
+29/12 15:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
