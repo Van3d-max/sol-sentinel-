@@ -7311,3 +7311,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 01:01:19 INFO    Prezzo 0.7193 | medie 0.71808/0.735602 trend GIU | notizie +0.15 su 1 (0 nuove, 0 da Claude) | 0.3s
 29/12 01:01:19 INFO       (+0.3 r0.9 claude) Bitwise accounted for 99% of the XRP five ETFs added over Christmas week
 29/12 01:01:19 INFO    -> ATTENDI: trend orario non rialzista
+29/12 02:01:38 INFO    === xrp_intermedio (XRP-EUR) ===
+29/12 02:01:39 INFO    Trend superiore (ONE_DAY): GIU
+29/12 02:01:39 INFO    Prezzo 0.7204 | medie 0.717625/0.734982 trend GIU | notizie +0.13 su 1 (0 nuove, 0 da Claude) | 0.4s
+29/12 02:01:39 INFO       (+0.3 r0.9 claude) Bitwise accounted for 99% of the XRP five ETFs added over Christmas week
+29/12 02:01:39 INFO    -> ATTENDI: trend orario non rialzista
