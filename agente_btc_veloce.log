@@ -25666,3 +25666,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 29/12 06:45:52 INFO       (+0.3 r0.8 lessico) Bitcoin ETFs draw $449.3m in three days as Fidelity recovers $10b milestone - Crypto News
 29/12 06:45:52 INFO       (+0.3 r0.8 lessico) Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks - CoinDesk
 29/12 06:45:52 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+29/12 07:01:23 INFO    === btc_veloce (BTC-EUR) ===
+29/12 07:01:24 INFO    Prezzo 45849.99 | medie 45976.75/45941.10 trend SU | notizie -0.06 su 20 (3 nuove, 0 da Claude) | 0.1s
+29/12 07:01:24 INFO       (+0.2 r0.8 lessico) Bitcoin rallies 6% as active addresses hit their lowest level since 2020
+29/12 07:01:24 INFO       (-0.7 r0.9 claude) Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000
+29/12 07:01:24 INFO       (-0.4 r0.9 claude) Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
+29/12 07:01:24 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
