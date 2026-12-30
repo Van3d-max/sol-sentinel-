@@ -26230,3 +26230,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 14:31:25 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
 30/12 14:31:25 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
 30/12 14:31:25 INFO    -> ATTENDI: obiettivo +1.13% sotto il minimo +2.20% (commissioni)
+30/12 14:45:53 INFO    === eth_veloce (ETH-EUR) ===
+30/12 14:45:53 INFO    Prezzo 1490.79 | medie 1488.56/1487.42 trend SU | notizie +0.07 su 73 (73 nuove, 0 da Claude) | 0.2s
+30/12 14:45:53 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
+30/12 14:45:53 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+30/12 14:45:53 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
+30/12 14:45:53 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
