@@ -7774,3 +7774,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 14:01:18 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
 30/12 14:01:18 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 14:01:18 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 15:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 15:01:19 INFO    Trend superiore (ONE_DAY): SU
+30/12 15:01:19 INFO    Prezzo 1492.87 | medie 1466.53/1460.77 trend SU | notizie +0.01 su 7 (7 nuove, 0 da Claude) | 0.3s
+30/12 15:01:19 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 15:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 15:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+30/12 15:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 15:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

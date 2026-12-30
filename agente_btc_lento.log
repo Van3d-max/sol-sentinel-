@@ -6609,3 +6609,10 @@
 30/12 14:01:19 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
 30/12 14:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 14:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 15:01:20 INFO    === btc_lento (BTC-EUR) ===
+30/12 15:01:20 INFO    Prezzo 46217.39 | medie 45018.93/45011.30 trend SU | notizie +0.03 su 116 (108 nuove, 0 da Claude) | 0.1s
+30/12 15:01:20 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - TradingView
+30/12 15:01:20 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 15:01:20 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
+30/12 15:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 15:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

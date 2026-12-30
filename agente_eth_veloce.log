@@ -26236,3 +26236,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 14:45:53 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
 30/12 14:45:53 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
 30/12 14:45:53 INFO    -> ATTENDI: obiettivo +1.30% sotto il minimo +2.20% (commissioni)
+30/12 15:01:19 INFO    === eth_veloce (ETH-EUR) ===
+30/12 15:01:19 INFO    Prezzo 1492.93 | medie 1489.21/1487.87 trend SU | notizie +0.01 su 7 (7 nuove, 0 da Claude) | 0.2s
+30/12 15:01:19 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 15:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 15:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+30/12 15:01:19 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)

@@ -26434,3 +26434,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 14:45:54 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
 30/12 14:45:54 INFO       (+0.2 r0.8 lessico) 'Private Bitcoin' Zcash (ZEC) Teases Return to $1,000: 2 Drivers Behind the Rally - TradingView
 30/12 14:45:54 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+30/12 15:01:19 INFO    === btc_veloce (BTC-EUR) ===
+30/12 15:01:20 INFO    Prezzo 46217.39 | medie 45977.35/45941.93 trend SU | notizie +0.02 su 93 (108 nuove, 0 da Claude) | 0.2s
+30/12 15:01:20 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 15:01:20 INFO       (+0.5 r0.3 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
+30/12 15:01:20 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
+30/12 15:01:20 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
