@@ -26242,3 +26242,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 15:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 15:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
 30/12 15:01:19 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
+30/12 15:15:54 INFO    === eth_veloce (ETH-EUR) ===
+30/12 15:15:54 INFO    Prezzo 1491.11 | medie 1489.63/1488.27 trend SU | notizie +0.07 su 73 (73 nuove, 0 da Claude) | 0.3s
+30/12 15:15:54 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
+30/12 15:15:54 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+30/12 15:15:54 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
+30/12 15:15:54 INFO    -> ATTENDI: obiettivo +1.35% sotto il minimo +2.20% (commissioni)
