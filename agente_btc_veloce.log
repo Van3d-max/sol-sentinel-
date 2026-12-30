@@ -26488,3 +26488,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 17:01:29 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
 30/12 17:01:29 INFO       (+0.2 r0.8 lessico) US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil
 30/12 17:01:29 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+30/12 17:15:53 INFO    === btc_veloce (BTC-EUR) ===
+30/12 17:15:54 INFO    Prezzo 45964.03 | medie 45965.95/45958.71 trend SU | notizie +0.04 su 97 (97 nuove, 0 da Claude) | 0.2s
+30/12 17:15:54 INFO       (+0.5 r0.8 lessico) Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows - Yahoo Finance
+30/12 17:15:54 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 17:15:54 INFO       (+0.2 r0.8 lessico) US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil
+30/12 17:15:54 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)
