@@ -25580,3 +25580,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 21:31:06 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
 30/12 21:31:06 INFO       (+0.2 r0.8 lessico) XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low - Coinpedia
 30/12 21:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 21:45:49 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 21:45:49 INFO    Prezzo 0.7065 | medie 0.701456/0.701643 trend GIU | notizie +0.11 su 24 (24 nuove, 0 da Claude) | 0.3s
+30/12 21:45:49 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
+30/12 21:45:49 INFO       (-0.6 r0.8 lessico) 5 Deep XRP Crashes: How Today’s Slump Compares - Cryptonews.net
+30/12 21:45:49 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - Yahoo Finance
+30/12 21:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
