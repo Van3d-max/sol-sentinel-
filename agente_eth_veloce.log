@@ -26218,3 +26218,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 14:01:18 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
 30/12 14:01:18 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
 30/12 14:01:18 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
+30/12 14:16:03 INFO    === eth_veloce (ETH-EUR) ===
+30/12 14:16:03 INFO    Prezzo 1495.02 | medie 1486.48/1486.29 trend SU | notizie +0.03 su 74 (74 nuove, 0 da Claude) | 0.3s
+30/12 14:16:03 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+30/12 14:16:03 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
+30/12 14:16:03 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
+30/12 14:16:03 INFO    -> ATTENDI: obiettivo +0.98% sotto il minimo +2.20% (commissioni)

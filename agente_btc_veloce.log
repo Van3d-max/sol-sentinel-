@@ -26416,3 +26416,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 14:01:18 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
 30/12 14:01:18 INFO       (+0.1 r0.8 lessico) Would Bitcoin survive a zombie apocalypse? Big Questions
 30/12 14:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 14:16:04 INFO    === btc_veloce (BTC-EUR) ===
+30/12 14:16:04 INFO    Prezzo 46079.78 | medie 45889.11/45905.17 trend GIU | notizie +0.03 su 90 (89 nuove, 0 da Claude) | 0.3s
+30/12 14:16:04 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
+30/12 14:16:04 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
+30/12 14:16:04 INFO       (+0.1 r0.8 lessico) Would Bitcoin survive a zombie apocalypse? Big Questions
+30/12 14:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
