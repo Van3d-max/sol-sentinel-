@@ -26182,3 +26182,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 12:31:11 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
 30/12 12:31:11 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 12:31:11 INFO    -> ATTENDI: obiettivo +1.19% sotto il minimo +2.20% (commissioni)
+30/12 12:45:54 INFO    === eth_veloce (ETH-EUR) ===
+30/12 12:45:54 INFO    Prezzo 1487.46 | medie 1488.06/1485.14 trend SU | notizie +0.06 su 75 (75 nuove, 0 da Claude) | 0.3s
+30/12 12:45:54 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
+30/12 12:45:54 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
+30/12 12:45:54 INFO       (+0.3 r0.8 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
+30/12 12:45:54 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)

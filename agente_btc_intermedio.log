@@ -7725,3 +7725,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 11:46:14 INFO       (+0.3 r0.3 lessico) Three ways crypto could deepen its ties with Wall Street in 2027
 30/12 11:46:14 INFO       (-0.1 r0.3 lessico) The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits
 30/12 11:46:14 INFO    -> ATTENDI: trend orario non rialzista
+30/12 12:45:55 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 12:45:56 INFO    Trend superiore (ONE_DAY): SU
+30/12 12:45:56 INFO    Prezzo 45873.91 | medie 45421.81/45486.81 trend GIU | notizie +0.08 su 20 (20 nuove, 0 da Claude) | 0.3s
+30/12 12:45:56 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
+30/12 12:45:56 INFO       (+0.3 r0.3 lessico) Three ways crypto could deepen its ties with Wall Street in 2027
+30/12 12:45:56 INFO       (-0.1 r0.3 lessico) The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits
+30/12 12:45:56 INFO    -> ATTENDI: trend orario non rialzista
