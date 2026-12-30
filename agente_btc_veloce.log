@@ -26152,3 +26152,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 03:01:15 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
 30/12 03:01:15 INFO       (+0.5 r0.8 lessico) Bitcoin Hovers Near $48,000 as Treasury Yields and Regulatory Fears Fuel Extreme Fear - Businesskorea
 30/12 03:01:15 INFO    -> ATTENDI: notizia shock: Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 03:16:03 INFO    === btc_veloce (BTC-EUR) ===
+30/12 03:16:04 INFO    Prezzo 45462.67 | medie 45357.39/45307.81 trend SU | notizie -0.00 su 95 (94 nuove, 0 da Claude) | 0.3s
+30/12 03:16:04 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 03:16:04 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
+30/12 03:16:04 INFO       (+0.5 r0.8 lessico) Bitcoin Hovers Near $48,000 as Treasury Yields and Regulatory Fears Fuel Extreme Fear - Businesskorea
+30/12 03:16:04 INFO    -> ATTENDI: notizia shock: Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
