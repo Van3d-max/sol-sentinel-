@@ -26566,3 +26566,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 20:15:50 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
 30/12 20:15:50 INFO       (+0.4 r0.8 lessico) Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms. - Barchart.com
 30/12 20:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 20:31:08 INFO    === btc_veloce (BTC-EUR) ===
+30/12 20:31:09 INFO    Prezzo 45603.64 | medie 45617.24/45757.80 trend GIU | notizie -0.00 su 18 (18 nuove, 0 da Claude) | 0.3s
+30/12 20:31:09 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 20:31:09 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
+30/12 20:31:09 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
+30/12 20:31:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
