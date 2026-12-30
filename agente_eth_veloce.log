@@ -26140,3 +26140,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 10:45:59 INFO       (+0.3 r0.8 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
 30/12 10:45:59 INFO       (+0.3 r0.8 lessico) 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net
 30/12 10:45:59 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)
+30/12 11:01:23 INFO    === eth_veloce (ETH-EUR) ===
+30/12 11:01:23 INFO    Prezzo 1491.22 | medie 1484.35/1482.08 trend SU | notizie +0.02 su 7 (8 nuove, 0 da Claude) | 0.2s
+30/12 11:01:23 INFO       (+0.2 r0.8 lessico) Ethereum upgrade could leave some Lido validators without rewards for 73 days
+30/12 11:01:23 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 11:01:23 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 11:01:23 INFO    -> ATTENDI: obiettivo +1.02% sotto il minimo +2.20% (commissioni)
