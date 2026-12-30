@@ -33730,3 +33730,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 13:15:55 INFO       (+0.5 r0.8 lessico) Key facts: USDC Treasury minted 250 million on Solana; deposits were 13.2% of reserves - TradingView
 30/12 13:15:55 INFO       (-0.5 r0.3 lessico) Coinbase puts Christmas Day exploit loss at $87.5M, blames Solana deposit bug - Cryptopolitan
 30/12 13:15:55 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
+30/12 13:31:19 INFO    === veloce (SOL-EUR) ===
+30/12 13:31:19 INFO    Prezzo 56.7400 | medie 56.8900/56.8943 trend GIU | notizie +0.05 su 64 (64 nuove, 0 da Claude) | 0.2s
+30/12 13:31:19 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
+30/12 13:31:19 INFO       (+0.5 r0.8 lessico) Key facts: USDC Treasury minted 250 million on Solana; deposits were 13.2% of reserves - TradingView
+30/12 13:31:19 INFO       (-0.5 r0.3 lessico) Coinbase puts Christmas Day exploit loss at $87.5M, blames Solana deposit bug - Cryptopolitan
+30/12 13:31:19 INFO    -> ATTENDI: trend 15 minuti non rialzista
