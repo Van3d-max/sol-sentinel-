@@ -26602,3 +26602,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 21:45:48 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
 30/12 21:45:48 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
 30/12 21:45:48 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+30/12 22:01:20 INFO    === btc_veloce (BTC-EUR) ===
+30/12 22:01:20 INFO    Prezzo 46039.16 | medie 45781.68/45724.73 trend SU | notizie +0.06 su 20 (31 nuove, 0 da Claude) | 0.1s
+30/12 22:01:20 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+30/12 22:01:20 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 22:01:20 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
+30/12 22:01:20 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)

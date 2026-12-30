@@ -25586,3 +25586,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 21:45:49 INFO       (-0.6 r0.8 lessico) 5 Deep XRP Crashes: How Today’s Slump Compares - Cryptonews.net
 30/12 21:45:49 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - Yahoo Finance
 30/12 21:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 22:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 22:01:21 INFO    Prezzo 0.7043 | medie 0.701978/0.701652 trend SU | notizie +0.11 su 23 (38 nuove, 0 da Claude) | 0.1s
+30/12 22:01:21 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
+30/12 22:01:21 INFO       (-0.6 r0.8 lessico) 5 Deep XRP Crashes: How Today’s Slump Compares - Cryptonews.net
+30/12 22:01:21 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.
+30/12 22:01:21 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)

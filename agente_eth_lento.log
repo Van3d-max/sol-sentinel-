@@ -6674,3 +6674,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 21:01:32 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
 30/12 21:01:32 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
 30/12 21:01:32 INFO    -> TIENI: trend su, notizie +0.04, stop 1236.82
+30/12 22:01:20 INFO    === eth_lento (ETH-EUR) ===
+30/12 22:01:20 INFO    Prezzo 1478.60 | medie 1451.50/1398.30 trend SU | notizie +0.12 su 85 (85 nuove, 0 da Claude) | 0.1s
+30/12 22:01:20 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Crypto Briefing
+30/12 22:01:20 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+30/12 22:01:20 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+30/12 22:01:20 INFO    -> TIENI: trend su, notizie +0.12, stop 1236.82

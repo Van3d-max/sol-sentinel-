@@ -6658,3 +6658,10 @@
 30/12 21:01:33 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
 30/12 21:01:33 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 21:01:33 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 22:01:20 INFO    === btc_lento (BTC-EUR) ===
+30/12 22:01:20 INFO    Prezzo 46039.16 | medie 45018.93/45011.30 trend SU | notizie +0.04 su 31 (31 nuove, 0 da Claude) | 0.1s
+30/12 22:01:20 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+30/12 22:01:20 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 22:01:20 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
+30/12 22:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 22:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

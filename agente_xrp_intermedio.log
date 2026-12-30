@@ -7588,3 +7588,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 21:01:35 INFO    Trend superiore (ONE_DAY): GIU
 30/12 21:01:35 INFO    Prezzo 0.6989 | medie 0.707505/0.70985 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 30/12 21:01:35 INFO    -> ATTENDI: trend orario non rialzista
+30/12 22:01:21 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 22:01:21 INFO    Trend superiore (ONE_DAY): GIU
+30/12 22:01:21 INFO    Prezzo 0.7043 | medie 0.70748/0.709664 trend GIU | notizie +0.11 su 23 (38 nuove, 0 da Claude) | 0.2s
+30/12 22:01:21 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
+30/12 22:01:21 INFO       (-0.6 r0.8 lessico) 5 Deep XRP Crashes: How Today’s Slump Compares - Cryptonews.net
+30/12 22:01:21 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.
+30/12 22:01:21 INFO    -> ATTENDI: trend orario non rialzista
