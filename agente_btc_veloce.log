@@ -26446,3 +26446,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 15:15:55 INFO       (+0.5 r0.3 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
 30/12 15:15:55 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
 30/12 15:15:55 INFO    -> ATTENDI: obiettivo +1.23% sotto il minimo +2.20% (commissioni)
+30/12 15:31:13 INFO    === btc_veloce (BTC-EUR) ===
+30/12 15:31:13 INFO    Prezzo 46059.12 | medie 46024.05/45962.48 trend SU | notizie -0.04 su 18 (18 nuove, 0 da Claude) | 0.1s
+30/12 15:31:13 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 15:31:13 INFO       (+0.1 r0.8 lessico) Would Bitcoin survive a zombie apocalypse? Big Questions
+30/12 15:31:13 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
+30/12 15:31:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
