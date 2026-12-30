@@ -26560,3 +26560,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 20:01:20 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
 30/12 20:01:20 INFO       (+0.4 r0.8 lessico) Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms. - Barchart.com
 30/12 20:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 20:15:50 INFO    === btc_veloce (BTC-EUR) ===
+30/12 20:15:50 INFO    Prezzo 45643.48 | medie 45599.09/45780.22 trend GIU | notizie +0.06 su 95 (95 nuove, 0 da Claude) | 0.2s
+30/12 20:15:50 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - TradingView
+30/12 20:15:50 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
+30/12 20:15:50 INFO       (+0.4 r0.8 lessico) Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms. - Barchart.com
+30/12 20:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista

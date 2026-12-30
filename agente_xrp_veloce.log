@@ -25547,3 +25547,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 20:01:21 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
 30/12 20:01:21 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
 30/12 20:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 20:15:51 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 20:15:51 INFO    Prezzo 0.7012 | medie 0.700589/0.703052 trend GIU | notizie -0.03 su 23 (23 nuove, 0 da Claude) | 0.2s
+30/12 20:15:51 INFO       (-0.6 r0.8 lessico) 5 Deep XRP Crashes: How Today’s Slump Compares - Cryptonews.net
+30/12 20:15:51 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
+30/12 20:15:51 INFO       (+0.2 r0.8 lessico) XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low - Coinpedia
+30/12 20:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
