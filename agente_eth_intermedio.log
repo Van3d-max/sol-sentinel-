@@ -7678,3 +7678,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 01:01:15 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
 30/12 01:01:15 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
 30/12 01:01:15 INFO    -> ATTENDI: trend orario non rialzista
+30/12 02:01:17 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 02:01:17 INFO    Trend superiore (ONE_DAY): SU
+30/12 02:01:17 INFO    Prezzo 1448.65 | medie 1450.38/1453.15 trend GIU | notizie +0.11 su 70 (73 nuove, 0 da Claude) | 0.3s
+30/12 02:01:17 INFO       (+0.3 r0.8 lessico) 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net
+30/12 02:01:17 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
+30/12 02:01:17 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+30/12 02:01:17 INFO    -> ATTENDI: trend orario non rialzista

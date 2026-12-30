@@ -6333,3 +6333,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 01:01:17 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
 30/12 01:01:17 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
 30/12 01:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 02:01:20 INFO    === xrp_lento (XRP-EUR) ===
+30/12 02:01:20 INFO    Prezzo 0.7051 | medie 0.73281/0.737273 trend GIU | notizie +0.04 su 51 (30 nuove, 0 da Claude) | 0.1s
+30/12 02:01:20 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+30/12 02:01:20 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
+30/12 02:01:20 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
+30/12 02:01:20 INFO    -> ATTENDI: trend giornaliero non rialzista
