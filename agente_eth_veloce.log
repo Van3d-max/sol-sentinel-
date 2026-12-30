@@ -26086,3 +26086,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 08:31:12 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
 30/12 08:31:12 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 08:31:12 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
+30/12 08:45:50 INFO    === eth_veloce (ETH-EUR) ===
+30/12 08:45:50 INFO    Prezzo 1483.34 | medie 1479.63/1471.21 trend SU | notizie +0.07 su 73 (73 nuove, 0 da Claude) | 0.2s
+30/12 08:45:50 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
+30/12 08:45:50 INFO       (+0.3 r0.8 lessico) 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net
+30/12 08:45:50 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
+30/12 08:45:50 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
