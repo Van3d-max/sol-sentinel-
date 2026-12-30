@@ -26434,3 +26434,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 22:58:18 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
 30/12 22:58:18 INFO       (+0.3 r0.6 lessico) BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia
 30/12 22:58:18 INFO    -> ATTENDI: obiettivo +1.65% sotto il minimo +2.20% (commissioni)
+30/12 23:16:09 INFO    === eth_veloce (ETH-EUR) ===
+30/12 23:16:10 INFO    Prezzo 1493.49 | medie 1487.15/1477.80 trend SU | notizie +0.14 su 69 (69 nuove, 0 da Claude) | 0.3s
+30/12 23:16:10 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Crypto Briefing
+30/12 23:16:10 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+30/12 23:16:10 INFO       (+0.3 r0.6 lessico) BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia
+30/12 23:16:10 INFO    -> ATTENDI: obiettivo +1.59% sotto il minimo +2.20% (commissioni)
