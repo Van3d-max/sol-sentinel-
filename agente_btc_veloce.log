@@ -26314,3 +26314,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 09:45:54 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
 30/12 09:45:54 INFO       (+0.3 r0.8 lessico) Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com
 30/12 09:45:54 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
+30/12 10:01:25 INFO    === btc_veloce (BTC-EUR) ===
+30/12 10:01:25 INFO    Prezzo 45846.30 | medie 45852.26/45754.86 trend SU | notizie +0.01 su 19 (20 nuove, 0 da Claude) | 0.1s
+30/12 10:01:25 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+30/12 10:01:25 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+30/12 10:01:25 INFO       (+0.1 r0.8 lessico) Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%
+30/12 10:01:25 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)

@@ -7734,3 +7734,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 09:01:22 INFO       (+0.3 r0.8 lessico) 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net
 30/12 09:01:22 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
 30/12 09:01:22 INFO    -> ATTENDI: trend orario non rialzista
+30/12 10:01:24 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 10:01:24 INFO    Trend superiore (ONE_DAY): SU
+30/12 10:01:24 INFO    Prezzo 1482.05 | medie 1455.89/1455.37 trend SU | notizie +0.05 su 74 (81 nuove, 0 da Claude) | 0.2s
+30/12 10:01:24 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
+30/12 10:01:24 INFO       (+0.3 r0.8 lessico) 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net
+30/12 10:01:24 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
+30/12 10:01:24 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 10:01:24 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

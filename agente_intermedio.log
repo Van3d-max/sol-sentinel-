@@ -7534,3 +7534,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 09:01:21 INFO       (-0.2 r0.8 lessico) Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump - Cryptonews.net
 30/12 09:01:21 INFO       (+0.2 r0.8 lessico) Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk - WEE
 30/12 09:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/12 10:01:23 INFO    === intermedio (SOL-EUR) ===
+30/12 10:01:23 INFO    Trend superiore (ONE_DAY): GIU
+30/12 10:01:23 INFO    Prezzo 56.7300 | medie 55.9935/55.7828 trend SU | notizie -0.10 su 4 (4 nuove, 0 da Claude) | 0.2s
+30/12 10:01:23 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
+30/12 10:01:23 INFO       (-0.4 r0.3 lessico) Coinbase confirms $87.5M loss from Christmas Day exploit
+30/12 10:01:23 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 10:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

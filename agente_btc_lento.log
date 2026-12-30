@@ -6574,3 +6574,10 @@
 30/12 09:01:23 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
 30/12 09:01:23 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 09:01:23 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 10:01:25 INFO    === btc_lento (BTC-EUR) ===
+30/12 10:01:25 INFO    Prezzo 45846.30 | medie 45018.93/45011.30 trend SU | notizie +0.04 su 27 (20 nuove, 0 da Claude) | 0.1s
+30/12 10:01:25 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+30/12 10:01:25 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+30/12 10:01:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
+30/12 10:01:25 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 10:01:25 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
