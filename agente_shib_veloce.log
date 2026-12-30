@@ -24698,3 +24698,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 19:15:53 INFO       (+0.0 r0.8 lessico) Shiba Inu Price Prediction 2027: Can SHIB Delete Another Zero? - Cryptonews.net
 30/12 19:15:53 INFO       (+0.0 r0.8 lessico) Left in a cage in the blazing sun while in a friend’s care, rescued Shiba Inu learns to trust again as she awa
 30/12 19:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 19:31:05 INFO    === shib_veloce (SHIB-EUR) ===
+30/12 19:31:06 INFO    Prezzo 2.83e-06 | medie 2.84778e-06/2.8719e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+30/12 19:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
