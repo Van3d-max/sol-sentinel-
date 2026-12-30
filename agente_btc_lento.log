@@ -6553,3 +6553,10 @@
 30/12 06:01:18 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 30/12 06:01:18 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 06:01:18 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 07:01:20 INFO    === btc_lento (BTC-EUR) ===
+30/12 07:01:20 INFO    Prezzo 45732.17 | medie 45018.93/45011.30 trend SU | notizie +0.07 su 29 (21 nuove, 0 da Claude) | 0.2s
+30/12 07:01:20 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+30/12 07:01:20 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+30/12 07:01:20 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
+30/12 07:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 07:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

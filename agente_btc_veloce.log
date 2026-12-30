@@ -26242,3 +26242,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 06:45:51 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
 30/12 06:45:51 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
 30/12 06:45:51 INFO    -> ATTENDI: notizia shock: CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitK
+30/12 07:01:20 INFO    === btc_veloce (BTC-EUR) ===
+30/12 07:01:20 INFO    Prezzo 45732.17 | medie 45670.46/45445.95 trend SU | notizie +0.03 su 21 (21 nuove, 0 da Claude) | 0.2s
+30/12 07:01:20 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+30/12 07:01:20 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+30/12 07:01:20 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
+30/12 07:01:20 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)

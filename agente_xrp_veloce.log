@@ -25258,3 +25258,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 06:45:52 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
 30/12 06:45:52 INFO       (-0.2 r0.8 lessico) XRP Price Forecast: XRP-USD Slides to $0.7526, $0.83 Target Needs $0.7934 Break Before 1B Escrow Unlock - Trad
 30/12 06:45:52 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
+30/12 07:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 07:01:21 INFO    Prezzo 0.7097 | medie 0.710444/0.707519 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
+30/12 07:01:21 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
+30/12 07:01:21 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
