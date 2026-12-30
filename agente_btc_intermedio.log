@@ -7801,3 +7801,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 21:45:48 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
 30/12 21:45:49 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 21:45:49 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 22:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 22:45:51 INFO    Trend superiore (ONE_DAY): SU
+30/12 22:45:51 INFO    Prezzo 46961.44 | medie 45748.79/45582.01 trend SU | notizie +0.11 su 98 (98 nuove, 0 da Claude) | 0.3s
+30/12 22:45:51 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - Cryptonews.net
+30/12 22:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+30/12 22:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+30/12 22:45:51 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 22:45:51 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

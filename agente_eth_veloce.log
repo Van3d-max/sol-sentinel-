@@ -26422,3 +26422,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 22:31:05 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
 30/12 22:31:05 INFO       (+0.6 r0.3 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
 30/12 22:31:05 INFO    -> ATTENDI: obiettivo +1.67% sotto il minimo +2.20% (commissioni)
+30/12 22:45:49 INFO    === eth_veloce (ETH-EUR) ===
+30/12 22:45:50 INFO    Prezzo 1496.38 | medie 1482.87/1475.97 trend SU | notizie +0.15 su 68 (68 nuove, 0 da Claude) | 0.3s
+30/12 22:45:50 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Crypto Briefing
+30/12 22:45:50 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+30/12 22:45:50 INFO       (+0.6 r0.3 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
+30/12 22:45:50 INFO    -> ATTENDI: obiettivo +1.64% sotto il minimo +2.20% (commissioni)
