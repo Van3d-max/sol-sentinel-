@@ -7732,3 +7732,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 12:45:56 INFO       (+0.3 r0.3 lessico) Three ways crypto could deepen its ties with Wall Street in 2027
 30/12 12:45:56 INFO       (-0.1 r0.3 lessico) The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits
 30/12 12:45:56 INFO    -> ATTENDI: trend orario non rialzista
+30/12 13:45:53 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 13:45:53 INFO    Trend superiore (ONE_DAY): SU
+30/12 13:45:53 INFO    Prezzo 45881.09 | medie 45452.11/45502.16 trend GIU | notizie +0.03 su 93 (92 nuove, 0 da Claude) | 0.2s
+30/12 13:45:53 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
+30/12 13:45:53 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
+30/12 13:45:53 INFO       (+0.1 r0.8 lessico) Would Bitcoin survive a zombie apocalypse? Big Questions
+30/12 13:45:53 INFO    -> ATTENDI: trend orario non rialzista
