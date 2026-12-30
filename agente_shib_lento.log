@@ -6209,3 +6209,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 20:01:22 INFO       (+0.1 r1.0 claude) Prediction: Could 500 Million Shiba Inu Eventually Become a $50,000 Holding? - 24/7 Wall St.
 30/12 20:01:22 INFO       (+0.0 r0.8 lessico) Largest Shiba Inu December Burner Revealed, It Is Not Coinbase - Cryptonews.net
 30/12 20:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 21:01:36 INFO    === shib_lento (SHIB-EUR) ===
+30/12 21:01:36 INFO    Prezzo 2.82e-06 | medie 2.958e-06/3.009e-06 trend GIU | notizie +0.02 su 8 (8 nuove, 0 da Claude) | 0.1s
+30/12 21:01:36 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
+30/12 21:01:36 INFO       (+0.0 r0.8 lessico) Shiba Inu (SHIB) Attacker Drains 730,000 BONE, Sells Most of It for Just 2 ETH - Cryptonews.net
+30/12 21:01:36 INFO       (+0.0 r0.8 lessico) Largest Shiba Inu December Burner Revealed, It Is Not Coinbase - Cryptonews.net
+30/12 21:01:36 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -7822,3 +7822,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 20:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 20:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 20:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 21:01:31 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 21:01:32 INFO    Trend superiore (ONE_DAY): SU
+30/12 21:01:32 INFO    Prezzo 1469.66 | medie 1475.16/1464.35 trend SU | notizie +0.02 su 4 (6 nuove, 0 da Claude) | 0.4s
+30/12 21:01:32 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+30/12 21:01:32 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 21:01:32 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
+30/12 21:01:32 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 21:01:32 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

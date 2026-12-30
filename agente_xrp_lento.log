@@ -6437,3 +6437,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 20:01:21 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
 30/12 20:01:21 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
 30/12 20:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 21:01:35 INFO    === xrp_lento (XRP-EUR) ===
+30/12 21:01:35 INFO    Prezzo 0.6989 | medie 0.73281/0.737273 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+30/12 21:01:35 INFO    -> ATTENDI: trend giornaliero non rialzista

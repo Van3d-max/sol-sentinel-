@@ -6651,3 +6651,10 @@
 30/12 20:01:20 INFO       (+0.5 r0.8 lessico) Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows - Yahoo Finance
 30/12 20:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 20:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 21:01:33 INFO    === btc_lento (BTC-EUR) ===
+30/12 21:01:33 INFO    Prezzo 45529.62 | medie 45018.93/45011.30 trend SU | notizie +0.07 su 115 (115 nuove, 0 da Claude) | 0.4s
+30/12 21:01:33 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - Cryptonews.net
+30/12 21:01:33 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - TradingView
+30/12 21:01:33 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
+30/12 21:01:33 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 21:01:33 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
