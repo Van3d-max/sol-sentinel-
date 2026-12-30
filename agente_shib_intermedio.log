@@ -7284,3 +7284,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 07:01:23 INFO    Trend superiore (ONE_DAY): GIU
 30/12 07:01:23 INFO    Prezzo 2.89e-06 | medie 2.8765e-06/2.874e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 30/12 07:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/12 08:01:18 INFO    === shib_intermedio (SHIB-EUR) ===
+30/12 08:01:18 INFO    Trend superiore (ONE_DAY): GIU
+30/12 08:01:18 INFO    Prezzo 2.9e-06 | medie 2.8765e-06/2.873e-06 trend SU | notizie +0.00 su 7 (7 nuove, 0 da Claude) | 0.2s
+30/12 08:01:18 INFO       (+0.0 r0.8 lessico) Shiba Inu Price Prediction 2027: Can SHIB Delete Another Zero? - Cryptonews.net
+30/12 08:01:18 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 1:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+30/12 08:01:18 INFO       (+0.0 r0.8 lessico) Left in a cage in the blazing sun while in a friend’s care, rescued Shiba Inu learns to trust again as she awa
+30/12 08:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
