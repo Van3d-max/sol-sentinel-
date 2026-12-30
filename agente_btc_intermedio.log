@@ -7770,3 +7770,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 17:45:51 INFO       (+0.2 r0.8 lessico) US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil
 30/12 17:45:51 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 17:45:51 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 18:46:09 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 18:46:09 INFO    Trend superiore (ONE_DAY): SU
+30/12 18:46:09 INFO    Prezzo 45677.98 | medie 45661.52/45563.83 trend SU | notizie +0.04 su 97 (97 nuove, 0 da Claude) | 0.3s
+30/12 18:46:09 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
+30/12 18:46:09 INFO       (+0.4 r0.8 lessico) Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms. - Barchart.com
+30/12 18:46:09 INFO       (-0.3 r0.8 lessico) Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K - Yahoo Finance
+30/12 18:46:09 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 18:46:09 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
