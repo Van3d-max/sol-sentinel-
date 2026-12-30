@@ -7785,3 +7785,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 19:46:10 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
 30/12 19:46:10 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
 30/12 19:46:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+30/12 20:46:05 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 20:46:06 INFO    Trend superiore (ONE_DAY): SU
+30/12 20:46:06 INFO    Prezzo 45531.20 | medie 45697.49/45566.88 trend SU | notizie +0.09 su 96 (96 nuove, 0 da Claude) | 0.4s
+30/12 20:46:06 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - Cryptonews.net
+30/12 20:46:06 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+30/12 20:46:06 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - TradingView
+30/12 20:46:06 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 20:46:06 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
