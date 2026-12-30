@@ -24359,3 +24359,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 03:45:51 INFO       (+0.0 r0.8 lessico) Has Holding Shiba Inu for Three Years Ever Been Enough to Make a Profit? - 24/7 Wall St.
 30/12 03:45:51 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 29 Dec at 1:15 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 30/12 03:45:51 INFO    -> ATTENDI: obiettivo +0.89% sotto il minimo +2.20% (commissioni)
+30/12 04:01:22 INFO    === shib_veloce (SHIB-EUR) ===
+30/12 04:01:22 INFO    Prezzo 2.88e-06 | medie 2.86667e-06/2.86048e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+30/12 04:01:22 INFO    -> ATTENDI: obiettivo +0.89% sotto il minimo +2.20% (commissioni)
