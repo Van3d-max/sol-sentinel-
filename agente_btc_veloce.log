@@ -26194,3 +26194,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 04:45:50 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
 30/12 04:45:50 INFO       (+0.3 r0.8 lessico) Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - Blockhead
 30/12 04:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 05:01:24 INFO    === btc_veloce (BTC-EUR) ===
+30/12 05:01:24 INFO    Prezzo 45074.04 | medie 45217.34/45269.35 trend GIU | notizie +0.03 su 95 (96 nuove, 0 da Claude) | 0.3s
+30/12 05:01:24 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 05:01:24 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
+30/12 05:01:24 INFO       (+0.3 r0.8 lessico) Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - Blockhead
+30/12 05:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista

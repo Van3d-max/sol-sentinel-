@@ -25996,3 +25996,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 04:45:49 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
 30/12 04:45:49 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
 30/12 04:45:49 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
+30/12 05:01:23 INFO    === eth_veloce (ETH-EUR) ===
+30/12 05:01:23 INFO    Prezzo 1453.53 | medie 1451.95/1450.47 trend SU | notizie +0.07 su 6 (7 nuove, 0 da Claude) | 0.3s
+30/12 05:01:23 INFO       (+0.2 r0.8 lessico) Ethereum upgrade could leave some Lido validators without rewards for 73 days
+30/12 05:01:23 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 05:01:23 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 05:01:23 INFO    -> ATTENDI: obiettivo +1.00% sotto il minimo +2.20% (commissioni)
