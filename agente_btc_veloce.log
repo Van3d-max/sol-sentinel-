@@ -26536,3 +26536,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 19:01:38 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
 30/12 19:01:38 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
 30/12 19:01:38 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 19:15:51 INFO    === btc_veloce (BTC-EUR) ===
+30/12 19:15:51 INFO    Prezzo 45538.09 | medie 45683.63/45873.24 trend GIU | notizie +0.04 su 97 (97 nuove, 0 da Claude) | 0.2s
+30/12 19:15:51 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
+30/12 19:15:51 INFO       (+0.4 r0.8 lessico) Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms. - Barchart.com
+30/12 19:15:51 INFO       (-0.3 r0.8 lessico) Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K - Yahoo Finance
+30/12 19:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
