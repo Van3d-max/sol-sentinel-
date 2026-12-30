@@ -7577,3 +7577,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 19:01:39 INFO    Trend superiore (ONE_DAY): GIU
 30/12 19:01:39 INFO    Prezzo 0.6994 | medie 0.70804/0.710356 trend GIU | notizie +0.00 su 0 (1 nuove, 0 da Claude) | 0.4s
 30/12 19:01:39 INFO    -> ATTENDI: trend orario non rialzista
+30/12 20:01:21 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 20:01:21 INFO    Trend superiore (ONE_DAY): GIU
+30/12 20:01:21 INFO    Prezzo 0.7027 | medie 0.707885/0.71015 trend GIU | notizie -0.05 su 22 (37 nuove, 0 da Claude) | 0.3s
+30/12 20:01:21 INFO       (-0.6 r0.8 lessico) 5 Deep XRP Crashes: How Today’s Slump Compares - Cryptonews.net
+30/12 20:01:21 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
+30/12 20:01:21 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
+30/12 20:01:21 INFO    -> ATTENDI: trend orario non rialzista

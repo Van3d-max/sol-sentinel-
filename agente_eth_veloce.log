@@ -26356,3 +26356,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 19:46:09 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Bitcoin News
 30/12 19:46:09 INFO       (+0.4 r0.8 lessico) First Quantum-Resistant Security Tech Deployed on Ethereum Mainnet… 570,000 Gas, Interim Fix Controversy - Big
 30/12 19:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 20:01:18 INFO    === eth_veloce (ETH-EUR) ===
+30/12 20:01:19 INFO    Prezzo 1472.08 | medie 1469.49/1477.62 trend GIU | notizie +0.02 su 6 (7 nuove, 0 da Claude) | 0.2s
+30/12 20:01:19 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+30/12 20:01:19 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 20:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 20:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -7814,3 +7814,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 19:01:37 INFO       (+0.5 r0.8 lessico) Ethereum Post-Quantum Upgrade Moved Up; Lido Pauses New Node Operator Registration and Key Uploads for 0x01, 0
 30/12 19:01:37 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 19:01:37 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 20:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 20:01:19 INFO    Trend superiore (ONE_DAY): SU
+30/12 20:01:19 INFO    Prezzo 1472.08 | medie 1474.08/1463.80 trend SU | notizie +0.02 su 6 (7 nuove, 0 da Claude) | 0.3s
+30/12 20:01:19 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+30/12 20:01:19 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 20:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 20:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 20:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

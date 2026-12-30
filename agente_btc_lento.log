@@ -6644,3 +6644,10 @@
 30/12 19:01:38 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
 30/12 19:01:38 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 19:01:38 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 20:01:20 INFO    === btc_lento (BTC-EUR) ===
+30/12 20:01:20 INFO    Prezzo 45648.51 | medie 45018.93/45011.30 trend SU | notizie +0.06 su 116 (115 nuove, 0 da Claude) | 0.2s
+30/12 20:01:20 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - TradingView
+30/12 20:01:20 INFO       (+0.6 r0.8 lessico) Tokenized Stocks Surge Nearly 8-Fold as Bitcoin, Ethereum Enter New Era - Benzinga
+30/12 20:01:20 INFO       (+0.5 r0.8 lessico) Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows - Yahoo Finance
+30/12 20:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 20:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

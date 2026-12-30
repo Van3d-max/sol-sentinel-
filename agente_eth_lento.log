@@ -6662,3 +6662,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 19:01:37 INFO       (+0.4 r0.8 lessico) First Quantum-Resistant Security Tech Deployed on Ethereum Mainnet… 570,000 Gas, Interim Fix Controversy - Big
 30/12 19:01:37 INFO       (+0.4 r0.8 lessico) Ethereum Deploys Quantum-Resistant Security Tech on Mainnet; Buterin Calls It a Stopgap - bloomingbit
 30/12 19:01:37 INFO    -> TIENI: trend su, notizie +0.08, stop 1236.82
+30/12 20:01:19 INFO    === eth_lento (ETH-EUR) ===
+30/12 20:01:19 INFO    Prezzo 1472.08 | medie 1451.50/1398.30 trend SU | notizie +0.04 su 7 (7 nuove, 0 da Claude) | 0.1s
+30/12 20:01:19 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+30/12 20:01:19 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 20:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+30/12 20:01:19 INFO    -> TIENI: trend su, notizie +0.04, stop 1236.82
