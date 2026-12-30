@@ -6546,3 +6546,10 @@
 30/12 05:01:24 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
 30/12 05:01:24 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
 30/12 05:01:24 INFO    -> ATTENDI: notizia shock: Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 06:01:17 INFO    === btc_lento (BTC-EUR) ===
+30/12 06:01:18 INFO    Prezzo 45807.87 | medie 45018.93/45011.30 trend SU | notizie +0.07 su 28 (20 nuove, 0 da Claude) | 0.2s
+30/12 06:01:18 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
+30/12 06:01:18 INFO       (-0.6 r0.8 lessico) Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+30/12 06:01:18 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
+30/12 06:01:18 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 06:01:18 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
