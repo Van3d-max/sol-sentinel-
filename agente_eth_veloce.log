@@ -25978,3 +25978,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 04:01:19 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
 30/12 04:01:19 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
 30/12 04:01:19 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
+30/12 04:15:51 INFO    === eth_veloce (ETH-EUR) ===
+30/12 04:15:51 INFO    Prezzo 1448.35 | medie 1452.04/1449.77 trend SU | notizie +0.08 su 74 (73 nuove, 0 da Claude) | 0.1s
+30/12 04:15:51 INFO       (+0.3 r0.8 lessico) 21Shares to liquidate Ethereum and Solana staking ETFs along with Dogecoin ETF in the US - Cryptonews.net
+30/12 04:15:51 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
+30/12 04:15:51 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+30/12 04:15:51 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)

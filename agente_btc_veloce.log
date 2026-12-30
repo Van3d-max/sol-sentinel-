@@ -26176,3 +26176,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 04:01:20 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
 30/12 04:01:20 INFO       (+0.3 r0.8 lessico) Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - Blockhead
 30/12 04:01:20 INFO    -> ATTENDI: notizia shock: Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 04:15:51 INFO    === btc_veloce (BTC-EUR) ===
+30/12 04:15:51 INFO    Prezzo 45027.29 | medie 45303.61/45288.91 trend SU | notizie +0.03 su 99 (98 nuove, 0 da Claude) | 0.1s
+30/12 04:15:51 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 04:15:51 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
+30/12 04:15:51 INFO       (+0.3 r0.8 lessico) Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - Blockhead
+30/12 04:15:51 INFO    -> ATTENDI: notizia shock: Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek

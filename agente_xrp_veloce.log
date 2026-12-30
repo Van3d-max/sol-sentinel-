@@ -25196,3 +25196,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 04:01:21 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
 30/12 04:01:21 INFO       (-0.2 r0.8 lessico) XRP Price Forecast: XRP-USD Slides to $0.7526, $0.83 Target Needs $0.7934 Break Before 1B Escrow Unlock - Trad
 30/12 04:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 04:15:52 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 04:15:52 INFO    Prezzo 0.7032 | medie 0.705611/0.705786 trend GIU | notizie +0.03 su 30 (29 nuove, 0 da Claude) | 0.2s
+30/12 04:15:52 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+30/12 04:15:52 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
+30/12 04:15:52 INFO       (-0.2 r0.8 lessico) XRP Price Forecast: XRP-USD Slides to $0.7526, $0.83 Target Needs $0.7934 Break Before 1B Escrow Unlock - Trad
+30/12 04:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
