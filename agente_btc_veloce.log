@@ -26248,3 +26248,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 07:01:20 INFO       (+0.7 r0.8 lessico) Bitcoin faces $45K downside risk as US Treasury yields climb
 30/12 07:01:20 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day
 30/12 07:01:20 INFO    -> ATTENDI: obiettivo +1.17% sotto il minimo +2.20% (commissioni)
+30/12 07:15:52 INFO    === btc_veloce (BTC-EUR) ===
+30/12 07:15:53 INFO    Prezzo 45728.40 | medie 45744.21/45465.95 trend SU | notizie +0.04 su 100 (99 nuove, 0 da Claude) | 0.4s
+30/12 07:15:53 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
+30/12 07:15:53 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
+30/12 07:15:53 INFO       (+0.3 r0.8 lessico) Bitcoin slips as Treasury yields top 5%, ETF outflows return - Investing.com
+30/12 07:15:53 INFO    -> ATTENDI: notizia shock: CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitK
