@@ -33562,3 +33562,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 06:16:11 INFO       (-0.4 r0.3 lessico) Coinbase confirms $87.5M loss from Christmas Day exploit
 30/12 06:16:11 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 06:16:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.18)
+30/12 06:31:08 INFO    === veloce (SOL-EUR) ===
+30/12 06:31:09 INFO    Prezzo 56.6500 | medie 56.2311/56.0167 trend SU | notizie -0.17 su 4 (4 nuove, 0 da Claude) | 0.3s
+30/12 06:31:09 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
+30/12 06:31:09 INFO       (-0.4 r0.3 lessico) Coinbase confirms $87.5M loss from Christmas Day exploit
+30/12 06:31:09 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 06:31:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.17)

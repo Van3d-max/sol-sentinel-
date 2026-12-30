@@ -26230,3 +26230,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 06:16:13 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
 30/12 06:16:13 INFO       (+0.3 r0.8 lessico) Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - Blockhead
 30/12 06:16:13 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
+30/12 06:31:10 INFO    === btc_veloce (BTC-EUR) ===
+30/12 06:31:10 INFO    Prezzo 45852.96 | medie 45533.76/45412.00 trend SU | notizie -0.01 su 98 (97 nuove, 0 da Claude) | 0.3s
+30/12 06:31:10 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
+30/12 06:31:10 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 06:31:10 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
+30/12 06:31:10 INFO    -> ATTENDI: notizia shock: CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitK
