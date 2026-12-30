@@ -26548,3 +26548,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 19:31:04 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
 30/12 19:31:04 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
 30/12 19:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 19:46:10 INFO    === btc_veloce (BTC-EUR) ===
+30/12 19:46:10 INFO    Prezzo 45607.77 | medie 45609.09/45827.04 trend GIU | notizie -0.00 su 19 (19 nuove, 0 da Claude) | 0.3s
+30/12 19:46:10 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 19:46:10 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
+30/12 19:46:10 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
+30/12 19:46:10 INFO    -> ATTENDI: trend 15 minuti non rialzista

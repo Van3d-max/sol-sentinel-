@@ -7778,3 +7778,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 18:46:09 INFO       (-0.3 r0.8 lessico) Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K - Yahoo Finance
 30/12 18:46:09 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 18:46:09 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 19:46:10 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 19:46:10 INFO    Trend superiore (ONE_DAY): SU
+30/12 19:46:10 INFO    Prezzo 45607.77 | medie 45674.94/45564.16 trend SU | notizie -0.00 su 19 (19 nuove, 0 da Claude) | 0.5s
+30/12 19:46:10 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 19:46:10 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
+30/12 19:46:10 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
+30/12 19:46:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
