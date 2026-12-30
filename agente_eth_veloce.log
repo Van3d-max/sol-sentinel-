@@ -26446,3 +26446,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 23:31:05 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 30/12 23:31:05 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
 30/12 23:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
+30/12 23:45:50 INFO    === eth_veloce (ETH-EUR) ===
+30/12 23:45:50 INFO    Prezzo 1501.10 | medie 1491.69/1480.44 trend SU | notizie +0.10 su 70 (70 nuove, 0 da Claude) | 0.2s
+30/12 23:45:50 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Crypto Briefing
+30/12 23:45:50 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+30/12 23:45:50 INFO       (-0.3 r0.6 lessico) BlackRock's ETHA accounted for the entire December drop in Ethereum ETF outflows - PrimeXBT
+30/12 23:45:50 INFO    -> ATTENDI: obiettivo +1.57% sotto il minimo +2.20% (commissioni)

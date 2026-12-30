@@ -7809,3 +7809,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 22:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
 30/12 22:45:51 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 22:45:51 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 23:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 23:45:51 INFO    Trend superiore (ONE_DAY): SU
+30/12 23:45:51 INFO    Prezzo 47118.15 | medie 45821.67/45606.50 trend SU | notizie +0.08 su 99 (99 nuove, 0 da Claude) | 0.3s
+30/12 23:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+30/12 23:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+30/12 23:45:51 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
+30/12 23:45:51 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 23:45:51 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
