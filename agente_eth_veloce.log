@@ -26302,3 +26302,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 17:31:18 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
 30/12 17:31:18 INFO       (+0.2 r0.8 lessico) Ethereum price gains 3.3% in a week, can ETH repeat its 250% rally? - Crypto News
 30/12 17:31:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 17:45:50 INFO    === eth_veloce (ETH-EUR) ===
+30/12 17:45:50 INFO    Prezzo 1474.56 | medie 1481.10/1485.79 trend GIU | notizie +0.12 su 67 (67 nuove, 0 da Claude) | 0.2s
+30/12 17:45:50 INFO       (+0.5 r0.8 lessico) Vitalik: Proposal to Upgrade Ethereum’s Execution Layer with Native PQAI-Secure Accounts, Based on EIP-8141, H
+30/12 17:45:50 INFO       (+0.4 r0.8 lessico) Ethereum Deploys Quantum-Resistant Security Tech on Mainnet; Buterin Calls It a Stopgap - bloomingbit
+30/12 17:45:50 INFO       (+0.4 r0.8 lessico) Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Crypto Briefing
+30/12 17:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
