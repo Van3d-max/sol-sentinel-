@@ -26470,3 +26470,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 16:15:54 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
 30/12 16:15:54 INFO       (+0.5 r0.3 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
 30/12 16:15:54 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
+30/12 16:31:09 INFO    === btc_veloce (BTC-EUR) ===
+30/12 16:31:09 INFO    Prezzo 45997.16 | medie 46040.87/45968.40 trend SU | notizie +0.04 su 98 (98 nuove, 0 da Claude) | 0.2s
+30/12 16:31:09 INFO       (+0.5 r0.8 lessico) Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows - Yahoo Finance
+30/12 16:31:09 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 16:31:09 INFO       (+0.2 r0.8 lessico) US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil
+30/12 16:31:09 INFO    -> ATTENDI: obiettivo +1.29% sotto il minimo +2.20% (commissioni)
