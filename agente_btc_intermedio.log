@@ -7754,3 +7754,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 15:46:07 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
 30/12 15:46:07 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 15:46:07 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 16:45:56 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 16:45:56 INFO    Trend superiore (ONE_DAY): SU
+30/12 16:45:56 INFO    Prezzo 45910.89 | medie 45603.14/45551.25 trend SU | notizie +0.04 su 95 (95 nuove, 0 da Claude) | 0.4s
+30/12 16:45:56 INFO       (+0.5 r0.8 lessico) Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows - Yahoo Finance
+30/12 16:45:56 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 16:45:56 INFO       (+0.2 r0.8 lessico) US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil
+30/12 16:45:56 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 16:45:56 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
