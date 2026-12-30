@@ -26344,3 +26344,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 11:01:24 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
 30/12 11:01:24 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
 30/12 11:01:24 INFO    -> ATTENDI: obiettivo +0.96% sotto il minimo +2.20% (commissioni)
+30/12 11:15:50 INFO    === btc_veloce (BTC-EUR) ===
+30/12 11:15:51 INFO    Prezzo 45916.38 | medie 45893.33/45834.18 trend SU | notizie +0.02 su 97 (96 nuove, 0 da Claude) | 0.3s
+30/12 11:15:51 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
+30/12 11:15:51 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
+30/12 11:15:51 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
+30/12 11:15:51 INFO    -> ATTENDI: obiettivo +0.99% sotto il minimo +2.20% (commissioni)
