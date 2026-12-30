@@ -24467,3 +24467,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 08:45:53 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 1:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 30/12 08:45:53 INFO       (+0.0 r0.8 lessico) Left in a cage in the blazing sun while in a friend’s care, rescued Shiba Inu learns to trust again as she awa
 30/12 08:45:53 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
+30/12 09:01:25 INFO    === shib_veloce (SHIB-EUR) ===
+30/12 09:01:26 INFO    Prezzo 2.9e-06 | medie 2.89222e-06/2.87476e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+30/12 09:01:26 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
