@@ -33850,3 +33850,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 18:16:10 INFO       (-0.4 r0.8 lessico) A Solana Deposit Bug Cost Coinbase $87.5 Million, and the First Tests Date Back to 2025 - CryptoPotato
 30/12 18:16:10 INFO       (-0.5 r0.3 lessico) Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug
 30/12 18:16:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 18:31:16 INFO    === veloce (SOL-EUR) ===
+30/12 18:31:16 INFO    Prezzo 55.4800 | medie 55.8567/56.3443 trend GIU | notizie -0.14 su 7 (7 nuove, 0 da Claude) | 0.2s
+30/12 18:31:16 INFO       (-0.5 r0.3 lessico) Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug
+30/12 18:31:16 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
+30/12 18:31:16 INFO       (-0.2 r0.8 lessico) 21Shares shuts down Solana ETF after $100 million in net outflows
+30/12 18:31:16 INFO    -> ATTENDI: trend 15 minuti non rialzista
