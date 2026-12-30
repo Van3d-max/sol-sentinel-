@@ -7485,3 +7485,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 02:01:16 INFO       (+0.6 r0.8 lessico) Solana in 2026: Alpenglow, Wall Street Adoption and a Brutal Year for SOL - Bitcoin News
 30/12 02:01:16 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
 30/12 02:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/12 03:01:13 INFO    === intermedio (SOL-EUR) ===
+30/12 03:01:13 INFO    Trend superiore (ONE_DAY): GIU
+30/12 03:01:13 INFO    Prezzo 55.8800 | medie 55.8105/55.6300 trend SU | notizie -0.22 su 3 (3 nuove, 0 da Claude) | 0.3s
+30/12 03:01:13 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
+30/12 03:01:13 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 03:01:13 INFO       (+0.0 r0.8 lessico) Solana could double from today’s price and still leave a 2025 year-end buyer underwater
+30/12 03:01:13 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
