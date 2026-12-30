@@ -7671,3 +7671,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 00:01:26 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
 30/12 00:01:26 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 00:01:26 INFO    -> ATTENDI: trend orario non rialzista
+30/12 01:01:14 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 01:01:15 INFO    Trend superiore (ONE_DAY): SU
+30/12 01:01:15 INFO    Prezzo 1445.67 | medie 1451.82/1453.68 trend GIU | notizie +0.10 su 72 (72 nuove, 0 da Claude) | 0.4s
+30/12 01:01:15 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
+30/12 01:01:15 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+30/12 01:01:15 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
+30/12 01:01:15 INFO    -> ATTENDI: trend orario non rialzista

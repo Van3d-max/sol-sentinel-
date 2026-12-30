@@ -26098,3 +26098,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 00:45:50 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
 30/12 00:45:50 INFO       (+0.5 r0.8 lessico) Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculati
 30/12 00:45:50 INFO    -> ATTENDI: obiettivo +0.85% sotto il minimo +2.20% (commissioni)
+30/12 01:01:15 INFO    === btc_veloce (BTC-EUR) ===
+30/12 01:01:15 INFO    Prezzo 45189.30 | medie 45260.67/45206.97 trend SU | notizie +0.05 su 94 (95 nuove, 0 da Claude) | 0.2s
+30/12 01:01:15 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
+30/12 01:01:15 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
+30/12 01:01:15 INFO       (+0.5 r0.8 lessico) Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculati
+30/12 01:01:15 INFO    -> ATTENDI: obiettivo +0.83% sotto il minimo +2.20% (commissioni)

@@ -6514,3 +6514,10 @@
 30/12 00:01:26 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
 30/12 00:01:26 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
 30/12 00:01:26 INFO    -> ATTENDI: notizia shock: Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startu
+30/12 01:01:15 INFO    === btc_lento (BTC-EUR) ===
+30/12 01:01:16 INFO    Prezzo 45189.30 | medie 45018.93/45011.30 trend SU | notizie +0.06 su 121 (95 nuove, 0 da Claude) | 0.2s
+30/12 01:01:16 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
+30/12 01:01:16 INFO       (+0.8 r0.8 lessico) New NC laws include Bitcoin ATM protections, Medicaid work requirements, restrictions on absentee ballot drop-
+30/12 01:01:16 INFO       (+0.9 r0.8 lessico) Glassnode: Bitcoin Tests $51K Ceiling as ETF Inflows Return - Bitbo
+30/12 01:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 01:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
