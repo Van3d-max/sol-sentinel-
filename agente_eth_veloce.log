@@ -26296,3 +26296,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 17:15:53 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
 30/12 17:15:53 INFO       (+0.2 r0.8 lessico) Ethereum price gains 3.3% in a week, can ETH repeat its 250% rally? - Crypto News
 30/12 17:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 17:31:18 INFO    === eth_veloce (ETH-EUR) ===
+30/12 17:31:18 INFO    Prezzo 1478.44 | medie 1482.72/1486.32 trend GIU | notizie +0.08 su 66 (66 nuove, 0 da Claude) | 0.3s
+30/12 17:31:18 INFO       (+0.5 r0.8 lessico) Vitalik: Proposal to Upgrade Ethereum’s Execution Layer with Native PQAI-Secure Accounts, Based on EIP-8141, H
+30/12 17:31:18 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
+30/12 17:31:18 INFO       (+0.2 r0.8 lessico) Ethereum price gains 3.3% in a week, can ETH repeat its 250% rally? - Crypto News
+30/12 17:31:18 INFO    -> ATTENDI: trend 15 minuti non rialzista

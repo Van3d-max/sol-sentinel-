@@ -25487,3 +25487,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 17:15:54 INFO       (+0.5 r0.8 lessico) XRP Slips Below $0.75 as 94% of Validators Back Upgrade - FinanceFeeds
 30/12 17:15:54 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
 30/12 17:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 17:31:19 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 17:31:20 INFO    Prezzo 0.7034 | medie 0.7053/0.708843 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+30/12 17:31:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
