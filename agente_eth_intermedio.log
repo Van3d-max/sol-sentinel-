@@ -7758,3 +7758,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 12:01:20 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 12:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 12:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 13:01:21 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 13:01:22 INFO    Trend superiore (ONE_DAY): SU
+30/12 13:01:22 INFO    Prezzo 1485.00 | medie 1461.56/1458.47 trend SU | notizie +0.05 su 75 (86 nuove, 0 da Claude) | 0.3s
+30/12 13:01:22 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
+30/12 13:01:22 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
+30/12 13:01:22 INFO       (+0.3 r0.8 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
+30/12 13:01:22 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 13:01:22 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

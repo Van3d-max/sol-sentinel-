@@ -26188,3 +26188,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 12:45:54 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
 30/12 12:45:54 INFO       (+0.3 r0.8 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
 30/12 12:45:54 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)
+30/12 13:01:21 INFO    === eth_veloce (ETH-EUR) ===
+30/12 13:01:21 INFO    Prezzo 1485.00 | medie 1488.30/1485.36 trend SU | notizie +0.05 su 75 (86 nuove, 0 da Claude) | 0.3s
+30/12 13:01:21 INFO       (+0.3 r0.8 lessico) Ethereum launches second Hegotá devnet with 4,400 validators to test quantum-resistant upgrades - Crypto News
+30/12 13:01:21 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
+30/12 13:01:21 INFO       (+0.3 r0.8 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
+30/12 13:01:21 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
