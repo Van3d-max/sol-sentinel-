@@ -25619,3 +25619,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 23:16:11 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.
 30/12 23:16:11 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - Yahoo Finance
 30/12 23:16:11 INFO    -> ATTENDI: obiettivo +1.40% sotto il minimo +2.20% (commissioni)
+30/12 23:31:06 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 23:31:06 INFO    Prezzo 0.7114 | medie 0.709278/0.704367 trend SU | notizie +0.11 su 24 (24 nuove, 0 da Claude) | 0.2s
+30/12 23:31:06 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
+30/12 23:31:06 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.
+30/12 23:31:06 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - Yahoo Finance
+30/12 23:31:06 INFO    -> ATTENDI: obiettivo +1.34% sotto il minimo +2.20% (commissioni)

@@ -26440,3 +26440,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 23:16:10 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
 30/12 23:16:10 INFO       (+0.3 r0.6 lessico) BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia
 30/12 23:16:10 INFO    -> ATTENDI: obiettivo +1.59% sotto il minimo +2.20% (commissioni)
+30/12 23:31:05 INFO    === eth_veloce (ETH-EUR) ===
+30/12 23:31:05 INFO    Prezzo 1493.17 | medie 1489.39/1479.27 trend SU | notizie -0.08 su 4 (4 nuove, 0 da Claude) | 0.2s
+30/12 23:31:05 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+30/12 23:31:05 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+30/12 23:31:05 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
+30/12 23:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.08)
