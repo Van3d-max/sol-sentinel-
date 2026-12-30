@@ -7451,3 +7451,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 23:01:21 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
 29/12 23:01:21 INFO       (-1.0 r0.8 lessico) 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This 
 29/12 23:01:21 INFO    -> ATTENDI: trend orario non rialzista
+30/12 00:01:27 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 00:01:27 INFO    Trend superiore (ONE_DAY): GIU
+30/12 00:01:27 INFO    Prezzo 0.7055 | medie 0.708235/0.716668 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.2s
+30/12 00:01:27 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
+30/12 00:01:27 INFO    -> ATTENDI: trend orario non rialzista

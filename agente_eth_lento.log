@@ -6542,3 +6542,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 23:01:19 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
 29/12 23:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
 29/12 23:01:19 INFO    -> TIENI: trend su, notizie +0.17, stop 1236.82
+30/12 00:01:26 INFO    === eth_lento (ETH-EUR) ===
+30/12 00:01:26 INFO    Prezzo 1445.91 | medie 1451.50/1398.30 trend SU | notizie +0.17 su 7 (5 nuove, 0 da Claude) | 0.1s
+30/12 00:01:26 INFO       (+0.2 r0.8 lessico) Ethereum upgrade could leave some Lido validators without rewards for 73 days
+30/12 00:01:26 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 00:01:26 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
+30/12 00:01:26 INFO    -> TIENI: trend su, notizie +0.17, stop 1236.82

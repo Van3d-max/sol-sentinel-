@@ -7464,3 +7464,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 23:01:17 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks - TradingView
 29/12 23:01:17 INFO       (+1.0 r0.8 lessico) 21Shares Solana Staking ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView
 29/12 23:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+30/12 00:01:24 INFO    === intermedio (SOL-EUR) ===
+30/12 00:01:25 INFO    Trend superiore (ONE_DAY): GIU
+30/12 00:01:25 INFO    Prezzo 55.8500 | medie 55.8735/55.6336 trend SU | notizie -0.29 su 3 (3 nuove, 0 da Claude) | 0.2s
+30/12 00:01:25 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
+30/12 00:01:25 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 00:01:25 INFO       (+0.0 r0.8 lessico) Solana could double from today’s price and still leave a 2025 year-end buyer underwater
+30/12 00:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

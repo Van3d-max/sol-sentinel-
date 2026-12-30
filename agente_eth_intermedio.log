@@ -7664,3 +7664,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 29/12 23:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
 29/12 23:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 29/12 23:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 00:01:25 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 00:01:26 INFO    Trend superiore (ONE_DAY): SU
+30/12 00:01:26 INFO    Prezzo 1445.91 | medie 1453.49/1454.37 trend GIU | notizie +0.16 su 5 (5 nuove, 0 da Claude) | 0.2s
+30/12 00:01:26 INFO       (+0.2 r0.8 lessico) Ethereum upgrade could leave some Lido validators without rewards for 73 days
+30/12 00:01:26 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 00:01:26 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 00:01:26 INFO    -> ATTENDI: trend orario non rialzista
