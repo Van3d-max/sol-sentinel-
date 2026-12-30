@@ -26614,3 +26614,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 22:16:18 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
 30/12 22:16:18 INFO       (+0.5 r0.6 lessico) Waystone developers allow standalone secp256k1 in proposed Bitcoin quantum upgrade - PrimeXBT
 30/12 22:16:18 INFO    -> ATTENDI: obiettivo +1.63% sotto il minimo +2.20% (commissioni)
+30/12 22:31:06 INFO    === btc_veloce (BTC-EUR) ===
+30/12 22:31:06 INFO    Prezzo 46785.02 | medie 46035.76/45810.14 trend SU | notizie +0.08 su 94 (94 nuove, 0 da Claude) | 0.2s
+30/12 22:31:06 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - Cryptonews.net
+30/12 22:31:06 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
+30/12 22:31:06 INFO       (+0.5 r0.6 lessico) Waystone developers allow standalone secp256k1 in proposed Bitcoin quantum upgrade - PrimeXBT
+30/12 22:31:06 INFO    -> ATTENDI: obiettivo +1.67% sotto il minimo +2.20% (commissioni)
