@@ -6630,3 +6630,10 @@
 30/12 17:01:29 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
 30/12 17:01:29 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 17:01:29 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 18:01:22 INFO    === btc_lento (BTC-EUR) ===
+30/12 18:01:22 INFO    Prezzo 45645.25 | medie 45018.93/45011.30 trend SU | notizie +0.04 su 116 (115 nuove, 0 da Claude) | 0.3s
+30/12 18:01:22 INFO       (+0.5 r0.8 lessico) Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows - Yahoo Finance
+30/12 18:01:22 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - TradingView
+30/12 18:01:22 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 18:01:22 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 18:01:22 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

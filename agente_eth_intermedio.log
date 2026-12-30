@@ -7798,3 +7798,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 17:01:28 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
 30/12 17:01:28 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 17:01:28 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 18:01:20 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 18:01:20 INFO    Trend superiore (ONE_DAY): SU
+30/12 18:01:20 INFO    Prezzo 1466.77 | medie 1471.65/1462.86 trend SU | notizie +0.12 su 67 (83 nuove, 0 da Claude) | 0.5s
+30/12 18:01:20 INFO       (+0.5 r0.8 lessico) Vitalik: Proposal to Upgrade Ethereum’s Execution Layer with Native PQAI-Secure Accounts, Based on EIP-8141, H
+30/12 18:01:20 INFO       (+0.4 r0.8 lessico) Ethereum Deploys Quantum-Resistant Security Tech on Mainnet; Buterin Calls It a Stopgap - bloomingbit
+30/12 18:01:20 INFO       (+0.4 r0.8 lessico) Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Crypto Briefing
+30/12 18:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 18:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

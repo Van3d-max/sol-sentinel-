@@ -7566,3 +7566,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 17:01:30 INFO       (+0.5 r0.8 lessico) XRP Slips Below $0.75 as 94% of Validators Back Upgrade - FinanceFeeds
 30/12 17:01:30 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
 30/12 17:01:30 INFO    -> ATTENDI: trend orario non rialzista
+30/12 18:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 18:01:23 INFO    Trend superiore (ONE_DAY): GIU
+30/12 18:01:23 INFO    Prezzo 0.7002 | medie 0.708365/0.710614 trend GIU | notizie +0.08 su 26 (41 nuove, 0 da Claude) | 0.5s
+30/12 18:01:23 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
+30/12 18:01:23 INFO       (+0.2 r0.8 lessico) XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low - Coinpedia
+30/12 18:01:23 INFO       (+0.5 r0.8 lessico) XRP Slips Below $0.75 as 94% of Validators Back Upgrade - FinanceFeeds
+30/12 18:01:23 INFO    -> ATTENDI: trend orario non rialzista
