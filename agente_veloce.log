@@ -33652,3 +33652,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 10:01:23 INFO       (-0.4 r0.3 lessico) Coinbase confirms $87.5M loss from Christmas Day exploit
 30/12 10:01:23 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 10:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.10)
+30/12 10:15:50 INFO    === veloce (SOL-EUR) ===
+30/12 10:15:50 INFO    Prezzo 56.7800 | medie 56.8867/56.6633 trend SU | notizie -0.07 su 63 (63 nuove, 0 da Claude) | 0.2s
+30/12 10:15:50 INFO       (-0.8 r0.8 lessico) CASE STUDY | A $10,000 Hack Hit This Solana Lender - Its Revenue Was Already Down Over 80% - BitKE
+30/12 10:15:50 INFO       (-0.1 r0.8 lessico) Solana lending protocol Save shuts down as DeFi TVL falls - PrimeXBT
+30/12 10:15:50 INFO       (+0.3 r0.3 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
+30/12 10:15:50 INFO    -> ATTENDI: notizia shock: CASE STUDY | A $10,000 Hack Hit This Solana Lender - Its Revenue Was Already Dow
