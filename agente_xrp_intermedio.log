@@ -7559,3 +7559,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 16:01:18 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
 30/12 16:01:18 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
 30/12 16:01:18 INFO    -> ATTENDI: trend orario non rialzista
+30/12 17:01:30 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 17:01:30 INFO    Trend superiore (ONE_DAY): GIU
+30/12 17:01:30 INFO    Prezzo 0.7035 | medie 0.708575/0.710834 trend GIU | notizie +0.10 su 25 (38 nuove, 0 da Claude) | 0.3s
+30/12 17:01:30 INFO       (+0.2 r0.8 lessico) XRP Price Eyes 2027 Rally as Open Interest Hits Two-Year Low - Coinpedia
+30/12 17:01:30 INFO       (+0.5 r0.8 lessico) XRP Slips Below $0.75 as 94% of Validators Back Upgrade - FinanceFeeds
+30/12 17:01:30 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
+30/12 17:01:30 INFO    -> ATTENDI: trend orario non rialzista
