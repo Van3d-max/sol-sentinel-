@@ -25894,3 +25894,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 00:31:17 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
 30/12 00:31:17 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
 30/12 00:31:17 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
+30/12 00:45:49 INFO    === eth_veloce (ETH-EUR) ===
+30/12 00:45:49 INFO    Prezzo 1449.71 | medie 1447.11/1445.57 trend SU | notizie +0.11 su 73 (72 nuove, 0 da Claude) | 0.2s
+30/12 00:45:49 INFO       (+0.4 r0.8 lessico) Ethereum Whale Who Bought $73 Million at $2,132 Begins Selling to Cut $24.8 Million Loss - BigGo Finance
+30/12 00:45:49 INFO       (+0.9 r0.8 lessico) Aave approves up to 39,639 ETH to address Ethereum shortfall - PrimeXBT
+30/12 00:45:49 INFO       (+0.9 r0.8 lessico) Aave Approves Up to 39,639 ETH for Ethereum Shortfall - The Defiant
+30/12 00:45:49 INFO    -> ATTENDI: obiettivo +0.84% sotto il minimo +2.20% (commissioni)
