@@ -33634,3 +33634,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 09:15:48 INFO       (-0.2 r0.8 lessico) Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump - Cryptonews.net
 30/12 09:15:48 INFO       (+0.2 r0.8 lessico) Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk - WEE
 30/12 09:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+30/12 09:31:15 INFO    === veloce (SOL-EUR) ===
+30/12 09:31:15 INFO    Prezzo 57.0200 | medie 56.7644/56.4919 trend SU | notizie -0.01 su 59 (59 nuove, 0 da Claude) | 0.3s
+30/12 09:31:15 INFO       (-0.1 r0.8 lessico) Solana DEX Volume Falls 76% From January Pace as Market Share Slides - PrimeXBT
+30/12 09:31:15 INFO       (-0.2 r0.8 lessico) Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump - Cryptonews.net
+30/12 09:31:15 INFO       (+0.2 r0.8 lessico) Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk - WEE
+30/12 09:31:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
