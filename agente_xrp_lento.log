@@ -6409,3 +6409,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 15:01:21 INFO    Prezzo 0.7112 | medie 0.73281/0.737273 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.1s
 30/12 15:01:21 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
 30/12 15:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 16:01:18 INFO    === xrp_lento (XRP-EUR) ===
+30/12 16:01:18 INFO    Prezzo 0.7054 | medie 0.73281/0.737273 trend GIU | notizie +0.06 su 42 (37 nuove, 0 da Claude) | 0.1s
+30/12 16:01:18 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
+30/12 16:01:18 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
+30/12 16:01:18 INFO       (+0.6 r0.8 lessico) Key facts: XRP targets amendment; Ripple plans code vote; ETFs see first inflows since Dec. 3 - TradingView
+30/12 16:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

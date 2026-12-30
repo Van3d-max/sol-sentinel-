@@ -6638,3 +6638,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 15:01:19 INFO       (+0.2 r0.8 lessico) Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks
 30/12 15:01:19 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
 30/12 15:01:19 INFO    -> TIENI: trend su, notizie +0.04, stop 1236.82
+30/12 16:01:17 INFO    === eth_lento (ETH-EUR) ===
+30/12 16:01:17 INFO    Prezzo 1484.08 | medie 1451.50/1398.30 trend SU | notizie +0.05 su 87 (84 nuove, 0 da Claude) | 0.1s
+30/12 16:01:17 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
+30/12 16:01:17 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+30/12 16:01:17 INFO       (+0.2 r0.8 lessico) Ethereum price gains 3.3% in a week, can ETH repeat its 250% rally? - Crypto News
+30/12 16:01:17 INFO    -> TIENI: trend su, notizie +0.05, stop 1236.82

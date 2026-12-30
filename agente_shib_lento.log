@@ -6188,3 +6188,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 15:01:22 INFO       (+0.1 r0.8 lessico) Can Shiba Inu Still Reward Long-Term Holders Who Missed Its 2021 Rally? - Webull
 30/12 15:01:22 INFO       (+0.0 r0.8 lessico) Shiba Inu Price Prediction 2027: Can SHIB Delete Another Zero? - Cryptonews.net
 30/12 15:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 16:01:19 INFO    === shib_lento (SHIB-EUR) ===
+30/12 16:01:19 INFO    Prezzo 2.87e-06 | medie 2.958e-06/3.009e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+30/12 16:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -7552,3 +7552,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 15:01:21 INFO    Trend superiore (ONE_DAY): GIU
 30/12 15:01:21 INFO    Prezzo 0.7112 | medie 0.708335/0.711312 trend GIU | notizie +0.00 su 0 (1 nuove, 0 da Claude) | 0.3s
 30/12 15:01:21 INFO    -> ATTENDI: trend orario non rialzista
+30/12 16:01:18 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 16:01:18 INFO    Trend superiore (ONE_DAY): GIU
+30/12 16:01:18 INFO    Prezzo 0.7054 | medie 0.70846/0.711072 trend GIU | notizie +0.05 su 24 (37 nuove, 0 da Claude) | 0.3s
+30/12 16:01:18 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
+30/12 16:01:18 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
+30/12 16:01:18 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
+30/12 16:01:18 INFO    -> ATTENDI: trend orario non rialzista
