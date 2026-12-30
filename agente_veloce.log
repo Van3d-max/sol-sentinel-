@@ -33586,3 +33586,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 07:15:50 INFO       (+0.2 r0.8 lessico) Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk - WEE
 30/12 07:15:50 INFO       (-0.9 r0.8 lessico) Solana Lender Save Announces Shutdown After $10,000 Exploit: 9 outlets compared - NewsCord
 30/12 07:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+30/12 07:31:06 INFO    === veloce (SOL-EUR) ===
+30/12 07:31:06 INFO    Prezzo 56.3000 | medie 56.5289/56.1005 trend SU | notizie -0.00 su 58 (58 nuove, 0 da Claude) | 0.2s
+30/12 07:31:06 INFO       (-0.2 r0.8 lessico) Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump - Cryptonews.net
+30/12 07:31:06 INFO       (+0.2 r0.8 lessico) Solana Stablecoin Lending Surges to $21.87 Billion in Weekly Volume: Credit Metrics and Utilization Risk - WEE
+30/12 07:31:06 INFO       (-0.9 r0.8 lessico) Solana Lender Save Announces Shutdown After $10,000 Exploit: 9 outlets compared - NewsCord
+30/12 07:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
