@@ -7838,3 +7838,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 22:01:20 INFO       (+0.6 r0.3 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
 30/12 22:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 22:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 23:01:16 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 23:01:16 INFO    Trend superiore (ONE_DAY): SU
+30/12 23:01:16 INFO    Prezzo 1493.72 | medie 1478.57/1465.58 trend SU | notizie +0.14 su 70 (87 nuove, 0 da Claude) | 0.5s
+30/12 23:01:16 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Crypto Briefing
+30/12 23:01:16 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+30/12 23:01:16 INFO       (+0.3 r0.6 lessico) BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia
+30/12 23:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 23:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
