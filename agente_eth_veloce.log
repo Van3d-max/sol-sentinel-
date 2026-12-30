@@ -26266,3 +26266,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 16:01:16 INFO       (+0.2 r0.8 lessico) Ethereum price gains 3.3% in a week, can ETH repeat its 250% rally? - Crypto News
 30/12 16:01:16 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
 30/12 16:01:16 INFO    -> ATTENDI: obiettivo +1.53% sotto il minimo +2.20% (commissioni)
+30/12 16:15:52 INFO    === eth_veloce (ETH-EUR) ===
+30/12 16:15:53 INFO    Prezzo 1481.85 | medie 1488.69/1488.04 trend SU | notizie +0.05 su 68 (68 nuove, 0 da Claude) | 0.3s
+30/12 16:15:53 INFO       (+0.5 r0.8 lessico) Ethereum Cryptographer Claims Attack on Curve in Bitcoin’s Quantum Upgrade Plans - unchainedcrypto.com
+30/12 16:15:53 INFO       (+0.2 r0.8 lessico) Ethereum price gains 3.3% in a week, can ETH repeat its 250% rally? - Crypto News
+30/12 16:15:53 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+30/12 16:15:53 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)
