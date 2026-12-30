@@ -8615,3 +8615,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 11:01:22 INFO       (+1.0 r0.8 lessico) 21Shares Solana Staking ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView
 30/12 11:01:22 INFO       (-0.9 r0.8 lessico) Solana Lender Save Announces Shutdown After $10,000 Exploit: 9 outlets compared - NewsCord
 30/12 11:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 12:01:19 INFO    === lenta (SOL-EUR) ===
+30/12 12:01:19 INFO    Prezzo 56.8600 | medie 56.0080/56.0207 trend GIU | notizie -0.01 su 74 (70 nuove, 0 da Claude) | 0.1s
+30/12 12:01:19 INFO       (+1.0 r0.8 lessico) 21Shares Solana Staking ETF Announced Transfer or Voluntary Withdrawal of Listing - TradingView
+30/12 12:01:19 INFO       (-0.9 r0.8 lessico) Solana Lender Save Announces Shutdown After $10,000 Exploit: 9 outlets compared - NewsCord
+30/12 12:01:19 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
+30/12 12:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

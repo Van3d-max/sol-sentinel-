@@ -26164,3 +26164,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 11:46:14 INFO       (+0.5 r0.8 lessico) Ethereum remains below $1,600 despite whales accumulating 537K ETH - Invezz
 30/12 11:46:14 INFO       (+0.3 r0.8 lessico) 21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures - unchainedcrypto.com
 30/12 11:46:14 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
+30/12 12:01:19 INFO    === eth_veloce (ETH-EUR) ===
+30/12 12:01:20 INFO    Prezzo 1486.77 | medie 1487.24/1483.83 trend SU | notizie +0.02 su 7 (8 nuove, 0 da Claude) | 0.1s
+30/12 12:01:20 INFO       (+0.2 r0.8 lessico) Ethereum upgrade could leave some Lido validators without rewards for 73 days
+30/12 12:01:20 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+30/12 12:01:20 INFO       (+0.1 r0.3 lessico) 21Shares to shutter 9 US crypto ETFs in January
+30/12 12:01:20 INFO    -> ATTENDI: obiettivo +1.16% sotto il minimo +2.20% (commissioni)

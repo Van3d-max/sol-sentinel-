@@ -7527,3 +7527,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 11:01:25 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
 30/12 11:01:25 INFO       (+0.2 r0.8 lessico) How the XRP Ledger Can Settle a Payment in Seconds - The Tennessean
 30/12 11:01:25 INFO    -> ATTENDI: trend orario non rialzista
+30/12 12:01:21 INFO    === xrp_intermedio (XRP-EUR) ===
+30/12 12:01:21 INFO    Trend superiore (ONE_DAY): GIU
+30/12 12:01:21 INFO    Prezzo 0.7117 | medie 0.707105/0.711658 trend GIU | notizie +0.08 su 26 (33 nuove, 0 da Claude) | 0.2s
+30/12 12:01:21 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
+30/12 12:01:21 INFO       (+0.2 r0.8 lessico) 205% XRP Ledger Surge: Payments Volume Spikes Toward 600 Million - TradingView
+30/12 12:01:21 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+30/12 12:01:21 INFO    -> ATTENDI: trend orario non rialzista
