@@ -26422,3 +26422,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 14:16:04 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
 30/12 14:16:04 INFO       (+0.1 r0.8 lessico) Would Bitcoin survive a zombie apocalypse? Big Questions
 30/12 14:16:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 14:31:25 INFO    === btc_veloce (BTC-EUR) ===
+30/12 14:31:25 INFO    Prezzo 46199.43 | medie 45916.66/45915.94 trend SU | notizie +0.03 su 92 (91 nuove, 0 da Claude) | 0.2s
+30/12 14:31:25 INFO       (+0.3 r0.8 lessico) Bitcoin edges up to $48.6k as Treasury yields, ETF outflows weigh - Investing.com
+30/12 14:31:25 INFO       (+0.2 r0.8 lessico) 'Private Bitcoin' Zcash (ZEC) Teases Return to $1,000: 2 Drivers Behind the Rally - TradingView
+30/12 14:31:25 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
+30/12 14:31:25 INFO    -> ATTENDI: obiettivo +0.94% sotto il minimo +2.20% (commissioni)
