@@ -6656,3 +6656,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 18:01:21 INFO       (+0.4 r0.8 lessico) Ethereum Deploys Quantum-Resistant Security Tech on Mainnet; Buterin Calls It a Stopgap - bloomingbit
 30/12 18:01:21 INFO       (+0.4 r0.8 lessico) Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Crypto Briefing
 30/12 18:01:21 INFO    -> TIENI: trend su, notizie +0.09, stop 1236.82
+30/12 19:01:37 INFO    === eth_lento (ETH-EUR) ===
+30/12 19:01:37 INFO    Prezzo 1470.52 | medie 1451.50/1398.30 trend SU | notizie +0.08 su 87 (84 nuove, 0 da Claude) | 0.2s
+30/12 19:01:37 INFO       (+0.5 r0.8 lessico) Ethereum Post-Quantum Upgrade Moved Up; Lido Pauses New Node Operator Registration and Key Uploads for 0x01, 0
+30/12 19:01:37 INFO       (+0.4 r0.8 lessico) First Quantum-Resistant Security Tech Deployed on Ethereum Mainnet… 570,000 Gas, Interim Fix Controversy - Big
+30/12 19:01:37 INFO       (+0.4 r0.8 lessico) Ethereum Deploys Quantum-Resistant Security Tech on Mainnet; Buterin Calls It a Stopgap - bloomingbit
+30/12 19:01:37 INFO    -> TIENI: trend su, notizie +0.08, stop 1236.82

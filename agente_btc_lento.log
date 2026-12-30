@@ -6637,3 +6637,10 @@
 30/12 18:01:22 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
 30/12 18:01:22 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 18:01:22 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 19:01:38 INFO    === btc_lento (BTC-EUR) ===
+30/12 19:01:38 INFO    Prezzo 45556.81 | medie 45018.93/45011.30 trend SU | notizie +0.01 su 31 (31 nuove, 0 da Claude) | 0.2s
+30/12 19:01:38 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
+30/12 19:01:38 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
+30/12 19:01:38 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
+30/12 19:01:38 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 19:01:38 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

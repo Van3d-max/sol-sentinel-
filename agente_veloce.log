@@ -33862,3 +33862,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 18:46:08 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
 30/12 18:46:08 INFO       (-0.4 r0.8 lessico) A Solana Deposit Bug Cost Coinbase $87.5 Million, and the First Tests Date Back to 2025 - CryptoPotato
 30/12 18:46:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 19:01:35 INFO    === veloce (SOL-EUR) ===
+30/12 19:01:35 INFO    Prezzo 55.3600 | medie 55.6867/56.2190 trend GIU | notizie -0.03 su 70 (86 nuove, 0 da Claude) | 0.3s
+30/12 19:01:35 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
+30/12 19:01:35 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
+30/12 19:01:35 INFO       (-0.4 r0.8 lessico) A Solana Deposit Bug Cost Coinbase $87.5 Million, and the First Tests Date Back to 2025 - CryptoPotato
+30/12 19:01:35 INFO    -> ATTENDI: trend 15 minuti non rialzista

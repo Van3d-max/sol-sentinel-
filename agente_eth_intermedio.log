@@ -7806,3 +7806,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 18:01:20 INFO       (+0.4 r0.8 lessico) Ethereum’s unaudited quantum-resistant feature hits mainnet at over 570,000 gas per use - Crypto Briefing
 30/12 18:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 18:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 19:01:36 INFO    === eth_intermedio (ETH-EUR) ===
+30/12 19:01:37 INFO    Trend superiore (ONE_DAY): SU
+30/12 19:01:37 INFO    Prezzo 1470.52 | medie 1472.76/1463.27 trend SU | notizie +0.11 su 64 (84 nuove, 0 da Claude) | 0.4s
+30/12 19:01:37 INFO       (+0.4 r0.8 lessico) First Quantum-Resistant Security Tech Deployed on Ethereum Mainnet… 570,000 Gas, Interim Fix Controversy - Big
+30/12 19:01:37 INFO       (+0.4 r0.8 lessico) Ethereum Deploys Quantum-Resistant Security Tech on Mainnet; Buterin Calls It a Stopgap - bloomingbit
+30/12 19:01:37 INFO       (+0.5 r0.8 lessico) Ethereum Post-Quantum Upgrade Moved Up; Lido Pauses New Node Operator Registration and Key Uploads for 0x01, 0
+30/12 19:01:37 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 19:01:37 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

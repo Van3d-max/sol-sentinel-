@@ -6427,3 +6427,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 18:01:24 INFO       (+0.5 r0.8 lessico) XRP Slips Below $0.75 as 94% of Validators Back Upgrade - FinanceFeeds
 30/12 18:01:24 INFO       (+0.2 r0.8 lessico) 4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027 - TradingView
 30/12 18:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+30/12 19:01:39 INFO    === xrp_lento (XRP-EUR) ===
+30/12 19:01:39 INFO    Prezzo 0.6994 | medie 0.73281/0.737273 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.1s
+30/12 19:01:39 INFO       (+0.0 r0.3 lessico) Crypto’s biggest market winners and losers of 2026
+30/12 19:01:39 INFO    -> ATTENDI: trend giornaliero non rialzista
