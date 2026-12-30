@@ -25361,3 +25361,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 11:31:24 INFO    === xrp_veloce (XRP-EUR) ===
 30/12 11:31:25 INFO    Prezzo 0.7146 | medie 0.712522/0.711905 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 30/12 11:31:25 INFO    -> ATTENDI: obiettivo +0.88% sotto il minimo +2.20% (commissioni)
+30/12 11:46:15 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 11:46:15 INFO    Prezzo 0.715 | medie 0.712789/0.712043 trend SU | notizie +0.11 su 28 (28 nuove, 0 da Claude) | 0.3s
+30/12 11:46:15 INFO       (+0.5 r0.8 lessico) XRP Price Slips Below $0.75 Ahead of Thursday’s XRP Ledger Upgrade - FinanceFeeds
+30/12 11:46:15 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
+30/12 11:46:15 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+30/12 11:46:15 INFO    -> ATTENDI: obiettivo +0.86% sotto il minimo +2.20% (commissioni)

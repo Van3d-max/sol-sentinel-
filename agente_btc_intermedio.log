@@ -7718,3 +7718,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 10:46:01 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
 30/12 10:46:01 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
 30/12 10:46:01 INFO    -> ATTENDI: trend orario non rialzista
+30/12 11:46:14 INFO    === btc_intermedio (BTC-EUR) ===
+30/12 11:46:14 INFO    Trend superiore (ONE_DAY): SU
+30/12 11:46:14 INFO    Prezzo 46037.05 | medie 45391.80/45473.68 trend GIU | notizie +0.09 su 21 (21 nuove, 0 da Claude) | 0.2s
+30/12 11:46:14 INFO       (+0.3 r0.6 lessico) US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched
+30/12 11:46:14 INFO       (+0.3 r0.3 lessico) Three ways crypto could deepen its ties with Wall Street in 2027
+30/12 11:46:14 INFO       (-0.1 r0.3 lessico) The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits
+30/12 11:46:14 INFO    -> ATTENDI: trend orario non rialzista
