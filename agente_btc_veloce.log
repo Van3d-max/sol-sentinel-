@@ -26128,3 +26128,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 02:01:18 INFO       (+0.5 r0.8 lessico) Bitcoin Hovers Near $48,000 as Treasury Yields and Regulatory Fears Fuel Extreme Fear - Businesskorea
 30/12 02:01:18 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
 30/12 02:01:18 INFO    -> ATTENDI: obiettivo +0.91% sotto il minimo +2.20% (commissioni)
+30/12 02:15:47 INFO    === btc_veloce (BTC-EUR) ===
+30/12 02:15:47 INFO    Prezzo 45362.87 | medie 45298.27/45267.44 trend SU | notizie +0.04 su 98 (97 nuove, 0 da Claude) | 0.2s
+30/12 02:15:47 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Hack: $6.7M Flagged, Platform Suspended - shattered.io
+30/12 02:15:47 INFO       (+0.5 r0.8 lessico) Bitcoin Hovers Near $48,000 as Treasury Yields and Regulatory Fears Fuel Extreme Fear - Businesskorea
+30/12 02:15:47 INFO       (-0.8 r0.8 lessico) Brasil Bitcoin locks out customers as hack estimates reach $6.7 million - Startup Fortune
+30/12 02:15:47 INFO    -> ATTENDI: obiettivo +0.87% sotto il minimo +2.20% (commissioni)
