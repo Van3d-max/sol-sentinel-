@@ -25409,3 +25409,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 13:45:53 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
 30/12 13:45:53 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
 30/12 13:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+30/12 14:01:19 INFO    === xrp_veloce (XRP-EUR) ===
+30/12 14:01:19 INFO    Prezzo 0.7116 | medie 0.711911/0.712452 trend GIU | notizie +0.07 su 26 (35 nuove, 0 da Claude) | 0.2s
+30/12 14:01:19 INFO       (+0.3 r0.8 lessico) XRP Liquidity Crisis Theory: Macro Analyst Explains How Banks Could Adopt XRP - Coinpedia
+30/12 14:01:19 INFO       (+0.7 r0.8 lessico) XRP Ledger Clears Quantum Security Test, Awaits Validator Approval - Coinpedia
+30/12 14:01:19 INFO       (+0.6 r0.8 lessico) Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge - TradingView
+30/12 14:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

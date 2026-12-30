@@ -6602,3 +6602,10 @@
 30/12 13:01:23 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
 30/12 13:01:23 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 13:01:23 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+30/12 14:01:18 INFO    === btc_lento (BTC-EUR) ===
+30/12 14:01:19 INFO    Prezzo 45977.62 | medie 45018.93/45011.30 trend SU | notizie +0.03 su 117 (105 nuove, 0 da Claude) | 0.1s
+30/12 14:01:19 INFO       (-0.8 r0.8 lessico) CRYPTO MARKETS | Why ZCash Went Up and Bitcoin Went Down in December 2026 - BitKE
+30/12 14:01:19 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs end $449m inflow streak as BlackRock’s crypto funds shed $39m - Crypto News
+30/12 14:01:19 INFO       (-0.7 r0.8 lessico) Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027 - Newsweek
+30/12 14:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+30/12 14:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
