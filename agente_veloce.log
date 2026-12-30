@@ -33940,3 +33940,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 22:01:18 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
 30/12 22:01:18 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
 30/12 22:01:18 INFO    -> ATTENDI: obiettivo +1.50% sotto il minimo +2.20% (commissioni)
+30/12 22:16:16 INFO    === veloce (SOL-EUR) ===
+30/12 22:16:17 INFO    Prezzo 56.6500 | medie 55.7767/55.6452 trend SU | notizie +0.02 su 66 (66 nuove, 0 da Claude) | 0.3s
+30/12 22:16:17 INFO       (+0.6 r0.8 lessico) U.S. Solana and XRP ETFs take in $1.2 billion in net inflows this year through December 24, Scott Melker says 
+30/12 22:16:17 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
+30/12 22:16:17 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
+30/12 22:16:17 INFO    -> ATTENDI: obiettivo +1.81% sotto il minimo +2.20% (commissioni)

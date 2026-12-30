@@ -26608,3 +26608,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 30/12 22:01:20 INFO       (-1.0 r0.3 lessico) CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline
 30/12 22:01:20 INFO       (+0.2 r0.8 lessico) Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year
 30/12 22:01:20 INFO    -> ATTENDI: obiettivo +1.26% sotto il minimo +2.20% (commissioni)
+30/12 22:16:18 INFO    === btc_veloce (BTC-EUR) ===
+30/12 22:16:18 INFO    Prezzo 46932.23 | medie 45919.15/45772.40 trend SU | notizie +0.08 su 95 (95 nuove, 0 da Claude) | 0.3s
+30/12 22:16:18 INFO       (+0.9 r0.8 lessico) Bitcoin holds near $49k as ETF inflows reach $437 million - Cryptonews.net
+30/12 22:16:18 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
+30/12 22:16:18 INFO       (+0.5 r0.6 lessico) Waystone developers allow standalone secp256k1 in proposed Bitcoin quantum upgrade - PrimeXBT
+30/12 22:16:18 INFO    -> ATTENDI: obiettivo +1.63% sotto il minimo +2.20% (commissioni)
