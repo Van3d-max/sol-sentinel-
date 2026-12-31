@@ -7735,3 +7735,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 20:01:32 INFO    Prezzo 0.7021 | medie 0.71516/0.71029 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.5s
 31/12 20:01:32 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
 31/12 20:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 21:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 21:01:24 INFO    Trend superiore (ONE_DAY): GIU
+31/12 21:01:24 INFO    Prezzo 0.702 | medie 0.71406/0.710264 trend SU | notizie +0.08 su 31 (41 nuove, 0 da Claude) | 0.3s
+31/12 21:01:24 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+31/12 21:01:24 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - Cryptonews.net
+31/12 21:01:24 INFO       (+0.2 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7593) $0.8753 Upside Target on 1B Escrow Unlock and $3.5M ETF Inflow - Tradin
+31/12 21:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
