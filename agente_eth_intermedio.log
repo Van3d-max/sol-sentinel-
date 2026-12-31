@@ -7875,3 +7875,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 03:01:15 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 03:01:15 INFO       (+0.0 r0.3 lessico) US agencies name cryptographic algorithms at risk from AI advances
 31/12 03:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+31/12 04:01:20 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 04:01:21 INFO    Trend superiore (ONE_DAY): SU
+31/12 04:01:21 INFO    Prezzo 1553.52 | medie 1496.79/1472.99 trend SU | notizie +0.10 su 75 (90 nuove, 0 da Claude) | 0.4s
+31/12 04:01:21 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Bitcoin News
+31/12 04:01:21 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 04:01:21 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
+31/12 04:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 04:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

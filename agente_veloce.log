@@ -34078,3 +34078,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 03:45:46 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
 31/12 03:45:46 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
 31/12 03:45:46 INFO    -> ATTENDI: obiettivo +1.68% sotto il minimo +2.20% (commissioni)
+31/12 04:01:18 INFO    === veloce (SOL-EUR) ===
+31/12 04:01:18 INFO    Prezzo 57.8600 | medie 57.7544/57.4848 trend SU | notizie +0.02 su 55 (89 nuove, 0 da Claude) | 0.4s
+31/12 04:01:18 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 04:01:18 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
+31/12 04:01:18 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
+31/12 04:01:18 INFO    -> ATTENDI: obiettivo +1.61% sotto il minimo +2.20% (commissioni)
