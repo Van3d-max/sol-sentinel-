@@ -27011,3 +27011,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 23:01:39 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade
 31/12 23:01:39 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
 31/12 23:01:39 INFO    -> ATTENDI: obiettivo +1.11% sotto il minimo +2.20% (commissioni)
+31/12 23:15:53 INFO    === eth_veloce (ETH-EUR) ===
+31/12 23:15:53 INFO    Prezzo 1516.26 | medie 1518.07/1509.27 trend SU | notizie +0.06 su 63 (63 nuove, 0 da Claude) | 0.2s
+31/12 23:15:53 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+31/12 23:15:53 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
+31/12 23:15:53 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+31/12 23:15:53 INFO    -> ATTENDI: obiettivo +1.18% sotto il minimo +2.20% (commissioni)
