@@ -27071,3 +27071,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 17:15:51 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
 31/12 17:15:51 INFO       (+0.5 r0.8 lessico) Bitcoin Price Forecast — BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow 
 31/12 17:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 17:31:05 INFO    === btc_veloce (BTC-EUR) ===
+31/12 17:31:05 INFO    Prezzo 46584.93 | medie 46884.93/47544.38 trend GIU | notizie +0.04 su 16 (16 nuove, 0 da Claude) | 0.2s
+31/12 17:31:05 INFO       (+0.2 r0.8 lessico) Bitcoin gave up two-thirds of its rally after developers revised their quantum plan
+31/12 17:31:05 INFO       (-0.3 r0.6 lessico) How AI and Quantum Fears Crashed Bitcoin in 2026
+31/12 17:31:05 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 17:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
