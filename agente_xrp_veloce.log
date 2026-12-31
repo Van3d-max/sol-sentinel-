@@ -26011,3 +26011,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 16:45:51 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
 31/12 16:45:51 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
 31/12 16:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 17:01:21 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 17:01:22 INFO    Prezzo 0.6957 | medie 0.703122/0.710624 trend GIU | notizie +0.14 su 30 (41 nuove, 0 da Claude) | 0.5s
+31/12 17:01:22 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+31/12 17:01:22 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
+31/12 17:01:22 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
+31/12 17:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

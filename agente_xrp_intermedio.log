@@ -7711,3 +7711,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 16:01:21 INFO    Prezzo 0.7028 | medie 0.716865/0.710742 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
 31/12 16:01:21 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
 31/12 16:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 17:01:22 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 17:01:22 INFO    Trend superiore (ONE_DAY): GIU
+31/12 17:01:22 INFO    Prezzo 0.6957 | medie 0.71671/0.710516 trend SU | notizie +0.14 su 30 (41 nuove, 0 da Claude) | 0.3s
+31/12 17:01:22 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+31/12 17:01:22 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
+31/12 17:01:22 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
+31/12 17:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

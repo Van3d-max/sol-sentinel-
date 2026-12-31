@@ -26861,3 +26861,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 16:45:49 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade - CryptoSlate
 31/12 16:45:49 INFO       (+0.5 r0.8 lessico) Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX
 31/12 16:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 17:01:19 INFO    === eth_veloce (ETH-EUR) ===
+31/12 17:01:19 INFO    Prezzo 1501.79 | medie 1522.18/1536.92 trend GIU | notizie +0.09 su 68 (88 nuove, 0 da Claude) | 0.3s
+31/12 17:01:19 INFO       (+0.2 r0.8 lessico) Ethereum Price Prediction as Vitalik Proposes Quantum-Resistant Wallet Upgrade - Cryptonews.net
+31/12 17:01:19 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade
+31/12 17:01:19 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade - CryptoSlate
+31/12 17:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

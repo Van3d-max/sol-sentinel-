@@ -7760,3 +7760,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 16:01:17 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - CryptoRank
 31/12 16:01:17 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 16:01:17 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 17:01:17 INFO    === intermedio (SOL-EUR) ===
+31/12 17:01:18 INFO    Trend superiore (ONE_DAY): SU
+31/12 17:01:18 INFO    Prezzo 56.2300 | medie 57.5180/56.6636 trend SU | notizie +0.00 su 0 (5 nuove, 0 da Claude) | 0.3s
+31/12 17:01:18 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 17:01:18 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
