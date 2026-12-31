@@ -26879,3 +26879,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 09:15:50 INFO       (+0.4 r0.8 lessico) Smarter Web sold Bitcoin at £34,184, then bought more days later at £38,906 - Stockopedia
 31/12 09:15:50 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
 31/12 09:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 09:31:06 INFO    === btc_veloce (BTC-EUR) ===
+31/12 09:31:06 INFO    Prezzo 47803.17 | medie 48236.78/48271.52 trend GIU | notizie +0.11 su 101 (101 nuove, 0 da Claude) | 0.2s
+31/12 09:31:06 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 09:31:06 INFO       (+0.4 r0.8 lessico) Smarter Web sold Bitcoin at £34,184, then bought more days later at £38,906 - Stockopedia
+31/12 09:31:06 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
+31/12 09:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
