@@ -26825,3 +26825,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 07:01:23 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
 31/12 07:01:23 INFO       (+0.2 r0.8 lessico) Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally - Investing.com
 31/12 07:01:23 INFO    -> ATTENDI: obiettivo +1.35% sotto il minimo +2.20% (commissioni)
+31/12 07:15:51 INFO    === btc_veloce (BTC-EUR) ===
+31/12 07:15:51 INFO    Prezzo 48060.20 | medie 48292.06/48203.90 trend SU | notizie +0.12 su 100 (100 nuove, 0 da Claude) | 0.2s
+31/12 07:15:51 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
+31/12 07:15:51 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
+31/12 07:15:51 INFO       (+0.2 r0.8 lessico) Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally - Investing.com
+31/12 07:15:51 INFO    -> ATTENDI: obiettivo +1.32% sotto il minimo +2.20% (commissioni)
