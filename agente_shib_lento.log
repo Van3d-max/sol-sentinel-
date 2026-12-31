@@ -6344,3 +6344,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 21:01:25 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
 31/12 21:01:25 INFO       (+0.0 r0.6 lessico) Why Is Pepe Holding Up Better Than Shiba Inu This Month? - 24/7 Wall St.
 31/12 21:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista
+31/12 22:01:21 INFO    === shib_lento (SHIB-EUR) ===
+31/12 22:01:21 INFO    Prezzo 2.8e-06 | medie 2.945e-06/2.991e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+31/12 22:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista

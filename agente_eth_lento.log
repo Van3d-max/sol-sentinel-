@@ -6819,3 +6819,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 21:01:22 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 31/12 21:01:22 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
 31/12 21:01:22 INFO    -> ATTENDI: pausa dopo l'ultima uscita
+31/12 22:01:17 INFO    === eth_lento (ETH-EUR) ===
+31/12 22:01:17 INFO    Prezzo 1515.10 | medie 1457.73/1397.51 trend SU | notizie +0.05 su 6 (6 nuove, 0 da Claude) | 0.1s
+31/12 22:01:17 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade
+31/12 22:01:17 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+31/12 22:01:17 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
+31/12 22:01:17 INFO    -> ATTENDI: pausa dopo l'ultima uscita

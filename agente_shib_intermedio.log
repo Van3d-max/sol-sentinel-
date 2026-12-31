@@ -7517,3 +7517,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 21:01:25 INFO       (+0.0 r0.6 lessico) Why Is Pepe Holding Up Better Than Shiba Inu This Month? - 24/7 Wall St.
 31/12 21:01:25 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 31/12 21:01:25 INFO    -> ATTENDI: trend orario non rialzista
+31/12 22:01:20 INFO    === shib_intermedio (SHIB-EUR) ===
+31/12 22:01:21 INFO    Trend superiore (ONE_DAY): GIU
+31/12 22:01:21 INFO    Prezzo 2.8e-06 | medie 2.8525e-06/2.8624e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+31/12 22:01:21 INFO    -> ATTENDI: trend orario non rialzista

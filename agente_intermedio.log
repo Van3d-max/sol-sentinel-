@@ -7794,3 +7794,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 21:01:21 INFO       (+0.3 r0.3 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
 31/12 21:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 21:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 22:01:15 INFO    === intermedio (SOL-EUR) ===
+31/12 22:01:16 INFO    Trend superiore (ONE_DAY): SU
+31/12 22:01:16 INFO    Prezzo 56.8400 | medie 57.3830/56.7338 trend SU | notizie +0.00 su 0 (4 nuove, 0 da Claude) | 0.3s
+31/12 22:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 22:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
