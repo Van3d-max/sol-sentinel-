@@ -26957,3 +26957,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 12:31:06 INFO       (+0.4 r0.8 lessico) Key facts: The Smarter Web Company bought 9.28 Bitcoin, bringing its total holdings to 2,130 BTC. - TradingVie
 31/12 12:31:06 INFO       (-0.7 r0.8 lessico) Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView
 31/12 12:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 12:46:08 INFO    === btc_veloce (BTC-EUR) ===
+31/12 12:46:09 INFO    Prezzo 48164.52 | medie 48118.21/48132.52 trend GIU | notizie +0.02 su 97 (97 nuove, 0 da Claude) | 0.3s
+31/12 12:46:09 INFO       (-0.5 r0.8 lessico) US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation
+31/12 12:46:09 INFO       (+0.4 r0.8 lessico) Key facts: The Smarter Web Company bought 9.28 Bitcoin, bringing its total holdings to 2,130 BTC. - TradingVie
+31/12 12:46:09 INFO       (-0.7 r0.8 lessico) Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView
+31/12 12:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista

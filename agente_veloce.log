@@ -34288,3 +34288,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 12:31:05 INFO       (+0.1 r0.6 lessico) 21shares hikes staking commissions on $250m Solana ETP - ETF Stream
 31/12 12:31:05 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
 31/12 12:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
+31/12 12:46:07 INFO    === veloce (SOL-EUR) ===
+31/12 12:46:07 INFO    Prezzo 58.7600 | medie 57.8322/57.5710 trend SU | notizie -0.00 su 42 (42 nuove, 0 da Claude) | 0.3s
+31/12 12:46:07 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
+31/12 12:46:07 INFO       (+0.1 r0.6 lessico) 21shares hikes staking commissions on $250m Solana ETP - ETF Stream
+31/12 12:46:07 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 12:46:07 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
