@@ -8000,3 +8000,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 22:45:46 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
 31/12 22:45:46 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 22:45:46 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 23:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 23:45:49 INFO    Trend superiore (ONE_DAY): SU
+31/12 23:45:49 INFO    Prezzo 46765.51 | medie 47605.77/46633.02 trend SU | notizie +0.09 su 88 (88 nuove, 0 da Claude) | 0.3s
+31/12 23:45:49 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 23:45:49 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+31/12 23:45:49 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
+31/12 23:45:49 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 23:45:49 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
