@@ -27029,3 +27029,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 15:31:06 INFO       (-0.1 r0.8 lessico) Bitcoin active addresses fall 11% in a week to lowest since 2019
 31/12 15:31:06 INFO       (+0.1 r0.8 lessico) How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000
 31/12 15:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 15:45:51 INFO    === btc_veloce (BTC-EUR) ===
+31/12 15:45:51 INFO    Prezzo 47469.91 | medie 47919.82/48028.70 trend GIU | notizie +0.07 su 93 (93 nuove, 0 da Claude) | 0.3s
+31/12 15:45:51 INFO       (+0.5 r0.8 lessico) Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha
+31/12 15:45:51 INFO       (+0.5 r0.8 lessico) Bitcoin jumps above $50k as quantum-security compromise fuels year-end rally - Investing.com
+31/12 15:45:51 INFO       (+0.5 r0.8 lessico) Bitcoin Developers Publish Quantum Upgrade Drafts A Month Early - Yahoo Tech
+31/12 15:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
