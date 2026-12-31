@@ -26735,3 +26735,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 03:15:58 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
 31/12 03:15:58 INFO       (+0.4 r0.6 lessico) 21Shares Says Institutions and ETFs Bought 1.75 Million Bitcoin Through Oct. 6, 2026 - Briefs Finance
 31/12 03:15:58 INFO    -> ATTENDI: obiettivo +1.91% sotto il minimo +2.20% (commissioni)
+31/12 03:31:09 INFO    === btc_veloce (BTC-EUR) ===
+31/12 03:31:09 INFO    Prezzo 47950.78 | medie 48052.09/47644.42 trend SU | notizie +0.09 su 23 (23 nuove, 0 da Claude) | 0.2s
+31/12 03:31:09 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 03:31:09 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+31/12 03:31:09 INFO       (+0.2 r0.8 lessico) Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally
+31/12 03:31:09 INFO    -> ATTENDI: obiettivo +1.83% sotto il minimo +2.20% (commissioni)
