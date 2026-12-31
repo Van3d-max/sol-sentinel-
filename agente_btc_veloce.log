@@ -26759,3 +26759,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 04:15:55 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
 31/12 04:15:55 INFO       (+0.4 r0.6 lessico) 21Shares Says Institutions and ETFs Bought 1.75 Million Bitcoin Through Oct. 6, 2026 - Briefs Finance
 31/12 04:15:55 INFO    -> ATTENDI: obiettivo +1.70% sotto il minimo +2.20% (commissioni)
+31/12 04:31:12 INFO    === btc_veloce (BTC-EUR) ===
+31/12 04:31:12 INFO    Prezzo 48226.30 | medie 48099.39/47902.69 trend SU | notizie +0.08 su 101 (101 nuove, 0 da Claude) | 0.4s
+31/12 04:31:12 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 04:31:12 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
+31/12 04:31:12 INFO       (+0.4 r0.6 lessico) 21Shares Says Institutions and ETFs Bought 1.75 Million Bitcoin Through Oct. 6, 2026 - Briefs Finance
+31/12 04:31:12 INFO    -> ATTENDI: obiettivo +1.70% sotto il minimo +2.20% (commissioni)
