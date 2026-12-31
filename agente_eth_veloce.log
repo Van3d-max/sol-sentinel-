@@ -26573,3 +26573,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 04:45:51 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
 31/12 04:45:51 INFO       (+0.3 r0.6 lessico) BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia
 31/12 04:45:51 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)
+31/12 05:01:28 INFO    === eth_veloce (ETH-EUR) ===
+31/12 05:01:28 INFO    Prezzo 1555.95 | medie 1550.91/1544.14 trend SU | notizie -0.02 su 5 (8 nuove, 0 da Claude) | 0.1s
+31/12 05:01:28 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+31/12 05:01:28 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+31/12 05:01:28 INFO       (+0.0 r0.8 lessico) Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures
+31/12 05:01:28 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
