@@ -7687,3 +7687,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 12:01:23 INFO       (+1.0 r0.8 lessico) XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance
 31/12 12:01:23 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
 31/12 12:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 13:01:18 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 13:01:18 INFO    Trend superiore (ONE_DAY): GIU
+31/12 13:01:18 INFO    Prezzo 0.7185 | medie 0.71547/0.710488 trend SU | notizie +0.10 su 25 (39 nuove, 0 da Claude) | 0.2s
+31/12 13:01:18 INFO       (+1.0 r0.8 lessico) XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance
+31/12 13:01:18 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
+31/12 13:01:18 INFO       (+0.1 r0.8 lessico) Can XRP and XLM price climb on the last trading day of 2026? - FXStreet
+31/12 13:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

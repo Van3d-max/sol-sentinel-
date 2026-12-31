@@ -26963,3 +26963,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 12:46:09 INFO       (+0.4 r0.8 lessico) Key facts: The Smarter Web Company bought 9.28 Bitcoin, bringing its total holdings to 2,130 BTC. - TradingVie
 31/12 12:46:09 INFO       (-0.7 r0.8 lessico) Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView
 31/12 12:46:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 13:01:17 INFO    === btc_veloce (BTC-EUR) ===
+31/12 13:01:17 INFO    Prezzo 48150.22 | medie 48124.19/48116.46 trend SU | notizie +0.05 su 97 (115 nuove, 0 da Claude) | 0.1s
+31/12 13:01:17 INFO       (+0.5 r0.8 lessico) Bitcoin jumps above $50k as quantum-security compromise fuels year-end rally - Investing.com
+31/12 13:01:17 INFO       (+0.5 r0.8 lessico) Bitcoin Developers Publish Quantum Upgrade Drafts A Month Early - Yahoo Tech
+31/12 13:01:17 INFO       (-0.5 r0.8 lessico) US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation
+31/12 13:01:17 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)

@@ -5699,3 +5699,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2026-12-31T13:15:45+01:00;1545.94;1544.39;1545.96;giu;+0.064;79;79;0;0;no;attendi;trend 15 minuti non rialzista;Ethereum Post Quantum Devnet Launches - App Developer Magazine;0.365
 2026-12-31T13:31:06+01:00;1543.43;1544.51;1545.79;giu;+0.061;79;79;0;0;no;attendi;trend 15 minuti non rialzista;Ethereum Post Quantum Devnet Launches - App Developer Magazine;0.374
 2026-12-31T13:46:08+01:00;1548.35;1545.59;1545.60;giu;+0.088;79;79;0;0;no;attendi;trend 15 minuti non rialzista;Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX;0.373
+2026-12-31T14:01:16+01:00;1546.95;1546.21;1545.09;su;-0.008;5;7;0;0;no;attendi;notizie sotto la soglia (-0.01);Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement;0.364
