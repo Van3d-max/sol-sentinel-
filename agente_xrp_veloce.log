@@ -25753,3 +25753,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 05:01:30 INFO    Prezzo 0.7259 | medie 0.724689/0.723671 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.2s
 31/12 05:01:30 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
 31/12 05:01:30 INFO    -> ATTENDI: obiettivo +1.27% sotto il minimo +2.20% (commissioni)
+31/12 05:15:52 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 05:15:52 INFO    Prezzo 0.7246 | medie 0.7246/0.724181 trend SU | notizie +0.04 su 26 (26 nuove, 0 da Claude) | 0.2s
+31/12 05:15:52 INFO       (-0.2 r0.8 lessico) XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years - bloomingbit
+31/12 05:15:52 INFO       (+0.3 r0.8 lessico) XRP ETF Tracker: Holdings and Daily Flows - Howl.Link
+31/12 05:15:52 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
+31/12 05:15:52 INFO    -> ATTENDI: obiettivo +1.24% sotto il minimo +2.20% (commissioni)

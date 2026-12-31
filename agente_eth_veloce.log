@@ -26579,3 +26579,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 05:01:28 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 05:01:28 INFO       (+0.0 r0.8 lessico) Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures
 31/12 05:01:28 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+31/12 05:15:50 INFO    === eth_veloce (ETH-EUR) ===
+31/12 05:15:50 INFO    Prezzo 1553.30 | medie 1550.83/1546.44 trend SU | notizie +0.10 su 75 (75 nuove, 0 da Claude) | 0.2s
+31/12 05:15:50 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
+31/12 05:15:50 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 05:15:50 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
+31/12 05:15:51 INFO    -> ATTENDI: obiettivo +1.42% sotto il minimo +2.20% (commissioni)
