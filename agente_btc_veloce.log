@@ -26692,3 +26692,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 01:31:03 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
 31/12 01:31:03 INFO       (+0.2 r0.8 lessico) Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally
 31/12 01:31:03 INFO    -> ATTENDI: obiettivo +2.02% sotto il minimo +2.20% (commissioni)
+31/12 01:45:51 INFO    === btc_veloce (BTC-EUR) ===
+31/12 01:45:51 INFO    Prezzo 47839.14 | medie 47787.99/46974.04 trend SU | notizie +0.05 su 98 (98 nuove, 0 da Claude) | 0.3s
+31/12 01:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 01:45:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+31/12 01:45:51 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
+31/12 01:45:52 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 01:45:52 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

@@ -7825,3 +7825,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 00:45:54 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
 31/12 00:45:54 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 00:45:54 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 01:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 01:45:52 INFO    Trend superiore (ONE_DAY): SU
+31/12 01:45:52 INFO    Prezzo 47839.14 | medie 46075.99/45687.86 trend SU | notizie +0.05 su 98 (98 nuove, 0 da Claude) | 0.4s
+31/12 01:45:52 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 01:45:52 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+31/12 01:45:52 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
+31/12 01:45:52 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 01:45:52 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
