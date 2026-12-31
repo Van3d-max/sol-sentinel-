@@ -6776,3 +6776,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 14:01:19 INFO       (+0.5 r0.8 lessico) Ethereum Hegota Upgrade Split: Independent Post-Quantum Validator Migration Explained - Phemex
 31/12 14:01:19 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
 31/12 14:01:19 INFO    -> TIENI: trend su, notizie +0.09, stop 1236.82
+31/12 15:01:13 INFO    === eth_lento (ETH-EUR) ===
+31/12 15:01:13 INFO    Prezzo 1544.08 | medie 1457.73/1397.51 trend SU | notizie +0.11 su 90 (90 nuove, 0 da Claude) | 0.1s
+31/12 15:01:13 INFO       (+0.5 r0.8 lessico) Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX
+31/12 15:01:13 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade
+31/12 15:01:13 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade - CryptoSlate
+31/12 15:01:13 INFO    -> TIENI: trend su, notizie +0.11, stop 1236.82

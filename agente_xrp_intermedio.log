@@ -7701,3 +7701,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 14:01:21 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
 31/12 14:01:21 INFO       (+0.1 r0.8 lessico) Can XRP and XLM price climb on the last trading day of 2026? - FXStreet
 31/12 14:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 15:01:15 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 15:01:15 INFO    Trend superiore (ONE_DAY): GIU
+31/12 15:01:15 INFO    Prezzo 0.7095 | medie 0.7168/0.710758 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
+31/12 15:01:15 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
+31/12 15:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

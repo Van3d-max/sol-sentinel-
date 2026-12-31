@@ -34342,3 +34342,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 14:45:50 INFO       (+0.1 r0.8 lessico) Solana price gains 5.6% as SOL eyes a $65 breakout - Crypto News
 31/12 14:45:50 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
 31/12 14:45:50 INFO    -> ATTENDI: obiettivo +1.66% sotto il minimo +2.20% (commissioni)
+31/12 15:01:10 INFO    === veloce (SOL-EUR) ===
+31/12 15:01:10 INFO    Prezzo 58.1600 | medie 58.9356/58.2152 trend SU | notizie +0.14 su 38 (86 nuove, 0 da Claude) | 0.3s
+31/12 15:01:10 INFO       (+0.6 r0.8 lessico) Solana rose 5.6% from its Dec. 24 opening price to a Dec. 31 observation as U.S. spot funds drew inflows. - Pl
+31/12 15:01:10 INFO       (+0.1 r0.8 lessico) Solana price gains 5.6% as SOL eyes a $65 breakout - Crypto News
+31/12 15:01:10 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
+31/12 15:01:10 INFO    -> ATTENDI: obiettivo +1.92% sotto il minimo +2.20% (commissioni)

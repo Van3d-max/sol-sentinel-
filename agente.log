@@ -8787,3 +8787,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 14:01:18 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
 31/12 14:01:18 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 14:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+31/12 15:01:11 INFO    === lenta (SOL-EUR) ===
+31/12 15:01:11 INFO    Prezzo 58.1600 | medie 56.1360/55.6990 trend SU | notizie +0.08 su 86 (86 nuove, 0 da Claude) | 0.1s
+31/12 15:01:11 INFO       (+0.6 r0.8 lessico) Solana rose 5.6% from its Dec. 24 opening price to a Dec. 31 observation as U.S. spot funds drew inflows. - Pl
+31/12 15:01:11 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 15:01:11 INFO       (+0.1 r0.8 lessico) Solana price gains 5.6% as SOL eyes a $65 breakout - Crypto News
+31/12 15:01:11 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 15:01:11 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
