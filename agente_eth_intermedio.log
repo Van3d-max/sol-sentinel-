@@ -8022,3 +8022,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 22:01:17 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
 31/12 22:01:17 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 22:01:17 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 23:01:39 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 23:01:40 INFO    Trend superiore (ONE_DAY): SU
+31/12 23:01:40 INFO    Prezzo 1521.86 | medie 1532.94/1501.49 trend SU | notizie +0.02 su 4 (6 nuove, 0 da Claude) | 0.5s
+31/12 23:01:40 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+31/12 23:01:40 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade
+31/12 23:01:40 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
+31/12 23:01:40 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 23:01:40 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

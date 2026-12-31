@@ -7799,3 +7799,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 22:01:16 INFO    Prezzo 56.8400 | medie 57.3830/56.7338 trend SU | notizie +0.00 su 0 (4 nuove, 0 da Claude) | 0.3s
 31/12 22:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 22:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 23:01:30 INFO    === intermedio (SOL-EUR) ===
+31/12 23:01:30 INFO    Trend superiore (ONE_DAY): SU
+31/12 23:01:30 INFO    Prezzo 56.9300 | medie 57.3385/56.7646 trend SU | notizie +0.00 su 0 (4 nuove, 0 da Claude) | 0.5s
+31/12 23:01:30 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 23:01:30 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
