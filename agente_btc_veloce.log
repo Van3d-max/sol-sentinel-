@@ -27095,3 +27095,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 18:15:50 INFO       (+0.5 r0.8 lessico) Bitcoin Price Forecast — BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow 
 31/12 18:15:50 INFO       (+0.5 r0.8 lessico) Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha
 31/12 18:15:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 18:31:31 INFO    === btc_veloce (BTC-EUR) ===
+31/12 18:31:32 INFO    Prezzo 46557.05 | medie 46585.58/47256.09 trend GIU | notizie +0.10 su 98 (98 nuove, 0 da Claude) | 0.3s
+31/12 18:31:32 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 18:31:32 INFO       (+0.5 r0.8 lessico) Bitcoin Price Forecast — BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow 
+31/12 18:31:32 INFO       (+0.5 r0.8 lessico) Bitcoin’s Biggest Critic Dismisses Viral Bitcoin Recovery Expectations - TradingView
+31/12 18:31:32 INFO    -> ATTENDI: trend 15 minuti non rialzista

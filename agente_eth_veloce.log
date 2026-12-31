@@ -26897,3 +26897,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 18:15:49 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
 31/12 18:15:49 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 31/12 18:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 18:31:31 INFO    === eth_veloce (ETH-EUR) ===
+31/12 18:31:31 INFO    Prezzo 1499.09 | medie 1501.04/1523.67 trend GIU | notizie +0.02 su 71 (71 nuove, 0 da Claude) | 0.3s
+31/12 18:31:31 INFO       (-0.7 r0.8 lessico) Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX
+31/12 18:31:31 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
+31/12 18:31:31 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+31/12 18:31:31 INFO    -> ATTENDI: trend 15 minuti non rialzista
