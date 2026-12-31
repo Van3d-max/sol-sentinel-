@@ -34457,3 +34457,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 20:01:28 INFO       (+0.3 r0.6 lessico) Blueshift Launches Afterglow for Post-Quantum Verification of Solana Finality - WEEX
 31/12 20:01:28 INFO       (+0.3 r0.3 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
 31/12 20:01:28 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 20:16:09 INFO    === veloce (SOL-EUR) ===
+31/12 20:16:09 INFO    Prezzo 56.2900 | medie 56.2300/56.4048 trend GIU | notizie +0.03 su 34 (34 nuove, 0 da Claude) | 0.2s
+31/12 20:16:09 INFO       (-0.1 r0.8 lessico) Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68% - PrimeXBT
+31/12 20:16:09 INFO       (+0.3 r0.6 lessico) Blueshift Launches Afterglow for Post-Quantum Verification of Solana Finality - WEEX
+31/12 20:16:09 INFO       (+0.3 r0.3 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
+31/12 20:16:09 INFO    -> ATTENDI: trend 15 minuti non rialzista
