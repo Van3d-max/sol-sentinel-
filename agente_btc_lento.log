@@ -6803,3 +6803,10 @@
 31/12 18:01:20 INFO       (+0.5 r0.8 lessico) Bitcoin Price Forecast — BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow 
 31/12 18:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 18:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 19:01:19 INFO    === btc_lento (BTC-EUR) ===
+31/12 19:01:19 INFO    Prezzo 46577.97 | medie 45388.81/44759.48 trend SU | notizie +0.07 su 33 (33 nuove, 0 da Claude) | 0.2s
+31/12 19:01:19 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 19:01:19 INFO       (+0.2 r0.8 lessico) Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding
+31/12 19:01:19 INFO       (+0.2 r0.8 lessico) Bitcoin gave up two-thirds of its rally after developers revised their quantum plan
+31/12 19:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 19:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
