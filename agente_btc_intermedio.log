@@ -7905,3 +7905,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 10:45:49 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
 31/12 10:45:49 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 10:45:49 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 11:45:50 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 11:45:50 INFO    Trend superiore (ONE_DAY): SU
+31/12 11:45:50 INFO    Prezzo 48192.34 | medie 47214.27/46159.46 trend SU | notizie +0.03 su 96 (96 nuove, 0 da Claude) | 0.2s
+31/12 11:45:50 INFO       (-0.7 r0.8 lessico) Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView
+31/12 11:45:50 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 11:45:50 INFO       (-0.2 r0.8 lessico) Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right Ab
+31/12 11:45:50 INFO    -> ATTENDI: notizia shock: Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - Tradin
