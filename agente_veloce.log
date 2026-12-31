@@ -34508,3 +34508,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 22:15:50 INFO       (+0.7 r0.8 lessico) 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets - Howl.Link
 31/12 22:15:50 INFO       (-0.1 r0.8 lessico) Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68% - PrimeXBT
 31/12 22:15:50 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)
+31/12 22:31:00 INFO    === veloce (SOL-EUR) ===
+31/12 22:31:00 INFO    Prezzo 57.2300 | medie 56.7600/56.4652 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+31/12 22:31:00 INFO    -> ATTENDI: obiettivo +1.41% sotto il minimo +2.20% (commissioni)
