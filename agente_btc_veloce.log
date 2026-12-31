@@ -26861,3 +26861,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 08:31:07 INFO       (+0.4 r0.8 lessico) Key facts: Strategy bought 2,500 bitcoin; set STRC rate at 12%; held reserves of $3.64B - TradingView
 31/12 08:31:07 INFO       (+0.3 r0.8 lessico) Bitcoin Was The ‘Biggest Loser’ Of 2026, Says Early Uber Investor Jason Calacanis — Doesn't See Another Record
 31/12 08:31:07 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 08:45:53 INFO    === btc_veloce (BTC-EUR) ===
+31/12 08:45:54 INFO    Prezzo 48211.51 | medie 48260.99/48296.11 trend GIU | notizie +0.09 su 98 (98 nuove, 0 da Claude) | 0.2s
+31/12 08:45:54 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
+31/12 08:45:54 INFO       (+0.4 r0.8 lessico) Key facts: Strategy bought 2,500 bitcoin; set STRC rate at 12%; held reserves of $3.64B - TradingView
+31/12 08:45:54 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
+31/12 08:45:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
