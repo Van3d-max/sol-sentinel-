@@ -34036,3 +34036,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 02:01:27 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
 31/12 02:01:27 INFO       (-0.5 r0.3 lessico) Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software
 31/12 02:01:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+31/12 02:16:11 INFO    === veloce (SOL-EUR) ===
+31/12 02:16:11 INFO    Prezzo 57.8000 | medie 57.7011/56.9362 trend SU | notizie +0.02 su 58 (58 nuove, 0 da Claude) | 0.2s
+31/12 02:16:11 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 02:16:11 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
+31/12 02:16:11 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
+31/12 02:16:11 INFO    -> ATTENDI: obiettivo +2.06% sotto il minimo +2.20% (commissioni)

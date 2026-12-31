@@ -26507,3 +26507,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 02:01:28 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
 31/12 02:01:28 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
 31/12 02:01:28 INFO    -> ATTENDI: obiettivo +2.18% sotto il minimo +2.20% (commissioni)
+31/12 02:16:12 INFO    === eth_veloce (ETH-EUR) ===
+31/12 02:16:12 INFO    Prezzo 1553.86 | medie 1539.95/1511.36 trend SU | notizie +0.08 su 73 (73 nuove, 0 da Claude) | 0.1s
+31/12 02:16:12 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Bitcoin News
+31/12 02:16:12 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 02:16:12 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+31/12 02:16:12 INFO    -> ATTENDI: obiettivo +2.16% sotto il minimo +2.20% (commissioni)
