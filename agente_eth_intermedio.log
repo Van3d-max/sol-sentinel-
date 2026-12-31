@@ -7846,3 +7846,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 23:01:16 INFO       (+0.3 r0.6 lessico) BNB Chain Leads Blockchain Tokenization in 2026 as Ethereum Bleeds - Coinpedia
 30/12 23:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 30/12 23:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 00:01:23 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 00:01:23 INFO    Trend superiore (ONE_DAY): SU
+31/12 00:01:23 INFO    Prezzo 1505.85 | medie 1481.40/1466.54 trend SU | notizie -0.07 su 4 (7 nuove, 0 da Claude) | 0.3s
+31/12 00:01:23 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+31/12 00:01:23 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+31/12 00:01:23 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
+31/12 00:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)

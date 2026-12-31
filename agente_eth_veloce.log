@@ -26452,3 +26452,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 30/12 23:45:50 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
 30/12 23:45:50 INFO       (-0.3 r0.6 lessico) BlackRock's ETHA accounted for the entire December drop in Ethereum ETF outflows - PrimeXBT
 30/12 23:45:50 INFO    -> ATTENDI: obiettivo +1.57% sotto il minimo +2.20% (commissioni)
+31/12 00:01:23 INFO    === eth_veloce (ETH-EUR) ===
+31/12 00:01:23 INFO    Prezzo 1505.85 | medie 1494.06/1481.89 trend SU | notizie -0.07 su 4 (7 nuove, 0 da Claude) | 0.3s
+31/12 00:01:23 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+31/12 00:01:23 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+31/12 00:01:23 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
+31/12 00:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
