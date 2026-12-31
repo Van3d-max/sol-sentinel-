@@ -34138,3 +34138,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 06:15:53 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
 31/12 06:15:53 INFO       (+0.2 r0.3 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
 31/12 06:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 06:31:03 INFO    === veloce (SOL-EUR) ===
+31/12 06:31:04 INFO    Prezzo 57.8100 | medie 57.7722/57.7738 trend GIU | notizie +0.04 su 51 (51 nuove, 0 da Claude) | 0.2s
+31/12 06:31:04 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 06:31:04 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
+31/12 06:31:04 INFO       (+0.2 r0.3 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
+31/12 06:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
