@@ -26693,3 +26693,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 09:46:08 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
 31/12 09:46:08 INFO       (+0.2 r0.8 lessico) Ethereum Price Prediction: Can Tokenization & Stablecoins Drive ETH to $5K? - CryptoRank
 31/12 09:46:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 10:01:17 INFO    === eth_veloce (ETH-EUR) ===
+31/12 10:01:17 INFO    Prezzo 1540.29 | medie 1545.46/1550.50 trend GIU | notizie -0.01 su 5 (8 nuove, 0 da Claude) | 0.3s
+31/12 10:01:17 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+31/12 10:01:17 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+31/12 10:01:17 INFO       (+0.0 r0.8 lessico) Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures
+31/12 10:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -6742,3 +6742,10 @@
 31/12 09:01:20 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
 31/12 09:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 09:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 10:01:19 INFO    === btc_lento (BTC-EUR) ===
+31/12 10:01:19 INFO    Prezzo 47958.73 | medie 45388.81/44759.48 trend SU | notizie +0.14 su 28 (28 nuove, 0 da Claude) | 0.2s
+31/12 10:01:19 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 10:01:19 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 10:01:19 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+31/12 10:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 10:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

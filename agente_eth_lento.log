@@ -6746,3 +6746,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 09:01:20 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
 31/12 09:01:20 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
 31/12 09:01:20 INFO    -> TIENI: trend su, notizie +0.11, stop 1236.82
+31/12 10:01:18 INFO    === eth_lento (ETH-EUR) ===
+31/12 10:01:18 INFO    Prezzo 1540.29 | medie 1457.73/1397.51 trend SU | notizie -0.02 su 8 (8 nuove, 0 da Claude) | 0.1s
+31/12 10:01:18 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+31/12 10:01:18 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+31/12 10:01:18 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
+31/12 10:01:18 INFO    -> TIENI: trend su, notizie -0.02, stop 1236.82

@@ -7442,3 +7442,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 09:01:23 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 31/12 09:01:23 INFO       (+0.0 r0.8 lessico) Shiba Inu kept in outdoor cage in Eunos while owner was overseas is surrendered to rescue group and seeks new 
 31/12 09:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 10:01:22 INFO    === shib_intermedio (SHIB-EUR) ===
+31/12 10:01:22 INFO    Trend superiore (ONE_DAY): GIU
+31/12 10:01:22 INFO    Prezzo 2.87e-06 | medie 2.879e-06/2.8794e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+31/12 10:01:22 INFO    -> ATTENDI: trend orario non rialzista
