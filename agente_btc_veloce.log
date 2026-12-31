@@ -26674,3 +26674,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 00:45:53 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
 31/12 00:45:53 INFO       (+0.5 r0.8 lessico) 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
 31/12 00:45:53 INFO    -> ATTENDI: obiettivo +1.96% sotto il minimo +2.20% (commissioni)
+31/12 01:01:16 INFO    === btc_veloce (BTC-EUR) ===
+31/12 01:01:16 INFO    Prezzo 48501.89 | medie 47321.58/46594.79 trend SU | notizie +0.13 su 22 (30 nuove, 0 da Claude) | 0.2s
+31/12 01:01:16 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 01:01:16 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+31/12 01:01:16 INFO       (+0.2 r0.8 lessico) Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally
+31/12 01:01:16 INFO    -> ATTENDI: obiettivo +1.94% sotto il minimo +2.20% (commissioni)

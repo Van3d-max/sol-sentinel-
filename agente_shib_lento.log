@@ -6233,3 +6233,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 00:01:27 INFO       (+0.0 r0.8 lessico) What Would $100 a Month in Shiba Inu or Pepe Since 2024 Be Worth Today? - AOL.com
 31/12 00:01:27 INFO       (+0.0 r0.8 lessico) What Would $100 a Month in Shiba Inu or Pepe Since 2024 Be Worth Today? - 24/7 Wall St.
 31/12 00:01:27 INFO    -> ATTENDI: trend giornaliero non rialzista
+31/12 01:01:18 INFO    === shib_lento (SHIB-EUR) ===
+31/12 01:01:18 INFO    Prezzo 2.93e-06 | medie 2.945e-06/2.991e-06 trend GIU | notizie +0.01 su 12 (12 nuove, 0 da Claude) | 0.1s
+31/12 01:01:18 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
+31/12 01:01:18 INFO       (+0.0 r0.3 lessico) What Has Diversifying Between Dogecoin, SHIB and PEPE Done for Returns? - 24/7 Wall St.
+31/12 01:01:18 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 8:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+31/12 01:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista

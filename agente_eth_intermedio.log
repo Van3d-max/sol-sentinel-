@@ -7853,3 +7853,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 00:01:23 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 00:01:23 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
 31/12 00:01:23 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
+31/12 01:01:15 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 01:01:15 INFO    Trend superiore (ONE_DAY): SU
+31/12 01:01:15 INFO    Prezzo 1553.15 | medie 1485.97/1468.20 trend SU | notizie -0.07 su 3 (6 nuove, 0 da Claude) | 0.3s
+31/12 01:01:15 INFO       (-0.2 r0.8 lessico) Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement
+31/12 01:01:15 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+31/12 01:01:15 INFO       (+0.0 r0.8 lessico) Ethereum researcher claims AI advance that could weaken crypto wallet security
+31/12 01:01:15 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)
