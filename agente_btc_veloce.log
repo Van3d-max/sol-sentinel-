@@ -26717,3 +26717,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 02:31:04 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
 31/12 02:31:04 INFO       (+0.2 r0.8 lessico) Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally
 31/12 02:31:04 INFO    -> ATTENDI: obiettivo +2.04% sotto il minimo +2.20% (commissioni)
+31/12 02:45:51 INFO    === btc_veloce (BTC-EUR) ===
+31/12 02:45:52 INFO    Prezzo 48044.35 | medie 48132.97/47421.91 trend SU | notizie +0.07 su 100 (100 nuove, 0 da Claude) | 0.2s
+31/12 02:45:52 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 02:45:52 INFO       (+0.4 r0.6 lessico) 21Shares Says Institutions and ETFs Bought 1.75 Million Bitcoin Through Oct. 6, 2026 - Briefs Finance
+31/12 02:45:52 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 02:45:52 INFO    -> ATTENDI: obiettivo +1.99% sotto il minimo +2.20% (commissioni)
