@@ -7841,3 +7841,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 02:45:52 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
 31/12 02:45:52 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 02:45:52 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 03:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 03:45:48 INFO    Trend superiore (ONE_DAY): SU
+31/12 03:45:48 INFO    Prezzo 48156.33 | medie 46305.33/45775.71 trend SU | notizie +0.09 su 101 (101 nuove, 0 da Claude) | 0.3s
+31/12 03:45:48 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 03:45:48 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to $100
+31/12 03:45:48 INFO       (+0.4 r0.6 lessico) 21Shares Says Institutions and ETFs Bought 1.75 Million Bitcoin Through Oct. 6, 2026 - Briefs Finance
+31/12 03:45:48 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 03:45:48 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

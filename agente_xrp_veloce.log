@@ -25719,3 +25719,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 03:31:09 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
 31/12 03:31:09 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
 31/12 03:31:10 INFO    -> ATTENDI: obiettivo +1.54% sotto il minimo +2.20% (commissioni)
+31/12 03:45:49 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 03:45:49 INFO    Prezzo 0.7247 | medie 0.723989/0.720352 trend SU | notizie +0.12 su 25 (25 nuove, 0 da Claude) | 0.3s
+31/12 03:45:49 INFO       (+0.3 r0.8 lessico) XRP ETF Tracker: Holdings and Daily Flows - Howl.Link
+31/12 03:45:49 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
+31/12 03:45:49 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 03:45:49 INFO    -> ATTENDI: obiettivo +1.50% sotto il minimo +2.20% (commissioni)
