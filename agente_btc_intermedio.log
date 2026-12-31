@@ -7865,3 +7865,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 05:46:08 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
 31/12 05:46:08 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 05:46:08 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 06:45:52 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 06:45:52 INFO    Trend superiore (ONE_DAY): SU
+31/12 06:45:52 INFO    Prezzo 48285.65 | medie 46684.14/45926.13 trend SU | notizie +0.12 su 102 (102 nuove, 0 da Claude) | 0.4s
+31/12 06:45:52 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
+31/12 06:45:52 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
+31/12 06:45:52 INFO       (+0.3 r0.8 lessico) Corallo Backs Bitcoin Draft’s Standalone Signing Option - The Defiant
+31/12 06:45:53 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 06:45:53 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
