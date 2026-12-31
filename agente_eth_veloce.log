@@ -26669,3 +26669,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 08:45:53 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
 31/12 08:45:53 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
 31/12 08:45:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 09:01:19 INFO    === eth_veloce (ETH-EUR) ===
+31/12 09:01:19 INFO    Prezzo 1544.07 | medie 1550.54/1552.65 trend GIU | notizie +0.10 su 77 (90 nuove, 0 da Claude) | 0.3s
+31/12 09:01:19 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
+31/12 09:01:19 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
+31/12 09:01:19 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
+31/12 09:01:19 INFO    -> ATTENDI: trend 15 minuti non rialzista

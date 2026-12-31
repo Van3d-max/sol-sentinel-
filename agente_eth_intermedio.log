@@ -7914,3 +7914,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 08:01:14 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
 31/12 08:01:14 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 08:01:14 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 09:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 09:01:19 INFO    Trend superiore (ONE_DAY): SU
+31/12 09:01:19 INFO    Prezzo 1544.07 | medie 1513.40/1480.58 trend SU | notizie +0.10 su 77 (90 nuove, 0 da Claude) | 0.3s
+31/12 09:01:19 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
+31/12 09:01:19 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
+31/12 09:01:19 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
+31/12 09:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 09:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

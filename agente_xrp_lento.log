@@ -6502,3 +6502,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 08:01:16 INFO       (-0.2 r0.8 lessico) XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years - bloomingbit
 31/12 08:01:16 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
 31/12 08:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
+31/12 09:01:22 INFO    === xrp_lento (XRP-EUR) ===
+31/12 09:01:22 INFO    Prezzo 0.7195 | medie 0.73132/0.732237 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.1s
+31/12 09:01:22 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
+31/12 09:01:22 INFO    -> ATTENDI: trend giornaliero non rialzista
