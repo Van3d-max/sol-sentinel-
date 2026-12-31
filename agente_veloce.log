@@ -34330,3 +34330,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 14:15:46 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
 31/12 14:15:46 INFO       (+0.1 r0.6 lessico) 21shares hikes staking commissions on $250m Solana ETP - ETF Stream
 31/12 14:15:46 INFO    -> ATTENDI: obiettivo +1.55% sotto il minimo +2.20% (commissioni)
+31/12 14:31:01 INFO    === veloce (SOL-EUR) ===
+31/12 14:31:01 INFO    Prezzo 59.5000 | medie 58.9267/58.0690 trend SU | notizie +0.03 su 38 (38 nuove, 0 da Claude) | 0.2s
+31/12 14:31:01 INFO       (+0.1 r0.8 lessico) Solana price gains 5.6% as SOL eyes a $65 breakout - Crypto News
+31/12 14:31:01 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
+31/12 14:31:01 INFO       (+0.1 r0.6 lessico) 21shares hikes staking commissions on $250m Solana ETP - ETF Stream
+31/12 14:31:01 INFO    -> ATTENDI: obiettivo +1.52% sotto il minimo +2.20% (commissioni)

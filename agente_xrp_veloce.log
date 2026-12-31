@@ -25959,3 +25959,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 14:15:49 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
 31/12 14:15:49 INFO       (+0.1 r0.8 lessico) Can XRP and XLM price climb on the last trading day of 2026? - FXStreet
 31/12 14:15:49 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
+31/12 14:31:03 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 14:31:03 INFO    Prezzo 0.7177 | medie 0.716511/0.715771 trend SU | notizie +0.04 su 28 (28 nuove, 0 da Claude) | 0.2s
+31/12 14:31:03 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
+31/12 14:31:03 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
+31/12 14:31:03 INFO       (+0.1 r0.8 lessico) Can XRP and XLM price climb on the last trading day of 2026? - FXStreet
+31/12 14:31:03 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
