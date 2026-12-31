@@ -7929,3 +7929,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 10:01:18 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 10:01:18 INFO       (+0.0 r0.8 lessico) Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures
 31/12 10:01:18 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+31/12 11:01:20 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 11:01:20 INFO    Trend superiore (ONE_DAY): SU
+31/12 11:01:20 INFO    Prezzo 1539.45 | medie 1518.23/1483.78 trend SU | notizie +0.08 su 75 (89 nuove, 0 da Claude) | 0.4s
+31/12 11:01:20 INFO       (+0.5 r0.8 lessico) Ethereum Hegota Upgrade Split: Independent Post-Quantum Validator Migration Explained - Phemex
+31/12 11:01:20 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
+31/12 11:01:20 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
+31/12 11:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 11:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

@@ -6749,3 +6749,9 @@
 31/12 10:01:19 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
 31/12 10:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 10:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 11:01:21 INFO    === btc_lento (BTC-EUR) ===
+31/12 11:01:21 INFO    Prezzo 47958.87 | medie 45388.81/44759.48 trend SU | notizie +0.05 su 114 (114 nuove, 0 da Claude) | 0.2s
+31/12 11:01:21 INFO       (-0.7 r0.8 lessico) Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView
+31/12 11:01:21 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 11:01:21 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
+31/12 11:01:21 INFO    -> ATTENDI: notizia shock: Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - Tradin
