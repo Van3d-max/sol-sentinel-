@@ -34252,3 +34252,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 11:01:18 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
 31/12 11:01:18 INFO       (-0.2 r0.3 lessico) Coinbase puts Solana deposit bug loss at $87.5m - LeapRate
 31/12 11:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 11:15:52 INFO    === veloce (SOL-EUR) ===
+31/12 11:15:53 INFO    Prezzo 57.5100 | medie 57.2400/57.4771 trend GIU | notizie -0.00 su 46 (46 nuove, 0 da Claude) | 0.3s
+31/12 11:15:53 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
+31/12 11:15:53 INFO       (+0.1 r0.6 lessico) 21shares hikes staking commissions on $250m Solana ETP - ETF Stream
+31/12 11:15:53 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 11:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista

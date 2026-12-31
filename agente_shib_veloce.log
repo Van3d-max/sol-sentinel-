@@ -25040,3 +25040,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 11:01:23 INFO    === shib_veloce (SHIB-EUR) ===
 31/12 11:01:23 INFO    Prezzo 2.83e-06 | medie 2.88111e-06/2.89238e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 31/12 11:01:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 11:15:55 INFO    === shib_veloce (SHIB-EUR) ===
+31/12 11:15:56 INFO    Prezzo 2.83e-06 | medie 2.87444e-06/2.89095e-06 trend GIU | notizie +0.00 su 9 (9 nuove, 0 da Claude) | 0.2s
+31/12 11:15:56 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
+31/12 11:15:56 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 8:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+31/12 11:15:56 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+31/12 11:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
