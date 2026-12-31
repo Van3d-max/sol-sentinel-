@@ -27215,3 +27215,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 23:15:54 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
 31/12 23:15:54 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
 31/12 23:15:54 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
+31/12 23:31:17 INFO    === btc_veloce (BTC-EUR) ===
+31/12 23:31:17 INFO    Prezzo 46730.56 | medie 46947.30/46791.23 trend SU | notizie +0.09 su 86 (86 nuove, 0 da Claude) | 0.2s
+31/12 23:31:17 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 23:31:17 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+31/12 23:31:17 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
+31/12 23:31:17 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
