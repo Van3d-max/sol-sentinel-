@@ -25937,3 +25937,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 13:15:56 INFO    Prezzo 0.7192 | medie 0.716644/0.717014 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
 31/12 13:15:56 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
 31/12 13:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 13:31:11 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 13:31:11 INFO    Prezzo 0.7157 | medie 0.716533/0.716738 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.2s
+31/12 13:31:11 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
+31/12 13:31:11 INFO    -> ATTENDI: trend 15 minuti non rialzista

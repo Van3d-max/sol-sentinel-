@@ -26975,3 +26975,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 13:15:55 INFO       (-0.5 r0.8 lessico) US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation
 31/12 13:15:55 INFO       (+0.4 r0.8 lessico) Key facts: The Smarter Web Company bought 9.28 Bitcoin, bringing its total holdings to 2,130 BTC. - TradingVie
 31/12 13:15:55 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
+31/12 13:31:10 INFO    === btc_veloce (BTC-EUR) ===
+31/12 13:31:11 INFO    Prezzo 48050.00 | medie 48121.25/48088.69 trend SU | notizie +0.04 su 94 (94 nuove, 0 da Claude) | 0.2s
+31/12 13:31:11 INFO       (+0.5 r0.8 lessico) Bitcoin Developers Publish Quantum Upgrade Drafts A Month Early - Yahoo Tech
+31/12 13:31:11 INFO       (-0.5 r0.8 lessico) US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation
+31/12 13:31:11 INFO       (+0.4 r0.8 lessico) Key facts: The Smarter Web Company bought 9.28 Bitcoin, bringing its total holdings to 2,130 BTC. - TradingVie
+31/12 13:31:11 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
