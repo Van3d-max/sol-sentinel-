@@ -24872,3 +24872,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 03:01:18 INFO    === shib_veloce (SHIB-EUR) ===
 31/12 03:01:18 INFO    Prezzo 2.92e-06 | medie 2.89667e-06/2.8619e-06 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
 31/12 03:01:18 INFO    -> ATTENDI: obiettivo +1.38% sotto il minimo +2.20% (commissioni)
+31/12 03:15:59 INFO    === shib_veloce (SHIB-EUR) ===
+31/12 03:15:59 INFO    Prezzo 2.92e-06 | medie 2.90333e-06/2.86619e-06 trend SU | notizie +0.00 su 9 (9 nuove, 0 da Claude) | 0.2s
+31/12 03:15:59 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
+31/12 03:15:59 INFO       (+0.0 r0.8 lessico) Shiba Inu kept in outdoor cage in Eunos while owner was overseas is surrendered to rescue group and seeks new 
+31/12 03:15:59 INFO       (+0.0 r0.8 lessico) Shiba Inu price on Thu at 12:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+31/12 03:15:59 INFO    -> ATTENDI: obiettivo +1.28% sotto il minimo +2.20% (commissioni)
