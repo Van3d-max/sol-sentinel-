@@ -7676,3 +7676,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 05:01:27 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
 31/12 05:01:28 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 05:01:28 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 06:01:15 INFO    === intermedio (SOL-EUR) ===
+31/12 06:01:16 INFO    Trend superiore (ONE_DAY): SU
+31/12 06:01:16 INFO    Prezzo 57.8600 | medie 56.7525/56.2970 trend SU | notizie +0.04 su 53 (90 nuove, 0 da Claude) | 0.2s
+31/12 06:01:16 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 06:01:16 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
+31/12 06:01:16 INFO       (+0.2 r0.3 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
+31/12 06:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 06:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

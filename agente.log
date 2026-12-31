@@ -8726,3 +8726,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 05:01:28 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
 31/12 05:01:28 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 05:01:28 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 06:01:16 INFO    === lenta (SOL-EUR) ===
+31/12 06:01:16 INFO    Prezzo 57.8600 | medie 56.1360/55.6990 trend SU | notizie +0.02 su 90 (90 nuove, 0 da Claude) | 0.1s
+31/12 06:01:16 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 06:01:16 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
+31/12 06:01:16 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
+31/12 06:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 06:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

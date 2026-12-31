@@ -26795,3 +26795,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 05:46:07 INFO       (+0.3 r0.8 lessico) Corallo Backs Bitcoin Draft’s Standalone Signing Option - The Defiant
 31/12 05:46:07 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
 31/12 05:46:07 INFO    -> ATTENDI: obiettivo +1.44% sotto il minimo +2.20% (commissioni)
+31/12 06:01:17 INFO    === btc_veloce (BTC-EUR) ===
+31/12 06:01:17 INFO    Prezzo 48482.44 | medie 48336.31/48202.80 trend SU | notizie +0.06 su 22 (29 nuove, 0 da Claude) | 0.2s
+31/12 06:01:17 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 06:01:17 INFO       (+0.5 r0.8 lessico) A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains
+31/12 06:01:17 INFO       (+0.2 r0.8 lessico) Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally
+31/12 06:01:17 INFO    -> ATTENDI: obiettivo +1.44% sotto il minimo +2.20% (commissioni)
