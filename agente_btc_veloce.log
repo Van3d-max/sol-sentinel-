@@ -27131,3 +27131,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 19:45:46 INFO       (+0.4 r0.8 lessico) Bitcoin Pares Gains From Year-End Quantum Rally - WSJ
 31/12 19:45:46 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
 31/12 19:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 20:01:30 INFO    === btc_veloce (BTC-EUR) ===
+31/12 20:01:31 INFO    Prezzo 46762.80 | medie 46617.51/46847.00 trend GIU | notizie +0.11 su 98 (123 nuove, 0 da Claude) | 0.3s
+31/12 20:01:31 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 20:01:31 INFO       (+0.4 r0.8 lessico) Bitcoin Pares Gains From Year-End Quantum Rally - WSJ
+31/12 20:01:31 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
+31/12 20:01:31 INFO    -> ATTENDI: trend 15 minuti non rialzista

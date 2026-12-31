@@ -7778,3 +7778,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 19:01:17 INFO       (+0.3 r0.3 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
 31/12 19:01:17 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 19:01:17 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 20:01:28 INFO    === intermedio (SOL-EUR) ===
+31/12 20:01:28 INFO    Trend superiore (ONE_DAY): SU
+31/12 20:01:28 INFO    Prezzo 56.3600 | medie 57.4935/56.6896 trend SU | notizie +0.03 su 35 (82 nuove, 0 da Claude) | 0.4s
+31/12 20:01:28 INFO       (-0.1 r0.8 lessico) Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68% - PrimeXBT
+31/12 20:01:28 INFO       (+0.3 r0.6 lessico) Blueshift Launches Afterglow for Post-Quantum Verification of Solana Finality - WEEX
+31/12 20:01:28 INFO       (+0.3 r0.3 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
+31/12 20:01:28 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 20:01:28 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
