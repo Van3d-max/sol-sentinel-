@@ -25679,3 +25679,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 01:45:53 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
 31/12 01:45:53 INFO       (+0.3 r0.8 lessico) Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price? - 24/7 Wall St.
 31/12 01:45:53 INFO    -> ATTENDI: obiettivo +1.80% sotto il minimo +2.20% (commissioni)
+31/12 02:01:30 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 02:01:31 INFO    Prezzo 0.7227 | medie 0.722167/0.714005 trend SU | notizie +0.13 su 25 (39 nuove, 0 da Claude) | 0.3s
+31/12 02:01:31 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
+31/12 02:01:31 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 02:01:31 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
+31/12 02:01:31 INFO    -> ATTENDI: obiettivo +1.76% sotto il minimo +2.20% (commissioni)

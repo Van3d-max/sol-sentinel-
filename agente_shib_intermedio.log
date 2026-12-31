@@ -7392,3 +7392,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 01:01:18 INFO       (+0.0 r0.3 lessico) What Has Diversifying Between Dogecoin, SHIB and PEPE Done for Returns? - 24/7 Wall St.
 31/12 01:01:18 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 8:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 31/12 01:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 02:01:32 INFO    === shib_intermedio (SHIB-EUR) ===
+31/12 02:01:32 INFO    Trend superiore (ONE_DAY): GIU
+31/12 02:01:32 INFO    Prezzo 2.91e-06 | medie 2.8735e-06/2.8708e-06 trend SU | notizie +0.01 su 9 (12 nuove, 0 da Claude) | 0.4s
+31/12 02:01:32 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
+31/12 02:01:32 INFO       (+0.0 r0.8 lessico) Shiba Inu price on Thu at 12:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+31/12 02:01:32 INFO       (+0.0 r0.3 lessico) What Has Diversifying Between Dogecoin, SHIB and PEPE Done for Returns? - 24/7 Wall St.
+31/12 02:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

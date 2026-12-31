@@ -34030,3 +34030,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 01:45:50 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
 31/12 01:45:50 INFO       (-0.5 r0.3 lessico) Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software
 31/12 01:45:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+31/12 02:01:26 INFO    === veloce (SOL-EUR) ===
+31/12 02:01:27 INFO    Prezzo 57.5400 | medie 57.6144/56.8271 trend SU | notizie -0.01 su 56 (91 nuove, 0 da Claude) | 0.3s
+31/12 02:01:27 INFO       (+0.5 r0.8 lessico) Solana Falls 56% for the Year, Market Value Wiped Out by 81% as Technical Upgrades and Wall Street Adoption Fa
+31/12 02:01:27 INFO       (+0.8 r0.8 lessico) Key facts: Solana ETF to liquidate; DTCC plans H2 2027 integration; ETFs lose $224 million - TradingView
+31/12 02:01:27 INFO       (-0.5 r0.3 lessico) Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software
+31/12 02:01:27 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

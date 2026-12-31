@@ -6698,3 +6698,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 01:01:15 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 01:01:15 INFO       (+0.2 r0.8 lessico) Ethereum to pause attester slashing amid AI security concerns
 31/12 01:01:15 INFO    -> TIENI: trend su, notizie -0.04, stop 1236.82
+31/12 02:01:29 INFO    === eth_lento (ETH-EUR) ===
+31/12 02:01:29 INFO    Prezzo 1547.46 | medie 1457.73/1397.51 trend SU | notizie +0.08 su 88 (88 nuove, 0 da Claude) | 0.1s
+31/12 02:01:29 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Bitcoin News
+31/12 02:01:29 INFO       (+0.4 r0.8 lessico) Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet - Cryptonews.net
+31/12 02:01:29 INFO       (-0.9 r0.6 lessico) Aave Clears Kelp Exploit Bad Debt on Ethereum - The Defiant
+31/12 02:01:29 INFO    -> TIENI: trend su, notizie +0.08, stop 1236.82
