@@ -7623,3 +7623,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 02:01:31 INFO       (+0.5 r0.3 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
 31/12 02:01:31 INFO       (+0.6 r0.8 lessico) XRP Spot ETFs Outshine Ethereum in 2026 With Nearly $600 Million in Inflows - Coinpedia
 31/12 02:01:31 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 03:01:17 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 03:01:17 INFO    Trend superiore (ONE_DAY): GIU
+31/12 03:01:17 INFO    Prezzo 0.7253 | medie 0.710555/0.709692 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
+31/12 03:01:17 INFO       (+0.0 r0.8 lessico) Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens
+31/12 03:01:17 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

@@ -8706,3 +8706,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 02:01:27 INFO       (+0.5 r0.8 lessico) Key facts: USDC Treasury minted 250 million on Solana; deposits were 13.2% of reserves - TradingView
 31/12 02:01:27 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 02:01:27 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 03:01:14 INFO    === lenta (SOL-EUR) ===
+31/12 03:01:14 INFO    Prezzo 57.9000 | medie 56.1360/55.6990 trend SU | notizie -0.15 su 6 (6 nuove, 0 da Claude) | 0.1s
+31/12 03:01:14 INFO       (-0.5 r0.3 lessico) Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software
+31/12 03:01:14 INFO       (-0.9 r0.8 lessico) Solana lender Save to shut down after exploit, citing AI security risks
+31/12 03:01:14 INFO       (-0.4 r0.3 lessico) Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing
+31/12 03:01:14 INFO    -> ATTENDI: notizie sotto la soglia (-0.15)

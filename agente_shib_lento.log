@@ -6245,3 +6245,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 02:01:32 INFO       (+0.0 r0.8 lessico) Shiba Inu price on Thu at 12:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 31/12 02:01:32 INFO       (+0.0 r0.3 lessico) What Has Diversifying Between Dogecoin, SHIB and PEPE Done for Returns? - 24/7 Wall St.
 31/12 02:01:32 INFO    -> ATTENDI: trend giornaliero non rialzista
+31/12 03:01:19 INFO    === shib_lento (SHIB-EUR) ===
+31/12 03:01:19 INFO    Prezzo 2.92e-06 | medie 2.945e-06/2.991e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+31/12 03:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista

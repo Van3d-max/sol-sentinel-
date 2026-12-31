@@ -6693,3 +6693,10 @@
 31/12 02:01:30 INFO       (+0.2 r0.8 lessico) Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally
 31/12 02:01:30 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 02:01:30 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 03:01:16 INFO    === btc_lento (BTC-EUR) ===
+31/12 03:01:16 INFO    Prezzo 47970.73 | medie 45388.81/44759.48 trend SU | notizie +0.06 su 115 (115 nuove, 0 da Claude) | 0.2s
+31/12 03:01:16 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 03:01:16 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+31/12 03:01:16 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+31/12 03:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 03:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
