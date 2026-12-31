@@ -26711,3 +26711,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 10:31:08 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
 31/12 10:31:08 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
 31/12 10:31:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 10:45:48 INFO    === eth_veloce (ETH-EUR) ===
+31/12 10:45:48 INFO    Prezzo 1540.68 | medie 1541.74/1548.65 trend GIU | notizie +0.08 su 75 (75 nuove, 0 da Claude) | 0.2s
+31/12 10:45:48 INFO       (+0.5 r0.8 lessico) Ethereum Hegota Upgrade Split: Independent Post-Quantum Validator Migration Explained - Phemex
+31/12 10:45:48 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
+31/12 10:45:48 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
+31/12 10:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
