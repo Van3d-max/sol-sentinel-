@@ -7857,3 +7857,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 04:45:52 INFO       (+0.2 r0.8 lessico) BTC news: Jumps above $51,000. ZEC and DASH steal the show - CoinDesk
 31/12 04:45:52 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 04:45:52 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 05:46:07 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 05:46:08 INFO    Trend superiore (ONE_DAY): SU
+31/12 05:46:08 INFO    Prezzo 48334.29 | medie 46551.63/45876.80 trend SU | notizie +0.10 su 100 (100 nuove, 0 da Claude) | 0.5s
+31/12 05:46:08 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
+31/12 05:46:08 INFO       (+0.3 r0.8 lessico) Corallo Backs Bitcoin Draft’s Standalone Signing Option - The Defiant
+31/12 05:46:08 INFO       (+0.5 r0.8 lessico) Bitcoin, Ethereum, XRP, and Dogecoin Rise Following Quantum Upgrade Agreement: Analyst Maps BTC’s Path to - Be
+31/12 05:46:08 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 05:46:08 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
