@@ -6728,3 +6728,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 06:01:17 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Cryptonews.net
 31/12 06:01:17 INFO       (+0.2 r0.8 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
 31/12 06:01:17 INFO    -> TIENI: trend su, notizie +0.11, stop 1236.82
+31/12 07:01:23 INFO    === eth_lento (ETH-EUR) ===
+31/12 07:01:23 INFO    Prezzo 1549.59 | medie 1457.73/1397.51 trend SU | notizie +0.10 su 90 (90 nuove, 0 da Claude) | 0.1s
+31/12 07:01:23 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
+31/12 07:01:23 INFO       (+0.5 r0.8 lessico) Ethereum developers plan quantum-safe key upgrade for early 2027 - Cryptonews.net
+31/12 07:01:23 INFO       (+0.2 r0.8 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
+31/12 07:01:23 INFO    -> TIENI: trend su, notizie +0.10, stop 1236.82

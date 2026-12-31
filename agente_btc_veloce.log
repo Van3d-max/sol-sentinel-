@@ -26819,3 +26819,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 06:45:52 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
 31/12 06:45:52 INFO       (+0.3 r0.8 lessico) Corallo Backs Bitcoin Draft’s Standalone Signing Option - The Defiant
 31/12 06:45:52 INFO    -> ATTENDI: obiettivo +1.34% sotto il minimo +2.20% (commissioni)
+31/12 07:01:23 INFO    === btc_veloce (BTC-EUR) ===
+31/12 07:01:23 INFO    Prezzo 48060.07 | medie 48340.70/48204.53 trend SU | notizie +0.12 su 101 (115 nuove, 0 da Claude) | 0.3s
+31/12 07:01:23 INFO       (+0.6 r0.8 lessico) Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
+31/12 07:01:23 INFO       (+0.5 r0.8 lessico) Bitcoin Jumps 7% as Ether Keeps Pace in Year-End Rally - The Defiant
+31/12 07:01:23 INFO       (+0.2 r0.8 lessico) Bitcoin tops $51,000 as quantum-security compromise fuels year-end rally - Investing.com
+31/12 07:01:23 INFO    -> ATTENDI: obiettivo +1.35% sotto il minimo +2.20% (commissioni)

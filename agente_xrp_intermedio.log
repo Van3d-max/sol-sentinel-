@@ -7647,3 +7647,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 06:01:19 INFO       (+0.3 r0.8 lessico) XRP ETF Tracker: Holdings and Daily Flows - Howl.Link
 31/12 06:01:19 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
 31/12 06:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 07:01:24 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 07:01:25 INFO    Trend superiore (ONE_DAY): GIU
+31/12 07:01:25 INFO    Prezzo 0.7206 | medie 0.71302/0.709974 trend SU | notizie +0.03 su 23 (38 nuove, 0 da Claude) | 0.4s
+31/12 07:01:25 INFO       (-0.2 r0.8 lessico) XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years - bloomingbit
+31/12 07:01:25 INFO       (+0.3 r0.8 lessico) XRP ETF Tracker: Holdings and Daily Flows - Howl.Link
+31/12 07:01:25 INFO       (+0.3 r0.8 lessico) New York Adopts GENIUS Act Rules: Is Ripple's RLUSD Ready for 2027? - Coinpaper
+31/12 07:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
