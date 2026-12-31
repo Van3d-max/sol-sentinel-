@@ -7984,3 +7984,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 20:45:56 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
 31/12 20:45:56 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 20:45:56 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 21:45:44 INFO    === btc_intermedio (BTC-EUR) ===
+31/12 21:45:45 INFO    Trend superiore (ONE_DAY): SU
+31/12 21:45:45 INFO    Prezzo 46900.95 | medie 47713.52/46555.88 trend SU | notizie +0.10 su 94 (94 nuove, 0 da Claude) | 0.3s
+31/12 21:45:45 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+31/12 21:45:45 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
+31/12 21:45:45 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 21:45:45 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 21:45:45 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
