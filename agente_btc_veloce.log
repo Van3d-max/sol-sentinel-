@@ -27041,3 +27041,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 16:01:20 INFO       (+0.5 r0.8 lessico) Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha
 31/12 16:01:20 INFO       (+0.5 r0.8 lessico) Bitcoin jumps above $50k as quantum-security compromise fuels year-end rally - Investing.com
 31/12 16:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 16:15:52 INFO    === btc_veloce (BTC-EUR) ===
+31/12 16:15:52 INFO    Prezzo 46863.05 | medie 47654.16/47921.25 trend GIU | notizie +0.09 su 96 (96 nuove, 0 da Claude) | 0.2s
+31/12 16:15:52 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 16:15:52 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
+31/12 16:15:52 INFO       (+0.5 r0.8 lessico) Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha
+31/12 16:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
