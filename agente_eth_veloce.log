@@ -26879,3 +26879,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 17:31:04 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade
 31/12 17:31:04 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
 31/12 17:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 17:45:46 INFO    === eth_veloce (ETH-EUR) ===
+31/12 17:45:46 INFO    Prezzo 1501.58 | medie 1508.92/1530.40 trend GIU | notizie +0.02 su 75 (75 nuove, 0 da Claude) | 0.3s
+31/12 17:45:46 INFO       (-0.7 r0.8 lessico) Ethereum to phase out legacy 0x00 validators, soon ban creation of new validators - WEEX
+31/12 17:45:46 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
+31/12 17:45:46 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+31/12 17:45:46 INFO    -> ATTENDI: trend 15 minuti non rialzista
