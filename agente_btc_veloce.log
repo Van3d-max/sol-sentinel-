@@ -27161,3 +27161,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 21:01:22 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
 31/12 21:01:22 INFO       (+0.4 r0.8 lessico) Bitcoin Pares Gains From Year-End Quantum Rally - WSJ
 31/12 21:01:22 INFO    -> ATTENDI: obiettivo +1.11% sotto il minimo +2.20% (commissioni)
+31/12 21:16:04 INFO    === btc_veloce (BTC-EUR) ===
+31/12 21:16:04 INFO    Prezzo 46721.94 | medie 46716.60/46650.11 trend SU | notizie +0.11 su 97 (97 nuove, 0 da Claude) | 0.3s
+31/12 21:16:04 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+31/12 21:16:04 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
+31/12 21:16:04 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 21:16:04 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
