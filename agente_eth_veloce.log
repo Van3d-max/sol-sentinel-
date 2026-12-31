@@ -26639,3 +26639,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 07:31:06 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
 31/12 07:31:06 INFO       (+0.2 r0.8 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
 31/12 07:31:06 INFO    -> ATTENDI: obiettivo +1.25% sotto il minimo +2.20% (commissioni)
+31/12 07:45:49 INFO    === eth_veloce (ETH-EUR) ===
+31/12 07:45:49 INFO    Prezzo 1558.99 | medie 1554.51/1552.62 trend SU | notizie +0.13 su 77 (77 nuove, 0 da Claude) | 0.2s
+31/12 07:45:49 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
+31/12 07:45:49 INFO       (+0.5 r0.8 lessico) Under the "Quantum Crisis" Alarm, Ethereum's New Upgrade Is Forced to Split - PANews
+31/12 07:45:49 INFO       (+0.2 r0.8 lessico) BUIDL-I Surges on Ethereum as BUIDL Shrinks on Solana - The Defiant
+31/12 07:45:49 INFO    -> ATTENDI: obiettivo +1.21% sotto il minimo +2.20% (commissioni)
