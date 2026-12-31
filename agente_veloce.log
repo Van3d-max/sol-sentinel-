@@ -34367,3 +34367,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 15:45:50 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - CryptoRank
 31/12 15:45:50 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 15:45:50 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 16:01:16 INFO    === veloce (SOL-EUR) ===
+31/12 16:01:16 INFO    Prezzo 56.4700 | medie 58.1200/58.1990 trend GIU | notizie +0.05 su 39 (87 nuove, 0 da Claude) | 0.3s
+31/12 16:01:16 INFO       (+0.1 r0.8 lessico) Solana gains 5.6% in a week to $62.49 as $63–$65 resistance looms - PrimeXBT
+31/12 16:01:16 INFO       (+0.1 r0.8 lessico) Solana price gains 5.6% as SOL eyes a $65 breakout - Crypto News
+31/12 16:01:16 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - CryptoRank
+31/12 16:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista

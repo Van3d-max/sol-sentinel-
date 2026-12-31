@@ -7475,3 +7475,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 15:01:17 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
 31/12 15:01:17 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 12:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 31/12 15:01:17 INFO    -> ATTENDI: trend orario non rialzista
+31/12 16:01:22 INFO    === shib_intermedio (SHIB-EUR) ===
+31/12 16:01:23 INFO    Trend superiore (ONE_DAY): GIU
+31/12 16:01:23 INFO    Prezzo 2.79e-06 | medie 2.8665e-06/2.8752e-06 trend GIU | notizie +0.02 su 13 (17 nuove, 0 da Claude) | 0.4s
+31/12 16:01:23 INFO       (+0.2 r0.8 lessico) Enormous Shiba Inu (SHIB) Outflow: 433 Billion Token Accumulation Spotted - TradingView
+31/12 16:01:23 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
+31/12 16:01:23 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 10:30 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+31/12 16:01:23 INFO    -> ATTENDI: trend orario non rialzista

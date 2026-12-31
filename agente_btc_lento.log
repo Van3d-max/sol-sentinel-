@@ -6782,3 +6782,10 @@
 31/12 15:01:14 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
 31/12 15:01:14 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 15:01:14 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 16:01:20 INFO    === btc_lento (BTC-EUR) ===
+31/12 16:01:20 INFO    Prezzo 46927.43 | medie 45388.81/44759.48 trend SU | notizie +0.07 su 117 (117 nuove, 0 da Claude) | 0.2s
+31/12 16:01:20 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
+31/12 16:01:20 INFO       (+0.5 r0.8 lessico) Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha
+31/12 16:01:20 INFO       (-0.5 r0.8 lessico) US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation
+31/12 16:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 16:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
