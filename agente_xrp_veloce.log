@@ -26086,3 +26086,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 20:16:11 INFO       (+0.2 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7593) $0.8753 Upside Target on 1B Escrow Unlock and $3.5M ETF Inflow - Tradin
 31/12 20:16:11 INFO       (+0.3 r0.8 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
 31/12 20:16:11 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 20:31:03 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 20:31:03 INFO    Prezzo 0.703 | medie 0.700444/0.700052 trend SU | notizie +0.08 su 31 (31 nuove, 0 da Claude) | 0.2s
+31/12 20:31:03 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+31/12 20:31:03 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - Cryptonews.net
+31/12 20:31:03 INFO       (+0.2 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7593) $0.8753 Upside Target on 1B Escrow Unlock and $3.5M ETF Inflow - Tradin
+31/12 20:31:03 INFO    -> ATTENDI: obiettivo +1.15% sotto il minimo +2.20% (commissioni)
