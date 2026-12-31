@@ -7952,3 +7952,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 13:01:16 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 31/12 13:01:16 INFO       (+0.0 r0.8 lessico) Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures
 31/12 13:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+31/12 14:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 14:01:19 INFO    Trend superiore (ONE_DAY): SU
+31/12 14:01:19 INFO    Prezzo 1550.69 | medie 1528.73/1489.52 trend SU | notizie +0.07 su 74 (89 nuove, 0 da Claude) | 0.3s
+31/12 14:01:19 INFO       (+0.5 r0.8 lessico) Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX
+31/12 14:01:19 INFO       (+0.3 r0.8 lessico) Ethereum Post Quantum Devnet Launches - App Developer Magazine
+31/12 14:01:19 INFO       (-0.1 r0.8 lessico) Ethereum’s Share of USDe Falls as Circulating Supply Grows - The Defiant
+31/12 14:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 14:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

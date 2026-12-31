@@ -6530,3 +6530,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 13:01:18 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
 31/12 13:01:18 INFO       (-0.2 r0.8 lessico) XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years - bloomingbit
 31/12 13:01:18 INFO    -> ATTENDI: trend giornaliero non rialzista
+31/12 14:01:21 INFO    === xrp_lento (XRP-EUR) ===
+31/12 14:01:21 INFO    Prezzo 0.7182 | medie 0.73132/0.732237 trend GIU | notizie +0.04 su 40 (40 nuove, 0 da Claude) | 0.1s
+31/12 14:01:21 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
+31/12 14:01:21 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
+31/12 14:01:21 INFO       (-0.2 r0.8 lessico) XRP Open Interest Plunges 89% to Lowest Level in Nearly Two Years - bloomingbit
+31/12 14:01:21 INFO    -> ATTENDI: trend giornaliero non rialzista
