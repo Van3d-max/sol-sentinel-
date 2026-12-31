@@ -26783,3 +26783,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 13:31:10 INFO       (+0.3 r0.8 lessico) Ethereum Post Quantum Devnet Launches - App Developer Magazine
 31/12 13:31:10 INFO       (-0.1 r0.8 lessico) Ethereum’s Share of USDe Falls as Circulating Supply Grows - The Defiant
 31/12 13:31:10 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
+31/12 13:45:49 INFO    === eth_veloce (ETH-EUR) ===
+31/12 13:45:49 INFO    Prezzo 1545.94 | medie 1546.67/1544.17 trend SU | notizie +0.07 su 74 (74 nuove, 0 da Claude) | 0.2s
+31/12 13:45:49 INFO       (+0.5 r0.8 lessico) Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX
+31/12 13:45:49 INFO       (+0.3 r0.8 lessico) Ethereum Post Quantum Devnet Launches - App Developer Magazine
+31/12 13:45:49 INFO       (-0.1 r0.8 lessico) Ethereum’s Share of USDe Falls as Circulating Supply Grows - The Defiant
+31/12 13:45:49 INFO    -> ATTENDI: obiettivo +1.02% sotto il minimo +2.20% (commissioni)
