@@ -27023,3 +27023,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 15:15:49 INFO       (+0.5 r0.8 lessico) Bitcoin Developers Publish Quantum Upgrade Drafts A Month Early - Yahoo Tech
 31/12 15:15:49 INFO       (-0.3 r0.8 lessico) Eric Trump lost $970M as Bitcoin crashed 45% — and portfolios heavy on crypto faced the same brutal wipeout - 
 31/12 15:15:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 15:31:05 INFO    === btc_veloce (BTC-EUR) ===
+31/12 15:31:06 INFO    Prezzo 47650.00 | medie 47977.94/48046.30 trend GIU | notizie +0.04 su 16 (16 nuove, 0 da Claude) | 0.2s
+31/12 15:31:06 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 15:31:06 INFO       (-0.1 r0.8 lessico) Bitcoin active addresses fall 11% in a week to lowest since 2019
+31/12 15:31:06 INFO       (+0.1 r0.8 lessico) How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000
+31/12 15:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista
