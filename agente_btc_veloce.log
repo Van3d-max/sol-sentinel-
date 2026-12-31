@@ -26939,3 +26939,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 31/12 11:45:50 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
 31/12 11:45:50 INFO       (-0.2 r0.8 lessico) Warren Buffett Called Bitcoin “Rat Poison Squared.” After Its 44% Plunge in 2026, History Says He Was Right Ab
 31/12 11:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 12:01:21 INFO    === btc_veloce (BTC-EUR) ===
+31/12 12:01:22 INFO    Prezzo 48130.51 | medie 48069.17/48132.80 trend GIU | notizie +0.01 su 99 (118 nuove, 0 da Claude) | 0.3s
+31/12 12:01:22 INFO       (-0.5 r0.8 lessico) US Spot Bitcoin ETFs Near First Annual Net Outflow After $7.4B Exit - Bitcoin Foundation
+31/12 12:01:22 INFO       (-0.7 r0.8 lessico) Scaramucci Rejects the 'Crisis' Label for Bitcoin's Longest Bear Market - TradingView
+31/12 12:01:22 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+31/12 12:01:22 INFO    -> ATTENDI: trend 15 minuti non rialzista

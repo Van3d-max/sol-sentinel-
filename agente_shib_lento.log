@@ -6287,3 +6287,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 11:01:24 INFO    === shib_lento (SHIB-EUR) ===
 31/12 11:01:24 INFO    Prezzo 2.83e-06 | medie 2.945e-06/2.991e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 31/12 11:01:24 INFO    -> ATTENDI: trend giornaliero non rialzista
+31/12 12:01:25 INFO    === shib_lento (SHIB-EUR) ===
+31/12 12:01:25 INFO    Prezzo 2.86e-06 | medie 2.945e-06/2.991e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+31/12 12:01:25 INFO    -> ATTENDI: trend giornaliero non rialzista

@@ -8767,3 +8767,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 11:01:19 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
 31/12 11:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 11:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 12:01:19 INFO    === lenta (SOL-EUR) ===
+31/12 12:01:19 INFO    Prezzo 57.9000 | medie 56.1360/55.6990 trend SU | notizie +0.01 su 91 (91 nuove, 0 da Claude) | 0.1s
+31/12 12:01:19 INFO       (+0.5 r0.8 lessico) Solana Price Prediction: Can SOL Recover as Institutional Adoption Grows? - Coinpaper
+31/12 12:01:19 INFO       (-0.4 r0.3 lessico) COIN: Coinbase Loses $87.5M to Solana Deposit Exploit - GuruFocus
+31/12 12:01:19 INFO       (-0.3 r0.8 lessico) CASE STUDY | Solana Tokens Rated ‘Lower Risk’ Crashed as Often as the Risky Ones - BitKE
+31/12 12:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 12:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

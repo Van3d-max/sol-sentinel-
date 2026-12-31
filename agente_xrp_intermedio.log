@@ -7680,3 +7680,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 11:01:23 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
 31/12 11:01:23 INFO       (+0.1 r0.8 lessico) Can XRP and XLM price climb on the last trading day of 2026? - FXStreet
 31/12 11:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)
+31/12 12:01:23 INFO    === xrp_intermedio (XRP-EUR) ===
+31/12 12:01:23 INFO    Trend superiore (ONE_DAY): GIU
+31/12 12:01:23 INFO    Prezzo 0.7164 | medie 0.714815/0.710246 trend SU | notizie +0.22 su 26 (39 nuove, 0 da Claude) | 0.4s
+31/12 12:01:23 INFO       (+0.9 r0.8 lessico) SBI Holdings buys $2.15 million more in XRP treasury firm Evernorth - PrimeXBT
+31/12 12:01:23 INFO       (+1.0 r0.8 lessico) XRP Stays Under $1 as Spot ETF Inflows Signal Lingering Institutional Appetite - BigGo Finance
+31/12 12:01:23 INFO       (+0.3 r0.8 lessico) XRP to $70.56? Ripple’s $30B Tokenization Bet Gets a Year-End Reality Check - CCN.com
+31/12 12:01:23 INFO    -> ATTENDI: trend giornaliero non rialzista (filtro superiore)

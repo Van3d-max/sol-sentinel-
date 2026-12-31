@@ -7937,3 +7937,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 11:01:20 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
 31/12 11:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 11:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 12:01:20 INFO    === eth_intermedio (ETH-EUR) ===
+31/12 12:01:21 INFO    Trend superiore (ONE_DAY): SU
+31/12 12:01:21 INFO    Prezzo 1546.30 | medie 1521.45/1485.57 trend SU | notizie +0.05 su 77 (91 nuove, 0 da Claude) | 0.5s
+31/12 12:01:21 INFO       (+0.5 r0.8 lessico) Ethereum Hegota Upgrade Split: Independent Post-Quantum Validator Migration Explained - Phemex
+31/12 12:01:21 INFO       (+0.5 r0.8 lessico) Ethereum outlines post-quantum account upgrade proposal - grafa.com
+31/12 12:01:21 INFO       (+0.3 r0.8 lessico) Ethereum Classic to Launch New Website and Devnet Page on January 1 - TradingView
+31/12 12:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 12:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
