@@ -26035,3 +26035,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 17:45:49 INFO       (+0.3 r0.8 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
 31/12 17:45:49 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
 31/12 17:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
+31/12 18:01:20 INFO    === xrp_veloce (XRP-EUR) ===
+31/12 18:01:21 INFO    Prezzo 0.6974 | medie 0.6978/0.706824 trend GIU | notizie +0.14 su 29 (40 nuove, 0 da Claude) | 0.2s
+31/12 18:01:21 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+31/12 18:01:21 INFO       (+0.3 r0.8 lessico) XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up - Benzinga
+31/12 18:01:21 INFO       (+0.3 r0.8 lessico) XRP Ledger Test Network Hits Record 14,185 Transactions per Second - TradingView
+31/12 18:01:21 INFO    -> ATTENDI: trend 15 minuti non rialzista

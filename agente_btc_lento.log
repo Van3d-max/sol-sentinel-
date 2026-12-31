@@ -6796,3 +6796,10 @@
 31/12 17:01:21 INFO       (+0.5 r0.8 lessico) Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) - Seeking Alpha
 31/12 17:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 17:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+31/12 18:01:20 INFO    === btc_lento (BTC-EUR) ===
+31/12 18:01:20 INFO    Prezzo 46592.98 | medie 45388.81/44759.48 trend SU | notizie +0.07 su 121 (121 nuove, 0 da Claude) | 0.2s
+31/12 18:01:20 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+31/12 18:01:20 INFO       (+0.7 r0.8 lessico) Quantum-Resistant Bitcoin Upgrade Odds Jump to 35% for June 2027 - Coinpedia
+31/12 18:01:20 INFO       (+0.5 r0.8 lessico) Bitcoin Price Forecast — BTC-USD ($50,895) $54,700 Upside Target on $350M Short Squeeze and $53.2M ETF Inflow 
+31/12 18:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+31/12 18:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
