@@ -26401,3 +26401,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 10:01:13 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
 01/01 10:01:13 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
 01/01 10:01:13 INFO    -> ATTENDI: obiettivo +0.51% sotto il minimo +2.20% (commissioni)
+01/01 10:15:50 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 10:15:50 INFO    Prezzo 0.7105 | medie 0.707611/0.705648 trend SU | notizie -0.02 su 28 (28 nuove, 0 da Claude) | 0.2s
+01/01 10:15:50 INFO       (-0.3 r0.8 lessico) Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - Cryptone
+01/01 10:15:50 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 10:15:50 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
+01/01 10:15:50 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
