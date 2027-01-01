@@ -27218,3 +27218,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 08:01:10 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
 01/01 08:01:10 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
 01/01 08:01:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+01/01 08:15:43 INFO    === eth_veloce (ETH-EUR) ===
+01/01 08:15:43 INFO    Prezzo 1519.19 | medie 1518.97/1514.92 trend SU | notizie -0.06 su 55 (55 nuove, 0 da Claude) | 0.2s
+01/01 08:15:43 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 08:15:43 INFO       (-0.1 r0.8 lessico) Ethereum futures open interest falls to $19.5b - Crypto News
+01/01 08:15:43 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 08:15:43 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
