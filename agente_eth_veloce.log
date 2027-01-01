@@ -27403,3 +27403,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 16:15:45 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
 01/01 16:15:45 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
 01/01 16:15:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 16:31:23 INFO    === eth_veloce (ETH-EUR) ===
+01/01 16:31:24 INFO    Prezzo 1534.03 | medie 1532.17/1534.44 trend GIU | notizie +0.04 su 45 (45 nuove, 0 da Claude) | 0.3s
+01/01 16:31:24 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+01/01 16:31:24 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 16:31:24 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
+01/01 16:31:24 INFO    -> ATTENDI: trend 15 minuti non rialzista
