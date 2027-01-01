@@ -27695,3 +27695,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 19:15:51 INFO       (-0.2 r0.8 lessico) Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance
 01/01 19:15:51 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 01/01 19:15:51 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+01/01 19:31:06 INFO    === btc_veloce (BTC-EUR) ===
+01/01 19:31:06 INFO    Prezzo 46616.36 | medie 46616.04/46598.64 trend SU | notizie -0.01 su 76 (76 nuove, 0 da Claude) | 0.2s
+01/01 19:31:06 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 19:31:06 INFO       (-0.2 r0.8 lessico) Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance
+01/01 19:31:06 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 19:31:06 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

@@ -25775,3 +25775,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 19:15:52 INFO       (+0.0 r0.3 lessico) Dogecoin, Shiba Inu Lost Nearly $50B in 2 Years: What Is Going On? - TradingView
 01/01 19:15:52 INFO       (+0.0 r0.3 lessico) Dogecoin, Shiba Inu Lost Nearly $50B in 2 Years: What Is Going On? - Benzinga
 01/01 19:15:52 INFO    -> ATTENDI: obiettivo +1.02% sotto il minimo +2.20% (commissioni)
+01/01 19:31:08 INFO    === shib_veloce (SHIB-EUR) ===
+01/01 19:31:08 INFO    Prezzo 2.85e-06 | medie 2.87e-06/2.85952e-06 trend SU | notizie +0.00 su 7 (7 nuove, 0 da Claude) | 0.2s
+01/01 19:31:08 INFO       (+0.0 r0.8 lessico) Shiba Inu’s RSI Is Below 35: Here’s What History Suggests Happens Next - 24/7 Wall St.
+01/01 19:31:08 INFO       (+0.0 r0.8 lessico) SHIB Developer Reveals 2026 Quiet Developments, but It Is Still Not Everything - Cryptonews.net
+01/01 19:31:08 INFO       (+0.0 r0.3 lessico) Dogecoin, Shiba Inu Lost Nearly $50B in 2 Years: What Is Going On? - TradingView
+01/01 19:31:08 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)
