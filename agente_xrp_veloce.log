@@ -26589,3 +26589,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 18:15:50 INFO       (-0.4 r0.8 lessico) Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay? - TradingView
 01/01 18:15:50 INFO       (+0.1 r0.8 lessico) XRP Price Forecast: Bearish Bets Dominate Despite Surge in XRPL Activity - Cryptonews.net
 01/01 18:15:50 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)
+01/01 18:31:22 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 18:31:23 INFO    Prezzo 0.7133 | medie 0.713778/0.711705 trend SU | notizie +0.03 su 29 (29 nuove, 0 da Claude) | 0.3s
+01/01 18:31:23 INFO       (+0.5 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7510) $0.8344 Upside Target on 1B Escrow Release and $3.5M ETF Inflow - Tradi
+01/01 18:31:23 INFO       (-0.4 r0.8 lessico) Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay? - TradingView
+01/01 18:31:23 INFO       (+0.1 r0.8 lessico) XRP Price Forecast: Bearish Bets Dominate Despite Surge in XRPL Activity - Cryptonews.net
+01/01 18:31:23 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)
