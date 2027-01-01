@@ -7885,3 +7885,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 19:01:19 INFO       (+0.3 r0.8 lessico) ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027 - 24/7 Wall St.
 01/01 19:01:19 INFO       (-0.4 r0.8 lessico) Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay? - TradingView
 01/01 19:01:19 INFO    -> ATTENDI: trend orario non rialzista
+01/01 20:01:15 INFO    === xrp_intermedio (XRP-EUR) ===
+01/01 20:01:16 INFO    Trend superiore (ONE_DAY): SU
+01/01 20:01:16 INFO    Prezzo 0.7138 | medie 0.707885/0.710044 trend GIU | notizie +0.03 su 1 (1 nuove, 0 da Claude) | 0.3s
+01/01 20:01:16 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 20:01:16 INFO    -> ATTENDI: trend orario non rialzista

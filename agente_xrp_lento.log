@@ -6707,3 +6707,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 19:01:19 INFO       (-0.4 r0.8 lessico) Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay? - TradingView
 01/01 19:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 19:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 20:01:16 INFO    === xrp_lento (XRP-EUR) ===
+01/01 20:01:16 INFO    Prezzo 0.7138 | medie 0.73105/0.72657 trend SU | notizie +0.11 su 1 (1 nuove, 0 da Claude) | 0.1s
+01/01 20:01:16 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 20:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 20:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
