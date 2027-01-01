@@ -8129,3 +8129,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 15:45:49 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
 01/01 15:45:49 INFO       (-0.2 r0.8 lessico) ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Wei
 01/01 15:45:49 INFO    -> ATTENDI: trend orario non rialzista
+01/01 16:45:44 INFO    === btc_intermedio (BTC-EUR) ===
+01/01 16:45:45 INFO    Trend superiore (ONE_DAY): SU
+01/01 16:45:45 INFO    Prezzo 46559.31 | medie 46827.24/47055.60 trend GIU | notizie +0.00 su 81 (81 nuove, 0 da Claude) | 0.2s
+01/01 16:45:45 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 16:45:45 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 16:45:45 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 16:45:45 INFO    -> ATTENDI: trend orario non rialzista

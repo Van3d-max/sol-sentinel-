@@ -34928,3 +34928,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 16:31:23 INFO       (-0.1 r0.8 lessico) Solana holds $60 as weekly perps volume falls to lowest since January 2024 - PrimeXBT
 01/01 16:31:23 INFO       (+0.3 r0.8 lessico) Key facts: Solana ETFs drew $1.39B; spot funds added $5M Wednesday; Blueshift launched Afterglow - TradingView
 01/01 16:31:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 16:45:43 INFO    === veloce (SOL-EUR) ===
+01/01 16:45:43 INFO    Prezzo 57.5200 | medie 57.5111/57.6652 trend GIU | notizie -0.01 su 21 (21 nuove, 0 da Claude) | 0.2s
+01/01 16:45:43 INFO       (-0.5 r0.3 lessico) Coinbase Exploit: $87.5M Solana Bug, What Is Confirmed - shattered.io
+01/01 16:45:43 INFO       (-0.1 r0.8 lessico) Solana holds $60 as weekly perps volume falls to lowest since January 2024 - PrimeXBT
+01/01 16:45:43 INFO       (+0.3 r0.8 lessico) Key facts: Solana ETFs drew $1.39B; spot funds added $5M Wednesday; Blueshift launched Afterglow - TradingView
+01/01 16:45:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
