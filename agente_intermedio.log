@@ -7904,3 +7904,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 12:01:07 INFO       (+0.7 r0.8 lessico) 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets - Howl.Link
 01/01 12:01:07 INFO       (+0.2 r0.8 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
 01/01 12:01:07 INFO    -> ATTENDI: trend orario non rialzista
+01/01 13:01:11 INFO    === intermedio (SOL-EUR) ===
+01/01 13:01:11 INFO    Trend superiore (ONE_DAY): SU
+01/01 13:01:11 INFO    Prezzo 57.6700 | medie 56.9650/57.0332 trend GIU | notizie +0.00 su 0 (3 nuove, 0 da Claude) | 0.3s
+01/01 13:01:11 INFO    -> ATTENDI: trend orario non rialzista
