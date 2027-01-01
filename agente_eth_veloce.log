@@ -27497,3 +27497,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 20:15:56 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
 01/01 20:15:56 INFO       (+0.3 r0.8 lessico) Ethereum launches post-quantum testnet with 200 nodes - Crypto News
 01/01 20:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 20:31:03 INFO    === eth_veloce (ETH-EUR) ===
+01/01 20:31:03 INFO    Prezzo 1524.75 | medie 1530.28/1533.35 trend GIU | notizie +0.01 su 48 (48 nuove, 0 da Claude) | 0.2s
+01/01 20:31:03 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+01/01 20:31:03 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+01/01 20:31:03 INFO       (+0.3 r0.8 lessico) Ethereum launches post-quantum testnet with 200 nodes - Crypto News
+01/01 20:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
