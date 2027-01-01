@@ -26687,3 +26687,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 22:31:27 INFO    Prezzo 0.6985 | medie 0.704078/0.709433 trend GIU | notizie +0.02 su 1 (1 nuove, 0 da Claude) | 0.2s
 01/01 22:31:27 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
 01/01 22:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 22:46:04 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 22:46:04 INFO    Prezzo 0.6932 | medie 0.702211/0.708395 trend GIU | notizie +0.02 su 1 (1 nuove, 0 da Claude) | 0.3s
+01/01 22:46:04 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 22:46:04 INFO    -> ATTENDI: trend 15 minuti non rialzista
