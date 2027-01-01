@@ -27318,3 +27318,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 12:31:00 INFO       (+0.2 r0.8 lessico) Ethereum will skip new 0x00 validator deposits from Heze upgrade, leaving that ETH unrecoverable - PrimeXBT
 01/01 12:31:00 INFO       (-0.1 r0.8 lessico) Ethereum futures open interest falls to $19.52 billion as ETH-denominated positions near a one-year low - Prim
 01/01 12:31:00 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+01/01 12:45:43 INFO    === eth_veloce (ETH-EUR) ===
+01/01 12:45:43 INFO    Prezzo 1534.56 | medie 1534.69/1528.63 trend SU | notizie +0.06 su 51 (51 nuove, 0 da Claude) | 0.2s
+01/01 12:45:43 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 12:45:43 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 12:45:43 INFO       (+0.2 r0.8 lessico) Ethereum will skip new 0x00 validator deposits from Heze upgrade, leaving that ETH unrecoverable - PrimeXBT
+01/01 12:45:43 INFO    -> ATTENDI: obiettivo +0.75% sotto il minimo +2.20% (commissioni)
