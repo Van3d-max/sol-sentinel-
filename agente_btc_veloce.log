@@ -27767,3 +27767,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 22:15:48 INFO       (+0.4 r0.8 lessico) Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes - Coinpedia
 01/01 22:15:48 INFO       (-0.1 r0.8 lessico) Bitcoin mining difficulty falls year over year for the first time as miners shift to AI - Superpower Daily
 01/01 22:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 22:31:26 INFO    === btc_veloce (BTC-EUR) ===
+01/01 22:31:27 INFO    Prezzo 45343.47 | medie 45788.64/46258.42 trend GIU | notizie -0.01 su 11 (11 nuove, 0 da Claude) | 0.1s
+01/01 22:31:27 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 22:31:27 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
+01/01 22:31:27 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
+01/01 22:31:27 INFO    -> ATTENDI: trend 15 minuti non rialzista
