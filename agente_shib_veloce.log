@@ -25616,3 +25616,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 12:15:51 INFO       (+0.0 r0.8 lessico) Shiba Inu weekly forecast: Oversold technical signals as price holds near key support - Traders Union
 01/01 12:15:51 INFO       (+0.0 r0.8 lessico) SHIB Developer Reveals 2026 Quiet Developments, but It Is Still Not Everything - TradingView
 01/01 12:15:52 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)
+01/01 12:31:02 INFO    === shib_veloce (SHIB-EUR) ===
+01/01 12:31:02 INFO    Prezzo 2.89e-06 | medie 2.84e-06/2.82667e-06 trend SU | notizie +0.00 su 7 (7 nuove, 0 da Claude) | 0.1s
+01/01 12:31:02 INFO       (+0.2 r0.8 lessico) Enormous Shiba Inu (SHIB) Outflow: 433 Billion Token Accumulation Spotted - Cryptonews.net
+01/01 12:31:02 INFO       (+0.0 r0.8 lessico) Shiba Inu weekly forecast: Oversold technical signals as price holds near key support - Traders Union
+01/01 12:31:02 INFO       (+0.0 r0.8 lessico) SHIB Developer Reveals 2026 Quiet Developments, but It Is Still Not Everything - TradingView
+01/01 12:31:02 INFO    -> ATTENDI: obiettivo +1.03% sotto il minimo +2.20% (commissioni)
