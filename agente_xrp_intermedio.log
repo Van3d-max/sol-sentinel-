@@ -7786,3 +7786,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 04:01:16 INFO    Prezzo 0.7036 | medie 0.706455/0.709992 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
 01/01 04:01:16 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
 01/01 04:01:16 INFO    -> ATTENDI: trend orario non rialzista
+01/01 05:01:13 INFO    === xrp_intermedio (XRP-EUR) ===
+01/01 05:01:13 INFO    Trend superiore (ONE_DAY): SU
+01/01 05:01:13 INFO    Prezzo 0.7029 | medie 0.7056/0.709936 trend GIU | notizie -0.00 su 28 (42 nuove, 0 da Claude) | 0.2s
+01/01 05:01:13 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
+01/01 05:01:13 INFO       (+0.3 r0.8 lessico) XRP Ledger GL1 Review: Is It Really a Stamp of Approval From Banks? - Howl.Link
+01/01 05:01:13 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+01/01 05:01:13 INFO    -> ATTENDI: trend orario non rialzista
