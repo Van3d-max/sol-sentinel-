@@ -25409,3 +25409,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 03:15:57 INFO       (+0.0 r0.8 lessico) ChatGPT Predicts Whether Shiba Inu Could Lose Another Zero in 2027 - 24/7 Wall St.
 01/01 03:15:57 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 8:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 01/01 03:15:57 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)
+01/01 03:31:24 INFO    === shib_veloce (SHIB-EUR) ===
+01/01 03:31:24 INFO    Prezzo 2.81e-06 | medie 2.81889e-06/2.80905e-06 trend SU | notizie +0.00 su 9 (9 nuove, 0 da Claude) | 0.3s
+01/01 03:31:24 INFO       (+0.2 r0.8 lessico) Enormous Shiba Inu (SHIB) Outflow: 433 Billion Token Accumulation Spotted - TradingView
+01/01 03:31:24 INFO       (+0.0 r0.8 lessico) ChatGPT Predicts Whether Shiba Inu Could Lose Another Zero in 2027 - 24/7 Wall St.
+01/01 03:31:24 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 8:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+01/01 03:31:24 INFO    -> ATTENDI: obiettivo +0.99% sotto il minimo +2.20% (commissioni)

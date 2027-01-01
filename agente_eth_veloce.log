@@ -27108,3 +27108,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 03:15:55 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
 01/01 03:15:55 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
 01/01 03:15:55 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 03:31:21 INFO    === eth_veloce (ETH-EUR) ===
+01/01 03:31:22 INFO    Prezzo 1513.27 | medie 1510.53/1514.95 trend GIU | notizie +0.04 su 59 (59 nuove, 0 da Claude) | 0.3s
+01/01 03:31:22 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 03:31:22 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
+01/01 03:31:22 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
+01/01 03:31:22 INFO    -> ATTENDI: trend 15 minuti non rialzista
