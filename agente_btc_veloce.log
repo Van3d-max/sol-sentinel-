@@ -27455,3 +27455,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 09:15:46 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Pledges No User Losses After $6.7M Outflow - shattered.io
 01/01 09:15:46 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
 01/01 09:15:46 INFO    -> ATTENDI: obiettivo +0.57% sotto il minimo +2.20% (commissioni)
+01/01 09:31:03 INFO    === btc_veloce (BTC-EUR) ===
+01/01 09:31:03 INFO    Prezzo 47020.61 | medie 46906.80/46813.62 trend SU | notizie +0.02 su 86 (86 nuove, 0 da Claude) | 0.2s
+01/01 09:31:03 INFO       (+0.7 r0.8 lessico) Key facts: Strategy pauses Bitcoin buys; adds 1,500 BTC; directs 7% of sales to Bitcoin - TradingView
+01/01 09:31:03 INFO       (-0.5 r0.8 lessico) Brasil Bitcoin Pledges No User Losses After $6.7M Outflow - shattered.io
+01/01 09:31:03 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 09:31:03 INFO    -> ATTENDI: obiettivo +0.56% sotto il minimo +2.20% (commissioni)
