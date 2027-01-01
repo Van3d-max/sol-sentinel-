@@ -34538,3 +34538,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 23:45:47 INFO       (+0.7 r0.8 lessico) 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets - Howl.Link
 31/12 23:45:47 INFO       (-0.1 r0.8 lessico) Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68% - PrimeXBT
 31/12 23:45:47 INFO    -> ATTENDI: obiettivo +1.37% sotto il minimo +2.20% (commissioni)
+01/01 00:01:45 INFO    === veloce (SOL-EUR) ===
+01/01 00:01:46 INFO    Prezzo 56.7300 | medie 56.9267/56.6329 trend SU | notizie +0.23 su 27 (71 nuove, 0 da Claude) | 0.5s
+01/01 00:01:46 INFO       (+0.9 r0.8 lessico) Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut -
+01/01 00:01:46 INFO       (+0.7 r0.8 lessico) 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets - Howl.Link
+01/01 00:01:46 INFO       (-0.1 r0.8 lessico) Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68% - PrimeXBT
+01/01 00:01:46 INFO    -> ATTENDI: obiettivo +1.36% sotto il minimo +2.20% (commissioni)

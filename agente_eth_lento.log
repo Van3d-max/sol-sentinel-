@@ -6831,3 +6831,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 23:01:40 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 31/12 23:01:40 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
 31/12 23:01:40 INFO    -> ATTENDI: pausa dopo l'ultima uscita
+01/01 00:01:48 INFO    === eth_lento (ETH-EUR) ===
+01/01 00:01:48 INFO    Prezzo 1517.92 | medie 1470.65/1397.06 trend SU | notizie +0.06 su 81 (81 nuove, 0 da Claude) | 0.1s
+01/01 00:01:48 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 00:01:48 INFO       (+0.5 r0.8 lessico) Ethereum Plans Wallet Upgrade to Address Quantum Threats, Allowing Users to Keep Existing Addresses - WEEX
+01/01 00:01:48 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
+01/01 00:01:48 INFO    -> ATTENDI: pausa dopo l'ultima uscita

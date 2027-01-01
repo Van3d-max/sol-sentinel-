@@ -6838,3 +6838,10 @@
 31/12 23:01:50 INFO       (+0.2 r0.8 lessico) Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding
 31/12 23:01:50 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 31/12 23:01:50 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 00:01:49 INFO    === btc_lento (BTC-EUR) ===
+01/01 00:01:49 INFO    Prezzo 46834.04 | medie 45872.05/44490.41 trend SU | notizie +0.08 su 28 (28 nuove, 0 da Claude) | 0.3s
+01/01 00:01:49 INFO       (+0.2 r0.8 lessico) Bitcoin’s quantum upgrade could leave your coins exactly where they are
+01/01 00:01:49 INFO       (+0.6 r0.8 lessico) Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026
+01/01 00:01:49 INFO       (+0.2 r0.8 lessico) Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding
+01/01 00:01:49 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 00:01:49 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

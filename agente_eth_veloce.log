@@ -27029,3 +27029,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 31/12 23:45:48 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
 31/12 23:45:48 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 31/12 23:45:48 INFO    -> ATTENDI: obiettivo +1.09% sotto il minimo +2.20% (commissioni)
+01/01 00:01:47 INFO    === eth_veloce (ETH-EUR) ===
+01/01 00:01:47 INFO    Prezzo 1517.92 | medie 1519.31/1511.55 trend SU | notizie +0.05 su 60 (81 nuove, 0 da Claude) | 0.3s
+01/01 00:01:47 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 00:01:47 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
+01/01 00:01:47 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 00:01:47 INFO    -> ATTENDI: obiettivo +1.06% sotto il minimo +2.20% (commissioni)
