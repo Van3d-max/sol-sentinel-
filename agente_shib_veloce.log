@@ -25820,3 +25820,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 21:15:52 INFO       (+0.0 r0.8 lessico) SHIB Developer Reveals 2026 Quiet Developments, but It Is Still Not Everything - Cryptonews.net
 01/01 21:15:52 INFO       (+0.0 r0.3 lessico) Dogecoin, Shiba Inu Lost Nearly $50B in 2 Years: What Is Going On? - TradingView
 01/01 21:15:52 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 21:31:06 INFO    === shib_veloce (SHIB-EUR) ===
+01/01 21:31:06 INFO    Prezzo 2.86e-06 | medie 2.86667e-06/2.86667e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+01/01 21:31:06 INFO    -> ATTENDI: trend 15 minuti non rialzista

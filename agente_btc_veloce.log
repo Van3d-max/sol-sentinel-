@@ -27743,3 +27743,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 21:15:51 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
 01/01 21:15:51 INFO       (-0.1 r0.8 lessico) Bitcoin Miners Shift to AI; Difficulty Sees Y/y Drop - Briefs Finance
 01/01 21:15:51 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 21:31:04 INFO    === btc_veloce (BTC-EUR) ===
+01/01 21:31:05 INFO    Prezzo 45505.90 | medie 46338.90/46509.85 trend GIU | notizie +0.03 su 72 (72 nuove, 0 da Claude) | 0.2s
+01/01 21:31:05 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+01/01 21:31:05 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 21:31:05 INFO       (-0.1 r0.8 lessico) Bitcoin Miners Shift to AI; Difficulty Sees Y/y Drop - Briefs Finance
+01/01 21:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
