@@ -6725,3 +6725,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 22:01:13 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - Yahoo Finance
 01/01 22:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 22:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 23:01:21 INFO    === xrp_lento (XRP-EUR) ===
+01/01 23:01:21 INFO    Prezzo 0.6928 | medie 0.73105/0.72657 trend SU | notizie +0.02 su 48 (48 nuove, 0 da Claude) | 0.2s
+01/01 23:01:21 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
+01/01 23:01:21 INFO       (+0.5 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7510) $0.8344 Upside Target on 1B Escrow Release and $3.5M ETF Inflow - Tradi
+01/01 23:01:21 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - Yahoo Finance
+01/01 23:01:21 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 23:01:21 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

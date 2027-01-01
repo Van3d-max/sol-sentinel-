@@ -8189,3 +8189,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 22:01:11 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - CoinGape
 01/01 22:01:11 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
 01/01 22:01:11 INFO    -> ATTENDI: trend orario non rialzista
+01/01 23:01:19 INFO    === eth_intermedio (ETH-EUR) ===
+01/01 23:01:19 INFO    Trend superiore (ONE_DAY): SU
+01/01 23:01:19 INFO    Prezzo 1481.68 | medie 1522.76/1525.75 trend GIU | notizie +0.01 su 49 (74 nuove, 0 da Claude) | 0.4s
+01/01 23:01:19 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+01/01 23:01:19 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+01/01 23:01:19 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - CoinGape
+01/01 23:01:19 INFO    -> ATTENDI: trend orario non rialzista

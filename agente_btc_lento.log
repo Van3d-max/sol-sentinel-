@@ -6994,3 +6994,10 @@
 01/01 22:01:12 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
 01/01 22:01:12 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
 01/01 22:01:12 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+01/01 23:01:19 INFO    === btc_lento (BTC-EUR) ===
+01/01 23:01:20 INFO    Prezzo 45095.32 | medie 45872.05/44490.41 trend SU | notizie +0.01 su 92 (92 nuove, 0 da Claude) | 0.3s
+01/01 23:01:20 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+01/01 23:01:20 INFO       (+0.4 r0.8 lessico) Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes - Coinpedia
+01/01 23:01:20 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 23:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 23:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
