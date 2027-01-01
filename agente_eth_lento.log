@@ -6924,3 +6924,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 14:01:13 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 01/01 14:01:13 INFO       (+0.0 r0.3 lessico) NSA names cryptographic algorithms at risk from AI advances
 01/01 14:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+01/01 15:01:15 INFO    === eth_lento (ETH-EUR) ===
+01/01 15:01:15 INFO    Prezzo 1531.76 | medie 1470.65/1397.06 trend SU | notizie +0.04 su 5 (5 nuove, 0 da Claude) | 0.1s
+01/01 15:01:15 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+01/01 15:01:15 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 15:01:15 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+01/01 15:01:15 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 15:01:15 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
