@@ -7546,3 +7546,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 02:01:15 INFO       (+0.0 r0.8 lessico) ChatGPT Predicts Whether Shiba Inu Could Lose Another Zero in 2027 - 24/7 Wall St.
 01/01 02:01:15 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 8:00 pm ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 01/01 02:01:15 INFO    -> ATTENDI: trend orario non rialzista
+01/01 03:01:15 INFO    === shib_intermedio (SHIB-EUR) ===
+01/01 03:01:15 INFO    Trend superiore (ONE_DAY): GIU
+01/01 03:01:15 INFO    Prezzo 2.83e-06 | medie 2.8305e-06/2.8578e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+01/01 03:01:15 INFO    -> ATTENDI: trend orario non rialzista

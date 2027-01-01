@@ -27098,3 +27098,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 02:45:47 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
 01/01 02:45:47 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
 01/01 02:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 03:01:12 INFO    === eth_veloce (ETH-EUR) ===
+01/01 03:01:12 INFO    Prezzo 1514.60 | medie 1510.40/1515.38 trend GIU | notizie -0.04 su 1 (4 nuove, 0 da Claude) | 0.2s
+01/01 03:01:12 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 03:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista

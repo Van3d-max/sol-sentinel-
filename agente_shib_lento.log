@@ -6368,3 +6368,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 02:01:15 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
 01/01 02:01:15 INFO       (+0.0 r0.8 lessico) ChatGPT Predicts Whether Shiba Inu Could Lose Another Zero in 2027 - 24/7 Wall St.
 01/01 02:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/01 03:01:15 INFO    === shib_lento (SHIB-EUR) ===
+01/01 03:01:16 INFO    Prezzo 2.83e-06 | medie 2.934e-06/2.97367e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+01/01 03:01:16 INFO    -> ATTENDI: trend giornaliero non rialzista
