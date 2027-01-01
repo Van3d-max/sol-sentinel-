@@ -27575,3 +27575,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 14:15:48 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
 01/01 14:15:48 INFO       (+0.5 r0.8 lessico) Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released - TradingView
 01/01 14:15:48 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 14:31:04 INFO    === btc_veloce (BTC-EUR) ===
+01/01 14:31:04 INFO    Prezzo 46669.40 | medie 46933.59/46981.60 trend GIU | notizie -0.03 su 83 (83 nuove, 0 da Claude) | 0.2s
+01/01 14:31:04 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 14:31:04 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 14:31:04 INFO       (+0.5 r0.8 lessico) Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released - TradingView
+01/01 14:31:04 INFO    -> ATTENDI: trend 15 minuti non rialzista

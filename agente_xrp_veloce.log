@@ -26501,3 +26501,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 14:15:48 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
 01/01 14:15:48 INFO       (-0.1 r0.8 lessico) [Analysis] XRP Falls 77% From Record High as Retail Trading Activity Slumps - bloomingbit
 01/01 14:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+01/01 14:31:05 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 14:31:05 INFO    Prezzo 0.7081 | medie 0.711522/0.711233 trend SU | notizie -0.04 su 31 (31 nuove, 0 da Claude) | 0.1s
+01/01 14:31:05 INFO       (-0.4 r0.8 lessico) Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay? - TradingView
+01/01 14:31:05 INFO       (-0.3 r0.8 lessico) Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - Cryptone
+01/01 14:31:05 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 14:31:05 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
