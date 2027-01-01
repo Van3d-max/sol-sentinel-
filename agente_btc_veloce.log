@@ -27599,3 +27599,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 15:15:47 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
 01/01 15:15:47 INFO       (-0.2 r0.8 lessico) 'I Buy Bitcoin on Every Floor,' Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin's Slide Wei
 01/01 15:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 15:31:00 INFO    === btc_veloce (BTC-EUR) ===
+01/01 15:31:00 INFO    Prezzo 46468.49 | medie 46729.29/46881.12 trend GIU | notizie -0.04 su 83 (83 nuove, 0 da Claude) | 0.3s
+01/01 15:31:00 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 15:31:00 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 15:31:00 INFO       (-0.2 r0.8 lessico) ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Wei
+01/01 15:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
