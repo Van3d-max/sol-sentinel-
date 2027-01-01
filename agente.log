@@ -8992,3 +8992,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 20:01:13 INFO       (+0.3 r0.8 lessico) Solana Leads XRP in Yearly ETF Flow - TradingView
 01/01 20:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 20:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 21:01:12 INFO    === lenta (SOL-EUR) ===
+01/01 21:01:12 INFO    Prezzo 57.3900 | medie 56.3950/55.3663 trend SU | notizie +0.07 su 44 (44 nuove, 0 da Claude) | 0.1s
+01/01 21:01:12 INFO       (-1.0 r0.6 lessico) Polymarket Deposits and Withdrawals Partially Disrupted as External Provider Outage Halts Solana, Tron Routes 
+01/01 21:01:12 INFO       (+0.9 r0.3 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+01/01 21:01:12 INFO       (+0.3 r0.8 lessico) Large ETF closure puts Solana resilience to the test with reduced fund access - Traders Union
+01/01 21:01:12 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 21:01:12 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

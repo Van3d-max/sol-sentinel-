@@ -27509,3 +27509,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 20:45:50 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
 01/01 20:45:50 INFO       (+0.3 r0.8 lessico) Ethereum launches post-quantum testnet with 200 nodes - Crypto News
 01/01 20:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 21:01:12 INFO    === eth_veloce (ETH-EUR) ===
+01/01 21:01:12 INFO    Prezzo 1522.00 | medie 1528.17/1532.62 trend GIU | notizie +0.06 su 3 (5 nuove, 0 da Claude) | 0.2s
+01/01 21:01:12 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
+01/01 21:01:12 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+01/01 21:01:12 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
+01/01 21:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista

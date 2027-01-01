@@ -27731,3 +27731,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 20:45:50 INFO       (-0.2 r0.8 lessico) Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance
 01/01 20:45:50 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 01/01 20:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 21:01:13 INFO    === btc_veloce (BTC-EUR) ===
+01/01 21:01:14 INFO    Prezzo 46328.53 | medie 46511.63/46594.28 trend GIU | notizie -0.01 su 11 (22 nuove, 0 da Claude) | 0.2s
+01/01 21:01:14 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 21:01:14 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
+01/01 21:01:14 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
+01/01 21:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
