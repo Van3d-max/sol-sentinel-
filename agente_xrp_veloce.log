@@ -26178,3 +26178,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 00:15:49 INFO       (+0.1 r0.8 lessico) XRP ETF Price Analysis — Bitwise XRP at $8.35 Eyes $9.77 USD Target as XRPI's 1-for-10 Split Lifts It to $39 -
 01/01 00:15:49 INFO       (+0.2 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7593) $0.8753 Upside Target on 1B Escrow Unlock and $3.5M ETF Inflow - Tradin
 01/01 00:15:49 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)
+01/01 00:31:23 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 00:31:24 INFO    Prezzo 0.7039 | medie 0.702922/0.702681 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
+01/01 00:31:24 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
+01/01 00:31:24 INFO    -> ATTENDI: obiettivo +0.86% sotto il minimo +2.20% (commissioni)

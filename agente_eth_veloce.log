@@ -27041,3 +27041,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 00:15:48 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
 01/01 00:15:48 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
 01/01 00:15:48 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
+01/01 00:31:22 INFO    === eth_veloce (ETH-EUR) ===
+01/01 00:31:22 INFO    Prezzo 1519.57 | medie 1519.68/1513.62 trend SU | notizie -0.02 su 2 (2 nuove, 0 da Claude) | 0.3s
+01/01 00:31:22 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 00:31:22 INFO       (+0.2 r0.8 lessico) One BlackRock fund kept US Ether ETFs from ending the day in the red
+01/01 00:31:22 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
