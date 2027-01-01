@@ -6887,3 +6887,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 08:01:10 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
 01/01 08:01:10 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 08:01:10 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 09:01:11 INFO    === eth_lento (ETH-EUR) ===
+01/01 09:01:11 INFO    Prezzo 1519.42 | medie 1470.65/1397.06 trend SU | notizie -0.07 su 4 (4 nuove, 0 da Claude) | 0.1s
+01/01 09:01:11 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 09:01:11 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
+01/01 09:01:11 INFO       (+0.0 r0.3 lessico) NSA names cryptographic algorithms at risk from AI advances
+01/01 09:01:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.07)

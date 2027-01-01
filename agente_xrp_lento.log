@@ -6639,3 +6639,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 08:01:13 INFO       (-0.3 r0.8 lessico) Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - TradingV
 01/01 08:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 08:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 09:01:13 INFO    === xrp_lento (XRP-EUR) ===
+01/01 09:01:13 INFO    Prezzo 0.7058 | medie 0.73105/0.72657 trend SU | notizie +0.15 su 2 (2 nuove, 0 da Claude) | 0.1s
+01/01 09:01:13 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 09:01:13 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
+01/01 09:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 09:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

@@ -7814,3 +7814,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 08:01:12 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
 01/01 08:01:12 INFO       (+0.1 r0.8 lessico) XRP ETF Price Analysis — Bitwise XRP at $8.35 Eyes $9.77 USD Target as XRPI's 1-for-10 Split Lifts It to $39 -
 01/01 08:01:12 INFO    -> ATTENDI: trend orario non rialzista
+01/01 09:01:13 INFO    === xrp_intermedio (XRP-EUR) ===
+01/01 09:01:13 INFO    Trend superiore (ONE_DAY): SU
+01/01 09:01:13 INFO    Prezzo 0.7058 | medie 0.703445/0.709724 trend GIU | notizie +0.17 su 2 (2 nuove, 0 da Claude) | 0.3s
+01/01 09:01:13 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 09:01:13 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
+01/01 09:01:13 INFO    -> ATTENDI: trend orario non rialzista
