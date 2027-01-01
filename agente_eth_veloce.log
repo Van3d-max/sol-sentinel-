@@ -27373,3 +27373,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 15:01:14 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
 01/01 15:01:14 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 01/01 15:01:14 INFO    -> ATTENDI: obiettivo +1.04% sotto il minimo +2.20% (commissioni)
+01/01 15:15:46 INFO    === eth_veloce (ETH-EUR) ===
+01/01 15:15:46 INFO    Prezzo 1531.85 | medie 1534.88/1534.44 trend SU | notizie -0.01 su 45 (45 nuove, 0 da Claude) | 0.2s
+01/01 15:15:46 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 15:15:46 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
+01/01 15:15:46 INFO       (-0.1 r0.8 lessico) Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms - TipRanks
+01/01 15:15:46 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
