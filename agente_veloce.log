@@ -35018,3 +35018,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 20:31:03 INFO       (+0.3 r0.8 lessico) Solana (SOL) Stablecoin Transfers Hit Record 565M in Just 28 Days - Cryptonews.net
 01/01 20:31:03 INFO       (+0.3 r0.8 lessico) Solana Leads XRP in Yearly ETF Flow - TradingView
 01/01 20:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 20:45:49 INFO    === veloce (SOL-EUR) ===
+01/01 20:45:49 INFO    Prezzo 57.4500 | medie 57.6022/57.6905 trend GIU | notizie +0.07 su 23 (23 nuove, 0 da Claude) | 0.2s
+01/01 20:45:49 INFO       (+0.3 r0.8 lessico) Large ETF closure puts Solana resilience to the test with reduced fund access - Traders Union
+01/01 20:45:49 INFO       (+0.3 r0.8 lessico) Solana (SOL) Stablecoin Transfers Hit Record 565M in Just 28 Days - Cryptonews.net
+01/01 20:45:49 INFO       (+0.3 r0.8 lessico) Solana Leads XRP in Yearly ETF Flow - TradingView
+01/01 20:45:49 INFO    -> ATTENDI: trend 15 minuti non rialzista
