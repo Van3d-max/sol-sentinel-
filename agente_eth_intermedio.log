@@ -8083,3 +8083,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 06:01:12 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
 01/01 06:01:12 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 06:01:12 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 07:01:13 INFO    === eth_intermedio (ETH-EUR) ===
+01/01 07:01:14 INFO    Trend superiore (ONE_DAY): SU
+01/01 07:01:14 INFO    Prezzo 1520.89 | medie 1518.54/1511.81 trend SU | notizie +0.02 su 51 (70 nuove, 0 da Claude) | 0.3s
+01/01 07:01:14 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 07:01:14 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
+01/01 07:01:14 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
+01/01 07:01:14 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 07:01:14 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

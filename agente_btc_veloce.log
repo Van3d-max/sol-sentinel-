@@ -27395,3 +27395,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 06:45:50 INFO       (+0.4 r0.8 lessico) El Salvador’s Bitcoin Reserve Grew, but Daily Buys Aren’t Proven - The Defiant
 01/01 06:45:50 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
 01/01 06:45:50 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 07:01:14 INFO    === btc_veloce (BTC-EUR) ===
+01/01 07:01:15 INFO    Prezzo 46867.39 | medie 46739.93/46747.20 trend GIU | notizie +0.07 su 13 (31 nuove, 0 da Claude) | 0.2s
+01/01 07:01:15 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
+01/01 07:01:15 INFO       (+0.2 r0.8 lessico) Bitcoin’s quantum upgrade could leave your coins exactly where they are
+01/01 07:01:15 INFO       (+0.2 r0.8 lessico) Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding
+01/01 07:01:15 INFO    -> ATTENDI: trend 15 minuti non rialzista
