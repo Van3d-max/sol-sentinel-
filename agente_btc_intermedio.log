@@ -8143,3 +8143,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 17:46:03 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
 01/01 17:46:03 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
 01/01 17:46:03 INFO    -> ATTENDI: trend orario non rialzista
+01/01 18:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+01/01 18:45:49 INFO    Trend superiore (ONE_DAY): SU
+01/01 18:45:49 INFO    Prezzo 46543.71 | medie 46813.01/47077.46 trend GIU | notizie +0.01 su 77 (77 nuove, 0 da Claude) | 0.3s
+01/01 18:45:49 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 18:45:49 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 18:45:49 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 18:45:49 INFO    -> ATTENDI: trend orario non rialzista
