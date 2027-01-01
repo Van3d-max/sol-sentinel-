@@ -27130,3 +27130,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 04:15:53 INFO    Prezzo 1510.92 | medie 1512.08/1513.08 trend GIU | notizie -0.03 su 1 (1 nuove, 0 da Claude) | 0.3s
 01/01 04:15:53 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 01/01 04:15:53 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 04:31:01 INFO    === eth_veloce (ETH-EUR) ===
+01/01 04:31:01 INFO    Prezzo 1511.49 | medie 1512.30/1512.88 trend GIU | notizie +0.04 su 59 (59 nuove, 0 da Claude) | 0.2s
+01/01 04:31:01 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 04:31:01 INFO       (+0.2 r0.6 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
+01/01 04:31:01 INFO       (+0.1 r0.6 lessico) Starknet rallies by 41% after announcing pivot away from Ethereum — What next? - AMBCrypto
+01/01 04:31:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
