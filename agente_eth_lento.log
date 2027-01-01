@@ -6931,3 +6931,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 15:01:15 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 01/01 15:01:15 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 15:01:15 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 16:01:18 INFO    === eth_lento (ETH-EUR) ===
+01/01 16:01:18 INFO    Prezzo 1534.07 | medie 1470.65/1397.06 trend SU | notizie +0.00 su 71 (71 nuove, 0 da Claude) | 0.1s
+01/01 16:01:18 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 16:01:18 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
+01/01 16:01:18 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 16:01:18 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 16:01:18 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

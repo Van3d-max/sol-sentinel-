@@ -7923,3 +7923,11 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 15:01:13 INFO       (+0.1 r0.8 lessico) What Is TACR Crypto? Solana Token Gains 8% - Bitcoin Foundation
 01/01 15:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 15:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 16:01:16 INFO    === intermedio (SOL-EUR) ===
+01/01 16:01:17 INFO    Trend superiore (ONE_DAY): SU
+01/01 16:01:17 INFO    Prezzo 57.4500 | medie 57.1685/57.0752 trend SU | notizie +0.03 su 21 (55 nuove, 0 da Claude) | 0.3s
+01/01 16:01:17 INFO       (-0.1 r0.8 lessico) Solana holds $60 as weekly perps volume falls to lowest since January 2024 - PrimeXBT
+01/01 16:01:17 INFO       (+0.3 r0.8 lessico) Key facts: Solana ETFs drew $1.39B; spot funds added $5M Wednesday; Blueshift launched Afterglow - TradingView
+01/01 16:01:17 INFO       (+0.1 r0.8 lessico) Solana (SOL) Price Prediction: Can $60 Cup-and-Handle Support Spark a Major 2027 Rally? - Brave New Coin
+01/01 16:01:17 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 16:01:17 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

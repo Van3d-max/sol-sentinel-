@@ -6949,3 +6949,9 @@
 01/01 15:01:16 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
 01/01 15:01:16 INFO       (+0.1 r0.8 lessico) Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027
 01/01 15:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+01/01 16:01:18 INFO    === btc_lento (BTC-EUR) ===
+01/01 16:01:19 INFO    Prezzo 46565.29 | medie 45872.05/44490.41 trend SU | notizie -0.00 su 108 (108 nuove, 0 da Claude) | 0.1s
+01/01 16:01:19 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 16:01:19 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 16:01:19 INFO       (+0.5 r0.8 lessico) Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released - TradingView
+01/01 16:01:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

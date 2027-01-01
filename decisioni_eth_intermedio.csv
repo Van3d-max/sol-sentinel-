@@ -1453,3 +1453,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2027-01-01T14:01:12+01:00;1533.51;1516.37;1517.25;giu;-0.004;1;4;0;0;no;attendi;trend orario non rialzista;Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk;0.665
 2027-01-01T15:01:13+01:00;1540.67;1518.40;1518.28;su;-0.003;1;4;0;0;no;attendi;notizie sotto la soglia (-0.00);Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk;0.667
 2027-01-01T16:01:15+01:00;1531.76;1519.78;1519.05;su;+0.085;2;5;0;0;no;bloccato dal dibattito;dibattito non riuscito;The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money;0.737
+2027-01-01T17:01:18+01:00;1534.07;1521.08;1519.96;su;-0.006;44;71;0;0;no;attendi;notizie sotto la soglia (-0.01);U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX;0.734
