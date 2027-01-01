@@ -26430,3 +26430,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 11:15:44 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
 01/01 11:15:44 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
 01/01 11:15:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+01/01 11:31:24 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 11:31:24 INFO    Prezzo 0.7114 | medie 0.710767/0.707705 trend SU | notizie +0.13 su 2 (2 nuove, 0 da Claude) | 0.3s
+01/01 11:31:24 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 11:31:24 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
+01/01 11:31:24 INFO    -> ATTENDI: obiettivo +0.57% sotto il minimo +2.20% (commissioni)
