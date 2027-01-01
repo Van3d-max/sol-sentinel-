@@ -27647,3 +27647,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 17:15:47 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 01/01 17:15:47 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
 01/01 17:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 17:31:03 INFO    === btc_veloce (BTC-EUR) ===
+01/01 17:31:03 INFO    Prezzo 46831.66 | medie 46628.79/46739.89 trend GIU | notizie -0.01 su 80 (80 nuove, 0 da Claude) | 0.2s
+01/01 17:31:03 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 17:31:03 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 17:31:03 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 17:31:03 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -27427,3 +27427,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 17:15:47 INFO       (+0.3 r0.8 lessico) Ethereum launches post-quantum testnet with 200 nodes - Crypto News
 01/01 17:15:47 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
 01/01 17:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 17:31:02 INFO    === eth_veloce (ETH-EUR) ===
+01/01 17:31:02 INFO    Prezzo 1542.45 | medie 1535.61/1535.00 trend SU | notizie +0.04 su 43 (43 nuove, 0 da Claude) | 0.2s
+01/01 17:31:02 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+01/01 17:31:02 INFO       (+0.3 r0.8 lessico) Ethereum launches post-quantum testnet with 200 nodes - Crypto News
+01/01 17:31:02 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 17:31:02 INFO    -> ATTENDI: obiettivo +1.10% sotto il minimo +2.20% (commissioni)
