@@ -34865,3 +34865,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 13:45:49 INFO       (+0.1 r0.8 lessico) What Is TACR Crypto? Solana Token Gains 8% - Bitcoin Foundation
 01/01 13:45:49 INFO       (+0.9 r0.8 lessico) Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut -
 01/01 13:45:49 INFO    -> ATTENDI: obiettivo +0.83% sotto il minimo +2.20% (commissioni)
+01/01 14:01:11 INFO    === veloce (SOL-EUR) ===
+01/01 14:01:12 INFO    Prezzo 57.9700 | medie 57.7956/57.6705 trend SU | notizie +0.07 su 24 (53 nuove, 0 da Claude) | 0.3s
+01/01 14:01:12 INFO       (+0.3 r0.8 lessico) Key facts: Solana ETFs drew $1.39B; spot funds added $5M Wednesday; Blueshift launched Afterglow - TradingView
+01/01 14:01:12 INFO       (+0.1 r0.8 lessico) What Is TACR Crypto? Solana Token Gains 8% - Bitcoin Foundation
+01/01 14:01:12 INFO       (+0.9 r0.8 lessico) Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut -
+01/01 14:01:12 INFO    -> ATTENDI: obiettivo +0.85% sotto il minimo +2.20% (commissioni)

@@ -7614,3 +7614,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 13:01:16 INFO       (+0.0 r0.8 lessico) Shiba Inu weekly forecast: Oversold technical signals as price holds near key support - Traders Union
 01/01 13:01:16 INFO       (+0.0 r0.8 lessico) SHIB Developer Reveals 2026 Quiet Developments, but It Is Still Not Everything - TradingView
 01/01 13:01:16 INFO    -> ATTENDI: trend orario non rialzista
+01/01 14:01:16 INFO    === shib_intermedio (SHIB-EUR) ===
+01/01 14:01:17 INFO    Trend superiore (ONE_DAY): GIU
+01/01 14:01:17 INFO    Prezzo 2.89e-06 | medie 2.8235e-06/2.8536e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.4s
+01/01 14:01:17 INFO    -> ATTENDI: trend orario non rialzista

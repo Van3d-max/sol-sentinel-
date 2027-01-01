@@ -8127,3 +8127,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 13:01:12 INFO    Prezzo 1533.51 | medie 1516.37/1517.25 trend GIU | notizie -0.00 su 1 (4 nuove, 0 da Claude) | 0.3s
 01/01 13:01:12 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 01/01 13:01:12 INFO    -> ATTENDI: trend orario non rialzista
+01/01 14:01:13 INFO    === eth_intermedio (ETH-EUR) ===
+01/01 14:01:13 INFO    Trend superiore (ONE_DAY): SU
+01/01 14:01:13 INFO    Prezzo 1540.67 | medie 1518.40/1518.28 trend SU | notizie -0.00 su 1 (4 nuove, 0 da Claude) | 0.3s
+01/01 14:01:13 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 14:01:13 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

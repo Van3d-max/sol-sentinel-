@@ -6936,3 +6936,10 @@
 01/01 13:01:13 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
 01/01 13:01:14 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 13:01:14 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 14:01:14 INFO    === btc_lento (BTC-EUR) ===
+01/01 14:01:15 INFO    Prezzo 47056.75 | medie 45872.05/44490.41 trend SU | notizie +0.02 su 111 (111 nuove, 0 da Claude) | 0.3s
+01/01 14:01:15 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 14:01:15 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 14:01:15 INFO       (+0.5 r0.8 lessico) Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released - TradingView
+01/01 14:01:15 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 14:01:15 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
