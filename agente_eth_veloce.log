@@ -27230,3 +27230,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 08:31:17 INFO       (-0.1 r0.8 lessico) Ethereum futures open interest drops to $19.5b near one-year lows - Crypto News
 01/01 08:31:17 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
 01/01 08:31:17 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+01/01 08:45:44 INFO    === eth_veloce (ETH-EUR) ===
+01/01 08:45:44 INFO    Prezzo 1521.31 | medie 1519.79/1515.65 trend SU | notizie -0.04 su 58 (58 nuove, 0 da Claude) | 0.3s
+01/01 08:45:44 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 08:45:44 INFO       (-0.1 r0.8 lessico) Ethereum futures open interest drops to $19.5b near one-year lows - Crypto News
+01/01 08:45:44 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 08:45:44 INFO    -> ATTENDI: notizie sotto la soglia (-0.04)
