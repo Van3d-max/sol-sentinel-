@@ -6845,3 +6845,10 @@
 01/01 00:01:49 INFO       (+0.2 r0.8 lessico) Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding
 01/01 00:01:49 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 00:01:49 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 01:01:12 INFO    === btc_lento (BTC-EUR) ===
+01/01 01:01:12 INFO    Prezzo 46800.08 | medie 45872.05/44490.41 trend SU | notizie +0.08 su 120 (120 nuove, 0 da Claude) | 0.2s
+01/01 01:01:12 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 01:01:12 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+01/01 01:01:12 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
+01/01 01:01:12 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 01:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
