@@ -27240,3 +27240,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 09:01:11 INFO    Prezzo 1519.42 | medie 1519.55/1516.00 trend SU | notizie -0.01 su 1 (4 nuove, 0 da Claude) | 0.2s
 01/01 09:01:11 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 01/01 09:01:11 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+01/01 09:15:45 INFO    === eth_veloce (ETH-EUR) ===
+01/01 09:15:45 INFO    Prezzo 1524.13 | medie 1519.78/1516.58 trend SU | notizie -0.03 su 59 (59 nuove, 0 da Claude) | 0.3s
+01/01 09:15:45 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 09:15:45 INFO       (-0.1 r0.8 lessico) Ethereum futures open interest drops to $19.5b near one-year lows - Crypto News
+01/01 09:15:45 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 09:15:45 INFO    -> ATTENDI: notizie sotto la soglia (-0.03)
