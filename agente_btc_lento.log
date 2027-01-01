@@ -6922,3 +6922,10 @@
 01/01 11:01:16 INFO       (+0.5 r0.8 lessico) Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’ 
 01/01 11:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 11:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 12:01:09 INFO    === btc_lento (BTC-EUR) ===
+01/01 12:01:10 INFO    Prezzo 46996.24 | medie 45872.05/44490.41 trend SU | notizie +0.07 su 113 (113 nuove, 0 da Claude) | 0.2s
+01/01 12:01:10 INFO       (+0.7 r0.8 lessico) Key facts: Strategy pauses Bitcoin buys; adds 1,500 BTC; directs 7% of sales to Bitcoin - TradingView
+01/01 12:01:10 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 12:01:10 INFO       (+0.5 r0.8 lessico) Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’ 
+01/01 12:01:10 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 12:01:10 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

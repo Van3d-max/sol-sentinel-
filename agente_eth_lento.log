@@ -6906,3 +6906,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 11:01:16 INFO       (+0.1 r0.3 lessico) 21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs
 01/01 11:01:16 INFO       (+0.0 r0.3 lessico) NSA names cryptographic algorithms at risk from AI advances
 01/01 11:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.06)
+01/01 12:01:09 INFO    === eth_lento (ETH-EUR) ===
+01/01 12:01:09 INFO    Prezzo 1532.80 | medie 1470.65/1397.06 trend SU | notizie -0.00 su 72 (72 nuove, 0 da Claude) | 0.1s
+01/01 12:01:09 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 12:01:09 INFO       (+0.2 r0.8 lessico) Ethereum will skip new 0x00 validator deposits from Heze upgrade, leaving that ETH unrecoverable - PrimeXBT
+01/01 12:01:09 INFO       (-0.1 r0.8 lessico) Ethereum futures open interest falls to $19.52 billion as ETH-denominated positions near a one-year low - Prim
+01/01 12:01:09 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

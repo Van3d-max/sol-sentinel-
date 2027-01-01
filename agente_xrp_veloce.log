@@ -26441,3 +26441,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 11:45:49 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
 01/01 11:45:49 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
 01/01 11:45:49 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+01/01 12:01:10 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 12:01:10 INFO    Prezzo 0.7115 | medie 0.711489/0.708367 trend SU | notizie -0.01 su 28 (39 nuove, 0 da Claude) | 0.2s
+01/01 12:01:10 INFO       (-0.3 r0.8 lessico) Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - Cryptone
+01/01 12:01:10 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+01/01 12:01:10 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
+01/01 12:01:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)

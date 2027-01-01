@@ -6416,3 +6416,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 11:01:19 INFO       (+0.1 r0.8 lessico) Could Shiba Inu’s Trading Volume Support Another Major Rally? - 24/7 Wall St.
 01/01 11:01:19 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 01/01 11:01:19 INFO    -> ATTENDI: trend giornaliero non rialzista
+01/01 12:01:12 INFO    === shib_lento (SHIB-EUR) ===
+01/01 12:01:12 INFO    Prezzo 2.89e-06 | medie 2.934e-06/2.97367e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+01/01 12:01:12 INFO    -> ATTENDI: trend giornaliero non rialzista
