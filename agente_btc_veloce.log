@@ -27557,3 +27557,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 13:31:26 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
 01/01 13:31:26 INFO       (+0.2 r0.8 lessico) Bitcoin’s quantum upgrade could leave your coins exactly where they are
 01/01 13:31:26 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 13:45:51 INFO    === btc_veloce (BTC-EUR) ===
+01/01 13:45:51 INFO    Prezzo 47060.52 | medie 46973.53/46989.30 trend GIU | notizie -0.01 su 83 (83 nuove, 0 da Claude) | 0.3s
+01/01 13:45:51 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 13:45:51 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 13:45:51 INFO       (+0.5 r0.8 lessico) Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released - TradingView
+01/01 13:45:51 INFO    -> ATTENDI: trend 15 minuti non rialzista

@@ -8108,3 +8108,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 12:45:44 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
 01/01 12:45:44 INFO       (+0.7 r0.8 lessico) Key facts: Strategy pauses Bitcoin buys; adds 1,500 BTC; directs 7% of sales to Bitcoin - TradingView
 01/01 12:45:44 INFO    -> ATTENDI: trend orario non rialzista
+01/01 13:45:51 INFO    === btc_intermedio (BTC-EUR) ===
+01/01 13:45:52 INFO    Trend superiore (ONE_DAY): SU
+01/01 13:45:52 INFO    Prezzo 47060.52 | medie 46817.28/47008.41 trend GIU | notizie -0.01 su 83 (83 nuove, 0 da Claude) | 0.4s
+01/01 13:45:52 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+01/01 13:45:52 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B - TradingView
+01/01 13:45:52 INFO       (+0.5 r0.8 lessico) Key facts: Bitcoin upgrade advances, undated; Corallo revises Waystone; 3 BIPs released - TradingView
+01/01 13:45:52 INFO    -> ATTENDI: trend orario non rialzista
