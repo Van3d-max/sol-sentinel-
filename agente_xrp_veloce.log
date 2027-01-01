@@ -26665,3 +26665,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 21:31:05 INFO       (+0.5 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7510) $0.8344 Upside Target on 1B Escrow Release and $3.5M ETF Inflow - Tradi
 01/01 21:31:05 INFO       (+0.3 r0.8 lessico) ChatGPT Predicts XRP’s Price if Its ETF Assets Double in 2027 - 24/7 Wall St.
 01/01 21:31:05 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 21:46:12 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 21:46:12 INFO    Prezzo 0.6991 | medie 0.708378/0.711295 trend GIU | notizie +0.05 su 29 (29 nuove, 0 da Claude) | 0.2s
+01/01 21:46:12 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
+01/01 21:46:12 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - Yahoo Finance
+01/01 21:46:12 INFO       (+0.5 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7510) $0.8344 Upside Target on 1B Escrow Release and $3.5M ETF Inflow - Tradi
+01/01 21:46:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
