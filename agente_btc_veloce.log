@@ -27269,3 +27269,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 01:31:00 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
 01/01 01:31:00 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
 01/01 01:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 01:46:09 INFO    === btc_veloce (BTC-EUR) ===
+01/01 01:46:10 INFO    Prezzo 46659.14 | medie 46778.05/46844.53 trend GIU | notizie +0.07 su 86 (86 nuove, 0 da Claude) | 0.3s
+01/01 01:46:10 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 01:46:10 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
+01/01 01:46:10 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+01/01 01:46:10 INFO    -> ATTENDI: trend 15 minuti non rialzista
