@@ -6972,3 +6972,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 21:01:13 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 01/01 21:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 21:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 22:01:11 INFO    === eth_lento (ETH-EUR) ===
+01/01 22:01:11 INFO    Prezzo 1489.32 | medie 1470.65/1397.06 trend SU | notizie +0.01 su 74 (74 nuove, 0 da Claude) | 0.1s
+01/01 22:01:11 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+01/01 22:01:11 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 22:01:11 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+01/01 22:01:11 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 22:01:11 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
