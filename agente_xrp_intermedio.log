@@ -7781,3 +7781,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 03:01:14 INFO    Prezzo 0.7048 | medie 0.70751/0.710026 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
 01/01 03:01:14 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
 01/01 03:01:14 INFO    -> ATTENDI: trend orario non rialzista
+01/01 04:01:15 INFO    === xrp_intermedio (XRP-EUR) ===
+01/01 04:01:16 INFO    Trend superiore (ONE_DAY): SU
+01/01 04:01:16 INFO    Prezzo 0.7036 | medie 0.706455/0.709992 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.4s
+01/01 04:01:16 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
+01/01 04:01:16 INFO    -> ATTENDI: trend orario non rialzista

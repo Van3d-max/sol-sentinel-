@@ -6866,3 +6866,10 @@
 01/01 03:01:13 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
 01/01 03:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 03:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 04:01:14 INFO    === btc_lento (BTC-EUR) ===
+01/01 04:01:15 INFO    Prezzo 46719.56 | medie 45872.05/44490.41 trend SU | notizie +0.08 su 117 (117 nuove, 0 da Claude) | 0.2s
+01/01 04:01:15 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 04:01:15 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+01/01 04:01:15 INFO       (+0.5 r0.8 lessico) Bitcoin Closes in on Waystone/Hashstone Cryptography Upgrade Resolution - Gizmodo
+01/01 04:01:15 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 04:01:15 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

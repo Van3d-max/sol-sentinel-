@@ -6606,3 +6606,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 03:01:14 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
 01/01 03:01:14 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 03:01:14 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 04:01:16 INFO    === xrp_lento (XRP-EUR) ===
+01/01 04:01:16 INFO    Prezzo 0.7036 | medie 0.73105/0.72657 trend SU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.1s
+01/01 04:01:16 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
+01/01 04:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 04:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
