@@ -8902,3 +8902,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 07:01:13 INFO       (+0.2 r0.8 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
 01/01 07:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 07:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 08:01:08 INFO    === lenta (SOL-EUR) ===
+01/01 08:01:09 INFO    Prezzo 57.1900 | medie 56.3950/55.3663 trend SU | notizie +0.12 su 67 (67 nuove, 0 da Claude) | 0.1s
+01/01 08:01:09 INFO       (+0.9 r0.8 lessico) Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut -
+01/01 08:01:09 INFO       (+0.7 r0.8 lessico) 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets - Howl.Link
+01/01 08:01:09 INFO       (+0.2 r0.8 lessico) Could Solana’s Institutional Demand Overtake Ethereum’s in 2027? - 24/7 Wall St.
+01/01 08:01:09 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 08:01:09 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

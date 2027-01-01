@@ -6632,3 +6632,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 07:01:16 INFO       (+0.3 r0.8 lessico) XRP Ledger GL1 Review: Is It Really a Stamp of Approval From Banks? - Howl.Link
 01/01 07:01:16 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 07:01:16 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 08:01:12 INFO    === xrp_lento (XRP-EUR) ===
+01/01 08:01:13 INFO    Prezzo 0.7048 | medie 0.73105/0.72657 trend SU | notizie +0.01 su 39 (39 nuove, 0 da Claude) | 0.1s
+01/01 08:01:13 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+01/01 08:01:13 INFO       (-0.4 r0.8 lessico) Ripple's 1 Billion XRP Escrow Unlock Opened and Nobody Claimed It - Howl.Link
+01/01 08:01:13 INFO       (-0.3 r0.8 lessico) Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - TradingV
+01/01 08:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 08:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

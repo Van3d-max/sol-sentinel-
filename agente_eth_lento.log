@@ -6880,3 +6880,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 07:01:14 INFO       (+0.5 r0.6 lessico) Why faster internet cut the payoff from an Ethereum home node upgrade - CryptoSlate
 01/01 07:01:14 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 07:01:14 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 08:01:10 INFO    === eth_lento (ETH-EUR) ===
+01/01 08:01:10 INFO    Prezzo 1519.39 | medie 1470.65/1397.06 trend SU | notizie +0.01 su 71 (71 nuove, 0 da Claude) | 0.1s
+01/01 08:01:10 INFO       (-0.5 r0.8 lessico) Grayscale Ethereum Mini Trust Posts $15.1 Million Outflow on December 31 - PrimeXBT
+01/01 08:01:10 INFO       (+0.5 r0.8 lessico) Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk - BigGo Finance
+01/01 08:01:10 INFO       (+0.3 r0.8 lessico) Ethereum Price Forecast — ETH-USD ($1,638) $1,827 Upside Target on $56.4M ETHA Inflow and Quantum Roadmap - Tr
+01/01 08:01:10 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 08:01:10 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
