@@ -26238,3 +26238,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 03:01:14 INFO    Prezzo 0.7048 | medie 0.702244/0.702752 trend GIU | notizie +0.00 su 1 (1 nuove, 0 da Claude) | 0.3s
 01/01 03:01:14 INFO       (+0.0 r0.8 lessico) XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds
 01/01 03:01:14 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 03:15:56 INFO    === xrp_veloce (XRP-EUR) ===
+01/01 03:15:56 INFO    Prezzo 0.7059 | medie 0.702678/0.702876 trend GIU | notizie +0.03 su 30 (30 nuove, 0 da Claude) | 0.2s
+01/01 03:15:56 INFO       (+0.9 r0.8 lessico) XRP News: Ripple Partner SBI Holdings Buys $2.15M More in XRP Treasury Firm Evernorth - Cryptonews.net
+01/01 03:15:56 INFO       (+0.1 r0.8 lessico) XRP ETF Price Analysis — Bitwise XRP at $8.35 Eyes $9.77 USD Target as XRPI's 1-for-10 Split Lifts It to $39 -
+01/01 03:15:56 INFO       (-0.3 r0.8 lessico) Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026 - TradingV
+01/01 03:15:56 INFO    -> ATTENDI: trend 15 minuti non rialzista
