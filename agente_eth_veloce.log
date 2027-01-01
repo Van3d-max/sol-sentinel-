@@ -27385,3 +27385,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 15:31:00 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
 01/01 15:31:00 INFO       (-0.1 r0.8 lessico) Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms - TipRanks
 01/01 15:31:00 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 15:45:47 INFO    === eth_veloce (ETH-EUR) ===
+01/01 15:45:48 INFO    Prezzo 1533.36 | medie 1533.26/1534.43 trend GIU | notizie -0.01 su 45 (45 nuove, 0 da Claude) | 0.2s
+01/01 15:45:48 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 15:45:48 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
+01/01 15:45:48 INFO       (-0.1 r0.8 lessico) Ethereum Whales Buy the Dip After 47% Drop in 2026 as $1,660 Test Looms - TipRanks
+01/01 15:45:48 INFO    -> ATTENDI: trend 15 minuti non rialzista

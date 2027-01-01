@@ -34904,3 +34904,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 15:30:59 INFO    === veloce (SOL-EUR) ===
 01/01 15:30:59 INFO    Prezzo 57.4800 | medie 57.6722/57.7095 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
 01/01 15:30:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+01/01 15:45:47 INFO    === veloce (SOL-EUR) ===
+01/01 15:45:47 INFO    Prezzo 57.4000 | medie 57.6189/57.7024 trend GIU | notizie +0.03 su 19 (19 nuove, 0 da Claude) | 0.2s
+01/01 15:45:47 INFO       (-0.1 r0.8 lessico) Solana holds $60 as weekly perps volume falls to lowest since January 2024 - PrimeXBT
+01/01 15:45:47 INFO       (+0.3 r0.8 lessico) Key facts: Solana ETFs drew $1.39B; spot funds added $5M Wednesday; Blueshift launched Afterglow - TradingView
+01/01 15:45:47 INFO       (+0.1 r0.8 lessico) Solana (SOL) Price Prediction: Can $60 Cup-and-Handle Support Spark a Major 2027 Rally? - Brave New Coin
+01/01 15:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
