@@ -6952,3 +6952,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 18:01:29 INFO       (+0.0 r0.3 lessico) NSA names cryptographic algorithms at risk from AI advances
 01/01 18:01:29 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 18:01:29 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 19:01:16 INFO    === eth_lento (ETH-EUR) ===
+01/01 19:01:16 INFO    Prezzo 1531.53 | medie 1470.65/1397.06 trend SU | notizie -0.00 su 72 (72 nuove, 0 da Claude) | 0.1s
+01/01 19:01:16 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+01/01 19:01:16 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
+01/01 19:01:16 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+01/01 19:01:16 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
