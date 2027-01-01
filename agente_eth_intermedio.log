@@ -8154,3 +8154,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 17:01:24 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
 01/01 17:01:25 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 17:01:25 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 18:01:28 INFO    === eth_intermedio (ETH-EUR) ===
+01/01 18:01:28 INFO    Trend superiore (ONE_DAY): SU
+01/01 18:01:28 INFO    Prezzo 1536.23 | medie 1523.66/1521.81 trend SU | notizie +0.05 su 1 (4 nuove, 0 da Claude) | 0.4s
+01/01 18:01:28 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+01/01 18:01:28 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 18:01:28 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

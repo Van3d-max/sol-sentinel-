@@ -6945,3 +6945,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 17:01:25 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
 01/01 17:01:25 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 17:01:25 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 18:01:28 INFO    === eth_lento (ETH-EUR) ===
+01/01 18:01:29 INFO    Prezzo 1536.23 | medie 1470.65/1397.06 trend SU | notizie +0.04 su 4 (4 nuove, 0 da Claude) | 0.2s
+01/01 18:01:29 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+01/01 18:01:29 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+01/01 18:01:29 INFO       (+0.0 r0.3 lessico) NSA names cryptographic algorithms at risk from AI advances
+01/01 18:01:29 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 18:01:29 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

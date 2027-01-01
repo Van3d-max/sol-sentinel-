@@ -27439,3 +27439,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 17:46:02 INFO       (+0.3 r0.8 lessico) Ethereum launches post-quantum testnet with 200 nodes - Crypto News
 01/01 17:46:02 INFO       (+0.6 r0.8 lessico) U.S. spot Ethereum ETFs see $21.9 million in daily net inflows - WEEX
 01/01 17:46:02 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)
+01/01 18:01:28 INFO    === eth_veloce (ETH-EUR) ===
+01/01 18:01:28 INFO    Prezzo 1536.23 | medie 1536.96/1535.41 trend SU | notizie +0.05 su 1 (4 nuove, 0 da Claude) | 0.3s
+01/01 18:01:28 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+01/01 18:01:28 INFO    -> ATTENDI: obiettivo +1.08% sotto il minimo +2.20% (commissioni)
