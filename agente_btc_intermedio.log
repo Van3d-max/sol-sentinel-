@@ -8094,3 +8094,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 10:45:45 INFO       (+0.7 r0.8 lessico) Key facts: Strategy pauses Bitcoin buys; adds 1,500 BTC; directs 7% of sales to Bitcoin - TradingView
 01/01 10:45:45 INFO       (+0.5 r0.8 lessico) Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’ 
 01/01 10:45:45 INFO    -> ATTENDI: trend orario non rialzista
+01/01 11:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+01/01 11:45:48 INFO    Trend superiore (ONE_DAY): SU
+01/01 11:45:48 INFO    Prezzo 47030.49 | medie 46798.62/46968.49 trend GIU | notizie +0.08 su 82 (82 nuove, 0 da Claude) | 0.4s
+01/01 11:45:48 INFO       (+0.5 r0.8 lessico) Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade - Bitcoin Magazine
+01/01 11:45:48 INFO       (+0.7 r0.8 lessico) Key facts: Strategy pauses Bitcoin buys; adds 1,500 BTC; directs 7% of sales to Bitcoin - TradingView
+01/01 11:45:48 INFO       (+0.5 r0.8 lessico) Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’ 
+01/01 11:45:48 INFO    -> ATTENDI: trend orario non rialzista
