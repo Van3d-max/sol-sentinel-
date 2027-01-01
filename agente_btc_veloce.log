@@ -27233,3 +27233,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 00:01:49 INFO       (+0.2 r0.8 lessico) Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding
 01/01 00:01:49 INFO       (+0.2 r0.8 lessico) Bitcoin gave up two-thirds of its rally after developers revised their quantum plan
 01/01 00:01:49 INFO    -> ATTENDI: obiettivo +1.05% sotto il minimo +2.20% (commissioni)
+01/01 00:15:48 INFO    === btc_veloce (BTC-EUR) ===
+01/01 00:15:48 INFO    Prezzo 46908.73 | medie 46931.32/46834.28 trend SU | notizie +0.07 su 87 (87 nuove, 0 da Claude) | 0.3s
+01/01 00:15:48 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 00:15:48 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+01/01 00:15:48 INFO       (+0.4 r0.8 lessico) Bitcoin Pares Gains From Year-End Quantum Rally - WSJ
+01/01 00:15:48 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
