@@ -8064,3 +8064,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 06:45:50 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
 01/01 06:45:50 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 06:45:50 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 07:45:47 INFO    === btc_intermedio (BTC-EUR) ===
+01/01 07:45:47 INFO    Trend superiore (ONE_DAY): SU
+01/01 07:45:47 INFO    Prezzo 46856.34 | medie 47023.16/46876.07 trend SU | notizie +0.03 su 84 (84 nuove, 0 da Claude) | 0.2s
+01/01 07:45:47 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 07:45:47 INFO       (+0.4 r0.8 lessico) El Salvador’s Bitcoin Reserve Grew, but Daily Buys Aren’t Proven - The Defiant
+01/01 07:45:47 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
+01/01 07:45:48 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 07:45:48 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
