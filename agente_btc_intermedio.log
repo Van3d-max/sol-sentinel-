@@ -8032,3 +8032,11 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 01/01 02:45:48 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
 01/01 02:45:48 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 02:45:48 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+01/01 03:45:46 INFO    === btc_intermedio (BTC-EUR) ===
+01/01 03:45:46 INFO    Trend superiore (ONE_DAY): SU
+01/01 03:45:46 INFO    Prezzo 46790.04 | medie 47299.36/46753.65 trend SU | notizie +0.06 su 81 (81 nuove, 0 da Claude) | 0.3s
+01/01 03:45:46 INFO       (+0.9 r0.8 lessico) 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran stri
+01/01 03:45:46 INFO       (+0.2 r0.8 lessico) Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies
+01/01 03:45:46 INFO       (+0.7 r0.6 lessico) The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Busin
+01/01 03:45:46 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+01/01 03:45:46 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
