@@ -8206,3 +8206,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 02:45:43 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune
 02/01 02:45:43 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
 02/01 02:45:43 INFO    -> ATTENDI: trend orario non rialzista
+02/01 03:45:49 INFO    === btc_intermedio (BTC-EUR) ===
+02/01 03:45:50 INFO    Trend superiore (ONE_DAY): SU
+02/01 03:45:50 INFO    Prezzo 44918.50 | medie 46203.52/46927.09 trend GIU | notizie +0.02 su 70 (70 nuove, 0 da Claude) | 0.5s
+02/01 03:45:50 INFO       (+0.5 r0.8 lessico) Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
+02/01 03:45:50 INFO       (+0.4 r0.8 lessico) El Salvador Buys 1 More Bitcoin, Holdings Reach 7,883.37 BTC Worth About $372 Million - TradingView
+02/01 03:45:50 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune
+02/01 03:45:50 INFO    -> ATTENDI: trend orario non rialzista
