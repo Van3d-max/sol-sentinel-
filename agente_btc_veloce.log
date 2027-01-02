@@ -28031,3 +28031,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 09:16:34 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 02/01 09:16:34 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
 02/01 09:16:34 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 09:31:01 INFO    === btc_veloce (BTC-EUR) ===
+02/01 09:31:01 INFO    Prezzo 44592.71 | medie 44497.10/44526.11 trend GIU | notizie -0.04 su 75 (75 nuove, 0 da Claude) | 0.3s
+02/01 09:31:01 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 09:31:01 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
+02/01 09:31:01 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 09:31:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
