@@ -27851,3 +27851,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 11:01:14 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
 02/01 11:01:14 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
 02/01 11:01:14 INFO    -> ATTENDI: obiettivo +1.07% sotto il minimo +2.20% (commissioni)
+02/01 11:15:47 INFO    === eth_veloce (ETH-EUR) ===
+02/01 11:15:48 INFO    Prezzo 1449.54 | medie 1448.19/1447.32 trend SU | notizie -0.00 su 41 (41 nuove, 0 da Claude) | 0.3s
+02/01 11:15:48 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
+02/01 11:15:48 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
+02/01 11:15:48 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
+02/01 11:15:48 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)
