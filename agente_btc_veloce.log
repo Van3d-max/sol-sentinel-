@@ -28001,3 +28001,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 08:01:12 INFO       (+0.2 r0.8 lessico) Bitcoin hashrate jumps 14% in one week - Cryptonews.net
 02/01 08:01:12 INFO       (-0.1 r0.8 lessico) Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran - Bitcoin Foundation
 02/01 08:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 08:16:02 INFO    === btc_veloce (BTC-EUR) ===
+02/01 08:16:02 INFO    Prezzo 44446.65 | medie 44499.94/44597.30 trend GIU | notizie -0.06 su 70 (70 nuove, 0 da Claude) | 0.3s
+02/01 08:16:02 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 08:16:02 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $156m as December outflows top $1.5b - Crypto News
+02/01 08:16:02 INFO       (+0.2 r0.8 lessico) Bitcoin hashrate jumps 14% in one week - Cryptonews.net
+02/01 08:16:02 INFO    -> ATTENDI: trend 15 minuti non rialzista
