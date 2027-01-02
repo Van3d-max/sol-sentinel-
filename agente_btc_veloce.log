@@ -28127,3 +28127,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 13:16:02 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
 02/01 13:16:02 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
 02/01 13:16:02 INFO    -> ATTENDI: obiettivo +0.88% sotto il minimo +2.20% (commissioni)
+02/01 13:31:33 INFO    === btc_veloce (BTC-EUR) ===
+02/01 13:31:33 INFO    Prezzo 44671.03 | medie 44686.07/44651.69 trend SU | notizie +0.03 su 13 (13 nuove, 0 da Claude) | 0.1s
+02/01 13:31:33 INFO       (+0.2 r0.8 lessico) Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000
+02/01 13:31:33 INFO       (-0.1 r0.8 lessico) Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran
+02/01 13:31:33 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+02/01 13:31:33 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)

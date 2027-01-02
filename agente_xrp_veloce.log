@@ -27018,3 +27018,6 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 13:16:03 INFO       (+0.1 r0.8 lessico) XRP price falls 12% as analyst eyes potential 10x rally - Crypto News
 02/01 13:16:03 INFO       (-0.1 r0.8 lessico) XRP Slides Below $0.72 as $750 Million Ripple Unlock Adds to Year-End Selling Pressure - BigGo Finance
 02/01 13:16:03 INFO    -> ATTENDI: obiettivo +0.75% sotto il minimo +2.20% (commissioni)
+02/01 13:31:42 INFO    === xrp_veloce (XRP-EUR) ===
+02/01 13:31:42 INFO    Prezzo 0.6854 | medie 0.684411/0.683062 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+02/01 13:31:42 INFO    -> ATTENDI: obiettivo +0.79% sotto il minimo +2.20% (commissioni)

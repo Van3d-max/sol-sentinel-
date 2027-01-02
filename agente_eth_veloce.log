@@ -27901,3 +27901,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 13:16:02 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
 02/01 13:16:02 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
 02/01 13:16:02 INFO    -> ATTENDI: obiettivo +0.99% sotto il minimo +2.20% (commissioni)
+02/01 13:31:27 INFO    === eth_veloce (ETH-EUR) ===
+02/01 13:31:27 INFO    Prezzo 1451.91 | medie 1451.98/1449.33 trend SU | notizie +0.00 su 2 (2 nuove, 0 da Claude) | 0.1s
+02/01 13:31:27 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
+02/01 13:31:27 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
+02/01 13:31:27 INFO    -> ATTENDI: obiettivo +1.01% sotto il minimo +2.20% (commissioni)
