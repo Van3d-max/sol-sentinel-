@@ -8054,3 +8054,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 09:59:50 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Yaho
 02/01 09:59:50 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Nasd
 02/01 09:59:50 INFO    -> ATTENDI: trend orario non rialzista
+02/01 11:01:13 INFO    === intermedio (SOL-EUR) ===
+02/01 11:01:13 INFO    Trend superiore (ONE_DAY): SU
+02/01 11:01:13 INFO    Prezzo 54.7500 | medie 55.7660/56.6290 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
+02/01 11:01:13 INFO    -> ATTENDI: trend orario non rialzista

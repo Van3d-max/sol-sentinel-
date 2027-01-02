@@ -28067,3 +28067,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 10:45:45 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
 02/01 10:45:45 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
 02/01 10:45:45 INFO    -> ATTENDI: notizia shock: Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 11:01:15 INFO    === btc_veloce (BTC-EUR) ===
+02/01 11:01:15 INFO    Prezzo 44760.43 | medie 44651.78/44558.58 trend SU | notizie -0.03 su 80 (93 nuove, 0 da Claude) | 0.2s
+02/01 11:01:15 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 11:01:15 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
+02/01 11:01:15 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 11:01:15 INFO    -> ATTENDI: notizia shock: Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT

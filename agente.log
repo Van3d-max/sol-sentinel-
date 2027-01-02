@@ -9081,3 +9081,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 09:59:50 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Yaho
 02/01 09:59:50 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 09:59:50 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 11:01:13 INFO    === lenta (SOL-EUR) ===
+02/01 11:01:13 INFO    Prezzo 54.7500 | medie 56.3240/55.0533 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+02/01 11:01:13 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 11:01:13 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

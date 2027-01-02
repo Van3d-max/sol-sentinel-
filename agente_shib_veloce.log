@@ -26114,3 +26114,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 10:45:46 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 1 Jan at 9:15 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 02/01 10:45:46 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
 02/01 10:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 11:01:17 INFO    === shib_veloce (SHIB-EUR) ===
+02/01 11:01:17 INFO    Prezzo 2.75e-06 | medie 2.74444e-06/2.75571e-06 trend GIU | notizie +0.00 su 11 (15 nuove, 0 da Claude) | 0.1s
+02/01 11:01:17 INFO       (+0.0 r0.8 lessico) Shiba Inu Starts 2027 Near Two-Year Low as Whale Exit, Thin Liquidity and 30.54 RSI Weigh on 1.7 Million Holde
+02/01 11:01:17 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 1 Jan at 9:15 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+02/01 11:01:17 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+02/01 11:01:17 INFO    -> ATTENDI: trend 15 minuti non rialzista
