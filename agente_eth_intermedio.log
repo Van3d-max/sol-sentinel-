@@ -8266,3 +8266,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 09:01:32 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
 02/01 09:01:32 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
 02/01 09:01:32 INFO    -> ATTENDI: trend orario non rialzista
+02/01 09:59:51 INFO    === eth_intermedio (ETH-EUR) ===
+02/01 09:59:51 INFO    Trend superiore (ONE_DAY): SU
+02/01 09:59:51 INFO    Prezzo 1444.32 | medie 1489.80/1510.29 trend GIU | notizie +0.08 su 40 (70 nuove, 0 da Claude) | 0.4s
+02/01 09:59:51 INFO       (+0.5 r0.8 lessico) Ethereum 0x00 Validators and the Post-Quantum Upgrade - PostQuantum.com
+02/01 09:59:51 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
+02/01 09:59:51 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
+02/01 09:59:51 INFO    -> ATTENDI: trend orario non rialzista
