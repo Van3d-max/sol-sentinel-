@@ -8040,3 +8040,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 08:01:09 INFO       (+0.3 r0.8 lessico) Does Solana’s RWA adoption success mean well for SOL’s price in 2027? - AMBCrypto
 02/01 08:01:09 INFO       (+0.5 r0.8 lessico) Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53 - Tra
 02/01 08:01:09 INFO    -> ATTENDI: trend orario non rialzista
+02/01 09:01:30 INFO    === intermedio (SOL-EUR) ===
+02/01 09:01:30 INFO    Trend superiore (ONE_DAY): SU
+02/01 09:01:30 INFO    Prezzo 54.5000 | medie 56.0665/56.7444 trend GIU | notizie +0.11 su 35 (53 nuove, 0 da Claude) | 0.4s
+02/01 09:01:30 INFO       (+0.3 r0.8 lessico) Solana’s tokenized real-world assets crossed $5B in 2026 while SOL fell more than 50% - Crypto Briefing
+02/01 09:01:30 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Yaho
+02/01 09:01:30 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Nasd
+02/01 09:01:30 INFO    -> ATTENDI: trend orario non rialzista
