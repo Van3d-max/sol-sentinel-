@@ -27809,3 +27809,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 00:01:20 INFO       (-0.2 r0.8 lessico) Bitcoin plunges below $47,500 amid reports of strikes in Iran - UkrMedia News
 02/01 00:01:20 INFO       (+0.4 r0.8 lessico) Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes - Coinpedia
 02/01 00:01:20 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 00:15:45 INFO    === btc_veloce (BTC-EUR) ===
+02/01 00:15:45 INFO    Prezzo 44511.01 | medie 44994.46/45673.54 trend GIU | notizie +0.00 su 69 (69 nuove, 0 da Claude) | 0.2s
+02/01 00:15:45 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+02/01 00:15:45 INFO       (-0.2 r0.8 lessico) Bitcoin plunges below $47,500 amid reports of strikes in Iran - UkrMedia News
+02/01 00:15:45 INFO       (+0.4 r0.8 lessico) Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes - Coinpedia
+02/01 00:15:45 INFO    -> ATTENDI: trend 15 minuti non rialzista

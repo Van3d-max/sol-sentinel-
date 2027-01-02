@@ -27587,3 +27587,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 00:01:18 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
 02/01 00:01:18 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
 02/01 00:01:18 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 00:15:44 INFO    === eth_veloce (ETH-EUR) ===
+02/01 00:15:44 INFO    Prezzo 1458.76 | medie 1476.60/1499.46 trend GIU | notizie +0.08 su 50 (50 nuove, 0 da Claude) | 0.2s
+02/01 00:15:44 INFO       (+1.0 r0.8 lessico) Ethereum News: Consensys Outlines 2027 Goals for Institutional Adoption - Cryptonews.net
+02/01 00:15:44 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+02/01 00:15:44 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+02/01 00:15:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
