@@ -27605,3 +27605,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 00:45:44 INFO       (+0.4 r0.8 lessico) Ethereum Aims to Draw Institutional Investment as 2027 Begins - Cryptonews.net
 02/01 00:45:44 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
 02/01 00:45:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 01:01:09 INFO    === eth_veloce (ETH-EUR) ===
+02/01 01:01:09 INFO    Prezzo 1458.46 | medie 1465.10/1488.65 trend GIU | notizie +0.09 su 50 (72 nuove, 0 da Claude) | 0.2s
+02/01 01:01:09 INFO       (+1.0 r0.8 lessico) Ethereum News: Consensys Outlines 2027 Goals for Institutional Adoption - Cryptonews.net
+02/01 01:01:09 INFO       (+0.4 r0.8 lessico) Ethereum Aims to Draw Institutional Investment as 2027 Begins - Cryptonews.net
+02/01 01:01:09 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
+02/01 01:01:09 INFO    -> ATTENDI: trend 15 minuti non rialzista

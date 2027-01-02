@@ -7008,3 +7008,9 @@
 02/01 00:01:20 INFO       (-0.2 r0.8 lessico) Bitcoin plunges below $47,500 amid reports of strikes in Iran - UkrMedia News
 02/01 00:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 00:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 01:01:10 INFO    === btc_lento (BTC-EUR) ===
+02/01 01:01:10 INFO    Prezzo 44444.14 | medie 45883.55/44178.49 trend SU | notizie -0.02 su 18 (18 nuove, 0 da Claude) | 0.2s
+02/01 01:01:10 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+02/01 01:01:10 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
+02/01 01:01:10 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
+02/01 01:01:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
