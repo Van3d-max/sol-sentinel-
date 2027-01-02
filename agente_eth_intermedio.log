@@ -8280,3 +8280,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 11:01:14 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
 02/01 11:01:14 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
 02/01 11:01:14 INFO    -> ATTENDI: trend orario non rialzista
+02/01 12:01:27 INFO    === eth_intermedio (ETH-EUR) ===
+02/01 12:01:28 INFO    Trend superiore (ONE_DAY): SU
+02/01 12:01:28 INFO    Prezzo 1452.41 | medie 1477.14/1504.45 trend GIU | notizie +0.07 su 42 (70 nuove, 0 da Claude) | 0.4s
+02/01 12:01:28 INFO       (+0.4 r0.8 lessico) Ethereum Raises Quantum-Resistant Bug Bounties Fivefold, Adds Glamsterdam Upgrade - bloomingbit
+02/01 12:01:28 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
+02/01 12:01:28 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
+02/01 12:01:28 INFO    -> ATTENDI: trend orario non rialzista

@@ -8058,3 +8058,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 11:01:13 INFO    Trend superiore (ONE_DAY): SU
 02/01 11:01:13 INFO    Prezzo 54.7500 | medie 55.7660/56.6290 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.3s
 02/01 11:01:13 INFO    -> ATTENDI: trend orario non rialzista
+02/01 12:01:26 INFO    === intermedio (SOL-EUR) ===
+02/01 12:01:27 INFO    Trend superiore (ONE_DAY): SU
+02/01 12:01:27 INFO    Prezzo 54.6900 | medie 55.6280/56.5804 trend GIU | notizie +0.11 su 31 (49 nuove, 0 da Claude) | 0.3s
+02/01 12:01:27 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - The 
+02/01 12:01:27 INFO       (+0.3 r0.8 lessico) Solana’s tokenized real-world assets crossed $5B in 2026 while SOL fell more than 50% - Crypto Briefing
+02/01 12:01:27 INFO       (+0.2 r0.8 lessico) Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move? - Yaho
+02/01 12:01:27 INFO    -> ATTENDI: trend orario non rialzista
