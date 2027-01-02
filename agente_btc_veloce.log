@@ -28121,3 +28121,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 13:01:20 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
 02/01 13:01:20 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
 02/01 13:01:20 INFO    -> ATTENDI: obiettivo +0.90% sotto il minimo +2.20% (commissioni)
+02/01 13:16:02 INFO    === btc_veloce (BTC-EUR) ===
+02/01 13:16:02 INFO    Prezzo 44566.69 | medie 44686.88/44639.41 trend SU | notizie +0.02 su 79 (79 nuove, 0 da Claude) | 0.3s
+02/01 13:16:02 INFO       (+0.9 r0.8 lessico) Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC - TradingView
+02/01 13:16:02 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 13:16:02 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
+02/01 13:16:02 INFO    -> ATTENDI: obiettivo +0.88% sotto il minimo +2.20% (commissioni)
