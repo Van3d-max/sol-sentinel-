@@ -35255,3 +35255,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 07:01:12 INFO    === veloce (SOL-EUR) ===
 02/01 07:01:12 INFO    Prezzo 54.4700 | medie 54.5678/54.8433 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 02/01 07:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 07:15:44 INFO    === veloce (SOL-EUR) ===
+02/01 07:15:45 INFO    Prezzo 54.6100 | medie 54.5578/54.8157 trend GIU | notizie +0.01 su 31 (31 nuove, 0 da Claude) | 0.2s
+02/01 07:15:45 INFO       (-0.1 r0.8 lessico) Solana falls amid renewed selling as oversold signals limit downside - Traders Union
+02/01 07:15:45 INFO       (+0.3 r0.8 lessico) Does Solana’s RWA adoption success mean well for SOL’s price in 2027? - AMBCrypto
+02/01 07:15:45 INFO       (+0.5 r0.8 lessico) Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53 - Tra
+02/01 07:15:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
