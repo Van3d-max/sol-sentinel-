@@ -26815,3 +26815,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 04:15:44 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
 02/01 04:15:44 INFO       (+0.5 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7510) $0.8344 Upside Target on 1B Escrow Release and $3.5M ETF Inflow - Tradi
 02/01 04:15:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 04:31:01 INFO    === xrp_veloce (XRP-EUR) ===
+02/01 04:31:02 INFO    Prezzo 0.6863 | medie 0.686244/0.68621 trend SU | notizie +0.01 su 1 (1 nuove, 0 da Claude) | 0.3s
+02/01 04:31:02 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+02/01 04:31:02 INFO    -> ATTENDI: obiettivo +1.22% sotto il minimo +2.20% (commissioni)
