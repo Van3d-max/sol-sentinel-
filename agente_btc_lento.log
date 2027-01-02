@@ -7083,3 +7083,10 @@
 02/01 12:01:29 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
 02/01 12:01:29 INFO       (+0.5 r0.8 lessico) Espresso’s Bitcoin Quantum Test Ran Without an Upgrade - The Defiant
 02/01 12:01:29 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+02/01 13:01:20 INFO    === btc_lento (BTC-EUR) ===
+02/01 13:01:20 INFO    Prezzo 44598.21 | medie 45883.55/44178.49 trend SU | notizie +0.00 su 87 (87 nuove, 0 da Claude) | 0.2s
+02/01 13:01:20 INFO       (+0.9 r0.8 lessico) Key facts: Bitcoin ETFs drew $156M; developers eyed quantum upgrade; Strategy bought 182,500 BTC - TradingView
+02/01 13:01:20 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 13:01:20 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 13:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 13:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

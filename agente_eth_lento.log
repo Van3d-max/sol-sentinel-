@@ -7076,3 +7076,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 12:01:28 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
 02/01 12:01:28 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 12:01:28 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 13:01:19 INFO    === eth_lento (ETH-EUR) ===
+02/01 13:01:19 INFO    Prezzo 1447.92 | medie 1473.35/1395.47 trend SU | notizie -0.00 su 65 (65 nuove, 0 da Claude) | 0.1s
+02/01 13:01:19 INFO       (-0.4 r0.8 lessico) Ethereum Foundation Boosts Post-Quantum Bug Bounty: Up to 5x Multiplier, Reaching $1 Million - BigGo Finance
+02/01 13:01:19 INFO       (+0.4 r0.8 lessico) Ethereum Raises Quantum-Resistant Bug Bounties Fivefold, Adds Glamsterdam Upgrade - bloomingbit
+02/01 13:01:19 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
+02/01 13:01:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.00)

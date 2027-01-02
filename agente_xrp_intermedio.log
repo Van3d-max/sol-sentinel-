@@ -7996,3 +7996,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 12:01:30 INFO       (+0.2 r0.8 lessico) XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 - Coinpedia
 02/01 12:01:30 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - BeInCrypto
 02/01 12:01:30 INFO    -> ATTENDI: trend orario non rialzista
+02/01 13:01:21 INFO    === xrp_intermedio (XRP-EUR) ===
+02/01 13:01:22 INFO    Trend superiore (ONE_DAY): SU
+02/01 13:01:22 INFO    Prezzo 0.6831 | medie 0.69071/0.700044 trend GIU | notizie +0.03 su 26 (43 nuove, 0 da Claude) | 0.3s
+02/01 13:01:22 INFO       (+0.2 r0.8 lessico) XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 - Coinpedia
+02/01 13:01:22 INFO       (+0.1 r0.8 lessico) XRP price falls 12% as analyst eyes potential 10x rally - Crypto News
+02/01 13:01:22 INFO       (-0.1 r0.8 lessico) XRP Slides Below $0.72 as $750 Million Ripple Unlock Adds to Year-End Selling Pressure - BigGo Finance
+02/01 13:01:22 INFO    -> ATTENDI: trend orario non rialzista

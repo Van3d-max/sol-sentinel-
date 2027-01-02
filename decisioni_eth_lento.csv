@@ -1181,3 +1181,4 @@ data;prezzo;media_veloce;media_lenta;trend;punteggio_notizie;n_notizie;nuove;val
 2027-01-02T10:59:51+01:00;1444.32;1473.35;1395.47;su;+0.037;70;70;0;0;no;bloccato dal dibattito;dibattito non riuscito;Ethereum 0x00 Validators and the Post-Quantum Upgrade - PostQuantum.com;5.327
 2027-01-02T12:01:14+01:00;1449.37;1473.35;1395.47;su;+0.035;69;69;0;0;no;bloccato dal dibattito;dibattito non riuscito;Ethereum 0x00 Validators and the Post-Quantum Upgrade - PostQuantum.com;5.308
 2027-01-02T13:01:28+01:00;1452.41;1473.35;1395.47;su;+0.039;70;70;0;0;no;bloccato dal dibattito;dibattito non riuscito;Ethereum Raises Quantum-Resistant Bug Bounties Fivefold, Adds Glamsterdam Upgrade - bloomingbit;5.297
+2027-01-02T14:01:19+01:00;1447.92;1473.35;1395.47;su;-0.002;65;65;0;0;no;attendi;notizie sotto la soglia (-0.00);Ethereum Foundation Boosts Post-Quantum Bug Bounty: Up to 5x Multiplier, Reaching $1 Million - BigGo Finance;5.314

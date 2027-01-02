@@ -6817,3 +6817,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 12:01:30 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
 02/01 12:01:30 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 12:01:30 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 13:01:22 INFO    === xrp_lento (XRP-EUR) ===
+02/01 13:01:22 INFO    Prezzo 0.6831 | medie 0.72759/0.721193 trend SU | notizie +0.02 su 43 (43 nuove, 0 da Claude) | 0.1s
+02/01 13:01:22 INFO       (+0.2 r0.8 lessico) XRP Price Mirrors Pre-2024 Rally Setup as Analyst Eyes $6 in 2027 - Coinpedia
+02/01 13:01:22 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - BeInCrypto
+02/01 13:01:22 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
+02/01 13:01:22 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 13:01:22 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
