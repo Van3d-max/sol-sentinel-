@@ -27659,3 +27659,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 03:01:12 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
 02/01 03:01:12 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
 02/01 03:01:12 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 03:15:53 INFO    === eth_veloce (ETH-EUR) ===
+02/01 03:15:54 INFO    Prezzo 1467.61 | medie 1467.64/1469.64 trend GIU | notizie +0.07 su 45 (45 nuove, 0 da Claude) | 0.3s
+02/01 03:15:54 INFO       (+1.0 r0.8 lessico) Ethereum News: Consensys Outlines 2027 Goals for Institutional Adoption - Cryptonews.net
+02/01 03:15:54 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
+02/01 03:15:54 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+02/01 03:15:54 INFO    -> ATTENDI: trend 15 minuti non rialzista
