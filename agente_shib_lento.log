@@ -6503,3 +6503,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 05:01:13 INFO    === shib_lento (SHIB-EUR) ===
 02/01 05:01:13 INFO    Prezzo 2.76e-06 | medie 2.907e-06/2.955e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 02/01 05:01:13 INFO    -> ATTENDI: trend giornaliero non rialzista
+02/01 06:01:15 INFO    === shib_lento (SHIB-EUR) ===
+02/01 06:01:15 INFO    Prezzo 2.75e-06 | medie 2.907e-06/2.955e-06 trend GIU | notizie +0.00 su 12 (12 nuove, 0 da Claude) | 0.1s
+02/01 06:01:15 INFO       (+0.2 r0.8 lessico) Enormous Shiba Inu (SHIB) Outflow: 433 Billion Token Accumulation Spotted - TradingView
+02/01 06:01:15 INFO       (+0.0 r0.8 lessico) Shiba Inu price Today at 4:00 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+02/01 06:01:15 INFO       (+0.0 r0.8 lessico) Shiba Inu price on 1 Jan at 10:15 am ET Prediction & Odds - Shiba Inu - OG Prediction Markets
+02/01 06:01:15 INFO    -> ATTENDI: trend giornaliero non rialzista
