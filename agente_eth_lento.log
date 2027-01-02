@@ -7013,3 +7013,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 03:01:12 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
 02/01 03:01:12 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 03:01:12 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 04:01:19 INFO    === eth_lento (ETH-EUR) ===
+02/01 04:01:20 INFO    Prezzo 1463.76 | medie 1473.35/1395.47 trend SU | notizie +0.05 su 4 (4 nuove, 0 da Claude) | 0.1s
+02/01 04:01:20 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
+02/01 04:01:20 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+02/01 04:01:20 INFO       (-0.3 r0.8 lessico) Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk
+02/01 04:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 04:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

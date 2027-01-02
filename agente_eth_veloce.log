@@ -27677,3 +27677,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 03:45:48 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
 02/01 03:45:48 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
 02/01 03:45:48 INFO    -> ATTENDI: obiettivo +1.50% sotto il minimo +2.20% (commissioni)
+02/01 04:01:19 INFO    === eth_veloce (ETH-EUR) ===
+02/01 04:01:19 INFO    Prezzo 1463.76 | medie 1467.37/1466.45 trend SU | notizie +0.03 su 3 (4 nuove, 0 da Claude) | 0.3s
+02/01 04:01:19 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
+02/01 04:01:19 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+02/01 04:01:19 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
+02/01 04:01:19 INFO    -> ATTENDI: obiettivo +1.44% sotto il minimo +2.20% (commissioni)
