@@ -27839,3 +27839,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 10:31:01 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
 02/01 10:31:01 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
 02/01 10:31:01 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 10:45:45 INFO    === eth_veloce (ETH-EUR) ===
+02/01 10:45:45 INFO    Prezzo 1448.69 | medie 1447.19/1447.30 trend GIU | notizie +0.07 su 41 (41 nuove, 0 da Claude) | 0.1s
+02/01 10:45:45 INFO       (+0.5 r0.8 lessico) Ethereum 0x00 Validators and the Post-Quantum Upgrade - PostQuantum.com
+02/01 10:45:45 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
+02/01 10:45:45 INFO       (+0.2 r0.8 lessico) Ethereum (ETH) Price Prediction: $1,525 tests the 20-day average as December weakness meets January upgrade ri
+02/01 10:45:45 INFO    -> ATTENDI: trend 15 minuti non rialzista
