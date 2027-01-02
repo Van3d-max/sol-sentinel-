@@ -27884,3 +27884,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 12:31:00 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
 02/01 12:31:00 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
 02/01 12:31:00 INFO    -> ATTENDI: obiettivo +1.02% sotto il minimo +2.20% (commissioni)
+02/01 12:45:43 INFO    === eth_veloce (ETH-EUR) ===
+02/01 12:45:43 INFO    Prezzo 1448.06 | medie 1451.76/1448.54 trend SU | notizie -0.02 su 44 (44 nuove, 0 da Claude) | 0.1s
+02/01 12:45:43 INFO       (-0.4 r0.8 lessico) Ethereum Foundation Boosts Post-Quantum Bug Bounty: Up to 5x Multiplier, Reaching $1 Million - BigGo Finance
+02/01 12:45:43 INFO       (+0.4 r0.8 lessico) Ethereum Raises Quantum-Resistant Bug Bounties Fivefold, Adds Glamsterdam Upgrade - bloomingbit
+02/01 12:45:43 INFO       (-0.2 r0.8 lessico) Ethereum Whales Split on Direction as 46% Annual Slump Tests $1,600 Floor - BigGo Finance
+02/01 12:45:43 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
