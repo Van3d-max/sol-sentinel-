@@ -27617,3 +27617,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 01:15:47 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
 02/01 01:15:47 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
 02/01 01:15:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 01:30:58 INFO    === eth_veloce (ETH-EUR) ===
+02/01 01:30:58 INFO    Prezzo 1468.09 | medie 1462.41/1482.67 trend GIU | notizie +0.07 su 51 (51 nuove, 0 da Claude) | 0.2s
+02/01 01:30:58 INFO       (+1.0 r0.8 lessico) Ethereum News: Consensys Outlines 2027 Goals for Institutional Adoption - Cryptonews.net
+02/01 01:30:58 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
+02/01 01:30:58 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+02/01 01:30:58 INFO    -> ATTENDI: trend 15 minuti non rialzista
