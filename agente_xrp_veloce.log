@@ -26783,3 +26783,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 02:45:44 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
 02/01 02:45:44 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - Yahoo Finance
 02/01 02:45:44 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 03:01:13 INFO    === xrp_veloce (XRP-EUR) ===
+02/01 03:01:13 INFO    Prezzo 0.6865 | medie 0.6849/0.689143 trend GIU | notizie -0.00 su 31 (48 nuove, 0 da Claude) | 0.2s
+02/01 03:01:13 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - BeInCrypto
+02/01 03:01:13 INFO       (+0.5 r0.8 lessico) XRP ETF Price Forecast — XRP ($8.26), XRPR ($6.05), XRPI ($38.94) $9.31 Upside Target on $592M 2026 Inflow - T
+02/01 03:01:13 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - Yahoo Finance
+02/01 03:01:13 INFO    -> ATTENDI: trend 15 minuti non rialzista

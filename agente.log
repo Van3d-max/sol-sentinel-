@@ -9028,3 +9028,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 02:01:30 INFO    Prezzo 55.2600 | medie 56.3240/55.0533 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
 02/01 02:01:30 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 02:01:30 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 03:01:11 INFO    === lenta (SOL-EUR) ===
+02/01 03:01:11 INFO    Prezzo 55.0000 | medie 56.3240/55.0533 trend SU | notizie +0.07 su 46 (46 nuove, 0 da Claude) | 0.1s
+02/01 03:01:11 INFO       (+0.5 r0.8 lessico) Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53 - Tra
+02/01 03:01:11 INFO       (+0.3 r0.8 lessico) Does Solana’s RWA adoption success mean well for SOL’s price in 2027? - AMBCrypto
+02/01 03:01:11 INFO       (-1.0 r0.6 lessico) Polymarket Deposits and Withdrawals Partially Disrupted as External Provider Outage Halts Solana, Tron Routes 
+02/01 03:01:11 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 03:01:11 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
