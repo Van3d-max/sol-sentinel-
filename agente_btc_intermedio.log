@@ -8241,3 +8241,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 07:45:59 INFO       (+0.2 r0.8 lessico) Bitcoin hashrate jumps 14% in one week - Cryptonews.net
 02/01 07:45:59 INFO       (+0.5 r0.8 lessico) Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
 02/01 07:45:59 INFO    -> ATTENDI: trend orario non rialzista
+02/01 08:45:43 INFO    === btc_intermedio (BTC-EUR) ===
+02/01 08:45:43 INFO    Trend superiore (ONE_DAY): SU
+02/01 08:45:43 INFO    Prezzo 44428.34 | medie 45599.41/46556.92 trend GIU | notizie -0.05 su 73 (73 nuove, 0 da Claude) | 0.3s
+02/01 08:45:43 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 08:45:43 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 08:45:43 INFO       (+0.4 r0.8 lessico) Metaplanet has bought 9,080 Bitcoin in 2026 including US subsidiary purchases, BTCtreasuries says - Cryptonews
+02/01 08:45:43 INFO    -> ATTENDI: trend orario non rialzista

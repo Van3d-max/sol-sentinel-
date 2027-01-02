@@ -28013,3 +28013,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 08:31:23 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
 02/01 08:31:23 INFO       (+0.5 r0.8 lessico) Espresso’s Bitcoin Quantum Test Ran Without an Upgrade - The Defiant
 02/01 08:31:23 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 08:45:43 INFO    === btc_veloce (BTC-EUR) ===
+02/01 08:45:43 INFO    Prezzo 44428.34 | medie 44475.24/44561.23 trend GIU | notizie -0.05 su 73 (73 nuove, 0 da Claude) | 0.2s
+02/01 08:45:43 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 08:45:43 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 08:45:43 INFO       (+0.4 r0.8 lessico) Metaplanet has bought 9,080 Bitcoin in 2026 including US subsidiary purchases, BTCtreasuries says - Cryptonews
+02/01 08:45:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
