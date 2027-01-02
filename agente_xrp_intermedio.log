@@ -7911,3 +7911,8 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 23:01:21 INFO       (-0.4 r0.8 lessico) Why Ripple’s $752 Million XRP Unlock Took Nearly 12 Hours - Yahoo Finance
 01/01 23:01:21 INFO       (+0.5 r0.8 lessico) XRP Price Forecast — XRP-USD ($0.7510) $0.8344 Upside Target on 1B Escrow Release and $3.5M ETF Inflow - Tradi
 01/01 23:01:21 INFO    -> ATTENDI: trend orario non rialzista
+02/01 00:01:21 INFO    === xrp_intermedio (XRP-EUR) ===
+02/01 00:01:22 INFO    Trend superiore (ONE_DAY): SU
+02/01 00:01:22 INFO    Prezzo 0.6929 | medie 0.70716/0.709864 trend GIU | notizie +0.01 su 1 (1 nuove, 0 da Claude) | 0.4s
+02/01 00:01:22 INFO       (+0.3 r0.8 lessico) XRP ETF investors face a cost that even a doubling in price cannot erase
+02/01 00:01:22 INFO    -> ATTENDI: trend orario non rialzista

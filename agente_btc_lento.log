@@ -7001,3 +7001,10 @@
 01/01 23:01:20 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 01/01 23:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 23:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 00:01:20 INFO    === btc_lento (BTC-EUR) ===
+02/01 00:01:20 INFO    Prezzo 44880.57 | medie 45883.55/44178.49 trend SU | notizie +0.00 su 91 (91 nuove, 0 da Claude) | 0.2s
+02/01 00:01:20 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+02/01 00:01:20 INFO       (+0.4 r0.8 lessico) Bitcoin Outlook for 2027: Cowen Reviews 2026 Wins and Mistakes - Coinpedia
+02/01 00:01:20 INFO       (-0.2 r0.8 lessico) Bitcoin plunges below $47,500 amid reports of strikes in Iran - UkrMedia News
+02/01 00:01:20 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 00:01:20 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

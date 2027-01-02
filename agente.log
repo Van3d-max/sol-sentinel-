@@ -9013,3 +9013,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 23:01:18 INFO       (+0.9 r0.3 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
 01/01 23:01:18 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 01/01 23:01:18 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 00:01:17 INFO    === lenta (SOL-EUR) ===
+02/01 00:01:17 INFO    Prezzo 55.5700 | medie 56.3240/55.0533 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+02/01 00:01:17 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 00:01:17 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

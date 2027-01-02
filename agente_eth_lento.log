@@ -6985,3 +6985,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 01/01 23:01:19 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
 01/01 23:01:19 INFO       (-0.5 r0.8 lessico) Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'
 01/01 23:01:19 INFO    -> ATTENDI: notizie sotto la soglia (-0.01)
+02/01 00:01:19 INFO    === eth_lento (ETH-EUR) ===
+02/01 00:01:19 INFO    Prezzo 1468.30 | medie 1473.35/1395.47 trend SU | notizie +0.04 su 73 (73 nuove, 0 da Claude) | 0.2s
+02/01 00:01:19 INFO       (+1.0 r0.8 lessico) Ethereum News: Consensys Outlines 2027 Goals for Institutional Adoption - Cryptonews.net
+02/01 00:01:19 INFO       (-0.5 r0.8 lessico) Drake urges Ethereum privacy pool exit as net outflow reaches $175.55M since Dec. 6 - PrimeXBT
+02/01 00:01:19 INFO       (+0.4 r0.8 lessico) Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026 - The Defiant
+02/01 00:01:19 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 00:01:19 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
