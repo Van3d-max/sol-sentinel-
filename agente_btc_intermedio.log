@@ -8213,3 +8213,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 03:45:50 INFO       (+0.4 r0.8 lessico) El Salvador Buys 1 More Bitcoin, Holdings Reach 7,883.37 BTC Worth About $372 Million - TradingView
 02/01 03:45:50 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune
 02/01 03:45:50 INFO    -> ATTENDI: trend orario non rialzista
+02/01 04:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+02/01 04:45:48 INFO    Trend superiore (ONE_DAY): SU
+02/01 04:45:48 INFO    Prezzo 44609.61 | medie 46100.76/46864.04 trend GIU | notizie +0.01 su 68 (68 nuove, 0 da Claude) | 0.2s
+02/01 04:45:48 INFO       (+0.5 r0.8 lessico) Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
+02/01 04:45:48 INFO       (+0.4 r0.8 lessico) El Salvador Buys 1 More Bitcoin, Holdings Reach 7,883.37 BTC Worth About $372 Million - TradingView
+02/01 04:45:48 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune
+02/01 04:45:48 INFO    -> ATTENDI: trend orario non rialzista
