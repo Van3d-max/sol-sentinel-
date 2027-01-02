@@ -8248,3 +8248,10 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 08:45:43 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
 02/01 08:45:43 INFO       (+0.4 r0.8 lessico) Metaplanet has bought 9,080 Bitcoin in 2026 including US subsidiary purchases, BTCtreasuries says - Cryptonews
 02/01 08:45:43 INFO    -> ATTENDI: trend orario non rialzista
+02/01 09:45:48 INFO    === btc_intermedio (BTC-EUR) ===
+02/01 09:45:48 INFO    Trend superiore (ONE_DAY): SU
+02/01 09:45:48 INFO    Prezzo 44634.33 | medie 45481.99/46485.67 trend GIU | notizie -0.05 su 77 (77 nuove, 0 da Claude) | 0.3s
+02/01 09:45:48 INFO       (-0.7 r0.8 lessico) Bitcoin enters 2027 near $49.5K after rejection around $52K - PrimeXBT
+02/01 09:45:48 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
+02/01 09:45:48 INFO       (-0.8 r0.8 lessico) Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune
+02/01 09:45:48 INFO    -> ATTENDI: trend orario non rialzista
