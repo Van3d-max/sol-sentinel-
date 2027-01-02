@@ -7033,3 +7033,10 @@
 02/01 04:01:21 INFO       (-0.1 r0.8 lessico) Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran
 02/01 04:01:21 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
 02/01 04:01:21 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)
+02/01 05:01:10 INFO    === btc_lento (BTC-EUR) ===
+02/01 05:01:10 INFO    Prezzo 44541.36 | medie 45883.55/44178.49 trend SU | notizie +0.01 su 90 (90 nuove, 0 da Claude) | 0.2s
+02/01 05:01:10 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+02/01 05:01:10 INFO       (+0.5 r0.8 lessico) Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
+02/01 05:01:10 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune
+02/01 05:01:11 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 05:01:11 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito

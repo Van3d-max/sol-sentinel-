@@ -35204,3 +35204,9 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 04:45:47 INFO       (+0.5 r0.8 lessico) Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53 - Tra
 02/01 04:45:47 INFO       (+0.9 r0.3 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
 02/01 04:45:47 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 05:01:07 INFO    === veloce (SOL-EUR) ===
+02/01 05:01:08 INFO    Prezzo 54.7300 | medie 54.9622/54.9890 trend GIU | notizie +0.06 su 31 (45 nuove, 0 da Claude) | 0.3s
+02/01 05:01:08 INFO       (+0.3 r0.8 lessico) Does Solana’s RWA adoption success mean well for SOL’s price in 2027? - AMBCrypto
+02/01 05:01:08 INFO       (+0.5 r0.8 lessico) Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53 - Tra
+02/01 05:01:08 INFO       (+0.9 r0.3 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+02/01 05:01:08 INFO    -> ATTENDI: trend 15 minuti non rialzista
