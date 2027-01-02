@@ -27869,3 +27869,9 @@ requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: 
 02/01 02:30:59 INFO       (+0.5 r0.8 lessico) Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
 02/01 02:30:59 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
 02/01 02:30:59 INFO    -> ATTENDI: trend 15 minuti non rialzista
+02/01 02:45:43 INFO    === btc_veloce (BTC-EUR) ===
+02/01 02:45:43 INFO    Prezzo 44844.82 | medie 44673.55/44855.15 trend GIU | notizie -0.00 su 70 (70 nuove, 0 da Claude) | 0.2s
+02/01 02:45:43 INFO       (+0.5 r0.8 lessico) Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
+02/01 02:45:43 INFO       (-0.5 r0.8 lessico) Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows - Startup Fortune
+02/01 02:45:43 INFO       (+0.9 r0.8 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
+02/01 02:45:43 INFO    -> ATTENDI: trend 15 minuti non rialzista
