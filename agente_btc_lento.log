@@ -7014,3 +7014,9 @@
 02/01 01:01:10 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
 02/01 01:01:10 INFO       (-0.2 r0.8 lessico) Bitcoin Core fixes a bug that could leave a multisig payment one signature short
 02/01 01:01:10 INFO    -> ATTENDI: notizie sotto la soglia (-0.02)
+02/01 02:01:32 INFO    === btc_lento (BTC-EUR) ===
+02/01 02:01:32 INFO    Prezzo 44802.95 | medie 45883.55/44178.49 trend SU | notizie -0.05 su 19 (19 nuove, 0 da Claude) | 0.1s
+02/01 02:01:32 INFO       (-0.5 r0.8 lessico) US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+02/01 02:01:32 INFO       (-0.1 r0.8 lessico) Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran
+02/01 02:01:32 INFO       (+0.2 r0.6 lessico) Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
+02/01 02:01:32 INFO    -> ATTENDI: notizie sotto la soglia (-0.05)

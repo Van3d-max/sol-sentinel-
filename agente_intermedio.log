@@ -7997,3 +7997,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 01:01:08 INFO       (+0.9 r0.3 lessico) Spot ETF Flows: Bitcoin, Ether Out; Solana In - Briefs Finance
 02/01 01:01:08 INFO       (-1.0 r0.6 lessico) Polymarket Deposits and Withdrawals Partially Disrupted as External Provider Outage Halts Solana, Tron Routes 
 02/01 01:01:08 INFO    -> ATTENDI: trend orario non rialzista
+02/01 02:01:30 INFO    === intermedio (SOL-EUR) ===
+02/01 02:01:30 INFO    Trend superiore (ONE_DAY): SU
+02/01 02:01:30 INFO    Prezzo 55.2600 | medie 57.0465/57.1830 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+02/01 02:01:30 INFO    -> ATTENDI: trend orario non rialzista

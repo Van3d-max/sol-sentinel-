@@ -8210,3 +8210,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 01:01:09 INFO       (+0.4 r0.8 lessico) Ethereum Aims to Draw Institutional Investment as 2027 Begins - Cryptonews.net
 02/01 01:01:09 INFO       (+0.1 r0.8 lessico) Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net
 02/01 01:01:09 INFO    -> ATTENDI: trend orario non rialzista
+02/01 02:01:31 INFO    === eth_intermedio (ETH-EUR) ===
+02/01 02:01:31 INFO    Trend superiore (ONE_DAY): SU
+02/01 02:01:31 INFO    Prezzo 1470.23 | medie 1515.91/1524.21 trend GIU | notizie +0.04 su 3 (4 nuove, 0 da Claude) | 0.2s
+02/01 02:01:31 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
+02/01 02:01:31 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+02/01 02:01:31 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
+02/01 02:01:31 INFO    -> ATTENDI: trend orario non rialzista

@@ -7686,3 +7686,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 01:01:12 INFO       (+0.0 r0.8 lessico) Shiba Inu's (SHIB) 2027 Dilemma: 1.7 Million Holders, Few Buyers - TradingView
 02/01 01:01:12 INFO       (+0.0 r0.8 lessico) Shiba Inu’s RSI Is Below 35: Here’s What History Suggests Happens Next - 24/7 Wall St.
 02/01 01:01:12 INFO    -> ATTENDI: trend orario non rialzista
+02/01 02:01:48 INFO    === shib_intermedio (SHIB-EUR) ===
+02/01 02:01:48 INFO    Trend superiore (ONE_DAY): GIU
+02/01 02:01:48 INFO    Prezzo 2.76e-06 | medie 2.84e-06/2.8422e-06 trend GIU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.2s
+02/01 02:01:48 INFO    -> ATTENDI: trend orario non rialzista
