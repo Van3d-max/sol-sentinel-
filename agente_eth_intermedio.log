@@ -8245,3 +8245,10 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 06:01:11 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
 02/01 06:01:11 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
 02/01 06:01:11 INFO    -> ATTENDI: trend orario non rialzista
+02/01 07:01:13 INFO    === eth_intermedio (ETH-EUR) ===
+02/01 07:01:13 INFO    Trend superiore (ONE_DAY): SU
+02/01 07:01:13 INFO    Prezzo 1446.17 | medie 1498.55/1514.70 trend GIU | notizie +0.02 su 3 (4 nuove, 0 da Claude) | 0.2s
+02/01 07:01:13 INFO       (+0.1 r0.8 lessico) Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
+02/01 07:01:13 INFO       (+0.2 r0.3 lessico) The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money
+02/01 07:01:13 INFO       (+0.0 r0.8 lessico) Why an old Ethereum deposit file could cost a new validator its entire stake
+02/01 07:01:13 INFO    -> ATTENDI: trend orario non rialzista

@@ -9056,3 +9056,7 @@ requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://ap
 02/01 06:01:10 INFO       (-1.0 r0.6 lessico) Polymarket Deposits and Withdrawals Partially Disrupted as External Provider Outage Halts Solana, Tron Routes 
 02/01 06:01:10 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
 02/01 06:01:10 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
+02/01 07:01:12 INFO    === lenta (SOL-EUR) ===
+02/01 07:01:12 INFO    Prezzo 54.4700 | medie 56.3240/55.0533 trend SU | notizie +0.00 su 0 (0 nuove, 0 da Claude) | 0.1s
+02/01 07:01:12 INFO    Dibattito non riuscito (HTTPError): per prudenza l'acquisto e' bloccato
+02/01 07:01:12 INFO    -> BLOCCATO DAL DIBATTITO: dibattito non riuscito
